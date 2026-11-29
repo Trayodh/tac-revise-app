@@ -11,178 +11,58 @@ window.CA_META = {
 
 window.CA_VISITS_DATA = [
   {
-    "visit": "PM Narendra Modi's State Visit to Manila, Philippines (ASEAN–India & East Asia Summits)",
-    "period": "November 16–17, 2026",
-    "purpose": "Participated in the ASEAN–India Summit and East Asia Summit in Manila, Philippines, reaffirming ASEAN centrality in India's Act East Policy and Indo-Pacific Oceans Initiative (IPOI).",
-    "deals": "Advanced maritime domain awareness, digital public infrastructure (UPI) integration, AITIGA FTA review, and defence-industrial partnership with ASEAN (Philippines is also the first export buyer of India's BrahMos missile)."
+    "visit": "25th IORA Council of Ministers Meeting (New Delhi) — PM Modi & EAM Jaishankar",
+    "period": "Late November 2026",
+    "purpose": "India hosted the 25th Meeting of the Indian Ocean Rim Association (IORA) Council of Ministers, holding bilateral meetings with Foreign Ministers of Sri Lanka, Maldives, Seychelles, and Mauritius.",
+    "deals": "Advanced India's MAHASAGAR ('Maritime Heads for Active Security And Growth for All in the Region') vision, blue economy, HADR interoperability, and Indian Ocean Region maritime domain awareness."
   },
   {
-    "visit": "Nepal Prime Minister Balendra Shah's State Visit to India",
+    "visit": "State Visit of Nepal's Prime Minister Balendra Shah to India",
     "period": "November 22–23, 2026",
-    "purpose": "High-level bilateral summit in New Delhi under India's 'Neighbourhood First' policy to expand energy, transit, and cross-border connectivity.",
-    "deals": "Focused on cross-border hydropower transmission, digital financial connectivity, integrated check posts along the 1,751 km open border, and joint flood/river management."
+    "purpose": "In his first overseas visit after assuming office, Nepalese PM Balendra Shah held bilateral talks with PM Narendra Modi in New Delhi under India's 'Neighbourhood First' policy.",
+    "deals": "Unveiled a 10-pillar 'Joint Vision' ('Viksit Bharat and Samunnat Nepal') and a ₹15,000 crore Indian assistance package (₹3,500 Cr grants for post-flood reconstruction + ₹11,500 Cr Rupee Line of Credit for energy projects), plus 8 MoUs on space, UPI digital payments, and hydropower."
   },
   {
-    "visit": "UNFCCC COP31 Climate Summit in Antalya, Türkiye & CCPI 2027 Release",
+    "visit": "PM Narendra Modi's State Visit to Manila, Philippines — 23rd ASEAN–India & 21st East Asia Summits",
+    "period": "November 16–17, 2026",
+    "purpose": "Participated in the 23rd ASEAN–India Summit and 21st East Asia Summit in Manila and held a bilateral meeting with Thailand's PM Anutin Charnvirakul.",
+    "deals": "PM Modi proposed waiving tourist e-Visa fees for citizens of all 11 ASEAN member states, expanded trade, defence (India–Philippines BrahMos cooperation), and digital fintech integration."
+  },
+  {
+    "visit": "UNFCCC COP31 Climate Summit in Antalya, Türkiye & Launch of LeadIT 3.0",
     "period": "November 9–22, 2026",
-    "purpose": "UN climate negotiations in Antalya, Türkiye, which ended without an overarching cover consensus due to fossil-fuel phase-out and climate finance disputes.",
-    "deals": "India championed Big Cat Conservation (IBCA) as a nature-based climate mitigation tool and demanded a country-specific Just Transition Mechanism; CCPI 2027 ranked India 28th globally."
+    "purpose": "UN climate conference in Antalya, Türkiye, which concluded without an overarching cover consensus over fossil-fuel phase-out language and climate finance.",
+    "deals": "India and Sweden launched LeadIT 3.0 (with Brazil joining) to decarbonise heavy industry; India championed Big Cat Conservation (IBCA) as climate mitigation and approved 2031–35 emissions intensity cut target of 47%; CCPI 2027 ranked India 28th."
   },
   {
-    "visit": "Exercise Sea Vigil-26 (Pan-India), 12th Exercise MITRA SHAKTI (Sri Lanka) & 6th HARIMAU SHAKTI (Malaysia)",
-    "period": "November 11–30, 2026",
-    "purpose": "Large-scale coastal defence validation across India's coastline/EEZ (Nov 11–19) alongside bilateral Army/Air counter-terror drills in Maduru Oya (Nov 13–26) and Ipoh (Nov 19–30).",
-    "deals": "Sea Vigil-26 tested multi-agency post-26/11 coastal readiness ahead of TROPEX; Mitra Shakti deployed Rajputana Rifles & IAF; Harimau Shakti integrated UAS, Counter-UAS, and Manned-Unmanned Teaming (MUM-T)."
+    "visit": "6th India–South Korea Security Dialogue (Seoul), 19th Japan–India Strategic Dialogue & 12th India–EU Consultations",
+    "period": "November 18–27, 2026",
+    "purpose": "Intensified Indo-Pacific and European strategic diplomacy across Seoul (Nov 18), Tokyo/New Delhi (Nov 19), and Brussels/New Delhi (Nov 27).",
+    "deals": "Advanced defence-industrial supply chains, semiconductor resilience, critical technologies, and early signing/implementation steps for the concluded India–EU Free Trade Agreement."
   },
   {
-    "visit": "MoD ₹53,866.50 Cr Next-Generation Corvettes & ₹1,976.40 Cr Barak Upgrade; INA Ezhimala & 151st NDA POPs",
-    "period": "November 18–29, 2026",
-    "purpose": "Major naval acquisition push (8 NGCs with GRSE & GSL; IAI Barak upgrade on Nov 18; Draft DAP 2026) and Presidential/RM reviews at INA Ezhimala (Nov 28), NDA Khadakwasla & DIAT Pune (Nov 29).",
-    "deals": "GRSE (5 NGCs) and GSL (3 NGCs) anchor indigenous shipbuilding; Draft DAP 2026 raises Buy (Indian-IDDM) indigenous content to 60%; President Murmu reviewed 427 INA trainees (69 women, 18 foreign)."
-  },
-  {
-    "visit": "DRDO Maiden Flight-Test of Long Range Land Attack Cruise Missile (LRLACM) & Tri-Service Exercises 'POORVI PRAHAR' and 'ANTARIKSHA ABHYAS 2026'",
+    "visit": "Exercise Malabar 2026 (Yokosuka, Japan), Sea Vigil-26, 12th Mitra Shakti (Sri Lanka) & 6th Harimau Shakti (Malaysia)",
     "period": "November 2026",
-    "purpose": "Maiden flight-test of the 1,000+ km range LRLACM from ITR Chandipur (Nov 12), alongside the 9-day Tri-Service high-altitude Exercise 'Poorvi Prahar' in Arunachal Pradesh (Nov 10–18) and India's 1st Military Space Exercise 'Antariksha Abhyas 2026' in New Delhi (Nov 11–13).",
-    "deals": "LRLACM (developed by ADE Bengaluru with BDL & BEL) can launch from both mobile ground launchers and Navy warship UVLM cells. Poorvi Prahar integrated Navy P-8I and IAF Rafale/Prachand with Eastern Command troops; Antariksha Abhyas (by Defence Space Agency) war-gamed space situational awareness and anti-satellite resilience."
+    "purpose": "INS Sahyadri represented India at Quad Exercise Malabar 2026 in Yokosuka; Indian Navy coordinated 5th Sea Vigil-26 (Nov 11–19); Army/IAF deployed for 12th Mitra Shakti (Maduru Oya, Nov 13–26) and 6th Harimau Shakti (Ipoh, Nov 19–30).",
+    "deals": "Validated Quad maritime/ASW interoperability, post-26/11 coastal security ahead of TROPEX, and UN Chapter VII counter-terror drills featuring UAS, Counter-UAS, and Manned-Unmanned Teaming (MUM-T)."
   },
   {
-    "visit": "25th India–Russia Intergovernmental Commission (IRIGC-TEC) in New Delhi & UNFCCC COP29 Summit in Baku, Azerbaijan",
-    "period": "November 2026",
-    "purpose": "EAM Dr. S. Jaishankar and Russian First Deputy PM Denis Manturov co-chaired the 25th IRIGC-TEC in New Delhi (Nov 12), while the 29th UN Climate Change Conference (COP29 — 'Finance COP') opened in Baku, Azerbaijan (Nov 11–22).",
-    "deals": "India and Russia targeted $100 billion bilateral trade by 2030 via the INSTC, Chennai–Vladivostok Eastern Maritime Corridor, and Northern Sea Route. At Baku COP29, nations approved Article 6.4 global carbon market rules and negotiated the New Collective Quantified Goal (NCQG) on climate finance."
+    "visit": "Polish Prime Minister Donald Tusk's Official Visit to India & EAM Jaishankar's UAE/Azerbaijan Visits",
+    "period": "October 14–23, 2026",
+    "purpose": "Polish PM Donald Tusk visited India (Oct 21–23) with a major business delegation to deepen the India–Poland Strategic Partnership; EAM Jaishankar visited UAE (Oct 14–16) and Baku, Azerbaijan (Oct 23).",
+    "deals": "Followed up on the concluded India–EU FTA framework, advanced defence-industrial collaboration, clean energy, and West Asia / South Caucasus connectivity."
   },
   {
-    "visit": "EAM Dr. S. Jaishankar's Visit to Australia — 4th Indian Consulate in Brisbane, 15th FMFD & 1st 'Raisina Down Under'",
-    "period": "November 2026",
-    "purpose": "Inaugurating India's 4th Consulate General in Australia at Brisbane (Queensland), co-chairing the 15th Foreign Ministers' Framework Dialogue (FMFD) with Penny Wong in Canberra, and addressing the inaugural 'Raisina Down Under' in Sydney (Nov 3–8).",
-    "deals": "Deepened Indo-Pacific maritime domain awareness, critical minerals supply chain cooperation under QUAD, and bilateral defence interoperability alongside Exercise AUSTRAHIND 2026."
-  },
-  {
-    "visit": "Exercise VINBAX 2026 (5th Edition — India-Vietnam) & Exercise AUSTRAHIND 2026 (3rd Edition — India-Australia)",
-    "period": "November 2026",
-    "purpose": "Conduct of 5th Exercise VINBAX at Ambala & Chandimandir (Nov 4–23) as a first-ever bi-service (Army & Air Force) drill, and 3rd Exercise AUSTRAHIND at Foreign Training Node, Aundh, Pune (Nov 2026).",
-    "deals": "VINBAX deploys Indian Army Corps of Engineers & IAF with Vietnam People's Army/Air Force for UN Peacekeeping (Chapter VII) engineering & medical tasks; AUSTRAHIND pairs India's DOGRA Regiment & IAF with Australia's 1st Combat Engineer Regiment."
-  },
-  {
-    "visit": "3rd Edition of Indian Navy's 'MAHASAGAR' High-Level Virtual Interaction",
-    "period": "November 2026",
-    "purpose": "Chief of the Naval Staff Admiral Dinesh K. Tripathi hosted Maritime Heads of 10 Indian Ocean Region (IOR) littoral nations on November 5 under the theme 'Training Cooperation to Mitigate Common Maritime Security Challenges in the IOR'.",
-    "deals": "Participating IOR littoral nations: Bangladesh, Comoros, Kenya, Madagascar, Maldives, Mauritius, Mozambique, Seychelles, Sri Lanka, and Tanzania. Reinforces India's role as 'First Responder & Preferred Security Partner' under the SAGAR & MAHASAGAR outreach."
-  },
-  {
-    "visit": "7th Session of the International Solar Alliance (ISA) Assembly & 1st Asian Buddhist Summit (New Delhi)",
-    "period": "November 2026",
-    "purpose": "Hosting of the 7th ISA Assembly at Bharat Mandapam (Nov 3–6) under India's Presidency and France's Co-Presidency, alongside the 1st Asian Buddhist Summit (Nov 5–6) inaugurated by President Droupadi Murmu.",
-    "deals": "Ashish Khanna elected 3rd Director General of ISA (HQ: Gurugram); launched the Global Solar Facility (GSF) & World Solar Reports. The Asian Buddhist Summit ('Role of Buddha Dhamma in Strengthening Asia') celebrated Pali's new Classical Language status and cultural diplomacy across Asia."
-  },
-  {
-    "visit": "Exercise VAJRA PRAHAR (15th Edition — India-USA Special Forces) & Exercise GARUD SHAKTI (9th Edition — India-Indonesia)",
-    "period": "November 2026",
-    "purpose": "Simultaneous deployment of Indian Army Parachute Regiment (Special Forces) contingents to Orchard Combat Training Centre (Idaho, USA) and Cijantung (Jakarta, Indonesia) on November 1–2.",
-    "deals": "Vajra Prahar (with US Green Berets) focuses on semi-desert joint special operations, UAS integration, and JTAC air support; Garud Shakti (with Indonesian Kopassus) focuses on jungle warfare and sub-conventional counter-terrorism."
-  },
-  {
-    "visit": "ISRO Launches India's First Analog Space Mission ('Hab-1') at Leh, Ladakh",
-    "period": "November 2026",
-    "purpose": "Simulating life in an interplanetary Lunar/Martian base using an inflatable habitat (Hab-1) in the cold, arid, high-altitude terrain of Leh (kicked off November 1).",
-    "deals": "Jointly developed by ISRO's Human Spaceflight Centre (HSFC), AAKA Space Studio, University of Ladakh, and IIT Bombay to validate life-support, psychological resilience, and robotics ahead of Gaganyaan and the Bharatiya Antariksha Station (2035)."
-  },
-  {
-    "visit": "PM Modi & Spanish PM Pedro Sánchez Inaugurate Tata-Airbus C-295 Aircraft Complex in Vadodara",
-    "period": "October 2026",
-    "purpose": "Joint inauguration of India's first private-sector military aircraft Final Assembly Line (FAL) at the Tata Advanced Systems Limited (TASL) campus in Vadodara, Gujarat (28 October).",
-    "deals": "Under the ₹21,935 crore contract for 56 C-295 tactical transport aircraft (replacing IAF's legacy Avro HS-748 fleet), 16 aircraft are delivered in fly-away condition from Seville, Spain, while 40 are manufactured in India by TASL in Vadodara. The first Made-in-India C-295 will roll out by September 2026/2028."
-  },
-  {
-    "visit": "German Chancellor Olaf Scholz's Official Visit to India & 7th India-Germany IGC",
-    "period": "October 2026",
-    "purpose": "Co-chairing the 7th Intergovernmental Consultations (IGC) in New Delhi under the theme 'Growing Together with Innovation, Mobility and Sustainability' and visiting German naval ships in Goa (24–26 October).",
-    "deals": "Signed the Agreement on Exchange and Mutual Protection of Classified Information, a Mutual Legal Assistance Treaty (MLAT) in Criminal Matters, the Indo-German Green Hydrogen Roadmap, and expanded skilled Indian workforce visas from 20,000 to 90,000 annually. German Navy frigate FGS Baden-Württemberg and combat support ship FGS Frankfurt am Main made a historic port call at Mormugao Port, Goa."
-  },
-  {
-    "visit": "India–China LAC Patrolling & Disengagement Agreement (Depsang & Demchok)",
-    "period": "October 2026",
-    "purpose": "Historic diplomatic and military breakthrough restoring pre-April 2020 patrolling and grazing rights along the Line of Actual Control (LAC) in Eastern Ladakh (21 October).",
-    "deals": "Finalized through the 31st WMCC (Working Mechanism for Consultation and Coordination) and 21 rounds of Corps Commander-level talks. Resolved the last two remaining friction points at Depsang Plains (Y-Junction, Patrol Points 10 to 13) and Demchok (Charding Ninglung Nallah), paving the way for the first formal bilateral summit between PM Modi and President Xi Jinping in 5 years on the sidelines of the Kazan BRICS Summit."
-  },
-  {
-    "visit": "Prime Minister Modi's Visit to Kazan, Russia (16th BRICS Summit)",
-    "period": "October 2026",
-    "purpose": "Participating in the 16th BRICS Summit under the theme 'Strengthening Multilateralism for Just Global Development and Security' (22–24 October).",
-    "deals": "Adopted the landmark 'Kazan Declaration'. First summit featuring newly inducted full members (Egypt, Ethiopia, Iran, UAE) and agreement on the 'BRICS Partner Country' category (13 nations). Covered local currency trade settlements, BRICS Clear cross-border depository, BRICS Grain Exchange, and the formal Modi-Xi bilateral dialogue."
-  },
-  {
-    "visit": "EAM Dr. S. Jaishankar's Historic Visit to Islamabad (23rd SCO CHG Meeting)",
-    "period": "October 2026",
-    "purpose": "Representing India at the 23rd Council of Heads of Government (CHG) of the Shanghai Cooperation Organisation (SCO) in Islamabad, Pakistan (15–16 October).",
-    "deals": "First visit by an Indian External Affairs Minister to Pakistan in nearly nine years. Emphasized the 'Three Evils' (terrorism, separatism, extremism) under SCO-RATS (Regional Anti-Terrorist Structure, HQ Tashkent) and opposed unilateral connectivity projects (CPEC) violating territorial sovereignty."
-  },
-  {
-    "visit": "Admiral Samuel Paparo's (Commander US INDOPACOM) Visit to India",
-    "period": "October 2026",
-    "purpose": "Expanding Indo-US bilateral defence cooperation, operational interoperability, and maritime domain awareness across the Indo-Pacific.",
-    "deals": "Followed the signing of the $3.99 billion Letter of Offer and Acceptance (LoA) for 31 MQ-9B Predator drones (15 SeaGuardians for Navy, 8 SkyGuardians each for Army & IAF) and establishment of a Global MRO facility in India under iCET."
-  },
-  {
-    "visit": "CDS General Anil Chauhan's Strategic Visit to Algeria",
-    "period": "October 2026",
-    "purpose": "Following up on President Droupadi Murmu's first-ever Indian Presidential State Visit to Algeria to elevate bilateral defence and aerospace ties.",
-    "deals": "Signed a historic Bilateral Defence Cooperation MoU covering military training exchanges, maritime security in the Mediterranean/North Africa, and potential defence exports including Pinaka MBRL, BrahMos, and Dornier aircraft."
-  },
-  {
-    "visit": "Polish Prime Minister Donald Tusk's Strategic Engagement with India",
-    "period": "October 2026",
-    "purpose": "Elevating India-Poland relations to a Strategic Partnership with a focus on a 5-year Action Plan (2024–2028) and defence modernisation.",
-    "deals": "Exploration of joint ventures for T-72/BMP armored vehicle overhaul, air defence sensors, and cybersecurity. Poland serves as India's largest trade and logistics partner in Central Europe."
-  },
-  {
-    "visit": "Japanese Ground Self-Defense Force (JGSDF) Delegation to India",
-    "period": "October 2026",
-    "purpose": "Engaging with the Indian Army and DRDO to explore joint technological development and ground combat interoperability.",
-    "deals": "Strengthening the Special Strategic and Global Partnership, focusing on unmanned ground vehicles (UGVs), AI-driven electronic warfare, and joint winter warfare training ahead of Exercise Dharma Guardian."
-  },
-  {
-    "visit": "CDS General Anil Chauhan's Strategic Visit to the United Kingdom",
-    "period": "October 2026",
-    "purpose": "Deepening the India-UK defence partnership, focusing on carrier battle group interoperability and electric propulsion for naval vessels.",
-    "deals": "Advancing cooperation on the Complex Weapons Framework, jet engine technology cooperation (Rolls-Royce & DRDO for AMCA Mk-II), and Integrated Full Electric Propulsion (IFEP) for next-generation Indian Navy warships."
-  },
-  {
-    "visit": "Defence Minister Rajnath Singh's Visit to Sri Lanka",
+    "visit": "BRICS Summit in New Delhi & PM Modi–Vietnam PM Le Minh Hung Bilateral",
     "period": "September 2026",
-    "purpose": "Signing milestone bilateral defence MoUs and reinforcing maritime domain awareness in the Palk Strait and Gulf of Mannar.",
-    "deals": "Signed MoUs on maritime security infrastructure, grant of spare parts for Sri Lankan Navy patrol craft, and technical assistance for hydrographic surveys aligned with India's SAGAR doctrine."
+    "purpose": "India hosted the 2026 BRICS Summit in New Delhi, adopting the New Delhi Leaders' Declaration; PM Modi held bilateral talks with Vietnamese PM Le Minh Hung and EAM Jaishankar led India at the 81st UNGA (Sept 20–26), Ukraine/Poland (Sept 3–5), and Bhutan (Sept 15).",
+    "deals": "Deepened Enhanced Comprehensive Strategic Partnership with Vietnam, local-currency trade mechanisms, Global South development priorities, and UNSC reform advocacy at the 81st UNGA."
   },
   {
-    "visit": "COAS General Dhiraj Seth's Official Visit to Russia",
-    "period": "September 2026",
-    "purpose": "Reviewing ongoing defence contracts, spare parts supply chains for T-90 Bhishma tanks, and joint military exercise frameworks.",
-    "deals": "Ensured uninterrupted delivery schedules for remaining S-400 Triumf air defence regiments, INS Tushil stealth frigate commissioning preparations, and licensed domestic production of AK-203 assault rifles at Korwa (Amethi)."
-  },
-  {
-    "visit": "Prime Minister Modi's Visit to Jakarta, Indonesia",
-    "period": "August 2026",
-    "purpose": "Deepening the Comprehensive Strategic Partnership under India's 'Act East' policy and the Indo-Pacific Oceans Initiative (IPOI).",
-    "deals": "Explored coastal surveillance integration, potential export of BrahMos supersonic cruise missiles to the Indonesian Navy, and joint maritime patrols across the Malacca and Sunda Straits."
-  },
-  {
-    "visit": "Inaugural India-Kuwait Joint Defence Committee (JDC) Meeting",
-    "period": "August 2026",
-    "purpose": "Establishing an institutionalized bilateral mechanism for regular defence dialogue and joint training exchanges.",
-    "deals": "Formalized defence medical cooperation, maritime intelligence sharing, and reciprocal logistical support agreements between the Indian Navy and Kuwait Naval Force."
-  },
-  {
-    "visit": "BEL Artillery Electronic Fuses Contract",
-    "period": "June 2026",
-    "purpose": "Ministry of Defence ₹5,336 crore contract with Bharat Electronics Limited (BEL).",
-    "deals": "Complete domestic manufacture of modern proximity and electronic fuses for medium-to-heavy artillery (155mm Dhanush, K9 Vajra, ATAGS), ending foreign import dependency under Make in India."
-  },
-  {
-    "visit": "Indo-French Naval Exercise 'Varuna' (22nd Edition)",
-    "period": "June 2026",
-    "purpose": "High-tempo bilateral naval exercise in the Mediterranean and Arabian Sea.",
-    "deals": "Joint drills between French aircraft carrier battle groups and Indian Navy stealth frigate INS Tabar, focusing on advanced anti-submarine warfare (ASW) and air combat simulations."
+    "visit": "PM Modi's State Visit to Tashkent, Uzbekistan & EAM Jaishankar's Visit to Russia",
+    "period": "August 23–30, 2026",
+    "purpose": "PM Modi visited Tashkent (Aug 29–30) at the invitation of President Shavkat Mirziyoyev; EAM Dr. S. Jaishankar visited Russia (Aug 23–24) to review bilateral economic and energy ties.",
+    "deals": "India and Uzbekistan elevated bilateral relations to a Comprehensive Strategic Partnership covering critical minerals, digital transformation (AI/IT/space), energy transition, and Central Asian transport corridors."
   }
 ];
 
@@ -206,7 +86,7 @@ window.CA_AWARDS_DATA = [
   {
     "awardName": "75th Miss Universe 2026",
     "categoryOfWork": "International Pageant",
-    "workName": "Crowned at the 75th Miss Universe finale in San Juan; made history as the first married woman and mother to win the crown",
+    "workName": "Crowned at the 75th Miss Universe finale in San Juan; made history as the first married woman and mother to win the title",
     "recipient": "Jennifer Barreto",
     "recipientCountry": "Puerto Rico",
     "givingCountry": "Miss Universe Organization (San Juan, Puerto Rico)"
@@ -220,6 +100,86 @@ window.CA_AWARDS_DATA = [
     "givingCountry": "India (Dept. of Animal Husbandry & Dairying, Patna)"
   },
   {
+    "awardName": "Nobel Prize in Physics 2026",
+    "categoryOfWork": "Astrophysics & Particle Physics",
+    "workName": "Decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin",
+    "recipient": "Francis Halzen (University of Wisconsin–Madison)",
+    "recipientCountry": "United States",
+    "givingCountry": "Sweden (Royal Swedish Academy of Sciences)"
+  },
+  {
+    "awardName": "Nobel Prize in Chemistry 2026",
+    "categoryOfWork": "Asymmetric Organic Synthesis",
+    "workName": "Discovery of non-linear effects and autocatalysis in asymmetric organic synthesis",
+    "recipient": "Henri B. Kagan (France) & Kenso Soai (Japan)",
+    "recipientCountry": "France & Japan",
+    "givingCountry": "Sweden (Royal Swedish Academy of Sciences)"
+  },
+  {
+    "awardName": "Nobel Prize in Physiology or Medicine 2026",
+    "categoryOfWork": "Neuroscience & Optogenetics",
+    "workName": "Discoveries concerning light-gated ion channels and optogenetics",
+    "recipient": "Karl Deisseroth (USA), Peter Hegemann (Germany) & Georg Nagel (Germany)",
+    "recipientCountry": "USA & Germany",
+    "givingCountry": "Sweden (Nobel Assembly at Karolinska Institute)"
+  },
+  {
+    "awardName": "Nobel Prize in Literature 2026",
+    "categoryOfWork": "Literature & Poetry",
+    "workName": "Bold and inventive oeuvre that, in playful dialogue with the classical tradition, has created new forms for contemporary literature",
+    "recipient": "Anne Carson",
+    "recipientCountry": "Canada",
+    "givingCountry": "Sweden (Swedish Academy)"
+  },
+  {
+    "awardName": "Nobel Peace Prize 2026",
+    "categoryOfWork": "Peace & International Humanitarian Law",
+    "workName": "Efforts to promote peace and international law and her instrumental role in prosecuting war crimes, crimes against humanity, and genocide",
+    "recipient": "Navanethem 'Navi' Pillay",
+    "recipientCountry": "South Africa",
+    "givingCountry": "Norway (Norwegian Nobel Committee, Oslo)"
+  },
+  {
+    "awardName": "Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2026",
+    "categoryOfWork": "Macroeconomics",
+    "workName": "Microeconomic foundations of macroeconomic stabilisation",
+    "recipient": "Robert E. Hall (Stanford) & Michael Woodford (Columbia)",
+    "recipientCountry": "United States",
+    "givingCountry": "Sweden (Royal Swedish Academy of Sciences)"
+  },
+  {
+    "awardName": "Booker Prize 2026 (Fiction)",
+    "categoryOfWork": "English Literature (Novel)",
+    "workName": "'The End of Everything' — Dystopian satirical novel; at age 81, became both the oldest-ever recipient and the first science-fiction writer to win the Booker Prize",
+    "recipient": "M. John Harrison",
+    "recipientCountry": "United Kingdom",
+    "givingCountry": "United Kingdom (Booker Prize Foundation, London)"
+  },
+  {
+    "awardName": "Dadasaheb Phalke Award (Lifetime Achievement)",
+    "categoryOfWork": "Indian Cinema & Cultural Arts",
+    "workName": "India's highest cinema honour conferred for decades of distinguished contribution to Kannada and Indian cinema",
+    "recipient": "Anant Nag",
+    "recipientCountry": "India",
+    "givingCountry": "India (Ministry of Information and Broadcasting)"
+  },
+  {
+    "awardName": "Ballon d'Or Awards 2026 (Men's & Women's Football)",
+    "categoryOfWork": "International Sports (Football)",
+    "workName": "Best Male and Female Footballers in the World (Harry Kane became the first Englishman in 25 years to win; Alexia Putellas claimed her 3rd Ballon d'Or)",
+    "recipient": "Harry Kane (Men's — Bayern Munich/England) & Alexia Putellas (Women's — Barcelona/Spain)",
+    "recipientCountry": "England & Spain",
+    "givingCountry": "France Football / UEFA (Paris)"
+  },
+  {
+    "awardName": "IBSF World Billiards Championship 2026 (28th Career World Title)",
+    "categoryOfWork": "International Sports (Cue Sports / Billiards)",
+    "workName": "Clinched his 7th consecutive IBSF World Billiards title (defeating England's Robert Hall 4–2 in Doha on Nov 12), taking his career tally to 28 World Titles",
+    "recipient": "Pankaj Advani",
+    "recipientCountry": "India",
+    "givingCountry": "International Billiards & Snooker Federation (Doha, Qatar)"
+  },
+  {
     "awardName": "Prince William Conservation Award 2026 & Las Vegas Indie Best Film",
     "categoryOfWork": "Wildlife Conservation / Independent Cinema",
     "workName": "Wildlife & nature preservation excellence (Dr. Colleen Begg) and Assamese feature 'Adishakti' winning Best Film at Las Vegas Indie Awards",
@@ -228,205 +188,77 @@ window.CA_AWARDS_DATA = [
     "givingCountry": "Global / USA"
   },
   {
-    "awardName": "Nobel Prize in Physiology or Medicine 2026",
-    "categoryOfWork": "Physiology / Genetics",
-    "workName": "Discovery of microRNA and its role in post-transcriptional gene regulation",
-    "recipient": "Victor Ambros & Gary Ruvkun",
-    "recipientCountry": "United States",
-    "givingCountry": "Sweden (Nobel Assembly at Karolinska Institute)"
-  },
-  {
-    "awardName": "Nobel Prize in Physics 2026",
-    "categoryOfWork": "Physics / Artificial Intelligence",
-    "workName": "Foundational discoveries and inventions enabling machine learning with artificial neural networks (Hopfield associative memory & Boltzmann machines)",
-    "recipient": "John J. Hopfield & Geoffrey E. Hinton",
-    "recipientCountry": "USA / Canada-UK",
-    "givingCountry": "Sweden (Royal Swedish Academy of Sciences)"
-  },
-  {
-    "awardName": "Nobel Prize in Chemistry 2026",
-    "categoryOfWork": "Computational Biology & Biochemistry",
-    "workName": "Computational protein design (David Baker) and protein 3D structure prediction via AlphaFold2 (Demis Hassabis & John Jumper)",
-    "recipient": "David Baker (1/2), Demis Hassabis (1/4), John M. Jumper (1/4)",
-    "recipientCountry": "USA & United Kingdom",
-    "givingCountry": "Sweden (Royal Swedish Academy of Sciences)"
-  },
-  {
-    "awardName": "Nobel Prize in Literature 2026",
-    "categoryOfWork": "Literature",
-    "workName": "Intense poetic prose that confronts historical traumas and exposes the fragility of human life (Author of 'The Vegetarian', 'Human Acts')",
-    "recipient": "Han Kang (First South Korean writer and First Asian woman)",
-    "recipientCountry": "South Korea",
-    "givingCountry": "Sweden (Swedish Academy)"
-  },
-  {
-    "awardName": "Nobel Peace Prize 2026",
-    "categoryOfWork": "Peace & Nuclear Disarmament",
-    "workName": "Efforts to achieve a world free of nuclear weapons and demonstrating through witness testimony (Hibakusha) that nuclear weapons must never be used again",
-    "recipient": "Nihon Hidankyo (Japan Confederation of A- and H-Bomb Sufferers Organizations)",
-    "recipientCountry": "Japan",
-    "givingCountry": "Norway (Norwegian Nobel Committee, Oslo)"
-  },
-  {
-    "awardName": "Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2026",
-    "categoryOfWork": "Economic Sciences / Institutional Economics",
-    "workName": "Studies of how societal institutions are formed and affect national prosperity (Inclusive vs. Extractive institutions; 'Why Nations Fail')",
-    "recipient": "Daron Acemoglu, Simon Johnson & James A. Robinson",
-    "recipientCountry": "United States",
-    "givingCountry": "Sweden (Royal Swedish Academy of Sciences)"
-  },
-  {
-    "awardName": "Booker Prize 2026 (Fiction)",
-    "categoryOfWork": "English Literature (Novel)",
-    "workName": "'Orbital' — A lyrical novel following six astronauts aboard the International Space Station over a single 24-hour day (16 sunrises & sunsets); first book set in space to win the Booker Prize (Announced Nov 12)",
-    "recipient": "Samantha Harvey",
-    "recipientCountry": "United Kingdom",
-    "givingCountry": "United Kingdom (Booker Prize Foundation, London)"
-  },
-  {
-    "awardName": "IBSF World Billiards Championship 2026 (28th Career World Title)",
-    "categoryOfWork": "International Sports (Cue Sports / Billiards)",
-    "workName": "Clinched his 7th consecutive IBSF World Billiards title (defeating England's Robert Hall 4–2 in the final at Doha on Nov 12), taking his career tally to 28 World Titles",
-    "recipient": "Pankaj Advani",
-    "recipientCountry": "India",
-    "givingCountry": "International Billiards & Snooker Federation (Doha, Qatar)"
-  },
-  {
-    "awardName": "54th Dadasaheb Phalke Lifetime Achievement Award",
-    "categoryOfWork": "Indian Cinema & Cultural Arts",
-    "workName": "Iconic contribution to Indian Cinema across 350+ films (Debut: 'Mrigayaa' 1976; presented at 70th National Film Awards on Oct 8)",
-    "recipient": "Mithun Chakraborty",
-    "recipientCountry": "India",
-    "givingCountry": "India (Ministry of Information and Broadcasting)"
-  },
-  {
-    "awardName": "IAF 'Best Astronaut Award' / International Astronautical Federation World Space Award",
-    "categoryOfWork": "Space Exploration & Lunar Science",
-    "workName": "Historic achievement of Chandrayaan-3 soft-landing near the Lunar South Pole ('Shiv Shakti Point'); presented at 75th IAC in Milan, Italy (Oct 14)",
-    "recipient": "ISRO (Received by Chairman Dr. S. Somanath)",
-    "recipientCountry": "India",
-    "givingCountry": "International Astronautical Federation (Paris / Milan)"
-  },
-  {
-    "awardName": "Sakharov Prize for Freedom of Thought 2026",
-    "categoryOfWork": "Human Rights & Democratic Freedom",
-    "workName": "Brave struggle for free, fair, and democratic restoration in Venezuela (Announced October 24)",
-    "recipient": "María Corina Machado & Edmundo González Urrutia",
-    "recipientCountry": "Venezuela",
-    "givingCountry": "European Parliament (Strasbourg)"
-  },
-  {
-    "awardName": "68th Ballon d'Or Awards 2026 (Men's & Women's Football)",
-    "categoryOfWork": "International Sports (Football)",
-    "workName": "Best Male and Female Footballers in the World (Ceremony at Théâtre du Châtelet, Paris on Oct 28)",
-    "recipient": "Rodri (Men's — Manchester City/Spain) & Aitana Bonmatí (Women's — Barcelona/Spain)",
-    "recipientCountry": "Spain",
-    "givingCountry": "France Football / UEFA (Paris)"
-  },
-  {
-    "awardName": "Major Dhyan Chand Khel Ratna Award (National Sports Awards)",
-    "categoryOfWork": "Elite Sports Excellence",
-    "workName": "Outstanding sporting performance in World Chess Championship, Paris Olympics & Paralympics",
-    "recipient": "D. Gukesh (Chess), Harmanpreet Singh (Hockey), Manu Bhaker (Shooting), Praveen Kumar (Para-Athletics)",
-    "recipientCountry": "India",
-    "givingCountry": "India (Ministry of Youth Affairs and Sports)"
-  },
-  {
     "awardName": "Padma Vibhushan 2026",
-    "categoryOfWork": "Art (Cinema)",
-    "workName": "Exceptional contribution to Indian Cinema over six decades",
-    "recipient": "Dharmendra Singh Deol (Posthumous)",
+    "categoryOfWork": "Art, Public Affairs, Music & Literature",
+    "workName": "India's second-highest civilian honour conferred across Cinema, Judiciary/Public Affairs, Hindustani Classical Violin, and Literature & Education",
+    "recipient": "Dharmendra Singh Deol (Posthumous), V.S. Achuthanandan (Posthumous), Justice (Retd.) K.T. Thomas, Dr. N. Rajam & P. Narayanan",
     "recipientCountry": "India",
     "givingCountry": "India (President of India)"
   },
   {
-    "awardName": "Padma Vibhushan 2026",
-    "categoryOfWork": "Public Affairs & Law",
-    "workName": "Distinguished judicial service as former Supreme Court Judge",
-    "recipient": "Justice K.T. Thomas",
+    "awardName": "Padma Bhushan 2026 & Major Dhyan Chand Khel Ratna",
+    "categoryOfWork": "Music & Elite Sports Excellence",
+    "workName": "Playback singing excellence (Alka Yagnik & Udit Narayan) and India's highest sporting honour (D. Gukesh, Harmanpreet Singh, Manu Bhaker, Praveen Kumar)",
+    "recipient": "Alka Yagnik, Udit Narayan / D. Gukesh, Harmanpreet Singh, Manu Bhaker, Praveen Kumar",
     "recipientCountry": "India",
-    "givingCountry": "India (President of India)"
-  },
-  {
-    "awardName": "Padma Vibhushan 2026",
-    "categoryOfWork": "Art (Hindustani Classical Music)",
-    "workName": "Pioneering contribution to the Hindustani Classical Violin",
-    "recipient": "Dr. N. Rajam",
-    "recipientCountry": "India",
-    "givingCountry": "India (President of India)"
-  },
-  {
-    "awardName": "Padma Vibhushan 2026",
-    "categoryOfWork": "Public Affairs",
-    "workName": "Dedicated public leadership as former Chief Minister of Kerala",
-    "recipient": "V.S. Achuthanandan (Posthumous)",
-    "recipientCountry": "India",
-    "givingCountry": "India (President of India)"
-  },
-  {
-    "awardName": "Padma Bhushan 2026",
-    "categoryOfWork": "Art (Playback Singing)",
-    "workName": "Exceptional contribution to Indian film music and classical vocals",
-    "recipient": "Alka Yagnik & Udit Narayan",
-    "recipientCountry": "India",
-    "givingCountry": "India (President of India)"
+    "givingCountry": "India (President of India / Ministry of Youth Affairs & Sports)"
   }
 ];
 
 window.CA_FTA_DATA = [
   {
     "deal": "India–New Zealand Free Trade Agreement (FTA)",
-    "status": "In Force (Oct 20, 2026) & NZ Parliament Cleared (Nov 2026)",
-    "scope": "Eliminates/reduces tariffs across bilateral goods trade, establishes streamlined customs rules of origin, and rolled out expanded post-study work rights for Indian graduates on November 16, 2026.",
-    "significance": "Major Indo-Pacific trade and skilled-mobility breakthrough strengthening economic and legal/arbitration ties ('Trade with Trust')."
+    "status": "Announced / Implementation Rules Rolling Out (Oct–Nov 2026)",
+    "scope": "Finalized bilateral trade framework with streamlined Customs Rules of Origin and expanded post-study work rights for Indian graduates activated on November 16, 2026 alongside dairy/services safeguards.",
+    "significance": "Strengthens Indo-Pacific economic, agricultural-tech, and skilled mobility integration ('Trade with Trust')."
   },
   {
-    "deal": "India–Germany Strategic & Economic Package (7th IGC)",
-    "status": "Signed October 25, 2026 (New Delhi)",
-    "scope": "Indo-German Green Hydrogen Roadmap, Mutual Protection of Classified Information, MLAT, and increasing skilled Indian professional visas from 20,000 to 90,000 per year.",
-    "significance": "Anchors India's defence technology, submarine co-production (Project 75I contender TKMS), and clean energy partnership with Europe's largest economy."
+    "deal": "India–United Kingdom CETA (Comprehensive Economic & Trade Agreement)",
+    "status": "In Force (July 15, 2026)",
+    "scope": "Eliminates or reduces tariffs on ~99% of Indian goods entering the UK and ~90% of UK goods entering India, accompanied by a reciprocal Double Contribution Convention (social security exemption).",
+    "significance": "Landmark FTA linking Indian textiles, pharma, IT services, and defence co-development with the UK."
   },
   {
-    "deal": "India–EFTA TEPA (Trade & Economic Partnership Agreement)",
-    "status": "Concluded & In Force",
-    "scope": "Free trade agreement with Iceland, Liechtenstein, Norway, and Switzerland; legally binding commitment of $100 billion FDI into India over 15 years creating 1 million direct jobs.",
-    "significance": "First modern trade agreement in the world linking market access to a legally binding FDI and job-creation target in Indian manufacturing, pharmaceuticals, and precision engineering."
+    "deal": "India–Oman CEPA (Comprehensive Economic Partnership Agreement)",
+    "status": "In Force (June 1, 2026)",
+    "scope": "Signed Dec 2025, effective June 1, 2026; grants Indian exporters zero-duty access across 98–99% of tariff lines (textiles, agriculture, gems & jewellery) with a fully digitalized Certificate of Origin framework.",
+    "significance": "Anchors India's West Asia trade gateway and strategic maritime access near the Strait of Hormuz (Duqm Port)."
+  },
+  {
+    "deal": "India–European Union Free Trade Agreement (FTA)",
+    "status": "Negotiations Concluded (Jan 27, 2026) — Legal Scrubbing",
+    "scope": "Political agreement & formal conclusion of negotiations announced Jan 27, 2026; undergoing final legal scrubbing and translation as of Nov 2026 ahead of formal signing, addressing CBAM, Rules of Origin, and GI.",
+    "significance": "Integrates India with the EU single market across aerospace, clean energy, semiconductors, and manufacturing."
+  },
+  {
+    "deal": "India–EFTA TEPA (Switzerland, Norway, Iceland, Liechtenstein)",
+    "status": "In Force (October 1, 2025)",
+    "scope": "Operational trade agreement featuring a landmark $100 billion FDI investment target from EFTA nations into India over 15 years to generate 1 million direct jobs.",
+    "significance": "First modern FTA linking tariff concessions to binding FDI and job-creation benchmarks in precision engineering and pharma."
   },
   {
     "deal": "India–UAE CEPA & Bilateral Investment Treaty (BIT)",
     "status": "In Force & Expanding",
-    "scope": "Bilateral trade surpassed $85 billion; enables zero-duty access for 90%+ of Indian exports and operationalizes the INR-AED Local Currency Settlement (LCS) system.",
-    "significance": "Gateway for Indian defence hardware, electronics, and agricultural products into the GCC and IMEC (India-Middle East-Europe Economic Corridor)."
+    "scope": "Zero-duty access for 90%+ of Indian exports and operationalization of the INR–AED Local Currency Settlement (LCS) system alongside BIT investment protection.",
+    "significance": "Gateway for Indian exports into the GCC and India–Middle East–Europe Economic Corridor (IMEC)."
   },
   {
-    "deal": "India–Australia ECTA & CECA Negotiations",
+    "deal": "India–Australia ECTA & CECA",
     "status": "ECTA In Force; CECA Advanced Rounds",
-    "scope": "Covers 100% tariff lines for Indian exports to Australia; provides duty-free entry for critical minerals (lithium, cobalt, rare earths) for defence and EVs.",
-    "significance": "Critical raw materials security partner under the Quad; strengthens bilateral supply chain resilience against rare earth monopolies."
+    "scope": "Covers 100% tariff lines for Indian exports to Australia and duty-free entry for critical minerals (lithium, cobalt, rare earths) for defence and EVs.",
+    "significance": "Secures critical mineral supply chains among Quad partners."
+  },
+  {
+    "deal": "India–Chile CEPA Upgrade & India–Peru Trade Talks",
+    "status": "Active Negotiations (Chile CEPA) / Exploratory Talks (Peru)",
+    "scope": "Upgrading the existing limited India–Chile PTA into a comprehensive CEPA alongside early-stage India–Peru trade architecture discussions.",
+    "significance": "Expands India's Latin American footprint for copper, lithium, and diversified mineral sourcing."
   },
   {
     "deal": "India–ASEAN Trade in Goods Agreement (AITIGA) Review",
-    "status": "Active Renegotiation (Vientiane Summit Mandate)",
-    "scope": "Comprehensive modernization of the 2009 FTA announced at the 21st ASEAN-India Summit in Vientiane, Laos (October 2026) to eliminate non-tariff barriers and trade asymmetry.",
-    "significance": "Set for completion by 2025/2026 to boost Indian manufacturing exports, digital public infrastructure (UPI), and semiconductor supply chains across Southeast Asia."
-  },
-  {
-    "deal": "India–Oman CEPA (Comprehensive Economic Partnership Agreement)",
-    "status": "Final Negotiations Stage",
-    "scope": "Duty reductions on fertilizers, petrochemicals, electronics, and engineering products alongside strategic port access at Duqm.",
-    "significance": "Strengthens Indian strategic footprint in the Western Indian Ocean and Strait of Hormuz; guarantees uninterrupted energy and urea supply chains."
-  },
-  {
-    "deal": "India–United Kingdom FTA",
-    "status": "Advanced Negotiations",
-    "scope": "Tariff reductions on automotive, textiles, and spirits; business mobility and social security totalization agreement for Indian skilled professionals.",
-    "significance": "Major milestone linking Indian services, defence co-development (electric propulsion & jet engines), and manufacturing with the UK."
-  },
-  {
-    "deal": "India–European Union Broad-based Trade and Investment Agreement (FTA)",
-    "status": "Active Negotiations (Round 9)",
-    "scope": "Addresses market access, Carbon Border Adjustment Mechanism (CBAM), Rules of Origin, digital trade, and Geographical Indications (GI).",
-    "significance": "EU is India's largest trading partner block in goods; critical for integrating Indian industries with European aerospace, green hydrogen, and semiconductors."
+    "status": "Active Renegotiation",
+    "scope": "Comprehensive modernization of the 2009 India–ASEAN FTA to eliminate non-tariff barriers, address trade asymmetry, and align digital/supply-chain rules.",
+    "significance": "Reiterated at the 23rd ASEAN–India Summit in Manila (Nov 2026) under India's Act East Policy."
   }
 ];
 
@@ -862,94 +694,38 @@ window.CA_SPORTS_DATA = [
     "period": "November 2026"
   },
   {
-    "event": "45th FIDE Chess Olympiad Budapest 2026",
-    "winner": "India (Historic Double Gold — Open and Women's Categories)",
-    "country": "India (Open: D. Gukesh, Praggnanandhaa, Arjun Erigaisi, Vidit, Harikrishna | Women: Harika, Vaishali, Divya Deshmukh, Vantika, Tania)",
-    "placeHeld": "Budapest, Hungary",
-    "period": "September-October 2026"
-  },
-  {
     "event": "68th Ballon d'Or Awards 2026 (Football)",
-    "winner": "Rodri (Men's Ballon d'Or) & Aitana Bonmatí (Women's Ballon d'Or Féminin)",
-    "country": "Spain (Manchester City & FC Barcelona)",
-    "placeHeld": "Théâtre du Châtelet, Paris, France",
-    "period": "October 28, 2026"
-  },
-  {
-    "event": "12th Sultan of Johor Cup 2026 (U-21 Men's Hockey)",
-    "winner": "Great Britain (Gold); Australia (Silver); India (Bronze — defeated New Zealand in penalty shootout)",
-    "country": "Great Britain (Champions) / India (Bronze Medal)",
-    "placeHeld": "Johor Bahru, Malaysia",
-    "period": "October 19–26, 2026"
-  },
-  {
-    "event": "ISSF Shooting World Cup Final 2026",
-    "winner": "India won 4 Medals (2 Silver, 2 Bronze — Sonam Maskar, Akhil Sheoran, Anantjeet Singh Naruka, Ganemat Sekhon)",
-    "country": "India (Host Nation)",
-    "placeHeld": "Dr. Karni Singh Shooting Range, New Delhi, India",
-    "period": "October 13–18, 2026"
-  },
-  {
-    "event": "ICC Women's T20 World Cup 2026 (9th Edition)",
-    "winner": "New Zealand (Maiden Title; defeated South Africa by 32 runs in Final; Player of Tournament: Amelia Kerr)",
-    "country": "New Zealand",
-    "placeHeld": "Dubai & Sharjah, United Arab Emirates",
+    "winner": "Harry Kane (Men's — Bayern Munich/England; 1st Englishman in 25 years) & Alexia Putellas (Women's — Barcelona/Spain; 3rd title)",
+    "country": "England & Spain",
+    "placeHeld": "Paris, France",
     "period": "October 2026"
   },
   {
-    "event": "27th Asian Table Tennis Championships 2026",
-    "winner": "India won 3 Bronze Medals (First-ever medal in Women's Team; Ayhika Mukherjee & Sutirtha Mukherjee in Women's Doubles; Men's Team)",
-    "country": "India (Historic Women's Doubles & Team Medals)",
-    "placeHeld": "Astana, Kazakhstan",
-    "period": "October 2026"
+    "event": "20th Asian Games 2026 (Aichi-Nagoya)",
+    "winner": "India Finished 4th Overall with 85 Medals (21 Gold, 27 Silver, 37 Bronze)",
+    "country": "India (4th Overall)",
+    "placeHeld": "Aichi-Nagoya, Japan",
+    "period": "September–October 2026"
   },
   {
-    "event": "37th America's Cup Sailing 2026",
-    "winner": "Emirates Team New Zealand (Skippered by Peter Burling; defeated INEOS Britannia 7–2)",
-    "country": "New Zealand (3rd Consecutive Title)",
-    "placeHeld": "Barcelona, Spain",
-    "period": "October 2026"
+    "event": "46th FIDE Chess Olympiad 2026",
+    "winner": "Open: Uzbekistan (Gold), India (Silver); Women's: China (Gold), India (Bronze); India Won Nona Gaprindashvili Cup (Best Overall Combined Performance)",
+    "country": "Uzbekistan / China / India",
+    "placeHeld": "Samarkand, Uzbekistan",
+    "period": "September 16–27, 2026"
   },
   {
-    "event": "Irani Cup 2026 (Domestic First-Class Cricket)",
-    "winner": "Mumbai (27th Title after 27 years; Captain Ajinkya Rahane; Player of Match: Sarfaraz Khan for 222* vs Rest of India)",
-    "country": "India",
-    "placeHeld": "BRSABV Ekana Cricket Stadium, Lucknow",
-    "period": "October 2026"
-  },
-  {
-    "event": "ACC Men's T20 Emerging Teams Asia Cup 2026",
-    "winner": "Afghanistan A (Maiden Title; defeated Sri Lanka A by 7 wickets in Final)",
-    "country": "Afghanistan",
-    "placeHeld": "Al Amerat, Muscat, Oman",
-    "period": "October 2026"
-  },
-  {
-    "event": "Women's Asian Champions Trophy Hockey 2026",
-    "winner": "India (3rd Title; defeated China 1–0 in Final; Top Scorer: Deepika Sehrawat with 11 goals)",
-    "country": "India",
-    "placeHeld": "Rajgir Sports Complex, Bihar, India",
-    "period": "October-November 2026"
-  },
-  {
-    "event": "US Open 2026 (Tennis) — Men's & Women's Singles",
-    "winner": "Jannik Sinner / Carlos Alcaraz (Men's) & Aryna Sabalenka / Coco Gauff (Women's)",
-    "country": "Italy / Spain / USA",
+    "event": "US Open 2026 (Tennis Grand Slam)",
+    "winner": "Men's Singles: Alexander Zverev (def. Ben Shelton); Women's Singles: Elena Rybakina (def. Aryna Sabalenka)",
+    "country": "Germany & Kazakhstan",
     "placeHeld": "Flushing Meadows, New York, USA",
     "period": "September 2026"
   },
   {
-    "event": "Duleep Trophy 2026 (Domestic Red-Ball Cricket)",
-    "winner": "India A (Captain: Mayank Agarwal; Player of the Tournament: Anshul Kamboj)",
+    "event": "TIME100 Next India 2026 Sports Honourees",
+    "winner": "9 Indian Sports Personalities Featured (including Olympic Boxing Medallist Lovlina Borgohain)",
     "country": "India",
-    "placeHeld": "Anantapur (AP) & M. Chinnaswamy Stadium, Bengaluru",
-    "period": "September 2026"
-  },
-  {
-    "event": "20th Asian Games / Multi-Sport Championships",
-    "winner": "Indian Men's and Women's Kabaddi, Shooting & Archery Contingents",
-    "country": "India",
-    "placeHeld": "Aichi-Nagoya, Japan",
-    "period": "September 2026"
+    "placeHeld": "Global / India",
+    "period": "November 20, 2026"
   }
 ];

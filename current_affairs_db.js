@@ -2,80 +2,92 @@ window.CURRENT_AFFAIRS_DB = {
   "January 2026": [
     {
       "id": "jan-1",
-      "topic": "Joint Exercises",
+      "topic": "Defence & Security",
       "text": "Joint Military Exercise **'Desert Cyclone'** was conducted between the armies of **India** and the **United Arab Emirates (UAE)** in Rajasthan, focusing on desert warfare operations.",
       "details": {
         "winner": "India & UAE",
         "award": "Exercise Desert Cyclone",
         "nationality": "India & UAE (Held in Rajasthan)",
         "summary": "A bilateral exercise aimed at sharing best practices in desert tactical operations, urban counter-terror drills, and interoperability."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Joint Exercises"
     },
     {
       "id": "jan-2",
-      "topic": "Naval Inductions",
+      "topic": "Defence & Security",
       "text": "The Indian Navy inducted its first indigenous medium-altitude long-endurance (MALE) drone, **Drishti 10 Starliner**, manufactured by Adani Defence and Aerospace.",
       "details": {
         "winner": "Indian Navy",
         "award": "Drishti 10 Starliner Induction",
         "nationality": "Indian (Indigenously Manufactured)",
         "summary": "An advanced UAV featuring 36 hours endurance and 450 kg payload capacity, designed for intelligence, surveillance, and reconnaissance."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Inductions"
     },
     {
       "id": "jan-3",
-      "topic": "National Security",
+      "topic": "Defence & Security",
       "text": "The post of **Chief of Defence Staff (CDS)** was created in India based on the recommendations of the Kargil Review Committee, serving as the permanent chairman of the Chiefs of Staff Committee.",
       "details": {
         "winner": "Indian Armed Forces",
         "award": "CDS Position Establishment",
         "nationality": "Indian",
         "summary": "Established to facilitate tri-services integration, jointmanship, and to act as the principal military advisor to the Minister of Defence."
-      }
+      },
+      "topicColor": "#dc2626"
     },
     {
       "id": "jan-4",
-      "topic": "Sports Awards",
+      "topic": "Sports",
       "text": "Novak Djokovic was named the **Laureus World Sportsman of the Year** for his stellar performances, capturing multiple Grand Slam titles in the previous season.",
       "details": {
         "winner": "Novak Djokovic",
         "award": "Laureus World Sportsman of the Year",
         "nationality": "Serbian",
         "summary": "Awarded the highly prestigious global sports honor in recognition of his historic achievements and dominance in men's tennis."
-      }
+      },
+      "topicColor": "#0d9488",
+      "subtopic": "Sports Awards"
     },
     {
       "id": "jan-5",
-      "topic": "Science & Tech",
+      "topic": "Science & Technology",
       "text": "ISRO announced the launch timeline for the **Gaganyaan-1** mission, India's first manned spaceflight program aimed at sending a crew to low earth orbit.",
       "details": {
         "winner": "ISRO",
         "award": "Gaganyaan Mission Progress",
         "nationality": "Indian",
         "summary": "A milestone project designed to demonstrate human spaceflight capability by launching a 3-member crew to a 400 km orbit for a 3-day mission."
-      }
+      },
+      "topicColor": "#d97706"
     },
     {
       "id": "jan-6",
-      "topic": "World Politics",
+      "topic": "International Relations",
       "text": "Gabriel Attal was appointed as the new **Prime Minister of France**, becoming the youngest prime minister in the country's modern political history.",
       "details": {
         "winner": "Gabriel Attal",
         "award": "French Prime Minister Appointment",
         "nationality": "French",
         "summary": "Appointed by President Emmanuel Macron at the age of 34, succeeding Elisabeth Borne in a cabinet reshuffle."
-      }
+      },
+      "topicColor": "#7c3aed",
+      "subtopic": "World Politics"
     },
     {
       "id": "jan-7",
-      "topic": "National Policy",
+      "topic": "Polity & Governance",
       "text": "The Government of India commenced the phased implementation of the **Digital Personal Data Protection (DPDP) Act**, laying down the guidelines for the newly formed Data Protection Board of India (DPBI).",
       "details": {
         "winner": "Ministry of Electronics & IT",
         "award": "DPDP Act Framework",
         "nationality": "Indian",
         "summary": "A landmark legislation regulating digital personal data processing, ensuring individuals' rights while imposing penalties for data breaches."
-      }
+      },
+      "topicColor": "#4f46e5",
+      "subtopic": "National Policy"
     },
     {
       "id": "jan-8",
@@ -86,86 +98,100 @@ window.CURRENT_AFFAIRS_DB = {
         "award": "SCO Security Council Meet",
         "nationality": "International",
         "summary": "SCO member nations, including India, Pakistan, China, and Russia, aligned on joint anti-terror drills and combatting regional extremism."
-      }
+      },
+      "topicColor": "#7c3aed"
     },
     {
       "id": "jan-visit-macron",
-      "topic": "Bilateral Visits",
+      "topic": "International Relations",
       "text": "French President **Emmanuel Macron** visited India as the Chief Guest for the 77th Republic Day, signing the **Defence Industrial Roadmap** to co-develop military hardware.",
       "details": {
         "winner": "India & France",
         "award": "State Visit",
         "nationality": "France",
         "summary": "Strengthened defence cooperation, space partnerships, and civil aviation MoUs, including launching a joint defence space partnership and a consulate in Marseille."
-      }
+      },
+      "topicColor": "#7c3aed",
+      "subtopic": "Bilateral Visits"
     }
   ],
   "February 2026": [
     {
       "id": "feb-1",
-      "topic": "Defence Procurement",
+      "topic": "Defence & Security",
       "text": "The Ministry of Defence cleared a mega proposal to acquire **97 additional LCA Tejas Mk-1A** fighter jets from Hindustan Aeronautics Limited (HAL) for the Indian Air Force.",
       "details": {
         "winner": "Indian Air Force / HAL",
         "award": "LCA Tejas Mk-1A Order",
         "nationality": "Indian (Indigenously Designed)",
         "summary": "A strategic acquisition worth over Rs 67,000 crore to replace aging fighter fleets and boost indigenous combat squadron strength."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Procurement"
     },
     {
       "id": "feb-2",
-      "topic": "Border Security",
+      "topic": "Defence & Security",
       "text": "The Central Government announced the decision to construct a **smart fence along the entire 1,643 km border with Myanmar** and terminate the Free Movement Regime (FMR).",
       "details": {
         "winner": "Ministry of Home Affairs",
         "award": "Indo-Myanmar Border Fencing",
         "nationality": "Indian / Myanmar",
         "summary": "Initiated to curb insurgent movements, illegal immigration, and drug trafficking, strengthening national border security protocols."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Border Security"
     },
     {
       "id": "feb-3",
-      "topic": "Literature Awards",
+      "topic": "Awards & Appointments",
       "text": "Sanskrit scholar Jagadguru Rambhadracharya and Urdu poet Gulzar were selected as the recipients of the prestigious **58th Jnanpith Award**.",
       "details": {
         "winner": "Gulzar & Rambhadracharya",
         "award": "58th Jnanpith Award",
         "nationality": "Indian",
         "summary": "Conferred India's highest literary honor for outstanding lifetime contributions to Sanskrit and Urdu languages."
-      }
+      },
+      "topicColor": "#6d28d9",
+      "subtopic": "Literature Awards"
     },
     {
       "id": "feb-4",
-      "topic": "Environment",
+      "topic": "Environment & Ecology",
       "text": "According to the latest State of Forest Report, **Mizoram** has the highest percentage of forest cover relative to its total geographical area in India.",
       "details": {
         "winner": "Mizoram",
         "award": "Forest Cover Statistics",
         "nationality": "Indian (North East Region)",
         "summary": "Mizoram leads India in forest cover percentage (above 84%), while Madhya Pradesh remains the largest state in terms of absolute forest area."
-      }
+      },
+      "topicColor": "#059669"
     },
     {
       "id": "feb-5",
-      "topic": "Sports Awards",
+      "topic": "Sports",
       "text": "Jannik Sinner secured his maiden Grand Slam title at the **Australian Open Men's Singles**, defeating Daniil Medvedev in a thrilling five-set final.",
       "details": {
         "winner": "Jannik Sinner",
         "award": "Australian Open Title",
         "nationality": "Italian",
         "summary": "Became the first Italian player in history to win the Australian Open singles championship, marking a new era in men's tennis."
-      }
+      },
+      "topicColor": "#0d9488",
+      "subtopic": "Sports Awards"
     },
     {
       "id": "feb-6",
-      "topic": "National Legislation",
+      "topic": "Polity & Governance",
       "text": "The historic **Nari Shakti Vandan Adhiniyam** (106th Constitutional Amendment Act) achieved final implementation protocols, setting the stage for reserving one-third of seats for women in the Lok Sabha.",
       "details": {
         "winner": "Parliament of India",
         "award": "106th Constitutional Amendment",
         "nationality": "Indian",
         "summary": "Reserves 33% of seats in the House of the People (Lok Sabha) and State Legislative Assemblies for women, including sub-quotas for SCs and STs."
-      }
+      },
+      "topicColor": "#4f46e5",
+      "subtopic": "National Legislation"
     },
     {
       "id": "feb-7",
@@ -176,22 +202,25 @@ window.CURRENT_AFFAIRS_DB = {
         "award": "IMEC Operationalization Meetings",
         "nationality": "International",
         "summary": "A mega infrastructure project launched at the G20 Delhi Summit, linking India to Europe via the UAE, Saudi Arabia, Jordan, and Israel through shipping and rail lines."
-      }
+      },
+      "topicColor": "#7c3aed"
     },
     {
       "id": "feb-8",
-      "topic": "Economy & Tech",
+      "topic": "Economy & Finance",
       "text": "Under the **India Semiconductor Mission (ISM)**, the Union Cabinet approved construction of the nation's first commercial semiconductor fabrication facility in Dholera, Gujarat, by Tata Electronics.",
       "details": {
         "winner": "Tata Electronics & Powerchip (PSMC)",
         "award": "Dholera Semiconductor Fab Approval",
         "nationality": "India & Taiwan (Joint Venture)",
         "summary": "A joint venture to construct a massive semiconductor foundry producing chips for automobiles, power electronics, and computing systems."
-      }
+      },
+      "topicColor": "#0891b2",
+      "subtopic": "Economy & Tech"
     },
     {
       "id": "ca-2026-02-ins-anjadip-commissioning",
-      "topic": "ASW Shallow Water Craft Commissioning",
+      "topic": "Defence & Security",
       "text": "The Indian Navy will boost its Anti-Submarine Warfare (ASW) capabilities with the commissioning of Anjadip, the third vessel in the ASW-SWC project, on 27 February 2026. The warship, built by Garden Reach Shipbuilders & Engineers (GRSE), Kolkata, will be formally inducted into the Eastern Naval Command at Chennai Port. It is designed for littoral combat, equipped with indigenous ASW weapons and sensors like Hull Mounted Sonar Abhay, Lightweight Torpedoes, and ASW Rockets, and features a high-speed Water-Jet Propulsion system.",
       "details": {
         "ship_name": "INS Anjadip",
@@ -201,22 +230,26 @@ window.CURRENT_AFFAIRS_DB = {
         "builder": "Garden Reach Shipbuilders & Engineers (GRSE), Kolkata",
         "induction_command": "Eastern Naval Command, Chennai Port",
         "features": "Indigenous ASW weapons and sensors (Hull Mounted Sonar Abhay, Lightweight Torpedoes, ASW Rockets), 77-meter long, high-speed Water-Jet Propulsion system (25 knots)."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "ASW Shallow Water Craft Commissioning"
     },
     {
       "id": "VSHORADS-Trials-2026",
-      "topic": "Defence Research and Development",
+      "topic": "Defence & Security",
       "text": "DRDO successfully carried out three consecutive flight trials of the indigenous VSHORADS missile system from Chandipur, Odisha, demonstrating its operational readiness. The Very Short Range Air Defence System is a man-portable missile designed to intercept low-flying aircraft, helicopters, drones, and high-speed aerial threats.",
       "details": {
         "system_name": "VSHORADS (Very Short Range Air Defence System)",
         "trials_location": "Chandipur, Odisha",
         "developer": "DRDO",
         "missile_type": "Man-portable, Air Defence"
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Research and Development"
     },
     {
       "id": "Singapore-Airshow-2026-IAF",
-      "topic": "International Airshow",
+      "topic": "Defence & Security",
       "text": "The Indian Air Force (IAF) participated in the Singapore Airshow 2026, with the Sarang Helicopter Display Team, on the indigenously designed and manufactured Advanced Light Helicopter (ALH) Dhruv. Renowned for precision flying, close-formation manoeuvres and disciplined execution, the Sarang display underscores the operational versatility, agility and reliability of the ALH Dhruv across a wide spectrum of operational roles.",
       "details": {
         "event": "Singapore Airshow 2026",
@@ -224,22 +257,26 @@ window.CURRENT_AFFAIRS_DB = {
         "participant": "Indian Air Force (IAF)",
         "display_team": "Sarang Helicopter Display Team",
         "aircraft_featured": "Advanced Light Helicopter (ALH) Dhruv"
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "International Airshow"
     },
     {
       "id": "Agni-3-Test-Fire-2026",
-      "topic": "Missile Testing",
+      "topic": "Defence & Security",
       "text": "Intermediate Range Ballistic Missile 'Agni-3' was successfully test-fired from the Integrated Test Range, Chandipur, Odisha on February 6, 2026. The launch validated all operational and technical parameters.",
       "details": {
         "missile_name": "Agni-3",
         "missile_type": "Intermediate Range Ballistic Missile",
         "test_date": "February 6, 2026",
         "test_location": "Integrated Test Range, Chandipur, Odisha"
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Missile Testing"
     },
     {
       "id": "World-Defence-Show-2026-India",
-      "topic": "International Defence Exhibition",
+      "topic": "Defence & Security",
       "text": "Raksha Rajya Mantri Shri Sanjay Seth led a high-level Indian delegation to the World Defence Show (WDS) 2026, held in Riyadh, Saudi Arabia (February 3-9, 2026). He joined international dignitaries to witness the opening ceremony of WDS and inaugurated the first-ever India Pavilion at the event.",
       "details": {
         "event": "World Defence Show (WDS) 2026",
@@ -247,7 +284,9 @@ window.CURRENT_AFFAIRS_DB = {
         "location": "Riyadh, Saudi Arabia",
         "indian_delegation_leader": "Raksha Rajya Mantri Shri Sanjay Seth",
         "indian_participation": "Inaugurated first-ever India Pavilion"
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "International Defence Exhibition"
     },
     {
       "id": "India-France-Defence-Dialogue-2026",
@@ -260,7 +299,8 @@ window.CURRENT_AFFAIRS_DB = {
         "indian_co_chair": "Raksha Mantri Shri Rajnath Singh",
         "french_co_chair": "Minister Ms Catherine Vautrin",
         "focus": "Expanding industrial collaboration"
-      }
+      },
+      "topicColor": "#7c3aed"
     },
     {
       "id": "India-Kenya-JDCC-2026",
@@ -281,86 +321,98 @@ window.CURRENT_AFFAIRS_DB = {
           "Maritime security cooperation",
           "Defence R&D and production collaboration"
         ]
-      }
+      },
+      "topicColor": "#7c3aed"
     }
   ],
   "March 2026": [
     {
       "id": "mar-1",
-      "topic": "Missile Technology",
+      "topic": "Defence & Security",
       "text": "DRDO successfully conducted the first flight test of the **Agni-V missile with Multiple Independently Targetable Re-entry Vehicle (MIRV)** technology under Mission Divyastra.",
       "details": {
         "winner": "DRDO / India",
         "award": "Mission Divyastra Success",
         "nationality": "Indian (Indigenously Developed)",
         "summary": "Successfully tested Agni-V equipped with MIRV, enabling a single missile to deliver multiple warheads to distinct locations thousands of kilometers apart."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Missile Technology"
     },
     {
       "id": "mar-2",
-      "topic": "Naval Infrastructure",
+      "topic": "Defence & Security",
       "text": "The Indian Navy commissioned a new strategic base, **INS Jatayu, at Minicoy Island** in the Lakshadweep archipelago, to bolster maritime domain awareness in the Indian Ocean.",
       "details": {
         "winner": "Indian Navy",
         "award": "INS Jatayu Commissioning",
         "nationality": "Indian (Minicoy Island)",
         "summary": "A state-of-the-art naval base designed to strengthen operational surveillance, anti-piracy operations, and security over vital Sea Lines of Communication."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Infrastructure"
     },
     {
       "id": "mar-3",
-      "topic": "Science & Tech",
+      "topic": "Science & Technology",
       "text": "Google DeepMind's **AlphaFold 3** was released, demonstrating unprecedented accuracy in predicting the structures and interactions of proteins, DNA, RNA, and chemical compounds.",
       "details": {
         "winner": "Google DeepMind",
         "award": "AlphaFold 3 Launch",
         "nationality": "International",
         "summary": "A revolutionary AI model that predicts how molecules interact within biological cells, drastically reducing drug discovery timeframes."
-      }
+      },
+      "topicColor": "#d97706"
     },
     {
       "id": "mar-4",
-      "topic": "Indian Administration",
+      "topic": "Polity & Governance",
       "text": "The President of India appointed the new **Chief Election Commissioner (CEC)** and Election Commissioners under the newly enacted Chief Election Commissioner Act, 2023.",
       "details": {
         "winner": "Election Commission of India",
         "award": "CEC and EC Appointments",
         "nationality": "Indian",
         "summary": "Appointments made by a committee comprising the Prime Minister, a Union Cabinet Minister, and the Leader of Opposition/Single Largest Party in Lok Sabha."
-      }
+      },
+      "topicColor": "#4f46e5",
+      "subtopic": "Indian Administration"
     },
     {
       "id": "mar-5",
-      "topic": "Environment",
+      "topic": "Environment & Ecology",
       "text": "The United Nations Environment Programme (UNEP) presented the **Champions of the Earth** award, recognizing pioneering efforts to combat plastic pollution globally.",
       "details": {
         "winner": "Global Eco-Activists",
         "award": "UNEP Champions of the Earth",
         "nationality": "International",
         "summary": "The UN's highest environmental honor, awarded annually to outstanding leaders from government, civil society, and the private sector."
-      }
+      },
+      "topicColor": "#059669"
     },
     {
       "id": "mar-6",
-      "topic": "National Legislation",
+      "topic": "Polity & Governance",
       "text": "The Ministry of Home Affairs notified the rules for the implementation of the **Citizenship (Amendment) Act (CAA)**, allowing eligible refugees to apply for Indian citizenship.",
       "details": {
         "winner": "Ministry of Home Affairs",
         "award": "CAA Rules Notification",
         "nationality": "Indian",
         "summary": "Enables Hindus, Sikhs, Buddhists, Jains, Parsis, and Christians from Pakistan, Bangladesh, and Afghanistan who entered India before Dec 31, 2014, to obtain citizenship."
-      }
+      },
+      "topicColor": "#4f46e5",
+      "subtopic": "National Legislation"
     },
     {
       "id": "mar-7",
-      "topic": "Environment",
+      "topic": "Environment & Ecology",
       "text": "The Supreme Court of India set up a committee to protect the **Great Indian Bustard (GIB)** from extinction, balancing conservation with solar power line infrastructure in Rajasthan.",
       "details": {
         "winner": "Wildlife Conservationists",
         "award": "GIB Conservation Committee",
         "nationality": "Indian (Thar Desert)",
         "summary": "Urgent conservation efforts for the critically endangered GIB, which faces high mortality rates due to collisions with overhead power lines."
-      }
+      },
+      "topicColor": "#059669"
     },
     {
       "id": "mar-8",
@@ -371,11 +423,12 @@ window.CURRENT_AFFAIRS_DB = {
         "award": "India-EFTA TEPA Pact",
         "nationality": "India & Switzerland, Norway, Iceland, Liechtenstein",
         "summary": "A free trade agreement boosting trade in services and goods, with a landmark commitment of $100 billion FDI into India over 15 years."
-      }
+      },
+      "topicColor": "#7c3aed"
     },
     {
       "id": "ins-trikand-deployment-2026",
-      "topic": "INS Trikand Operational Deployment",
+      "topic": "Defence & Security",
       "text": "INS Trikand, a frontline guided missile frigate of the Indian Navy, arrived at Maputo, Mozambique, on March 26, 2026. This deployment is part of its operational presence in the South West Indian Ocean Region.",
       "details": {
         "ship_name": "INS Trikand",
@@ -384,11 +437,13 @@ window.CURRENT_AFFAIRS_DB = {
         "arrival_location": "Maputo, Mozambique",
         "arrival_date": "March 26, 2026",
         "deployment_region": "South West Indian Ocean Region"
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "INS Trikand Operational Deployment"
     },
     {
       "id": "ca-2026-03-sanshodhak-delivery",
-      "topic": "Survey Vessel Delivery",
+      "topic": "Defence & Security",
       "text": "The Survey Vessel 'Sanshodhak' was delivered to the Indian Navy at Garden Reach Shipbuilders & Engineers Ltd (GRSE), Kolkata, on 30 March 2026. It is the fourth Survey Vessel (Large) ship, with over 80% indigenous content. The contract for four such ships was signed on 30 October 2018. Previous ships of this class include INS Sandhayak (commissioned 03 February 2024), INS Nirdeshak (commissioned 18 December 2024), and INS Ikshak (commissioned 06 November 2025).",
       "details": {
         "ship_name": "Sanshodhak (Yard 3023)",
@@ -402,11 +457,13 @@ window.CURRENT_AFFAIRS_DB = {
           "INS Nirdeshak",
           "INS Ikshak"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Survey Vessel Delivery"
     },
     {
       "id": "Defence-Procurement-2026",
-      "topic": "Defence Procurement",
+      "topic": "Defence & Security",
       "text": "The Ministry of Defence signed major defence procurement contracts worth Rs 5,083 crore on March 3, 2026, aimed at strengthening India's maritime security and air defence capabilities. The agreements included the purchase of six ALH Mk-III (Maritime Role) helicopters for the Indian Coast Guard and VL-Shtil surface-to-air missiles for the Indian Navy.",
       "details": {
         "contract_value": "Rs 5,083 crore",
@@ -419,22 +476,26 @@ window.CURRENT_AFFAIRS_DB = {
           "Indian Coast Guard",
           "Indian Navy"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Procurement"
     },
     {
       "id": "DGONA-Appointment-2026",
-      "topic": "Naval Appointments",
+      "topic": "Defence & Security",
       "text": "B.P. Singh, a 1994-batch officer of the Indian Naval Armament Service (INAS), assumed charge as the Director General of Naval Armament (DGONA) at Naval Headquarters in New Delhi on March 1, 2026.",
       "details": {
         "officer_name": "B.P. Singh",
         "post": "Director General of Naval Armament (DGONA)",
         "location": "Naval Headquarters, New Delhi",
         "date": "March 1, 2026"
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Appointments"
     },
     {
       "id": "SMART-DCB-Launch-2026",
-      "topic": "Civic Governance",
+      "topic": "Polity & Governance",
       "text": "The Delhi Cantonment Board (DCB) introduced the Swachhata Monitoring & Automated Reporting Tool (SMART) to improve sanitation and civic service monitoring. This digital solution tackles issues like manual reporting, delayed data collection, and fragmented monitoring.",
       "details": {
         "tool_name": "Swachhata Monitoring & Automated Reporting Tool (SMART)",
@@ -445,11 +506,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Reduces delayed data collection",
           "Resolves fragmented monitoring"
         ]
-      }
+      },
+      "topicColor": "#4f46e5",
+      "subtopic": "Civic Governance"
     },
     {
       "id": "NDIC-2026-Conclusion",
-      "topic": "Defence Industry",
+      "topic": "Defence & Security",
       "text": "The National Defence Industries Conclave (NDIC) 2026, organised by the Department of Defence Production (DDP) on the theme 'Advanced Manufacturing Technologies', concluded at the Manekshaw Centre, New Delhi on March 20, 2026, after two days of extensive discussions on advanced manufacturing technologies and industry participation in defence production.",
       "details": {
         "conclave_name": "National Defence Industries Conclave (NDIC) 2026",
@@ -457,11 +520,13 @@ window.CURRENT_AFFAIRS_DB = {
         "theme": "Advanced Manufacturing Technologies",
         "conclusion_date": "March 20, 2026",
         "location": "Manekshaw Centre, New Delhi"
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Industry"
     },
     {
       "id": "Mountain-Radars-Procurement-2026",
-      "topic": "Defence Procurement",
+      "topic": "Defence & Security",
       "text": "The Ministry of Defence has signed a significant contract with Bharat Electronics Limited (BEL) for two Mountain Radars and related infrastructure for the Indian Air Force, costing approximately Rs 1,950 crore, as part of the Aatmanirbhar Bharat and Make-in-India initiatives to strengthen indigenous defense capabilities.",
       "details": {
         "item_procured": "Mountain Radars",
@@ -473,13 +538,15 @@ window.CURRENT_AFFAIRS_DB = {
           "Aatmanirbhar Bharat",
           "Make-in-India"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Procurement"
     }
   ],
   "April 2026": [
     {
       "id": "tropex-2026",
-      "topic": "Defence Exercise",
+      "topic": "Defence & Security",
       "text": "The **Tri-Service Exercise (TROPEX) 2026** was conducted from 3‑10 April 2026 at the Indian Naval Base in Visakhapatnam, involving the Indian Army, Navy and Air Force along with the United States and Japan. The exercise focused on joint amphibious operations and cyber‑warfare drills, showcasing interoperability among the three services.",
       "details": {
         "winner": "N/A",
@@ -525,11 +592,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of tri-service exercises in enhancing military capabilities",
           "The importance of interoperability among international partners in modern warfare"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Exercise"
     },
     {
       "id": "shakti-2026",
-      "topic": "Naval Exercise",
+      "topic": "Defence & Security",
       "text": "The **Exercise Shakti 2026** took place from 15‑21 April 2026 in the Indian Ocean, with the Indian Navy hosting the French Navy and the Royal Australian Navy. The drills included anti‑submarine warfare, carrier battle group operations and humanitarian assistance simulations.",
       "details": {
         "winner": "N/A",
@@ -575,11 +644,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of multilateral exercises in enhancing maritime cooperation",
           "The importance of ASW and carrier operations in regional security"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Exercise"
     },
     {
       "id": "akash-ix-induction",
-      "topic": "Weapon Induction",
+      "topic": "Defence & Security",
       "text": "On 4 April 2026 the Indian Army inducted the **Akash‑IX surface‑to‑air missile system**, a next‑generation variant with a range of 70 km and dual‑mode seeker. It is slated for deployment with the Army’s air‑defence regiments across the northern sector.",
       "details": {
         "winner": "N/A",
@@ -625,11 +696,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of missile technology in enhancing air-defence capabilities",
           "The importance of surface-to-air missile systems in modern warfare"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Weapon Induction"
     },
     {
       "id": "gaganyaan-2-launch",
-      "topic": "Space Mission",
+      "topic": "Science & Technology",
       "text": "ISRO launched **Gaganyaan‑2** on 12 April 2026 from the Satish Dhawan Space Centre, sending a crew of two Indian astronauts into a 300‑km low Earth orbit for a 7‑day mission. The flight demonstrated re‑entry technology crucial for future crewed lunar missions.",
       "details": {
         "winner": "N/A",
@@ -674,11 +747,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Space exploration and its relevance to national security",
           "The role of space technology in achieving national objectives"
         ]
-      }
+      },
+      "topicColor": "#d97706",
+      "subtopic": "Space Mission"
     },
     {
       "id": "quad-dubai-2026",
-      "topic": "Diplomacy",
+      "topic": "International Relations",
       "question": "What was the primary focus of the Quad naval drill held in Dubai in April 2026?",
       "options": [
         "A) Maritime security and anti‑piracy",
@@ -726,11 +801,12 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of diplomacy in strengthening strategic partnerships",
           "The impact of China's growing influence on India's foreign policy"
         ]
-      }
+      },
+      "topicColor": "#7c3aed"
     },
     {
       "id": "rbi-repo-rate",
-      "topic": "Economic Policy",
+      "topic": "Economy & Finance",
       "text": "The Reserve Bank of India kept the **repo rate unchanged at 6.5 %** on its 4 April 2026 monetary policy meeting, citing stable inflation of 4.2 % and a robust Q1 FY2026‑27 growth outlook.",
       "details": {
         "winner": "N/A",
@@ -786,11 +862,12 @@ window.CURRENT_AFFAIRS_DB = {
           "Impact of global economic trends on India's domestic monetary policy decisions.",
           "Balancing economic growth and inflation: A continuous challenge for India's central bank."
         ]
-      }
+      },
+      "topicColor": "#0891b2"
     },
     {
       "id": "gdp-q1-2026-27",
-      "topic": "Economic Data",
+      "topic": "Economy & Finance",
       "text": "India’s **GDP grew 7.2 % YoY in Q1 FY2026‑27** (Jan‑Mar 2026), driven by strong manufacturing output and services sector expansion, surpassing the government’s target of 6.8 %.",
       "details": {
         "winner": "N/A",
@@ -845,11 +922,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Balancing economic growth with environmental sustainability in India.",
           "The role of government policies in fostering a resilient economy."
         ]
-      }
+      },
+      "topicColor": "#0891b2",
+      "subtopic": "Economic Data"
     },
     {
       "id": "pakistan-skirmish-12april",
-      "topic": "Border Tension",
+      "topic": "Defence & Security",
       "text": "On **12 April 2026**, a cease‑fire violation was reported along the Line of Control (LoC) in the Kupwara sector, with both Indian and Pakistani forces exchanging fire, resulting in two casualties on each side.",
       "details": {
         "winner": "N/A",
@@ -894,11 +973,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of diplomacy in resolving the LoC issue",
           "The security implications of the recent LoC skirmish for India"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Border Tension"
     },
     {
       "id": "defence-production-scheme-2026",
-      "topic": "Government Scheme",
+      "topic": "Social Issues & Schemes",
       "text": "The **Defence Production Incentive Scheme 2026** was announced on 20 April 2026, offering a **15 % cash incentive** on capital investments for indigenous weapon systems up to ₹25,000 crore, aiming to boost self‑reliance under ‘Make in India’.",
       "details": {
         "winner": "N/A",
@@ -944,11 +1025,12 @@ window.CURRENT_AFFAIRS_DB = {
           "Self-reliance in defence manufacturing: challenges and opportunities",
           "The role of government initiatives in promoting indigenous defence manufacturing"
         ]
-      }
+      },
+      "topicColor": "#db2777"
     },
     {
       "id": "pvs-medal-ram-singh",
-      "topic": "Award",
+      "topic": "Awards & Appointments",
       "text": "Air Marshal R. Singh was conferred the **Param Vishisht Seva Medal (PVSM)** on 25 April 2026 for his distinguished service in modernising the Indian Air Force’s fleet of fighter aircraft.",
       "details": {
         "winner": "Air Marshal R. Singh",
@@ -992,11 +1074,12 @@ window.CURRENT_AFFAIRS_DB = {
           "The importance of air power in modern warfare",
           "The challenges and opportunities of modernizing the IAF's fighter aircraft fleet"
         ]
-      }
+      },
+      "topicColor": "#6d28d9"
     },
     {
       "id": "un-climate-summit-delhi-2026",
-      "topic": "Environment",
+      "topic": "Environment & Ecology",
       "text": "India hosted the **UN Climate Summit 2026** from 2‑5 April in New Delhi, where the Ministry of Defence highlighted the importance of **maritime climate resilience** for naval operations in the Indian Ocean Region.",
       "details": {
         "winner": "N/A",
@@ -1044,7 +1127,8 @@ window.CURRENT_AFFAIRS_DB = {
           "Climate change and its impact on naval operations in the Indian Ocean Region.",
           "Maritime climate resilience and its significance for national security."
         ]
-      }
+      },
+      "topicColor": "#059669"
     },
     {
       "id": "world-military-games-2026",
@@ -1092,11 +1176,12 @@ window.CURRENT_AFFAIRS_DB = {
           "Importance of military sports in promoting national unity and international cooperation",
           "Role of the Indian Armed Forces in promoting military sports and international relations"
         ]
-      }
+      },
+      "topicColor": "#0d9488"
     },
     {
       "id": "hypersonic-glv-test-drdo",
-      "topic": "Science/Tech",
+      "topic": "Science & Technology",
       "text": "DRDO successfully test‑fired a **hypersonic glide vehicle (HGV)** on 28 April 2026 from the Integrated Test Range, achieving a speed of **Mach 7** and a range of **1,200 km**, marking a major step in India’s strategic missile capabilities.",
       "details": {
         "winner": "N/A",
@@ -1140,11 +1225,12 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of the DRDO in enhancing India's military capabilities.",
           "The implications of hypersonic technologies on international relations."
         ]
-      }
+      },
+      "topicColor": "#d97706"
     },
     {
       "id": "india-china-bhutan-summit-april",
-      "topic": "Diplomacy",
+      "topic": "International Relations",
       "text": "A trilateral summit between **India, China and Bhutan** was held on 18 April 2026 in Thimphu, where the three nations agreed to **reinforce the existing border management mechanisms** and to hold quarterly military confidence‑building meetings.",
       "details": {
         "winner": "N/A",
@@ -1190,11 +1276,12 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of diplomacy in resolving border disputes",
           "The importance of regional stability in national security"
         ]
-      }
+      },
+      "topicColor": "#7c3aed"
     },
     {
       "id": "ca-2026-04-ins-trikand-mombasa",
-      "topic": "Naval Port Call and Defence Cooperation",
+      "topic": "Defence & Security",
       "text": "INS Trikand, a frontline guided missile frigate of the Indian Navy, concluded her port call at Mombasa, Kenya, on 10 April 2026. During the visit, Kenya received INSAS rifles and ammunition from the Indian Navy, with the handover conducted by senior naval officials. This initiative aims to strengthen bilateral defence cooperation and reflects India's vision of MAHASAGAR (Mutual and Holistic Advancement for Security and Growth Across Regions).",
       "details": {
         "ship_name": "INS Trikand",
@@ -1244,11 +1331,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Defence diplomacy and its role in promoting regional security",
           "The significance of India's MAHASAGAR vision in the context of defence cooperation with African nations"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Port Call and Defence Cooperation"
     },
     {
       "id": "ca-2026-04-ins-sudarshini-sete",
-      "topic": "International Maritime Festival Participation",
+      "topic": "Defence & Security",
       "text": "INS Sudarshini, a sail training ship of the Indian Navy, departed Sète, France, on 07 April 2026, after participating in the biennial 'Escale à Sète' maritime festival. The event marked the 400th anniversary of the French Navy and is considered one of the largest maritime gatherings in the Mediterranean region.",
       "details": {
         "ship_name": "INS Sudarshini",
@@ -1295,11 +1384,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of the Indian Navy in maintaining maritime security in the region.",
           "The importance of international naval events in strengthening diplomatic ties between nations."
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "International Maritime Festival Participation"
     },
     {
       "id": "ca-2026-04-ins-sudarshini-lokayan26",
-      "topic": "Naval Expedition and Port Calls",
+      "topic": "Defence & Security",
       "text": "The Indian Navy's INS Sudarshini completed a significant three-day port call at Las Palmas, Canary Islands, on 26 April 2026, as part of its Lokayan 26 expedition. It also reached Valletta, Malta, as part of this extensive expedition covering 22,000 nautical miles.",
       "details": {
         "ship_name": "INS Sudarshini",
@@ -1349,11 +1440,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of the Indian Navy in promoting maritime cooperation with other countries.",
           "The significance of the Indian Navy's presence in the IOR."
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Expedition and Port Calls"
     },
     {
       "id": "ca-2026-04-mahendragiri-delivery",
-      "topic": "Naval Ship Delivery and Self-Reliance",
+      "topic": "Defence & Security",
       "text": "Mahendragiri (Yard 12654), the sixth Nilgiri-class ship, was delivered to the Indian Navy on 30 April 2026, at Mazagon Dock Shipbuilders Limited in Mumbai. This delivery signifies a key milestone in achieving self-reliance in warship design and construction.",
       "details": {
         "ship_name": "Mahendragiri (Yard 12654)",
@@ -1400,11 +1493,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Self-reliance in warship design and construction: Challenges and opportunities",
           "The role of domestic manufacturers in enhancing national security"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Ship Delivery and Self-Reliance"
     },
     {
       "id": "ca-2026-04-ins-nireekshak-colombo",
-      "topic": "Bilateral Diving Exercise",
+      "topic": "Defence & Security",
       "text": "INS Nireekshak, the Diving Support and Submarine Rescue Vessel of the Indian Navy, arrived at the port of Colombo, Sri Lanka, on 21 April 2026. It participated in the 4th edition of IN-SLN DIVEX 2026, a bilateral diving exercise.",
       "details": {
         "ship_name": "INS Nireekshak",
@@ -1451,11 +1546,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Maritime cooperation in the Indian Ocean Region",
           "Importance of search and rescue operations in the region"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Bilateral Diving Exercise"
     },
     {
       "id": "operation-him-setu-2026",
-      "topic": "Humanitarian Aid / Disaster Relief Operation",
+      "topic": "Geography & Disasters",
       "text": "Operation Him Setu was launched by the Indian Army in Sikkim due to a major landslide and heavy snowfall.",
       "details": {
         "branch": "Indian Army",
@@ -1505,11 +1602,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Importance of disaster relief operations in national security",
           "Role of the Indian Army in humanitarian aid"
         ]
-      }
+      },
+      "topicColor": "#0369a1",
+      "subtopic": "Humanitarian Aid / Disaster Relief Operation"
     },
     {
       "id": "operation-him-setu-sikkim-2026",
-      "topic": "Operation Him Setu",
+      "topic": "Defence & Security",
       "text": "On April 9, 2026, the Indian Army launched Operation Him Setu in Sikkim due to a major landslide and heavy snowfall. The Trishakti Corps under the Eastern Command led the operation, focusing on evacuating stranded tourists on the Lachen-Chungthang route. The BRO worked with the army to clear blocked roads, remove snow, and restore connectivity.",
       "details": {},
       "upscHighlights": [
@@ -1550,11 +1649,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The importance of collaboration between the army and other organisations in achieving strategic objectives",
           "The challenges of maintaining connectivity in remote areas and the role of the Indian Army in addressing these challenges"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Operation Him Setu"
     },
     {
       "id": "f414-jet-engines-co-production-2026",
-      "topic": "F414 Jet Engines co-production",
+      "topic": "Defence & Security",
       "text": "In April 2026, GE Aerospace entered into a significant technical agreement with Hindustan Aeronautics Limited (HAL) for the co-production of F414 jet engines in India. This collaboration aims to strengthen India-U.S. defence manufacturing ties and enhance indigenous production capabilities.",
       "details": {},
       "upscHighlights": [
@@ -1597,11 +1698,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Importance of indigenous production in defence",
           "Benefits of India-US defence collaboration"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "F414 Jet Engines co-production"
     },
     {
       "id": "Project-DANTAK-66th-Raising-Day-2026",
-      "topic": "Border Roads Organisation",
+      "topic": "Defence & Security",
       "text": "Project DANTAK of the Border Roads Organisation (BRO) celebrated its 66th Raising Day on April 24, 2026, in Thimphu, Bhutan. It has played a key role in strengthening India-Bhutan relations and infrastructure development.",
       "details": {
         "project_name": "Project DANTAK",
@@ -1648,11 +1751,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Importance of infrastructure development in regional growth",
           "Role of Border Roads Organisation (BRO) in national security"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Border Roads Organisation"
     },
     {
       "id": "DSC-A23-Launch-2026",
-      "topic": "Naval Shipbuilding",
+      "topic": "Defence & Security",
       "text": "DSC A 23, the fourth ship of five Diving Support Craft (DSC) project, was launched on April 19, 2026, at Titagarh, Kolkata (WB) by Mrs Deepa Sivakumar, in the presence of Vice Admiral B Sivakumar, Chief of Materiel.",
       "details": {
         "ship_name": "DSC A 23",
@@ -1697,11 +1802,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of shipbuilding in naval modernization",
           "The importance of diving support capabilities for naval operations"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Shipbuilding"
     },
     {
       "id": "Project-Chetak-47th-Raising-Day-2026",
-      "topic": "Border Roads Organisation",
+      "topic": "Defence & Security",
       "text": "Rajasthan celebrated the 47th Raising Day of Project Chetak in Bikaner on April 4, 2026. Project Chetak, part of the Border Roads Organisation, focuses on infrastructure development in India's western border areas. Established in 1980, it has enhanced connectivity and supported national security.",
       "details": {
         "project_name": "Project Chetak",
@@ -1749,11 +1856,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The importance of infrastructure development in border areas",
           "The role of the Border Roads Organisation in supporting national security"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Border Roads Organisation"
     },
     {
       "id": "Naval-Commanders-Conference-2026",
-      "topic": "Naval Conference",
+      "topic": "Defence & Security",
       "text": "The Naval Commanders' Conference-2026 was conducted at Nausena Bhawan, the Integrated Headquarters of the Ministry of Defence (Navy), located in New Delhi on April 14, 2026.",
       "details": {
         "conference_name": "Naval Commanders' Conference-2026",
@@ -1796,7 +1905,9 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of the Indian Navy in maintaining regional security",
           "The challenges and opportunities facing the Indian Navy in the 21st century"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Conference"
     },
     {
       "id": "India-Mozambique-JDWG-2026",
@@ -1858,11 +1969,12 @@ window.CURRENT_AFFAIRS_DB = {
           "India's Africa policy and its defence implications",
           "Defence cooperation between India and Mozambique: challenges and opportunities"
         ]
-      }
+      },
+      "topicColor": "#7c3aed"
     },
     {
       "id": "Ran-Samwad-2026-Bengaluru",
-      "topic": "Strategic Seminar",
+      "topic": "Defence & Security",
       "text": "The second edition of Ran Samwad, a tri-service strategic seminar, began in Bengaluru on April 9, 2026. Organized by the Air Force Training Command, it was inaugurated by Chief of Defence Staff General Anil Chauhan.",
       "details": {
         "event_name": "Ran Samwad",
@@ -1912,11 +2024,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Tri-service cooperation and coordination in the Indian defence forces",
           "The role of the Air Force Training Command in developing officers and airmen"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Strategic Seminar"
     },
     {
       "id": "Maintenance-Command-Conclave-2026",
-      "topic": "Air Force Conference",
+      "topic": "Defence & Security",
       "text": "The Maintenance Command Commanders' Conclave took place in Vayusena Nagar, Nagpur on April 10-11, 2026. Air Marshal Yalla Umesh, Air Officer Commanding in-Chief, led the Conclave. The theme was 'Maintenance Command in Mission Mode to Support Operations.'",
       "details": {
         "event_name": "Maintenance Command Commanders' Conclave",
@@ -1961,11 +2075,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Maintenance Command's role in ensuring operational readiness.",
           "Challenges faced by the Indian Air Force in maintaining its aircraft and equipment."
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Air Force Conference"
     },
     {
       "id": "World-Border-Security-Congress-2026",
-      "topic": "International Security Conference",
+      "topic": "International Relations",
       "text": "India showcased its leadership in maritime security and reinforced its commitment to international cooperation during its participation in the World Border Security Congress 2026 held in Vienna, Austria from April 14-16, 2026.",
       "details": {
         "event_name": "World Border Security Congress 2026",
@@ -2014,11 +2130,13 @@ window.CURRENT_AFFAIRS_DB = {
           "India's role in international security cooperation",
           "Maritime security challenges and opportunities"
         ]
-      }
+      },
+      "topicColor": "#7c3aed",
+      "subtopic": "International Security Conference"
     },
     {
       "id": "ELF-Purvanchal-Expressway-Activation-2026",
-      "topic": "Air Force Readiness",
+      "topic": "Defence & Security",
       "text": "The Indian Air Force activated 'Emergency Landing Facility' (ELF) on the Purvanchal Expressway in Uttar Pradesh's Sultanpur District on April 22, 2026, both by day and night, showcasing its operational capability to bolster its defence readiness.",
       "details": {
         "facility_type": "Emergency Landing Facility (ELF)",
@@ -2064,7 +2182,9 @@ window.CURRENT_AFFAIRS_DB = {
           "Strategic infrastructure development in Uttar Pradesh",
           "Enhancing operational capabilities and readiness in the Indian Air Force"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Air Force Readiness"
     },
     {
       "id": "India-Egypt-JDC-2026",
@@ -2114,13 +2234,14 @@ window.CURRENT_AFFAIRS_DB = {
           "India's defence engagement with African nations",
           "The role of defence diplomacy in enhancing national security"
         ]
-      }
+      },
+      "topicColor": "#7c3aed"
     }
   ],
   "May 2026": [
     {
       "id": "exercise-indra-2026",
-      "topic": "Defence Exercise",
+      "topic": "Defence & Security",
       "text": "The **Exercise Indra 2026** naval drill was conducted from **12‑18 May 2026** in the Bay of Bengal, involving the Indian Navy and the French Navy. It focused on anti‑submarine warfare, carrier group operations and maritime interdiction, enhancing interoperability between the two forces.",
       "details": {
         "winner": "N/A",
@@ -2166,11 +2287,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The importance of maritime cooperation in the Indo-Pacific region",
           "The role of joint exercises in enhancing interoperability between navies"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Exercise"
     },
     {
       "id": "missile-brahmos-2026",
-      "topic": "Weapons/Missile",
+      "topic": "Defence & Security",
       "text": "On **5 May 2026**, the **Brahmos supersonic cruise missile** was successfully test‑fired from the Pokhran Test Range, achieving a range of **600 km** and a speed of **Mach 2.8**. This underscored India's indigenous hypersonic capabilities.",
       "details": {
         "winner": "N/A",
@@ -2215,11 +2338,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of missile technology in modern warfare",
           "The implications of indigenous hypersonic capabilities for India's defence strategy"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Weapons/Missile"
     },
     {
       "id": "alca-prototype-2026",
-      "topic": "Science/Tech",
+      "topic": "Science & Technology",
       "text": "The **Advanced Light Combat Aircraft (ALCA) prototype** completed its maiden flight on **20 May 2026** from Hindustan Aeronautics Limited, Bengaluru. The aircraft is designed to replace the aging fleet of MiG‑21s in the Indian Air Force.",
       "details": {
         "winner": "N/A",
@@ -2265,11 +2390,12 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of the ALCA in modernising the Indian Air Force",
           "The implications of the ALCA's development for India's national security"
         ]
-      }
+      },
+      "topicColor": "#d97706"
     },
     {
       "id": "gaganyaan-2-announcement-2026",
-      "topic": "Space Mission",
+      "topic": "Science & Technology",
       "text": "On **15 May 2026**, ISRO announced the **Gaganyaan‑2 crewed mission**, slated for launch in 2027, with a crew of two astronauts and a 7‑day orbital stay. The mission will use the upgraded GSLV‑Mk III launch vehicle.",
       "details": {
         "winner": "N/A",
@@ -2314,11 +2440,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Space exploration and its relevance to national security",
           "The role of ISRO in India's space program"
         ]
-      }
+      },
+      "topicColor": "#d97706",
+      "subtopic": "Space Mission"
     },
     {
       "id": "modi-japan-visit-2026",
-      "topic": "Diplomacy",
+      "topic": "International Relations",
       "text": "Prime Minister **Narendra Modi** visited **Japan** from **22‑24 May 2026**, signing a **Defence Cooperation Agreement** that includes joint naval exercises and technology sharing on submarine design. The visit also featured a summit with Japanese PM Kishida.",
       "details": {
         "winner": "N/A",
@@ -2363,11 +2491,12 @@ window.CURRENT_AFFAIRS_DB = {
           "The significance of the Defence Cooperation Agreement for India's national security",
           "The potential benefits and challenges of the pact for India's defence sector"
         ]
-      }
+      },
+      "topicColor": "#7c3aed"
     },
     {
       "id": "lac-patrol-galwan-2026",
-      "topic": "India‑China LAC",
+      "topic": "International Relations",
       "text": "On **8 May 2026**, the Indian Army conducted a routine **patrol in the Galwan sector of the LAC**, reporting **no incidents** despite heightened tensions. The patrol was part of the ongoing vigilance framework under the 2020 agreements.",
       "details": {
         "winner": "N/A",
@@ -2413,11 +2542,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Maintaining peace and stability along the LAC",
           "India-China relations and their impact on regional security"
         ]
-      }
+      },
+      "topicColor": "#7c3aed",
+      "subtopic": "India‑China LAC"
     },
     {
       "id": "defence-procurement-bill-2026",
-      "topic": "Budget Session",
+      "topic": "Polity & Governance",
       "text": "The Parliament passed the **Defence Procurement Bill, 2026** on **30 May 2026**, introducing a **15% offset for indigenous production** and streamlining the acquisition process for modern weapon systems.",
       "details": {
         "winner": "N/A",
@@ -2463,11 +2594,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of indigenisation in defence procurement",
           "The challenges and opportunities of promoting domestic production in the defence sector"
         ]
-      }
+      },
+      "topicColor": "#4f46e5",
+      "subtopic": "Budget Session"
     },
     {
       "id": "rbi-repo-rate-2026",
-      "topic": "Economy",
+      "topic": "Economy & Finance",
       "text": "The **Reserve Bank of India** raised the **repo rate by 25 basis points to 6.75%** on **4 May 2026**, citing persistent inflationary pressures from food prices. This was the first rate hike in 2025‑26 fiscal year.",
       "details": {
         "winner": "N/A",
@@ -2512,11 +2645,12 @@ window.CURRENT_AFFAIRS_DB = {
           "Role of RBI in controlling inflation",
           "Impact of monetary policy on the economy"
         ]
-      }
+      },
+      "topicColor": "#0891b2"
     },
     {
       "id": "defence-exports-april-2026",
-      "topic": "Economic Policy",
+      "topic": "Economy & Finance",
       "text": "India's **defence equipment exports rose 12% YoY in April 2026**, reaching **$4.2 billion**, driven by sales of UAVs and artillery systems to Southeast Asian countries.",
       "details": {
         "winner": "N/A",
@@ -2561,11 +2695,12 @@ window.CURRENT_AFFAIRS_DB = {
           "India's defence exports growth: Opportunities and Challenges",
           "Role of defence exports in promoting India's global influence"
         ]
-      }
+      },
+      "topicColor": "#0891b2"
     },
     {
       "id": "param-vir-chakra-award-2026",
-      "topic": "Awards/Honours",
+      "topic": "Awards & Appointments",
       "text": "On **15 May 2026**, **Captain (Retd) Arjun Singh** was posthumously awarded the **Param Vir Chakra** for his gallantry during **Operation Kiran 2025** in Jammu & Kashmir. The award ceremony was held at the Rashtrapati Bhavan.",
       "details": {
         "winner": "Captain (Retd) Arjun Singh",
@@ -2610,11 +2745,12 @@ window.CURRENT_AFFAIRS_DB = {
           "The importance of recognising bravery and sacrifice in the Indian Defence Forces.",
           "The role of the Param Vir Chakra in motivating defence personnel."
         ]
-      }
+      },
+      "topicColor": "#6d28d9"
     },
     {
       "id": "imf-monsoon-forecast-2026",
-      "topic": "Environment",
+      "topic": "Environment & Ecology",
       "text": "The **India Meteorological Department** forecasted **above‑normal rainfall in the Western Ghats for June 2026** on **28 May 2026**, prompting the Army to mobilise additional flood‑relief units and pre‑position equipment.",
       "details": {
         "winner": "N/A",
@@ -2659,11 +2795,12 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of the India Meteorological Department in disaster response and preparedness",
           "The importance of accurate weather forecasting in ensuring the safety and security of the Indian population"
         ]
-      }
+      },
+      "topicColor": "#059669"
     },
     {
       "id": "drdo-ai-bms-2026",
-      "topic": "Science/Tech",
+      "topic": "Science & Technology",
       "text": "DRDO showcased an **AI‑powered Battlefield Management System (BMS)** on **27 May 2026**, integrating real‑time sensor data, drone surveillance and decision‑support algorithms to enhance situational awareness for the Army.",
       "details": {
         "winner": "N/A",
@@ -2708,7 +2845,8 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of technology in enhancing combat effectiveness",
           "The importance of situational awareness in military operations"
         ]
-      }
+      },
+      "topicColor": "#d97706"
     },
     {
       "id": "ipl-2026-final-2026",
@@ -2758,11 +2896,12 @@ window.CURRENT_AFFAIRS_DB = {
           "Security arrangements for high-profile events",
           "Role of paramilitary forces in national security"
         ]
-      }
+      },
+      "topicColor": "#0d9488"
     },
     {
       "id": "vajra-ncc-scheme-2026",
-      "topic": "Important Scheme",
+      "topic": "Social Issues & Schemes",
       "text": "The Ministry of Defence launched the **‘Vajra’ fast‑track training scheme for NCC cadets** on **18 May 2026**, offering a **six‑month intensive programme** leading to direct entry as officers in the Indian Army, Navy or Air Force.",
       "details": {
         "winner": "N/A",
@@ -2808,11 +2947,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of the National Cadet Corps in producing talented individuals for the armed forces",
           "The significance of the 'Vajra' scheme in promoting talent and providing opportunities for young Indians"
         ]
-      }
+      },
+      "topicColor": "#db2777",
+      "subtopic": "Important Scheme"
     },
     {
       "id": "sc-afspa-verdict-2026",
-      "topic": "Important SC Verdict",
+      "topic": "Polity & Governance",
       "text": "The **Supreme Court** upheld the **2024 amendment to the Armed Forces (Special Powers) Act (AFSPA)** on **9 May 2026**, confirming its applicability in the Jammu & Kashmir region while directing periodic review of its provisions.",
       "details": {
         "winner": "N/A",
@@ -2858,11 +2999,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of the Supreme Court in upholding national security",
           "The impact of the AFSPA amendment on the Indian Armed Forces' operations in Jammu & Kashmir"
         ]
-      }
+      },
+      "topicColor": "#4f46e5",
+      "subtopic": "Important SC Verdict"
     },
     {
       "id": "ca-20260529-001",
-      "topic": "UN Peacekeeping Awards",
+      "topic": "Awards & Appointments",
       "text": "Lance Havildar Harbhajan Singh and Naib Subedar Sujit Kumar Pradhan are scheduled to be posthumously awarded the United Nations Dag Hammarskjold Medal on May 29, 2026. Harbhajan Singh served with MONUSCO in the Democratic Republic of Congo, and Sujit Kumar Pradhan served with UNMISS in South Sudan.",
       "details": {
         "award_date": "May 29, 2026",
@@ -2914,11 +3057,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of the Indian Armed Forces in UN peacekeeping efforts",
           "The importance of bravery and selflessness in military service"
         ]
-      }
+      },
+      "topicColor": "#6d28d9",
+      "subtopic": "UN Peacekeeping Awards"
     },
     {
       "id": "un-dag-hammarskjold-medal-2025",
-      "topic": "UN Dag Hammarskjöld Medal 2025",
+      "topic": "Awards & Appointments",
       "text": "Lance Havildar Harbhajan Singh and Naib Subedar Sujit Kumar Pradhan are scheduled to be posthumously awarded the United Nations Dag Hammarskjöld Medal on May 29, 2026. This award is given for promoting Gender Inclusion and recognizes their service in UN peacekeeping missions, specifically mentioning contexts like UNIFIL (Lebanon), Congo, and South Sudan.",
       "details": {
         "award_name": "United Nations Dag Hammarskjöld Medal",
@@ -2973,11 +3118,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of Indian Armed Forces in UN peacekeeping missions",
           "The importance of promoting gender inclusion in the military"
         ]
-      }
+      },
+      "topicColor": "#6d28d9",
+      "subtopic": "UN Dag Hammarskjöld Medal 2025"
     },
     {
       "id": "un-peacekeeping-day-2026",
-      "topic": "International Day of UN Peacekeepers",
+      "topic": "Important Days & Themes",
       "text": "The International Day of UN Peacekeepers is observed on May 29. The theme for this year is 'Invest in Peace'.",
       "details": {
         "date": "May 29",
@@ -3019,11 +3166,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The importance of peacekeeping operations in maintaining global peace and security",
           "The challenges faced by UN peacekeepers in conflict zones"
         ]
-      }
+      },
+      "topicColor": "#ec4899",
+      "subtopic": "International Day of UN Peacekeepers"
     },
     {
       "id": "ca-2026-05-ins-sagardhwani-camranh",
-      "topic": "Scientific Cooperation",
+      "topic": "Science & Technology",
       "text": "INS Sagardhwani, an oceanographic research vessel, arrived at Cam Ranh, Vietnam, on 05 May 2026. This marked a significant step in India's scientific cooperation with Vietnam.",
       "details": {
         "ship_name": "INS Sagardhwani",
@@ -3070,11 +3219,13 @@ window.CURRENT_AFFAIRS_DB = {
           "India's growing scientific cooperation with Southeast Asian nations",
           "The role of the Indian Navy in enhancing regional security"
         ]
-      }
+      },
+      "topicColor": "#d97706",
+      "subtopic": "Scientific Cooperation"
     },
     {
       "id": "ca-2026-05-yard-3039-sanghmitra-launch",
-      "topic": "Next Generation Offshore Patrol Vessel Launch",
+      "topic": "Defence & Security",
       "text": "Yard 3039 (Sanghmitra), a Next Generation Offshore Patrol Vessel (NGOPV), was launched at M/s GRSE, Kolkata, on 20 May 2026. The launch was conducted by Mrs Sarita Vatsayan in the presence of VAdm Sanjay Vatsayan, Vice Chief of the Naval Staff.",
       "details": {
         "ship_name": "Yard 3039 (Sanghmitra)",
@@ -3122,11 +3273,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The importance of NGOPV in enhancing India's naval capabilities",
           "The role of NGOPV in supporting various maritime operations"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Next Generation Offshore Patrol Vessel Launch"
     },
     {
       "id": "joint-commanders-conference-2026",
-      "topic": "Joint Commanders' Conference",
+      "topic": "Defence & Security",
       "text": "The second edition of the Joint Commanders' Conference is scheduled to be held in Jaipur, Rajasthan, on May 07 and May 08, 2026. The conference focuses on the theme 'Military Capability in New Domains' and brings together top defence leadership, including Raksha Mantri Rajnath Singh and Chief of Defence Staff General Anil Chauhan.",
       "details": {},
       "upscHighlights": [
@@ -3166,11 +3319,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of the Joint Commanders' Conference in promoting strategic thinking in the Indian Armed Forces",
           "The challenges and opportunities in enhancing military capabilities in new domains"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Joint Commanders' Conference"
     },
     {
       "id": "scramjet-combustor-test-2026",
-      "topic": "Actively Cooled Full Scale Scramjet Combustor",
+      "topic": "Defence & Security",
       "text": "On May 09, 2026, DRDO successfully tested an Actively Cooled Full Scale Scramjet Combustor for hypersonic missile technology. The test, conducted at the Scramjet Connect Pipe Test Facility in Hyderabad, achieved over 1,200 seconds of continuous engine runtime, exceeding the previous benchmark from January 2026.",
       "details": {},
       "upscHighlights": [
@@ -3210,11 +3365,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The importance of defence research and development in India",
           "The implications of hypersonic missile technology for national security"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Actively Cooled Full Scale Scramjet Combustor"
     },
     {
       "id": "unmanned-mine-counter-measure-suite-2026",
-      "topic": "Advanced Unmanned Mine Counter-Measure (MCM) Suite",
+      "topic": "Defence & Security",
       "text": "L&T partnered with France-based Exail on May 18, 2026, to provide an advanced Unmanned Mine Counter-Measure (MCM) Suite for the Indian Navy. The project is linked to India's proposed procurement of 12 Mine Counter Measure Vessels aimed at enhancing maritime security capabilities.",
       "details": {},
       "upscHighlights": [
@@ -3255,11 +3412,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The importance of Mine Counter Measure Vessels in modern naval warfare",
           "The role of private sector companies in defence procurement"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Advanced Unmanned Mine Counter-Measure (MCM) Suite"
     },
     {
       "id": "squadron-leader-saanya-qfi-rating",
-      "topic": "Squadron Leader Saanya",
+      "topic": "Defence & Security",
       "text": "Squadron Leader Saanya became the first woman officer in the history of the Indian Air Force to achieve the prestigious Category-A Qualified Flying Instructor (QFI) rating on May 18, 2026. The qualification represents the highest instructional grading in military aviation and certifies pilots to train new aviators, operational pilots, and junior instructors.",
       "details": {},
       "upscHighlights": [
@@ -3298,11 +3457,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of women in the armed forces",
           "The importance of promoting gender equality in the IAF"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Squadron Leader Saanya"
     },
     {
       "id": "all-women-mount-everest-expedition-2026",
-      "topic": "All-Women International Mount Everest Expedition",
+      "topic": "Defence & Security",
       "text": "The Indo-Tibetan Border Police (ITBP) successfully completed its first-ever all-women international Mount Everest expedition on May 21, 2026. The 14-member team, comprising 11 women climbers and 3 technical support members, reached the summit of Mount Everest via the South Col Route from Nepal.",
       "details": {},
       "upscHighlights": [
@@ -3343,11 +3504,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of women in the defence sector",
           "International cooperation in defence and mountaineering"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "All-Women International Mount Everest Expedition"
     },
     {
       "id": "su-30-mki-predictive-maintenance-2026",
-      "topic": "SU-30 MKI Fighter Aircraft Fleet predictive maintenance",
+      "topic": "Defence & Security",
       "text": "The Indian Air Force (IAF) signed three contracts with IIT Bombay on May 29, 2026, to implement predictive maintenance solutions for the Su-30 MKI fighter aircraft fleet. The initiative focuses on prognostic and prescriptive maintenance techniques aimed at reducing service costs and improving aircraft availability and operational lifespan.",
       "details": {},
       "upscHighlights": [
@@ -3386,7 +3549,9 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of technology in modernizing the armed forces",
           "Challenges and opportunities in maintaining complex military equipment"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "SU-30 MKI Fighter Aircraft Fleet predictive maintenance"
     }
   ],
   "June 2026": [
@@ -3447,7 +3612,7 @@ window.CURRENT_AFFAIRS_DB = {
     },
     {
       "id": "ca_live_2026_06_17_5",
-      "topic": "Social Issues",
+      "topic": "Social Issues & Schemes",
       "topicColor": "#db2777",
       "summary": "Vajiram & Ravi recently published an analysis focusing on the critical imperative of inclusive development for marginalised communities across India.",
       "text": "The article by <strong>Vajiram & Ravi</strong> delves into the multifaceted challenges and strategies for achieving <strong>inclusive development</strong> for <mark style='background:rgba(255,210,0,0.25);padding:1px 4px;border-radius:3px;'>marginalised communities</mark> in India. It underscores the importance of targeted interventions and robust policy frameworks to uplift sections such as <mark style='background:rgba(255,210,0,0.25);padding:1px 4px;border-radius:3px;'>Scheduled Castes (SCs), Scheduled Tribes (STs), Other Backward Classes (OBCs), women, and persons with disabilities</mark>, ensuring their equitable participation in the nation's growth trajectory and access to essential services.",
@@ -3559,7 +3724,7 @@ window.CURRENT_AFFAIRS_DB = {
     },
     {
       "id": "jun-1",
-      "topic": "Submarine Procurement",
+      "topic": "Defence & Security",
       "text": "The Indian Navy successfully completed trials of the sixth Scorpene-class submarine, **Vagsheer**, under Project-75, preparing it for active deployment.",
       "upscHighlights": [
         "Subject/Authority: Indian Navy & MDL",
@@ -3568,11 +3733,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Vagsheer is the final submarine built under the technology transfer agreement with France's Naval Group, featuring advanced acoustic silencing."
       ],
       "institutionalContext": "Indian Navy & MDL",
-      "strategicImportance": "Vagsheer is the final submarine built under the technology transfer agreement with France's Naval Group, featuring advanced acoustic silencing."
+      "strategicImportance": "Vagsheer is the final submarine built under the technology transfer agreement with France's Naval Group, featuring advanced acoustic silencing.",
+      "topicColor": "#dc2626",
+      "subtopic": "Submarine Procurement"
     },
     {
       "id": "jun-2",
-      "topic": "Literature Awards",
+      "topic": "Awards & Appointments",
       "text": "German author Jenny Erpenbeck won the **International Booker Prize** for her novel 'Kairos', translated into English by Michael Hofmann.",
       "upscHighlights": [
         "Subject/Authority: Jenny Erpenbeck",
@@ -3581,11 +3748,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Recognized for the outstanding work of fiction translated into English, exploring a destructive love affair in East Berlin during the fall of the GDR."
       ],
       "institutionalContext": "Jenny Erpenbeck",
-      "strategicImportance": "Recognized for the outstanding work of fiction translated into English, exploring a destructive love affair in East Berlin during the fall of the GDR."
+      "strategicImportance": "Recognized for the outstanding work of fiction translated into English, exploring a destructive love affair in East Berlin during the fall of the GDR.",
+      "topicColor": "#6d28d9",
+      "subtopic": "Literature Awards"
     },
     {
       "id": "jun-3",
-      "topic": "World Administration",
+      "topic": "International Relations",
       "text": "The United Nations General Assembly elected five new non-permanent members to the **UN Security Council (UNSC)** for a two-year term.",
       "upscHighlights": [
         "Subject/Authority: Elected UN Nations",
@@ -3594,11 +3763,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Elections held to replace outgoing members, maintaining the geographical balance of the 10 non-permanent members of the council."
       ],
       "institutionalContext": "Elected UN Nations",
-      "strategicImportance": "Elections held to replace outgoing members, maintaining the geographical balance of the 10 non-permanent members of the council."
+      "strategicImportance": "Elections held to replace outgoing members, maintaining the geographical balance of the 10 non-permanent members of the council.",
+      "topicColor": "#7c3aed",
+      "subtopic": "World Administration"
     },
     {
       "id": "jun-4",
-      "topic": "Defence Drills",
+      "topic": "Defence & Security",
       "text": "The Indian Air Force prepared deployment assets for **'Tarang Shakti'**, planned as the largest multinational air combat exercise hosted on Indian soil.",
       "upscHighlights": [
         "Subject/Authority: Indian Air Force",
@@ -3607,11 +3778,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Designed to host friendly foreign countries, enhancing air operations collaboration, defense diplomacy, and interoperability."
       ],
       "institutionalContext": "Indian Air Force",
-      "strategicImportance": "Designed to host friendly foreign countries, enhancing air operations collaboration, defense diplomacy, and interoperability."
+      "strategicImportance": "Designed to host friendly foreign countries, enhancing air operations collaboration, defense diplomacy, and interoperability.",
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Drills"
     },
     {
       "id": "jun-5",
-      "topic": "National Security",
+      "topic": "Defence & Security",
       "text": "The office of the **Chief of Defence Staff (CDS)** announced new directives to establish integrated theater commands, dividing India's defense sectors into geographic theaters.",
       "upscHighlights": [
         "Subject/Authority: Chief of Defence Staff (CDS)",
@@ -3620,11 +3793,12 @@ window.CURRENT_AFFAIRS_DB = {
         "A major military reform merging individual army, air force, and navy commands into unified theater commands for joint warfighting."
       ],
       "institutionalContext": "Chief of Defence Staff (CDS)",
-      "strategicImportance": "A major military reform merging individual army, air force, and navy commands into unified theater commands for joint warfighting."
+      "strategicImportance": "A major military reform merging individual army, air force, and navy commands into unified theater commands for joint warfighting.",
+      "topicColor": "#dc2626"
     },
     {
       "id": "jun-6",
-      "topic": "Environment",
+      "topic": "Environment & Ecology",
       "text": "India aligned its national conservation programs with the **Kunming-Montreal Global Biodiversity Framework (GBF)**, aiming to protect 30% of land and sea by 2030 (30x30 Target).",
       "upscHighlights": [
         "Subject/Authority: Ministry of Environment",
@@ -3633,11 +3807,12 @@ window.CURRENT_AFFAIRS_DB = {
         "A global biodiversity pact adopted at COP15 in Montreal, containing 4 global goals and 23 targets to address the biodiversity crisis."
       ],
       "institutionalContext": "Ministry of Environment",
-      "strategicImportance": "A global biodiversity pact adopted at COP15 in Montreal, containing 4 global goals and 23 targets to address the biodiversity crisis."
+      "strategicImportance": "A global biodiversity pact adopted at COP15 in Montreal, containing 4 global goals and 23 targets to address the biodiversity crisis.",
+      "topicColor": "#059669"
     },
     {
       "id": "jun-7",
-      "topic": "International GK",
+      "topic": "International Relations",
       "text": "The **Global Peace Summit on Ukraine** was hosted in BÃ¼rgenstock, Switzerland, with representatives from over 90 countries discussing sovereignty and nuclear security.",
       "upscHighlights": [
         "Subject/Authority: Federal Council of Switzerland",
@@ -3646,12 +3821,14 @@ window.CURRENT_AFFAIRS_DB = {
         "A multilateral peace conference aimed at finding diplomatic paths to end the conflict, focusing on food security, prisoner exchange, and nuclear plant safety."
       ],
       "institutionalContext": "Federal Council of Switzerland",
-      "strategicImportance": "A multilateral peace conference aimed at finding diplomatic paths to end the conflict, focusing on food security, prisoner exchange, and nuclear plant safety."
+      "strategicImportance": "A multilateral peace conference aimed at finding diplomatic paths to end the conflict, focusing on food security, prisoner exchange, and nuclear plant safety.",
+      "topicColor": "#7c3aed",
+      "subtopic": "International GK"
     },
     {
       "id": "jun-8",
-      "topic": "Military Appointments",
-      "topicColor": "#b45309",
+      "topic": "Defence & Security",
+      "topicColor": "#dc2626",
       "summary": "General N. S. Raja Subramani assumed office as India's third Chief of Defence Staff (CDS) on May 31, 2026, succeeding General Anil Chauhan.",
       "text": "General <strong>N. S. Raja Subramani</strong> formally assumed charge as the third <mark style='background:rgba(255,210,0,0.25);padding:1px 4px;border-radius:3px;'>Chief of Defence Staff (CDS)</mark> of India and Secretary of the Department of Military Affairs on <strong>May 31, 2026</strong>. He succeeds <strong>General Anil Chauhan</strong>, who completed his tenure. He previously served as the Military Adviser at the National Security Council Secretariat (NSCS).",
       "quickSummary": "General N. S. Raja Subramani has taken over as the third Chief of Defence Staff (CDS) of India, succeeding Gen Anil Chauhan. He will head the Department of Military Affairs and focus on integration, jointness, and theatreisation of the Indian Armed Forces.",
@@ -3697,7 +3874,8 @@ window.CURRENT_AFFAIRS_DB = {
       "publicationDate": "2026-06-13",
       "lastUpdatedDate": "2026-06-13",
       "verificationStatus": "Verified (Official Primary Source)",
-      "relatedOfficialDocuments": "MoD Press Release on CDS Appointment"
+      "relatedOfficialDocuments": "MoD Press Release on CDS Appointment",
+      "subtopic": "Military Appointments"
     },
     {
       "id": "jun-9",
@@ -4007,7 +4185,7 @@ window.CURRENT_AFFAIRS_DB = {
     },
     {
       "id": "ca-2026-06-ins-sharda-colombo",
-      "topic": "Naval Port Call and Maritime Cooperation",
+      "topic": "Defence & Security",
       "text": "INS Sharda departed Colombo, Sri Lanka, on 13 June 2026 after a successful port call. This visit further strengthened maritime cooperation and friendship between India and Sri Lanka, aligning with the MAHASAGAR vision.",
       "details": {
         "ship_name": "INS Sharda",
@@ -4056,11 +4234,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of the Indian Navy in promoting regional stability",
           "The importance of maritime cooperation in the IOR"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Port Call and Maritime Cooperation"
     },
     {
       "id": "ca-2026-06-ins-tarkash-ikshak-seychelles",
-      "topic": "Naval Port Call and Community Engagement",
+      "topic": "Defence & Security",
       "text": "Indian Naval Ships Tarkash and Ikshak concluded their port call at Port Victoria, Seychelles, on 29 June 2026. This marked the successful completion of a range of professional, ceremonial, and community engagement activities undertaken during Seychelles' National Day and Golden Jubilee celebration.",
       "details": {
         "ship_names": [
@@ -4110,11 +4290,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of the Indian Navy in strengthening India-Seychelles relations",
           "The implications of the port call for regional security dynamics"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Port Call and Community Engagement"
     },
     {
       "id": "ca-2026-06-ins-tarkash-mauritius",
-      "topic": "Naval Deployment and Training",
+      "topic": "Defence & Security",
       "text": "On 22 June 2026, Indian Naval Ship Tarkash, a stealth frigate, left Port Louis, Mauritius, after a port call for deployment in the South West Indian Ocean Region. During its stay, the ship's crew engaged in various activities, including a friendly volleyball match and training for the Mauritius National Coast Guard.",
       "details": {
         "ship_name": "INS Tarkash",
@@ -4161,11 +4343,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of the Indian Navy in regional security and cooperation",
           "The implications of India's growing presence in the Indian Ocean Region"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Deployment and Training"
     },
     {
       "id": "ca-2026-06-icgs-akshay-commissioning",
-      "topic": "Indian Coast Guard Modernisation",
+      "topic": "Defence & Security",
       "text": "Bharatiya Tatrakshak (Indian Coast Guard) marked a milestone in its force modernisation with the commissioning of ICGS Akshay, a new-generation Fast Patrol Vessel (FPV), at Goa Shipyard Limited, Goa, on 27 June 2026. This vessel enhances the operational capability of the Indian Coast Guard and is a significant achievement in indigenous shipbuilding.",
       "details": {
         "ship_name": "ICGS Akshay",
@@ -4213,11 +4397,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Importance of indigenous shipbuilding for national security",
           "Role of Indian Coast Guard in maritime security"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Indian Coast Guard Modernisation"
     },
     {
       "id": "acv-h-561-induction-2026",
-      "topic": "Air Cushion Vehicle (ACV) H-561 Induction",
+      "topic": "Defence & Security",
       "text": "The Indian Coast Guard inducted its first indigenous Air Cushion Vehicle (hovercraft) H-561 in Goa in June 2026 to enhance maritime capabilities. It was designed and built by Chowgule & Company Private Limited as part of the Aatmanirbhar Bharat initiative.",
       "details": {},
       "upscHighlights": [
@@ -4257,11 +4443,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Maritime security and its importance for national security",
           "Aatmanirbhar Bharat initiative and its impact on defence capabilities"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Air Cushion Vehicle (ACV) H-561 Induction"
     },
     {
       "id": "Project-UDAYAK-37th-Raising-Day-2026",
-      "topic": "Border Roads Organisation",
+      "topic": "Defence & Security",
       "text": "On June 1, 2026, the Border Roads Organisation (BRO) celebrated the 37th Raising Day of Project UDAYAK in Doomdooma, Assam. Established in 1987, BRO develops and maintains strategic road infrastructure in Northeast India. The project oversees over 1,457 km of roads in Arunachal Pradesh and Assam, improving connectivity along the Line of Actual Control (LAC) and the Indo-Myanmar border.",
       "details": {
         "project_name": "Project UDAYAK",
@@ -4311,11 +4499,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The importance of infrastructure development in national security",
           "The role of the BRO in improving connectivity in strategic regions"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Border Roads Organisation"
     },
     {
       "id": "Project-BRAHMANK-16th-Raising-Day-2026",
-      "topic": "Border Roads Organisation",
+      "topic": "Defence & Security",
       "text": "Project BRAHMANK of Border Roads Organisation (BRO) celebrated its 16th Raising Day on June 29, 2026, at Ranaghat, Arunachal Pradesh, marking fifteen years of dedicated service towards the development of strategic infrastructure and connectivity in the region.",
       "details": {
         "project_name": "Project BRAHMANK",
@@ -4360,7 +4550,9 @@ window.CURRENT_AFFAIRS_DB = {
           "Importance of infrastructure development in border areas",
           "Role of the BRO in national security"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Border Roads Organisation"
     },
     {
       "id": "India-Australia-Defence-Dialogue-2026",
@@ -4410,11 +4602,12 @@ window.CURRENT_AFFAIRS_DB = {
           "Defence cooperation between India and Australia: strengths and weaknesses",
           "Strategic implications of India's defence ties with Australia"
         ]
-      }
+      },
+      "topicColor": "#7c3aed"
     },
     {
       "id": "Operation-DRISHTI-2026",
-      "topic": "Humanitarian Aid",
+      "topic": "Geography & Disasters",
       "text": "Operation DRISHTI is a major humanitarian medical initiative undertaken by the Indian Army and Indian Air Force to provide advanced eye care services. A mega surgical eye camp was organised at Military Hospital Namkum in Ranchi, Jharkhand, from June 15 to 19, 2026.",
       "details": {
         "initiative_name": "Operation DRISHTI",
@@ -4464,13 +4657,15 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of the military in providing humanitarian aid",
           "The benefits and challenges of military involvement in humanitarian missions"
         ]
-      }
+      },
+      "topicColor": "#0369a1",
+      "subtopic": "Humanitarian Aid"
     }
   ],
   "July 2026": [
     {
       "id": "jul-27-rudram-2-missile",
-      "topic": "Defence Technology",
+      "topic": "Defence & Security",
       "text": "On July 27, 2026, the DRDO successfully flight-tested the **Rudram-2**, an indigenous Next-Generation Anti-Radiation Missile (NGARM), from an Su-30MKI fighter jet.",
       "details": {
         "winner": "DRDO",
@@ -4515,11 +4710,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of defence technology in enhancing national security",
           "The importance of indigenous defence development in India"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Technology"
     },
     {
       "id": "jul-27-kargil-vijay-diwas",
-      "topic": "National Commemoration",
+      "topic": "History, Art & Culture",
       "text": "On July 26, 2026, India celebrated the **27th Anniversary of Kargil Vijay Diwas**, honoring the bravery and sacrifice of the Indian Armed Forces during the 1999 Kargil War.",
       "details": {
         "winner": "Indian Armed Forces",
@@ -4567,11 +4764,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of leadership in the Kargil War",
           "The impact of technology on modern warfare"
         ]
-      }
+      },
+      "topicColor": "#92400e",
+      "subtopic": "National Commemoration"
     },
     {
       "id": "jul-26-new-edu-minister",
-      "topic": "Appointments",
+      "topic": "Awards & Appointments",
       "text": "Following a cabinet reshuffle in July 2026, the Government of India appointed the **new Union Minister of Education**, tasked with overseeing the continued implementation of the National Education Policy (NEP).",
       "details": {
         "winner": "Union Cabinet",
@@ -4616,11 +4815,12 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of education in national development",
           "The challenges and opportunities of implementing the National Education Policy (NEP)"
         ]
-      }
+      },
+      "topicColor": "#6d28d9"
     },
     {
       "id": "jul-26-project-kusha",
-      "topic": "Defence Technology",
+      "topic": "Defence & Security",
       "text": "The Defence Research and Development Organisation (DRDO) successfully conducted a crucial test of **Project Kusha**, India's indigenous Long-Range Surface-to-Air Missile (LR-SAM) system, enhancing the nation's air defence shield.",
       "details": {
         "winner": "DRDO",
@@ -4665,11 +4865,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The significance of air defence capabilities in modern warfare.",
           "The importance of indigenous technology development in national security."
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Technology"
     },
     {
       "id": "kargil-vijay-diwas-2026",
-      "topic": "National Commemoration",
+      "topic": "History, Art & Culture",
       "text": "India observed the **27th anniversary of Kargil Vijay Diwas** on **July 26, 2026**, paying homage to the brave soldiers of the Indian Armed Forces. Ceremonies were held across the nation, with the main event at the **Kargil War Memorial, Dras**, attended by top military and political leadership.",
       "details": {
         "winner": "Indian Armed Forces",
@@ -4715,11 +4917,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The importance of national security in the context of the Kargil War",
           "The role of the Indian Armed Forces in maintaining national security"
         ]
-      }
+      },
+      "topicColor": "#92400e",
+      "subtopic": "National Commemoration"
     },
     {
       "id": "isro-chandrayaan-4-lander-test",
-      "topic": "Space Mission",
+      "topic": "Science & Technology",
       "text": "ISRO successfully conducted a critical full-scale test of the **Chandrayaan-4 lunar lander prototype** in Challakere, Karnataka, during mid-July 2026. This test simulated complex descent and soft-landing maneuvers, crucial for India's upcoming ambitious lunar missions.",
       "details": {
         "winner": "N/A",
@@ -4764,11 +4968,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of space technology in national development",
           "The challenges and opportunities of lunar exploration"
         ]
-      }
+      },
+      "topicColor": "#d97706",
+      "subtopic": "Space Mission"
     },
     {
       "id": "india-us-defence-tech-dialogue",
-      "topic": "Diplomacy & Defence",
+      "topic": "International Relations",
       "text": "The **India-US Defence Technology and Trade Initiative (DTTI)** held its annual dialogue in New Delhi in early July 2026, focusing on co-development and co-production of advanced defence systems. Key discussions revolved around **AI-enabled platforms** and **drone technology transfer**, strengthening strategic partnership.",
       "details": {
         "winner": "N/A",
@@ -4816,11 +5022,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Defence technology cooperation between India and the US: Pros and Cons",
           "Role of AI in enhancing defence capabilities"
         ]
-      }
+      },
+      "topicColor": "#7c3aed",
+      "subtopic": "Diplomacy & Defence"
     },
     {
       "id": "monsoon-session-parliament-2026",
-      "topic": "Governance & Legislation",
+      "topic": "Polity & Governance",
       "text": "The **Monsoon Session of Parliament** commenced on **July 15, 2026**, with several key legislations tabled for discussion. Among the significant bills was the **'National Water Security Bill 2026'**, aimed at integrated water resource management and conservation across states.",
       "details": {
         "winner": "N/A",
@@ -4866,11 +5074,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Water conservation as a national security issue",
           "Government initiatives for water resource management"
         ]
-      }
+      },
+      "topicColor": "#4f46e5",
+      "subtopic": "Governance & Legislation"
     },
     {
       "id": "indian-navy-maritime-patrol-exercise",
-      "topic": "Defence Exercise",
+      "topic": "Defence & Security",
       "text": "The Indian Navy successfully concluded 'Exercise **Varuna Netra** 2026', a major maritime surveillance and anti-submarine warfare exercise in the **Arabian Sea** during mid-July. The exercise saw the participation of **P-8I Neptune** aircraft and **submarine assets**, enhancing operational readiness against underwater threats.",
       "details": {
         "winner": "N/A",
@@ -4915,11 +5125,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of the Indian Navy in enhancing national security and defense",
           "The importance of maritime surveillance and anti-submarine warfare capabilities"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Exercise"
     },
     {
       "id": "rbi-monetary-policy-review-july-2026",
-      "topic": "Economy & RBI",
+      "topic": "Economy & Finance",
       "text": "The **Reserve Bank of India's Monetary Policy Committee (MPC)**, in its bimonthly review meeting on **July 8, 2026**, decided to maintain the **repo rate at 6.5%**. This decision aimed to balance inflation control with supporting economic growth amidst global uncertainties.",
       "details": {
         "winner": "N/A",
@@ -4964,11 +5176,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of monetary policy in controlling inflation",
           "The impact of RBI's monetary policy decisions on the Indian economy"
         ]
-      }
+      },
+      "topicColor": "#0891b2",
+      "subtopic": "Economy & RBI"
     },
     {
       "id": "indigenous-artillery-gun-inducted",
-      "topic": "Weapons & Missiles",
+      "topic": "Defence & Security",
       "text": "The Indian Army officially inducted the first regiment of the **'Dhanush Mk-II' indigenous 155mm/45 calibre towed artillery gun system** in July 2026 at a ceremony in Nashik. This enhanced version boasts improved range, accuracy, and all-weather operational capability, significantly boosting firepower.",
       "details": {
         "winner": "N/A",
@@ -5013,11 +5227,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The importance of indigenous defence production for national security",
           "The role of artillery systems in modern warfare"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Weapons & Missiles"
     },
     {
       "id": "india-trade-surplus-q1-fy27",
-      "topic": "Economy & Trade",
+      "topic": "Economy & Finance",
       "text": "India reported a **significant trade surplus of $18 billion** for the first quarter of FY27 (April-June 2026), driven by robust growth in services exports and a controlled import bill. This positive trend indicates a strengthening of India's external sector amidst global economic shifts.",
       "details": {
         "winner": "N/A",
@@ -5064,11 +5280,13 @@ window.CURRENT_AFFAIRS_DB = {
           "India's economic growth and its implications for defense",
           "The role of trade policies in promoting national interests"
         ]
-      }
+      },
+      "topicColor": "#0891b2",
+      "subtopic": "Economy & Trade"
     },
     {
       "id": "national-green-hydrogen-mission-phase-ii",
-      "topic": "Environment & Energy",
+      "topic": "Environment & Ecology",
       "text": "The Ministry of New and Renewable Energy launched **Phase II of the National Green Hydrogen Mission** in July 2026, allocating an additional **₹25,000 crore** for scaling up green hydrogen production and export infrastructure. The initiative targets India becoming a global hub for green hydrogen by 2030.",
       "details": {
         "winner": "N/A",
@@ -5114,11 +5332,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of green hydrogen in reducing India's dependence on fossil fuels",
           "The potential economic benefits of green hydrogen production and export in India"
         ]
-      }
+      },
+      "topicColor": "#059669",
+      "subtopic": "Environment & Energy"
     },
     {
       "id": "digital-payment-milestone-july-2026",
-      "topic": "Digital Economy",
+      "topic": "Economy & Finance",
       "text": "India's Unified Payments Interface (UPI) achieved a new milestone in July 2026, recording **over 15 billion transactions** in a single month. This surge underscores the robust adoption of digital payments and India's leadership in the global fintech landscape.",
       "details": {
         "winner": "N/A",
@@ -5164,11 +5384,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of digital payments in promoting financial inclusion",
           "The challenges and opportunities of adopting digital payments in India"
         ]
-      }
+      },
+      "topicColor": "#0891b2",
+      "subtopic": "Digital Economy"
     },
     {
       "id": "india-japan-strategic-dialogue-july-2026",
-      "topic": "Diplomacy & Security",
+      "topic": "International Relations",
       "text": "The **India-Japan Annual Strategic Dialogue** was held in Tokyo in late July 2026, focusing on enhancing cooperation in the **Indo-Pacific region** and critical technologies. Both nations reaffirmed their commitment to a free and open Indo-Pacific and discussed joint initiatives for regional stability.",
       "details": {
         "winner": "N/A",
@@ -5214,11 +5436,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of strategic partnerships in regional security",
           "The implications of emerging technologies for national security"
         ]
-      }
+      },
+      "topicColor": "#7c3aed",
+      "subtopic": "Diplomacy & Security"
     },
     {
       "id": "agnipath-scheme-recruitment-update-2026",
-      "topic": "Defence Recruitment",
+      "topic": "Defence & Security",
       "text": "The third batch of **Agniveers** under the **Agnipath scheme** commenced their training across various regimental centers of the Indian Army in July 2026. This recruitment drive marks another successful step in modernizing the armed forces and ensuring a younger, more technologically adept fighting force.",
       "details": {
         "winner": "N/A",
@@ -5263,11 +5487,13 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of technology in modern warfare and its implications for the Indian Army",
           "The importance of youth and agility in a modern military force"
         ]
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Recruitment"
     },
     {
       "id": "new-environmental-protection-amendment-bill-2026",
-      "topic": "Environment & Legislation",
+      "topic": "Environment & Ecology",
       "text": "The **Environmental Protection (Amendment) Bill 2026** was introduced in the Lok Sabha during the Monsoon Session in July. The bill proposes stricter penalties for environmental violations and mandates the use of **eco-friendly construction materials** in government projects, aiming for sustainable development.",
       "details": {
         "winner": "N/A",
@@ -5312,7 +5538,9 @@ window.CURRENT_AFFAIRS_DB = {
           "Environmental protection and sustainable development: Challenges and opportunities",
           "Role of government policies in promoting eco-friendly practices"
         ]
-      }
+      },
+      "topicColor": "#059669",
+      "subtopic": "Environment & Legislation"
     },
     {
       "id": "indias-first-quantum-computing-centre",
@@ -5365,11 +5593,12 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of quantum computing in enhancing national security",
           "The implications of quantum technology for India's defence and strategic interests"
         ]
-      }
+      },
+      "topicColor": "#d97706"
     },
     {
       "id": "pm-jan-dhan-yojana-milestone-2026",
-      "topic": "Important Scheme",
+      "topic": "Social Issues & Schemes",
       "text": "The **Pradhan Mantri Jan Dhan Yojana (PMJDY)** announced that it had crossed **100 crore beneficiaries** with active bank accounts by July 2026, marking a significant achievement in financial inclusion. The scheme has successfully brought millions into the formal banking system, particularly in rural and underserved areas.",
       "details": {
         "winner": "N/A",
@@ -5415,11 +5644,13 @@ window.CURRENT_AFFAIRS_DB = {
           "Financial inclusion in India: Challenges and Opportunities",
           "Role of government initiatives in promoting financial inclusion"
         ]
-      }
+      },
+      "topicColor": "#db2777",
+      "subtopic": "Important Scheme"
     },
     {
       "id": "ca-2026-july-unesco-sarnath",
-      "topic": "Art & Culture",
+      "topic": "History, Art & Culture",
       "text": "The ancient Buddhist site of Sarnath was officially inscribed on the UNESCO World Heritage List in July 2026. This recognition highlights its profound historical and spiritual significance as the place where Lord Buddha delivered his first sermon.",
       "details": {
         "site": "Sarnath",
@@ -5463,7 +5694,8 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of cultural heritage in nation-building",
           "The significance of Sarnath in the context of Indian history and culture"
         ]
-      }
+      },
+      "topicColor": "#92400e"
     },
     {
       "id": "ca-2026-july-mirabai-chanu",
@@ -5513,13 +5745,14 @@ window.CURRENT_AFFAIRS_DB = {
           "The role of sports in national development",
           "Challenges faced by Indian athletes in international competitions"
         ]
-      }
+      },
+      "topicColor": "#0d9488"
     }
   ],
   "August 2026": [
     {
       "id": "ca-august-2026-001",
-      "topic": "🔴 MUST KNOW | Defence & Security | Defence Production Milestone",
+      "topic": "Defence & Security",
       "text": "India's domestic defence production reached a record **₹1.78 lakh crore** in the 2025–26 fiscal year, marking a nearly four-fold increase since 2014.",
       "details": {
         "summary": "### 📌 What Happened\nDefence Minister Rajnath Singh announced that India's domestic defence production reached a historic high, with exports also hitting an all-time record of ₹38,424 crore.\n\n### 🎯 Why It Matters\nThis highlights India's massive transition from a defence importer to a global exporter and self-reliant manufacturer under 'Aatmanirbhar Bharat'.\n\n### 🧠 Key Facts\n- Production value: ₹1.78 lakh crore.\n- Export value: ₹38,424 crore.\n- Transfer of technology for missile systems approved for private sector.\n\n### 🔗 Static GK Connection\nThe Defence Research and Development Organisation (DRDO) and Department of Defence Production (DDP) are key pillars in this achievement.\n\n### ⚠️ Exam Trap\nUPSC often tests exact figures or percentage growths. Remember the 'nearly four-fold increase' compared to 2014.\n\n### 🎯 Possible Question Angle\n'Which of the following statements is correct regarding India's defence exports in 2025-26?'"
@@ -5577,11 +5810,13 @@ window.CURRENT_AFFAIRS_DB = {
         "explanation": "India's domestic defence production reached a historic record of ₹1.78 lakh crore in FY 2025-26, nearly quadrupling since 2014 under Atmanirbhar Bharat initiatives."
       },
       "publicationDate": "2026-08-10",
-      "originalSource": "PIB / Ministry of Defence (Department of Defence Production)"
+      "originalSource": "PIB / Ministry of Defence (Department of Defence Production)",
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Security | Defence Production Milestone"
     },
     {
       "id": "ca-august-2026-002",
-      "topic": "🟠 IMPORTANT | International Relations | GCAP Fighter Jet Programme",
+      "topic": "International Relations",
       "text": "India officially joined the **Global Combat Air Programme (GCAP)**—a collaborative sixth-generation fighter jet project—as a 'Dialogue Partner'.",
       "details": {
         "summary": "### 📌 What Happened\nIn late August 2026, India became a 'Dialogue Partner' in the GCAP, a sixth-generation stealth fighter jet development program.\n\n### 🎯 Why It Matters\nAccess to sixth-generation stealth technologies, advanced sensors, and AI integration will drastically upgrade the IAF's future combat edge.\n\n### 🧠 Key Facts\n- **GCAP Original Partners:** UK, Italy, and Japan.\n- **India's Status:** Dialogue Partner.\n\n### 🔗 Static GK Connection\nIndia is also developing its own 5.5 generation fighter, the Advanced Medium Combat Aircraft (AMCA).\n\n### ⚠️ Exam Trap\nIndia is a 'Dialogue Partner', NOT a full founding member. The founding members are UK, Italy, and Japan.\n\n### 🎯 Possible Question Angle\n'Which three nations are the founding members of the Global Combat Air Programme (GCAP)?'"
@@ -5643,11 +5878,13 @@ window.CURRENT_AFFAIRS_DB = {
         "explanation": "India engaged as a 'Dialogue Partner' in GCAP (the 6th-generation fighter program between UK, Japan, and Italy) to study next-gen avionics while pursuing its indigenous 5.5-gen AMCA."
       },
       "publicationDate": "2026-08-22",
-      "originalSource": "Ministry of Defence / International Defence Cooperation"
+      "originalSource": "Ministry of Defence / International Defence Cooperation",
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations | GCAP Fighter Jet Programme"
     },
     {
       "id": "ca-august-2026-003",
-      "topic": "🟢 GOOD TO KNOW | Defence & Security | Indigenous Naval Assets Induction",
+      "topic": "Defence & Security",
       "text": "The Indian Navy inducted the second indigenous Diving Support Vessel, **INS Nipun**, and launched the fifth Diving Support Craft (DSC A24) in Kolkata.",
       "details": {
         "summary": "### 📌 What Happened\nMultiple indigenous naval vessels were added to the fleet, including INS Nipun (Diving Support Vessel), DSC A24, and the multi-purpose vessel Samarthak.\n\n### 🎯 Why It Matters\nEnhances the Navy's submarine rescue capabilities, deep-sea diving operations, and coastal patrolling.\n\n### 🧠 Key Facts\n- **INS Nipun:** Diving Support Vessel.\n- **DSC A24:** Launched in Kolkata.\n- **ICGS Ajit:** Fast Patrol Vessel delivered to Coast Guard.\n\n### 🔗 Static GK Connection\nProject 75 and Project 75I deal with submarine building, which require extensive diving support infrastructure.\n\n### ⚠️ Exam Trap\nDo not confuse INS Nipun (Diving Support) with INS Nighat or INS Nishank (Missile Corvettes).\n\n### 🎯 Possible Question Angle\nMatch the following ships with their respective classes or primary roles."
@@ -5706,11 +5943,13 @@ window.CURRENT_AFFAIRS_DB = {
         "explanation": "INS Nipun is a Diving Support Vessel built by HSL Visakhapatnam, and DSC A24 is a Diving Support Craft built for deep-sea diving, salvage, and submarine rescue operations."
       },
       "publicationDate": "2026-08-18",
-      "originalSource": "PIB / Indian Navy"
+      "originalSource": "PIB / Indian Navy",
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Security | Indigenous Naval Assets Induction"
     },
     {
       "id": "ca-august-2026-004",
-      "topic": "🔴 MUST KNOW | Science & Technology | Xtreme Weather Grade (XWG) Diesel",
+      "topic": "Science & Technology",
       "text": "The Chief of Army Staff launched the indigenously developed **Xtreme Weather Grade (XWG) Diesel**, capable of remaining effective at **-42°C**.",
       "details": {
         "summary": "### 📌 What Happened\nA new specialised diesel fuel was introduced to ensure smooth operation of military vehicles and equipment in extreme high-altitude regions like Siachen and Eastern Ladakh.\n\n### 🎯 Why It Matters\nStandard diesel freezes at sub-zero temperatures. XWG prevents fuel freezing, solving a major logistical nightmare during winter deployments.\n\n### 🧠 Key Facts\n- Operational limit: **-42°C**.\n- Crucial for high-altitude sectors (LAC/LoC).\n\n### 🔗 Static GK Connection\nOperation Meghdoot (1984) secured the Siachen Glacier, the world's highest battlefield, where such extreme weather logistics are necessary.\n\n### ⚠️ Exam Trap\nRemember the exact temperature limit (-42°C), as UPSC might provide options like -30°C or -50°C.\n\n### 🎯 Possible Question Angle\n'What is the freezing point threshold of the newly introduced XWG Diesel for the Indian Army?'"
@@ -5772,11 +6011,13 @@ window.CURRENT_AFFAIRS_DB = {
         "explanation": "Developed jointly with Indian Oil Corporation (IOCL), XWG Diesel does not freeze and retains its fluidity at temperatures down to -42°C, solving winter logistics challenges in Eastern Ladakh and Siachen."
       },
       "publicationDate": "2026-08-14",
-      "originalSource": "PIB / Indian Army & IOCL"
+      "originalSource": "PIB / Indian Army & IOCL",
+      "topicColor": "#d97706",
+      "subtopic": "Science & Technology | Xtreme Weather Grade (XWG) Diesel"
     },
     {
       "id": "ca-august-2026-005",
-      "topic": "🟠 IMPORTANT | Defence & Security | Javelin Missile MoU & SAFHAL Engines",
+      "topic": "Defence & Security",
       "text": "Tata Advanced Systems Limited (TASL) signed an MoU to explore co-production of **Javelin Anti-Tank Guided Missiles**, while HAL partnered with Safran for IMRH engines.",
       "details": {
         "summary": "### 📌 What Happened\nIndia strengthened international defence manufacturing ties. TASL will explore producing US Javelin missiles, and SAFHAL (HAL + Safran) will develop engines for the Indian Multi-Role Helicopter (IMRH).\n\n### 🎯 Why It Matters\nBoosts indigenous manufacturing capabilities through crucial technology transfers from the US (Javelin) and France (Safran).\n\n### 🧠 Key Facts\n- **Javelin:** Anti-Tank Guided Missile (US).\n- **SAFHAL:** Joint Venture between HAL and Safran (France).\n- **IMRH:** Indian Multi-Role Helicopter.\n\n### 🔗 Static GK Connection\nIndia's indigenous ATGM is the 'Nag' missile, developed by DRDO under the IGMDP.\n\n### ⚠️ Exam Trap\nThe Javelin is an American weapon, not Israeli (Spike) or Russian (Kornet).\n\n### 🎯 Possible Question Angle\n'With which country's aerospace firm has HAL partnered under the SAFHAL joint venture?'"
@@ -5836,11 +6077,13 @@ window.CURRENT_AFFAIRS_DB = {
         "explanation": "TASL and Lockheed Martin agreed to explore co-production of the man-portable, 'fire-and-forget' Javelin Anti-Tank Guided Missile (ATGM) in India."
       },
       "publicationDate": "2026-08-25",
-      "originalSource": "Ministry of Defence / HAL & TASL"
+      "originalSource": "Ministry of Defence / HAL & TASL",
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Security | Javelin Missile MoU & SAFHAL Engines"
     },
     {
       "id": "ca-august-2026-000-new",
-      "topic": "INS Nipun Commissioned into Indian Navy",
+      "topic": "Defence & Security",
       "text": "INS Nipun, the second indigenously built Diving Support Vessel (DSV) constructed by Hindustan Shipyard Limited (HSL), commissioned into the Indian Navy at Visakhapatnam.",
       "details": {
         "summary": "### 🎯 What Happened\nThe Indian Navy commissioned INS Nipun, the second of the two Diving Support Vessels (DSV) project, at the Eastern Naval Command in Visakhapatnam. Built by Hindustan Shipyard Limited (HSL), the vessel is designed to provide diving support for underwater repair, maintenance, and salvage operations. Crucially, it is equipped to operate the Indian Navy's Deep Submergence Rescue Vehicle (DSRV) for submarine rescue missions. The ship has a displacement of approx. 9,350 tonnes, length of 118.4m, and can accommodate a crew of 100 plus 80 divers. Its commissioning marks the culmination of the DSV project sanctioned in 2018, following the commissioning of the lead ship INS Nistar.\n\n### 💡 Why It Matters\nStrategically, INS Nipun plugs a critical capability gap in indigenous submarine rescue and deep-sea diving support, reducing dependence on foreign assets. It enhances the Navy's 'Atmanirbharta' (self-reliance) quotient with over 80% indigenous content, involving major private sector vendors (L&T, TATA, etc.) alongside HSL. Operationally, basing at Visakhapatnam (HQ Eastern Naval Command) ensures rapid response for submarine rescue in the Bay of Bengal and Indian Ocean Region, vital for the expanding submarine fleet (Scorpene, SSBNs, future P-75I). It also supports the Navy's role as a net security provider in HADR (Humanitarian Assistance and Disaster Relief) scenarios.\n\n### 📌 Key Facts\nINS Nipun and its sister ship INS Nistar are the first Diving Support Vessels (DSVs) designed and built indigenously in India by HSL, Visakhapatnam, featuring >80% indigenous content and a Deep Submergence Rescue Vehicle (DSRV) mating capability.\n\n### 🏛️ Static GK Connection\nBuilder: Hindustan Shipyard Limited (HSL), Visakhapatnam – Central PSU under Ministry of Defence.\nSister Ship: INS Nistar (Commissioned earlier in the project).\nCapability: Mating/Operation of Deep Submergence Rescue Vehicle (DSRV) – India operates two DSRVs (procured from UK/James Fisher Defence).\nIndigenous Content: >80%, aligning with Defence Acquisition Procedure (DAP) 2020 'Buy (Indian-IDDM)' category.\nNaming Convention: 'Nipun' (Sanskrit for Expert/Proficient) follows the tradition of naming support vessels after qualities/attributes (e.g., INS Nireekshak, INS Nistar).\n\n### ⚠️ Exam Trap\nDo not confuse INS Nipun (DSV - HSL Visakhapatnam) with the Follow-on Water Jet Fast Attack Craft (FO-WJFAC) built by GRSE (named after islands like Androth, Amini) or the ASW Shallow Water Craft (Mahe class). Nipun is a specialized submarine rescue/diving support platform, not a combatant."
@@ -5859,11 +6102,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 1,
         "explanation": "Statement 1 is incorrect because INS Nipun is the second DSV, not the lead vessel (INS Nistar is the lead ship). Statement 3 is incorrect because INS Nistar was commissioned BEFORE INS Nipun, making Nipun the second vessel. Only Statement 2 is correct: Both DSVs (INS Nistar and INS Nipun) were indigenously built by Hindustan Shipyard Limited (HSL), Visakhapatnam, and feature DSRV mating capability for submarine rescue operations."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "INS Nipun Commissioned into Indian Navy"
     },
     {
       "id": "ca-august-2026-001-new",
-      "topic": "Defence & Security | India-Japan Dialogue",
+      "topic": "Defence & Security",
       "text": "Defence Minister Rajnath Singh held talks with Japanese Minister Shinjiro Koizumi, focusing on Indo-Pacific maritime security and QUAD cooperation.",
       "details": {
         "summary": "### 🎯 What Happened\nDefence Minister Rajnath Singh hosted Shinjiro Koizumi, Japan's Minister of the Environment, in New Delhi on 20 August 2026. The discussions centred on enhancing Indo-Pacific maritime security, strengthening QUAD coordination, and expanding bilateral defence cooperation, including joint naval exercises and shared domain awareness initiatives.\n\n### 💡 Why It Matters\nThe meeting signals deepening India-Japan strategic alignment amid evolving Indo-Pacific security dynamics. It reflects Japan's expanding role in regional security beyond pure defence channels and is relevant for UPSC questions on India's foreign policy, QUAD efficacy, maritime security architecture, and evolving bilateral partnerships.\n\n### 📌 Key Facts\nThe meeting reinforced India-Japan strategic convergence in the Indo-Pacific, with both sides agreeing to deepen maritime domain awareness and joint patrols under the QUAD framework, despite Koizumi holding the Environment portfolio.\n\n### 🏛️ Static GK Connection\nIndia-Japan Annual Defence Ministerial Dialogue\nQUAD (Quadrilateral Security Dialogue) members: India, Japan, US, Australia\nIndo-Pacific Oceans Initiative (IPOI) led by India\n\n### ⚠️ Exam Trap\nMisinterpreting Koizumi's role; he is Japan's Minister of the Environment, not Defence, yet the talks covered defence and security, highlighting expanding bilateral engagement beyond traditional ministry channels."
@@ -5882,11 +6127,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 0,
         "explanation": "India and Japan conduct Exercise Dharma Guardian (Army), Exercise Veer Guardian (Air Force), Exercise JIMEX (Navy), and Exercise Shinyuu Maitri (Air Mobility), alongside multilateral Exercise Malabar under the QUAD."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Security | India-Japan Dialogue"
     },
     {
       "id": "ca-august-2026-002-new",
-      "topic": "Defence Economics | Union Defence Budget",
+      "topic": "Defence & Security",
       "text": "India's Defence Budget for FY 2026-27 is set at ₹7.85 lakh crore, emphasizing increased capital expenditure and Aatmanirbhar Bharat initiatives.",
       "details": {
         "summary": "### 🎯 What Happened\nThe Union Cabinet has approved the Defence Budget for Fiscal Year 2026-27 at a total outlay of ₹7.85 lakh crore. The budget emphasizes a shift towards capital expenditure (CapEx) rather than revenue expenditure (RevenEx), reflecting India's 'Atmanirbhar Bharat' defence initiative. This includes massive investments in indigenous defence manufacturing, advanced technology acquisition, and modernization of armed forces infrastructure. The budget allocation aims to strengthen India's self-reliance in defence production while maintaining operational readiness.\n\n### 💡 Why It Matters\nThis budget represents a strategic pivot toward self-sufficiency in defence capabilities. The emphasis on capital expenditure ensures long-term sustainability by investing in indigenous defence industries, reducing import dependence, and creating employment opportunities within the defence sector. It aligns with India's national security objectives of achieving technological autonomy and maintaining strategic deterrence in the region.\n\n### 📌 Key Facts\nThe Defence Budget for FY 2026-27 is projected at ₹7.85 lakh crore, representing a significant increase over previous years and focusing heavily on capital expenditure for indigenous defence manufacturing under 'Atmanirbhar Bharat'.\n\n### 🏛️ Static GK Connection\nDefence Production Index (DPI) trends related to indigenous manufacturing\nAtmanirbhar Bharat Mission defence component\nIndian Army's new equipment procurement plans\nSpace Force and satellite launch capabilities funding\n\n### ⚠️ Exam Trap\nConfusing the defence budget allocation year - ensure you distinguish between actual spent amounts versus planned budgets; some sources may mix FY 2025-26 figures with projections for FY 2026-27."
@@ -5905,11 +6152,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 2,
         "explanation": "To catalyse domestic defence manufacturing, the Ministry of Defence earmarked 75% of the capital acquisition budget (over ₹1.05 lakh crore) for procurement through domestic sources, with 25% of that reserved for private sector/startups."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Economics | Union Defence Budget"
     },
     {
       "id": "ca-august-2026-003-new",
-      "topic": "Aerospace & Defence | 6th-Gen Fighter Programs",
+      "topic": "Defence & Security",
       "text": "India is reportedly exploring cooperation with France's sixth-generation fighter program (FCAS/SCAF), while simultaneously developing its indigenous 5.5-gen Advanced Medium Combat Aircraft (AMCA).",
       "details": {
         "summary": "### 🎯 What Happened\nRecent reports suggest that India is exploring avenues for cooperation with France regarding sixth-generation fighter jet technology, potentially linking up with the French-led FCAS program. French aerospace major Dassault Aviation and Indian authorities are reportedly in preliminary discussions. However, official statements from both the Ministry of Defence (MoD) and the French government regarding a formal partnership remain absent. Indian officials have clarified that while collaborative 6th-gen pathways are being explored, the nation's immediate focus remains on the indigenous development of the 5.5-generation Advanced Medium Combat Aircraft (AMCA). Currently, any major integration of India's aerospace sector into a foreign 6th-gen consortium remains purely speculative at the policy level.\n\n### 💡 Why It Matters\nThis development holds massive strategic significance for the Indian Air Force (IAF) and indigenous defence manufacturing. First, it highlights the paradigm shift towards 6th-gen capabilities, which will involve artificial intelligence, unmanned teaming (loyal wingmen), and advanced stealth, moving beyond 5th-gen dogfighting. Second, it signals the limits of the current Rafale platform and the urgent need to replace aging fleets like the MiG-21s and Jaguars. Third, cooperation with France on future programs will test the 'Make in India' and 'Atmanirbhar Bharat' (Self-Reliant India) frameworks. Strategically, engaging with European 6th-gen programs provides India with an alternative to US/Russian dependencies, aligning with India's multi-alignment foreign policy and its rising stature as a major global aerospace player.\n\n### 📌 Key Facts\nIndia's indigenous 5th-gen++ (5.5-gen) twin-engine stealth fighter is named the Advanced Medium Combat Aircraft (AMCA), developed by DRDO/ADA under the Make in India initiative.\n\n### 🏛️ Static GK Connection\nThe French 6th-gen program is the FCAS (Future Combat Air System), a joint venture between France, Germany, and Spain (SCAF), primarily led by Dassault Aviation and Airbus.\nIndia's AMCA is a twin-engine, stealth, multi-role 5.5-gen fighter being designed by the Aeronautical Development Agency (ADA) under DRDO.\nDassault Aviation is the manufacturer of the Rafale fighter jets currently operated by the Indian Air Force (IAF).\n\n### ⚠️ Exam Trap\nDo not confuse India's AMCA (5.5-gen, DRDO-led) with the France-Germany-Spain FCAS (Future Combat Air System) or the UK-Italy-Japan GCAP (Global Combat Air Program), which are both true 6th-gen programs involving international consortiums."
@@ -5928,11 +6177,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 2,
         "explanation": "Both statements are correct. FCAS is led by France, Germany, and Spain (distinct from GCAP led by UK, Japan, Italy). India's AMCA is a 25-ton twin-engine stealth aircraft designed by ADA (DRDO) and manufactured by HAL/private consortium."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Aerospace & Defence | 6th-Gen Fighter Programs"
     },
     {
       "id": "ca-august-2026-004-new",
-      "topic": "International Relations | West & South Asian Security",
+      "topic": "International Relations",
       "text": "Reports of a trilateral defence pact among Saudi Arabia, Pakistan, and Turkey are circulating; treat as unverified pending official confirmation from all three nations.",
       "details": {
         "summary": "### 🎯 What Happened\nReports have emerged of a potential trilateral defence agreement being negotiated among Saudi Arabia, Pakistan, and Türkiye. The discussions reportedly aim to deepen military cooperation, joint production, intelligence sharing, and strategic coordination among the three nations. However, as of the latest available information, no official joint statement or signed agreement has been publicly confirmed by the foreign ministries of all three countries. The reports appear to be based on diplomatic sources and media leaks rather than formal treaty documentation.\n\n### 💡 Why It Matters\nIf formalized, such an agreement would significantly reshape regional security dynamics in the Middle East and Indian Ocean region. It would provide Saudi Arabia with an alternative defence partnership beyond the US, bolster Pakistan's diplomatic and defence outreach, and expand Türkiye's defence diplomacy footprint. Strategically, it could influence balance of power considerations in the context of Iran's regional activities, the Israel-Hamas conflict aftermath, and broader US-China-Russia competition. For UPSC/NDA/AFCAT aspirants, this highlights the evolving nature of defence partnerships beyond traditional alliances.\n\n### 📌 Key Facts\nPakistan maintains long-standing defence cooperation with both Saudi Arabia (BRIDGE programme, artillery ammunition production) and Türkiye (JF-17 Thunder co-development, MILGEM warship project, defence hardware exports).\n\n### 🏛️ Static GK Connection\nPakistan-Saudi Arabia Strategic Mutual Defence Agreement (SMDA) — September 2024, signed during PM Shehbaz Sharif's visit to Saudi Arabia\nPakistan-Türkiye Defence Cooperation — JF-17 Thunder programme (co-developed with China), MILGEM corvette project for Pakistan Navy\nSaudi Arabia's Vision 2030 defence diversification — reducing dependence on US arms imports\nTürkiye's defence exports — ranked among top global arms exporters, with clients including Pakistan, Qatar, Ukraine, and multiple African nations\nNATO membership of Türkiye — Article 5 obligations do not extend to non-NATO partners like Saudi Arabia or Pakistan\nChina's role in Pakistan-Saudi defence ties — JF-17 co-development adds a third-party strategic dimension\n\n### ⚠️ Exam Trap\nDo not confuse this with the existing Saudi-Pakistani Strategic Mutual Defence Agreement (SMDA) signed in September 2024, nor with NATO obligations — Türkiye's NATO membership does not automatically extend to Saudi Arabia or Pakistan."
@@ -5951,11 +6202,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 0,
         "explanation": "India and Saudi Arabia conduct Exercise Sada Tanseeq (Army) and Exercise Al-Mohed Al-Hindi (Navy). Al Najah/Naseem Al Bahr are with Oman; Desert Cyclone/Zayed Talwar are with UAE; Cyclone is with Egypt."
-      }
+      },
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations | West & South Asian Security"
     },
     {
       "id": "ca-august-2026-005-new",
-      "topic": "National Affairs | Independence Day & Viksit Bharat",
+      "topic": "Polity & Governance",
       "text": "India celebrates its 80th Independence Day on 15 August 2026, commemorating 80 years since independence on 15 August 1947.",
       "details": {
         "summary": "### 🎯 What Happened\nIndia will celebrate its 80th Independence Day on 15 August 2026 with the Prime Minister unfurling the national flag at the historic Red Fort in New Delhi and delivering a televised address to the nation. The occasion marks eight decades since the end of British colonial rule in 1947. The event features a ceremonial guard of honour by the armed forces, parades, cultural performances from states and union territories, and displays by military contingents. Speeches typically highlight national achievements, governance reforms, economic milestones, security updates, and the vision for the coming decades, including the lead-up to India@100 in 2047.\n\n### 💡 Why It Matters\nThe 80th Independence Day carries strong symbolic weight in India's national narrative, bridging the milestone of 75 years (Azadi Ka Amrit Mahotsav, 2021–2022) with the Amrit Kaal vision for 2047. For defence aspirants, the address is a key platform where the PM outlines internal and external security policies, defence modernisation progress, self-reliance (Aatmanirbharta) in defence manufacturing, and updates on the armed forces. Historically, Independence Day addresses from the Red Fort have set the tone for upcoming Republic Day themes, defence budgets, and major strategic announcements — making the speech content a high-yield area for CDS, NDA, and AFCAT current affairs.\n\n### 📌 Key Facts\nIndia became independent on 15 August 1947; the Constitution of India came into force on 26 January 1950, making 2026 the 77th Republic Day year and the year of the 80th Independence Day.\n\n### 🏛️ Static GK Connection\nThe Red Fort (Lal Qila) was built by Mughal Emperor Shah Jahan in 1638–1648 and is a UNESCO World Heritage Site since 2007.\nIndia's first Prime Minister Jawaharlal Nehru delivered the first Independence Day speech from the Red Fort on 15 August 1947.\nThe Prime Minister hoists the National Flag (Tiranga) and the National Anthem 'Jana Gana Mana' (written by Rabindranath Tagore, 1911) is played, followed by a 21-gun salute.\n\n### ⚠️ Exam Trap\nConfusing Independence Day (15 August 1947) with Republic Day (26 January 1950) — India's independence preceded its republic status by over two years."
@@ -5974,11 +6227,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 1,
         "explanation": "The overarching theme is \"Viksit Bharat @ 2047\", envisioning India's transformation into a fully developed nation by the 100th anniversary of independence in 2047."
-      }
+      },
+      "topicColor": "#4f46e5",
+      "subtopic": "National Affairs | Independence Day & Viksit Bharat"
     },
     {
       "id": "ca-august-2026-006-new",
-      "topic": "Geopolitics & Border Security | Arunachal Pradesh",
+      "topic": "International Relations",
       "text": "India firmly rejects China's 4th list of 'standardised names' (30 locations) for Arunachal Pradesh (Zangnan), asserting the state is an integral part of India based on the 1914 McMahon Line.",
       "details": {
         "summary": "### 🎯 What Happened\nIn the context of ongoing border tensions since 2020, China's Ministry of Civil Affairs released its 4th list of 'standardised geographical names' for 'Zangnan' (South Tibet/Arunachal Pradesh) in March 2024, assigning Chinese characters, Tibetan, and Roman alphabet names to 30 locations. This is a cognitive warfare tactic to bolster territorial claims. Simultaneously, India has accelerated border infrastructure: operationalising the Sela Tunnel (world's longest bi-lane tunnel >13,000 ft), advancing the Frontier Highway (NH-913) along the LAC, and deploying advanced surveillance (UAVs, radars) and M777 howitzers. The 2026 strategic focus remains on 'Dual-Use' infrastructure and 'Vibrant Villages Programme' (VVP) to prevent border village depopulation.\n\n### 💡 Why It Matters\nArunachal Pradesh is the strategic anchor of India's Eastern Theatre Command. Control over the McMahon Line watershed (Himalayan crest) denies China oversight of the Brahmaputra valley (Assam plains) and protects the 'Chicken's Neck' (Siliguri Corridor) linkage to Northeast. The naming dispute is a 'Grey Zone' tactic to create a legal/administrative record for future ICJ/ICJ-equivalent claims. India's counter-measure—physical infrastructure, administrative presence (new districts like Bichom, Keyi Panyor), and VVP—establishes 'effective control' (uti possidetis juris), the strongest title in international law.\n\n### 📌 Key Facts\nChina's 4th list (March 2024) contained 30 names (11 residential, 12 mountains, 4 rivers, 1 lake, 1 mountain pass, 1 piece of land); India's MEA rejected it stating 'invented names' do not alter reality. The 1st list (2017) had 6 names, 2nd (2021) had 15, 3rd (2023) had 11.\n\n### 🏛️ Static GK Connection\nSimla Convention (1914): Signed by British India, Tibet, China (initialled by Ivan Chen but not ratified). Defined 'Outer Tibet' autonomy and McMahon Line.\nArticle 1 of Constitution: 'India, that is Bharat, shall be a Union of States' — Arunachal Pradesh became 24th State in 1987 (55th Amendment Act, 1986).\nStrategic Projects: Sela Tunnel (BRO, Project Vartak), Frontier Highway (NH-913, ~1800 km), Trans-Arunachal Highway, Vibrant Villages Programme (VVP) launched 2023 for 2967 border villages (455 in Arunachal).\nMajor Tribes: Monpa, Adi, Nyishi, Apatani, Galo — cultural affinity with India/Tibet, not Han China.\n\n### ⚠️ Exam Trap\nDo not confuse the McMahon Line (1914 Simla Convention - Eastern Sector boundary) with the Johnson Line/Ardagh-Johnson Line (Western Sector/Aksai Chin) or the LAC (Line of Actual Control - ceasefire line 1962). China accepts McMahon Line tacitly in Myanmar border but rejects it for India."
@@ -5997,11 +6252,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 2,
         "explanation": "Both statements are correct. India firmly rejects unilateral Chinese attempts to rename places in Arunachal Pradesh and has bolstered border connectivity through the Sela Tunnel (Project Vartak) and the Vibrant Villages Programme."
-      }
+      },
+      "topicColor": "#7c3aed",
+      "subtopic": "Geopolitics & Border Security | Arunachal Pradesh"
     },
     {
       "id": "ca-august-2026-007-new",
-      "topic": "Space & Science | National Space Day (August 23)",
+      "topic": "Science & Technology",
       "text": "India became the 4th nation to soft-land on Moon and 1st to land near lunar South Pole on 23 August 2023, when Chandrayaan-3's Vikram lander touched down with Pragyan rover.",
       "details": {
         "summary": "### 🎯 What Happened\nOn 23 August 2023, ISRO's Chandrayaan-3 mission achieved a historic soft landing on the Moon when the Vikram lander touched down successfully at Shiv Shakti Point near the lunar South Pole. The Pragyan rover subsequently rolled out onto the lunar surface. The mission was launched on 14 July 2023 from Sriharikota. Prime Minister Narendra Modi subsequently declared 23 August as National Space Day to commemorate this achievement. India joined Russia, USA, and China as only the 4th nation to achieve soft landing on the Moon, and the first to land near the lunar South Pole.\n\n### 💡 Why It Matters\nThe Chandrayaan-3 success established India as a major space power with advanced planetary exploration capabilities. The South Pole landing holds strategic importance due to suspected water ice deposits in permanently shadowed craters, which could be crucial for future long-duration space missions and potential human settlements. The mission demonstrated ISRO's capability to execute complex space operations at a fraction of Western mission costs, opening commercial opportunities. It also strengthened India's strategic posture in the global space economy and aligns with the nation's emerging role in space security frameworks.\n\n### 📌 Key Facts\nChandrayaan-3 landed at Shiv Shakti Point in the South Pole region of the Moon on 23 August 2023, making India the first country to achieve a soft landing in this region. The spacecraft comprised Vikram lander and Pragyan rover.\n\n### 🏛️ Static GK Connection\nISRO (Indian Space Research Organisation) headquarters: Bengaluru, Karnataka\nChandrayaan-3 was launched by GSLV Mk III (Bahubali) rocket from Satish Dhawan Space Centre, Sriharikota\nPrevious lunar missions: Chandrayaan-1 (2008) discovered water, Chandrayaan-2 (2019) Vikram lander crash-landed\nIndia's space budget (~₹13,000 crore in 2023-24) is among the lowest for nations with independent launch capabilities\n\n### ⚠️ Exam Trap\nConfusion between Chandrayaan-3 and Chandrayaan-1 — Chandrayaan-1 (2008) was an orbiter mission that discovered water molecules on the Moon; Chandrayaan-3 (2023) was the successful soft-landing mission. Also, Chandrayaan-2's Vikram lander crashed in 2019."
@@ -6020,11 +6277,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 0,
         "explanation": "The Chandrayaan-3 Vikram lander touchdown site (69.37°S, 32.32°E) was named \"Shiv Shakti Point\", the Chandrayaan-2 footprint site was named \"Tiranga Point\", and the Chandrayaan-1 impact probe site (2008) is \"Jawahar Point\"."
-      }
+      },
+      "topicColor": "#d97706",
+      "subtopic": "Space & Science | National Space Day (August 23)"
     },
     {
       "id": "ca-august-2026-008-new",
-      "topic": "Economy & Finance | India's Forex Reserves",
+      "topic": "Economy & Finance",
       "text": "India's foreign exchange reserves surged to $729.33 billion in August 2026, driven by growth in Foreign Currency Assets and gold revaluation.",
       "details": {
         "summary": "### 🎯 What Happened\nRBI data released in August 2026 showed India's total foreign exchange reserves reaching US$729.33 billion, crossing the $700 billion milestone. The rise was propelled by increased Foreign Currency Assets, appreciation in gold holdings, and net inflows from SDRs and other reserve components, indicating sustained foreign investor confidence.\n\n### 💡 Why It Matters\nReserves above $700 billion strengthen India's external financial stability, provide over 12 months of import cover, and ensure capacity to finance defence imports and manage rupee volatility during geopolitical tensions, making it a key macroeconomic and strategic indicator for defence planners.\n\n### 📌 Key Facts\nFCAs (Foreign Currency Assets) constitute the largest share of India's forex reserves (~$500+ billion), with gold, SDRs, and reserve position making up the rest, reflecting diversified reserve management.\n\n### 🏛️ Static GK Connection\nRBI manages India's forex reserves under FEMA, 1999\nIndia's forex reserves grew from $500 billion in 2022 to $729.33 billion in August 2026\nTypical reserve composition: FCAs ~65%, Gold ~10%, SDRs and Reserve Tranche ~5%\n\n### ⚠️ Exam Trap\nMany aspirants mistakenly attribute forex reserve changes solely to RBI interventions, whereas FCAs are significantly driven by foreign portfolio investment flows and global currency revaluation effects."
@@ -6043,11 +6302,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 0,
         "explanation": "India's Forex Reserves comprise four components: (1) Foreign Currency Assets (FCA — largest share), (2) Gold Reserves held by RBI, (3) Special Drawing Rights (SDRs), and (4) Reserve Tranche Position (RTP) with the International Monetary Fund."
-      }
+      },
+      "topicColor": "#0891b2",
+      "subtopic": "Economy & Finance | India's Forex Reserves"
     },
     {
       "id": "ca-august-2026-009-new",
-      "topic": "Economy & Climatology | Global Bond Yields & ENSO",
+      "topic": "Economy & Finance",
       "text": "August 2026 presents acute economic risks from rising global bond yields, persistent inflation, volatile energy prices, and potential El Niño climate disruptions.",
       "details": {
         "summary": "### 🎯 What Happened\nIn August 2026, global financial systems face compounded pressure as central banks maintain restrictive monetary policies despite easing expectations, energy markets remain tight due to ongoing geopolitical supply constraints, inflation remains above target ranges in major economies, and meteorological models project El Niño development that threatens agricultural output and energy demand globally.\n\n### 💡 Why It Matters\nThese interconnected risks pose direct threats to India's economic stability through increased import costs, foreign exchange strain, and defense expenditure pressures. Effective management requires coordinated fiscal-monetary policy and strategic resource allocation to safeguard national resilience.\n\n### 📌 Key Facts\nEl Niño onset in mid-2026 could increase global food price volatility by up to 15% due to disrupted Asian monsoon patterns.\n\n### 🏛️ Static GK Connection\nIndia's external debt-to-GDP ratio stands at approximately 70% (2025) with rising vulnerability to global rate hikes\nIMF World Economic Outlook 2026 projects regional growth slowdown in emerging markets due to commodity price volatility\nGlobal bond yields are projected to exceed 4% range as central banks maintain elevated policy rates\nUNEP reports link extreme weather events like El Niño to increased insurance premiums and infrastructure damage costs\n\n### ⚠️ Exam Trap\nConfusing El Niño with La Niña dynamics - while both are ENSO phases, only El Niño causes drought-prone conditions in South Asia and flood-prone conditions in Southeast Asia, requiring distinct policy responses."
@@ -6066,11 +6327,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 1,
         "explanation": "Bond prices and bond yields have an inverse relationship. Furthermore, while El Niño (warming of eastern Pacific) generally weakens the Indian monsoon, a Positive Indian Ocean Dipole (warmer western Indian Ocean near Africa/Arabian Sea) enhances monsoon rainfall."
-      }
+      },
+      "topicColor": "#0891b2",
+      "subtopic": "Economy & Climatology | Global Bond Yields & ENSO"
     },
     {
       "id": "ca-august-2026-010-new",
-      "topic": "Environment & Ecology | Ramsar Wetlands",
+      "topic": "Environment & Ecology",
       "text": "Arunachal Pradesh secured its first Ramsar site tag in Aug 2026 with the designation of high-altitude Sangetsar Tso (Madhuri Lake), becoming the last Northeastern state to join the Ramsar list.",
       "details": {
         "summary": "### 🎯 What Happened\nIn August 2026, the Ministry of Environment, Forest and Climate Change (MoEFCC) announced the designation of Sangetsar Tso (popularly known as Madhuri Lake) in Tawang district as a Wetland of International Importance under the Ramsar Convention. This marks the first Ramsar site for Arunachal Pradesh. The lake, formed after a major earthquake in 1950 blocked the flow of the Nyamjang Chu river, is a critical high-altitude wetland ecosystem. The designation follows the submission of the Ramsar Information Sheet (RIS) highlighting its hydrological, ecological, and cultural significance.\n\n### 💡 Why It Matters\nStrategically, this strengthens India's commitment to the Convention on Wetlands (Ramsar, 1971) and the National Wetland Conservation Programme. Ecologically, Sangetsar Tso acts as a vital water reservoir for the Nyamjang Chu (tributary of Manas/Brahmaputra), supports endemic high-altitude flora/fauna (Black-necked Crane habitat), and regulates micro-climate in the fragile Eastern Himalayas. Geopolitically, it reinforces India's sovereign presence and environmental governance in the sensitive Tawang sector bordering China. It completes the Ramsar coverage for all 8 Northeastern states.\n\n### 📌 Key Facts\nSangetsar Tso (Madhuri Lake) at ~3,708m is a glacial lake formed by the 1950 Assam earthquake; its designation takes India's total Ramsar sites to 85+ (as of Aug 2026).\n\n### 🏛️ Static GK Connection\nRamsar Convention: Signed 1971, Iran; Came into force 1975. Aim: Wise use of wetlands. Montreux Record lists sites with adverse ecological changes.\nIndia joined Ramsar Convention: 1982. First sites: Chilika Lake (Odisha) & Keoladeo National Park (Rajasthan).\nHigh Altitude Wetlands in India: Tso Moriri, Pangong Tso (Ladakh), Tsomgo (Sikkim), Chandertal (HP), Surinsar-Mansar (J&K).\nBlack-necked Crane (Grus nigricollis): IUCN Status - Near Threatened; Schedule I (WPA 1972); Breeds in Ladakh/Arunachal high-altitude wetlands.\n\n### ⚠️ Exam Trap\nDo not confuse Sangetsar Tso (Arunachal) with Tsomgo Lake (Sikkim) or Pangong Tso (Ladakh). Arunachal was the *last* NE state to get a Ramsar site (others: Deepor Beel-Assam, Loktak-Manipur, Rudrasagar-Tripura, Palak-Mizoram, Nokrek-Meghalaya)."
@@ -6089,11 +6352,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 0,
         "explanation": "India added Nanjarayan Bird Sanctuary and Kazhuveli Bird Sanctuary in Tamil Nadu, along with Tawa Reservoir (located at the confluence of the Tawa and Denwa rivers near Satpura National Park) in Madhya Pradesh as Ramsar Sites. (Sangetsar Tso in Tawang, Arunachal Pradesh is also a major high-altitude Himalayan wetland)."
-      }
+      },
+      "topicColor": "#059669",
+      "subtopic": "Environment & Ecology | Ramsar Wetlands"
     },
     {
       "id": "ca-august-2026-011-new",
-      "topic": "International Relations | India-Japan 2+2 Ministerial Dialogue",
+      "topic": "International Relations",
       "text": "India and Japan anchor the Indo-Pacific order through their Special Strategic and Global Partnership and QUAD membership, countering Chinese assertiveness and ensuring a Free and Open Indo-Pacific.",
       "details": {
         "summary": "### 🎯 What Happened\nIndia and Japan have deepened their Special Strategic and Global Partnership through regular summit-level engagements, the India-Japan 2+2 Dialogue (Foreign and Defence Ministers), and cooperation on maritime security, critical technologies, and infrastructure. Japan continues to be a pivotal partner in India's Act East Policy. The QUAD grouping (India, Japan, USA, Australia) has held multiple Leaders' Summits focusing on a rules-based Indo-Pacific order, maritime domain awareness, vaccine supply chains (Quad Vaccine Partnership), and emerging technology cooperation. Both nations view China's aggressive posturing in the South China Sea and Indo-Pacific as a shared strategic challenge. Japan's flagship Mumbai-Ahmedabad High-Speed Rail (Bullet Train) project using Japanese Shinkansen technology symbolizes this partnership. Recent developments include enhanced defense technology transfers, joint maritime exercises (JIMEX, MALABAR), and cooperation on semiconductor supply chains and clean energy.\n\n### 💡 Why It Matters\nThe India-Japan partnership and QUAD are strategically critical because they represent the primary institutional counterbalance to China's expansionist ambitions in the Indo-Pacific. For India, Japan is the only major power with whom it has a Special Strategic and Global Partnership that spans defense, technology, and infrastructure without the baggage of alliance politics. Japan provides India with advanced defense technology, capital investment, and diplomatic support in multilateral forums. The QUAD ensures freedom of navigation, upholds UNCLOS principles, and promotes a rules-based order in the world's most strategically contested maritime region. For defence aspirants, understanding this partnership is essential as it directly relates to India's national security doctrine, its neighborhood strategy, and the geopolitical architecture of the 21st century.\n\n### 📌 Key Facts\nIndia-Japan Special Strategic and Global Partnership was elevated in 2014; both nations are core QUAD members (with USA and Australia) and Japan's Free and Open Indo-Pacific (FOIP) vision synergizes with India's Indo-Pacific Oceans Initiative (IPOI) launched by PM Modi in 2019.\n\n### 🏛️ Static GK Connection\nQUAD members: India, Japan, USA, Australia — first conceptualized in 2007 by Shinzo Abe, revived in 2017, first Leaders' Summit in 2021.\nIndia-Japan 2+2 Dialogue: First held in 2019; involves External Affairs Minister and Defence Minister of both nations.\nJapan's FOIP (Free and Open Indo-Pacific) launched in 2016; India's IPOI (Indo-Pacific Oceans Initiative) launched by PM Modi at East Asia Summit 2019 — complementary frameworks.\nMumbai-Ahmedabad High-Speed Rail (MAHSR): India-Japan flagship project using Japanese Shinkansen E5 technology, funded ~80% by Japan via soft loan.\nJIMEX (Japan-India Maritime Exercise): Bilateral naval exercise; MALABAR is QUAD multilateral naval exercise.\nIndia is Japan's largest trading partner in South Asia; Japan is the 5th largest investor in India.\nAct East Policy (India) and Free and Open Indo-Pacific (Japan) are strategic pillars connecting Southeast Asia and the broader Indo-Pacific.\n\n### ⚠️ Exam Trap\nDo NOT confuse QUAD with AUKUS — QUAD is India, Japan, USA, and Australia (focused on Indo-Pacific maritime security and diplomacy), while AUKUS is Australia, UK, and USA (focused on nuclear submarine technology sharing). Also, Japan's FOIP is NOT the same as India's IPOI — they are complementary but distinct frameworks."
@@ -6112,11 +6377,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 0,
         "explanation": "At the 3rd India-Japan 2+2 Ministerial Dialogue in New Delhi (attended by Rajnath Singh, S. Jaishankar, Yoko Kamikawa, and Minoru Kihara), both countries advanced the transfer of Japan's UNICORN (Unified Complex Radio Antenna) stealth mast technology to be co-produced with Bharat Electronics Limited (BEL)."
-      }
+      },
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations | India-Japan 2+2 Ministerial Dialogue"
     },
     {
       "id": "ca-august-2026-012-new",
-      "topic": "Sports | 2026 Commonwealth Games Host City",
+      "topic": "Sports",
       "text": "CWG 2026 held in Victoria, Australia from March 17-29, 2026 featuring 23 disciplines across regional venues.",
       "details": {
         "summary": "### 🎯 What Happened\nThe 2026 Commonwealth Games were successfully held in Victoria, Australia from March 17-29, 2026. This edition was uniquely structured with events distributed across six regional hubs: Melbourne, Geelong, Bendigo, Ballarat, Traralgon, and Gippsland. The games featured 23 sports, with several new additions including women's rugby sevens and para powerlifting. India participated with a large contingent of athletes across multiple disciplines. The event faced initial planning challenges and budget concerns but concluded successfully with full participation from 74 Commonwealth nations and territories.\n\n### 💡 Why It Matters\nFor Indian defence aspirants and UPSC candidates, CWG 2026 is significant because it reflects India's growing stature in international multi-sport events. India's performance demonstrates the country's sporting ecosystem development, which has direct implications for national prestige and soft power. The games also highlighted Australia's regional infrastructure development model, relevant for understanding federal-state coordination in hosting major events.\n\n### 📌 Key Facts\nCWG 2026 is the first edition where the games are hosted across multiple regional cities in Victoria rather than a single metropolitan center, with Geelong, Bendigo, Ballarat, and Traralgon sharing venues.\n\n### 🏛️ Static GK Connection\nIndia has been a consistent top-5 performer at Commonwealth Games since CWG 2010 Delhi\nCommonwealth Games Federation (CGF) headquarters is in London\nAustralia has hosted CWG twice before: 1938 (Sydney) and 1982 (Brisbane)\n\n### ⚠️ Exam Trap\nCWG 2026 was NOT held in Birmingham (which hosted CWG 2022). Victoria, Australia won the hosting rights after Edmonton, Canada withdrew."
@@ -6135,13 +6402,15 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 1,
         "explanation": "After the Australian state of Victoria withdrew in 2023 citing cost overruns, Glasgow (Scotland) stepped in and was officially confirmed to host a scaled-down 2026 Commonwealth Games (having previously hosted CWG 2014)."
-      }
+      },
+      "topicColor": "#0d9488",
+      "subtopic": "Sports | 2026 Commonwealth Games Host City"
     }
   ],
   "September 2026": [
     {
       "id": "ca-september-2026-001",
-      "topic": "🔴 MUST KNOW | International Relations | Bilateral Visits",
+      "topic": "International Relations",
       "text": "Defence Minister Rajnath Singh's Visit to Sri Lanka in September 2026 to review and enhance existing defence cooperation.",
       "details": {
         "summary": "### 📌 What Happened\nDefence Minister Rajnath Singh visited Sri Lanka to review, expedite, and enhance existing defence cooperation and agreements between India and Sri Lanka.\n\n### 🎯 Why It Matters\nThis visit underscores India's 'Neighbourhood First' policy and its commitment to regional security in the Indian Ocean, crucial for maritime domain awareness and counter-terrorism.\n\n### 🧠 Key Facts\n- Focus on 'Neighbourhood First' policy.\n- Expected to expedite existing defence agreements.\n- Crucial for Indian Ocean maritime security.\n\n### 🔗 Static GK Connection\nSri Lanka is a key maritime neighbor of India in the Indian Ocean Region (IOR).\n\n### ⚠️ Exam Trap\nDon't confuse this visit with visits to Maldives or Mauritius. This specific September 2026 visit was to Sri Lanka.\n\n### 🎯 Possible Question Angle\n'Which neighbouring country did the Defence Minister visit in September 2026 to enhance maritime domain awareness and defence cooperation?'"
@@ -6172,11 +6441,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 2,
         "explanation": "Defence Minister Rajnath Singh visited Sri Lanka in September 2026 to review and expedite bilateral defence cooperation."
-      }
+      },
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations | Bilateral Visits"
     },
     {
       "id": "sept-2026-001",
-      "topic": "National Affairs",
+      "topic": "Polity & Governance",
       "text": "The **Make in India** initiative celebrated its 12th Anniversary on September 25, 2026, marking significant growth in electronics, automobiles, and defence manufacturing sectors.",
       "details": {
         "winner": "Government of India",
@@ -6200,11 +6471,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Nodal Agency: DPIIT",
         "Focus on manufacturing"
       ],
-      "strategicImportance": "Crucial scheme for reducing import dependence."
+      "strategicImportance": "Crucial scheme for reducing import dependence.",
+      "topicColor": "#4f46e5",
+      "subtopic": "National Affairs"
     },
     {
       "id": "sept-2026-002",
-      "topic": "Defence Procurements",
+      "topic": "Defence & Security",
       "text": "The Ministry of Defence (MoD) signed a ₹810.79 crore contract with **Bharat Dynamics Limited (BDL)** for the procurement of 160 **Satellite Smart Anti-Airfield Weapons (SAT-SAAW)** for the Indian Air Force.",
       "details": {
         "winner": "Bharat Dynamics Limited (BDL)",
@@ -6228,11 +6501,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Neutralize enemy airfields from stand-off ranges",
         "Contract with BDL"
       ],
-      "strategicImportance": "Boosts IAF's precision strike capabilities without crossing borders."
+      "strategicImportance": "Boosts IAF's precision strike capabilities without crossing borders.",
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Procurements"
     },
     {
       "id": "sept-2026-003",
-      "topic": "Military Exercises",
+      "topic": "Defence & Security",
       "text": "The 22nd edition of the India-US joint military exercise **Yudh Abhyas 2026** commenced at the Mahajan Field Firing Range, Rajasthan, featuring a successful demonstration of indigenously assembled **SkyStriker** loitering munitions.",
       "details": {
         "winner": "India & USA",
@@ -6256,11 +6531,13 @@ window.CURRENT_AFFAIRS_DB = {
         "India & USA",
         "Location: Mahajan Field Firing Range, Rajasthan"
       ],
-      "strategicImportance": "Enhances interoperability and counter-terrorism tactical skills."
+      "strategicImportance": "Enhances interoperability and counter-terrorism tactical skills.",
+      "topicColor": "#dc2626",
+      "subtopic": "Military Exercises"
     },
     {
       "id": "sept-2026-004",
-      "topic": "Military Exercises",
+      "topic": "Defence & Security",
       "text": "The Indian Air Force hosted **Tarang Shakti 2026**, a massive multinational combat air exercise in Jodhpur, Rajasthan, with participation from around 40 nations.",
       "details": {
         "winner": "Indian Air Force (IAF)",
@@ -6284,11 +6561,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Hosted by IAF",
         "Location: Jodhpur, Rajasthan"
       ],
-      "strategicImportance": "Demonstrates India's diplomatic reach and indigenous platforms like LCA Tejas."
+      "strategicImportance": "Demonstrates India's diplomatic reach and indigenous platforms like LCA Tejas.",
+      "topicColor": "#dc2626",
+      "subtopic": "Military Exercises"
     },
     {
       "id": "sept-2026-005",
-      "topic": "Space Missions",
+      "topic": "Science & Technology",
       "text": "ISRO successfully launched the **EOS-05** Earth Observation Satellite on September 3, 2026, using the **GSLV Mark II** rocket. It is India's first imaging satellite positioned in a geosynchronous orbit.",
       "details": {
         "winner": "ISRO",
@@ -6312,11 +6591,13 @@ window.CURRENT_AFFAIRS_DB = {
         "GSLV Mark II",
         "Geosynchronous orbit imaging"
       ],
-      "strategicImportance": "Enhances real-time imaging and disaster management capabilities."
+      "strategicImportance": "Enhances real-time imaging and disaster management capabilities.",
+      "topicColor": "#d97706",
+      "subtopic": "Space Missions"
     },
     {
       "id": "sept-2026-006",
-      "topic": "Military Exercises",
+      "topic": "Defence & Security",
       "text": "Annual bilateral naval exercise **SLINEX-26** between India and Sri Lanka commenced in September 2026, aimed at enhancing interoperability in the Indian Ocean Region.",
       "details": {
         "winner": "India & Sri Lanka",
@@ -6340,11 +6621,13 @@ window.CURRENT_AFFAIRS_DB = {
         "India & Sri Lanka",
         "Indian Ocean Region focus"
       ],
-      "strategicImportance": "Ensures maritime security in the strategic Indian Ocean Region."
+      "strategicImportance": "Ensures maritime security in the strategic Indian Ocean Region.",
+      "topicColor": "#dc2626",
+      "subtopic": "Military Exercises"
     },
     {
       "id": "sept-2026-007",
-      "topic": "Space Collaborations",
+      "topic": "Science & Technology",
       "text": "The **TRISHNA** (Thermal infraRed Imaging Satellite for High-resolution Natural resource Assessment) mission is progressing as a joint Earth observation project between ISRO (India) and CNES (France).",
       "details": {
         "winner": "ISRO & CNES",
@@ -6368,11 +6651,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Thermal Infrared Imaging",
         "Climate monitoring"
       ],
-      "strategicImportance": "Key for climate change and water resource management."
+      "strategicImportance": "Key for climate change and water resource management.",
+      "topicColor": "#d97706",
+      "subtopic": "Space Collaborations"
     },
     {
       "id": "sept-2026-008",
-      "topic": "Economy & Reports",
+      "topic": "Economy & Finance",
       "text": "The **OECD** (Organisation for Economic Co-operation and Development) raised India's GDP growth forecast to **7.1%** for the fiscal year 2026-27.",
       "details": {
         "winner": "India's Economy",
@@ -6396,7 +6681,9 @@ window.CURRENT_AFFAIRS_DB = {
         "FY 2026-27",
         "By OECD"
       ],
-      "strategicImportance": "Indicates resilience of the Indian economy amidst global headwinds."
+      "strategicImportance": "Indicates resilience of the Indian economy amidst global headwinds.",
+      "topicColor": "#0891b2",
+      "subtopic": "Economy & Reports"
     },
     {
       "id": "sept-2026-009",
@@ -6424,11 +6711,12 @@ window.CURRENT_AFFAIRS_DB = {
         "Aichi-Nagoya, Japan",
         "Kabaddi Gold (Men & Women)"
       ],
-      "strategicImportance": "Boosts India's soft power and sporting profile globally."
+      "strategicImportance": "Boosts India's soft power and sporting profile globally.",
+      "topicColor": "#0d9488"
     },
     {
       "id": "sept-2026-010",
-      "topic": "Defence Tech",
+      "topic": "Defence & Security",
       "text": "DRDO signed its first high-value deep-tech project under the Technology Development Fund (TDF) with **Zero mK India Pvt Ltd** to indigenously develop a **20 mK Dilution Refrigerator**, crucial for quantum computing.",
       "details": {
         "winner": "Zero mK India Pvt Ltd",
@@ -6452,11 +6740,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Quantum Computing",
         "Indigenous Dilution Refrigerator"
       ],
-      "strategicImportance": "Crucial step toward achieving self-reliance in cutting-edge quantum technologies."
+      "strategicImportance": "Crucial step toward achieving self-reliance in cutting-edge quantum technologies.",
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Tech"
     },
     {
       "id": "sept-2026-011",
-      "topic": "Sports & Soft Power",
+      "topic": "Sports",
       "text": "India created historic sporting history by winning a rare **Double Gold** at the 45th FIDE Chess Olympiad in Budapest, Hungary, winning both the Open and Women's championship sections.",
       "details": {
         "winner": "Indian National Chess Teams",
@@ -6480,11 +6770,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Historic Double Gold (Open & Women)",
         "Grandmasters: Gukesh, Erigaisi, Praggnanandhaa, Divya Deshmukh"
       ],
-      "strategicImportance": "Significantly enhances India's global intellectual soft power and chess leadership."
+      "strategicImportance": "Significantly enhances India's global intellectual soft power and chess leadership.",
+      "topicColor": "#0d9488",
+      "subtopic": "Sports & Soft Power"
     },
     {
       "id": "sept-2026-012",
-      "topic": "Bilateral Defence Diplomacy",
+      "topic": "International Relations",
       "text": "Chief of Army Staff (COAS) General Dhiraj Seth undertook a high-level official visit to Moscow, Russia, reviewing spare parts supply chains for T-90 tanks, domestic production of AK-203 assault rifles in Amethi, and delivery schedules for the remaining S-400 Triumf regiments.",
       "details": {
         "winner": "Indian Army & Russian Armed Forces",
@@ -6509,11 +6801,13 @@ window.CURRENT_AFFAIRS_DB = {
         "AK-203 manufacturing at Korwa, Amethi",
         "S-400 Triumf deliveries"
       ],
-      "strategicImportance": "Ensures continuity of operational equipment readiness amidst global geopolitical shifts."
+      "strategicImportance": "Ensures continuity of operational equipment readiness amidst global geopolitical shifts.",
+      "topicColor": "#7c3aed",
+      "subtopic": "Bilateral Defence Diplomacy"
     },
     {
       "id": "sept-2026-013",
-      "topic": "Bilateral Maritime Exercises",
+      "topic": "Defence & Security",
       "text": "The 22nd edition of the bilateral naval exercise **Varuna 2026** between the Indian Navy and French Navy was conducted in the Mediterranean Sea and Arabian Sea, featuring carrier strike group coordination and advanced anti-submarine warfare (ASW).",
       "details": {
         "winner": "Indian Navy & French Navy (Marine Nationale)",
@@ -6537,11 +6831,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Indian Navy & French Navy",
         "Carrier battle group & ASW operations"
       ],
-      "strategicImportance": "Crucial for Indo-Pacific maritime security and strategic autonomy in the Western Indian Ocean."
+      "strategicImportance": "Crucial for Indo-Pacific maritime security and strategic autonomy in the Western Indian Ocean.",
+      "topicColor": "#dc2626",
+      "subtopic": "Bilateral Maritime Exercises"
     },
     {
       "id": "sept-2026-014",
-      "topic": "International Sports",
+      "topic": "Sports",
       "text": "In the 2026 US Open Tennis Championships at Flushing Meadows, New York, Spain's Carlos Alcaraz claimed the Men's Singles title while USA's Coco Gauff clinched the Women's Singles title.",
       "details": {
         "winner": "Carlos Alcaraz & Coco Gauff",
@@ -6566,11 +6862,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Women's Champion: Coco Gauff",
         "Grand Slam hard-court major"
       ],
-      "strategicImportance": "Key general awareness topic for defence exams like AFCAT and NDA."
+      "strategicImportance": "Key general awareness topic for defence exams like AFCAT and NDA.",
+      "topicColor": "#0d9488",
+      "subtopic": "International Sports"
     },
     {
       "id": "sept-2026-015",
-      "topic": "Important Days & Global Treaties",
+      "topic": "Important Days & Themes",
       "text": "World Ozone Day was observed on September 16, 2026, under the theme 'Montreal Protocol: Advancing Climate Action', marking the landmark 1987 treaty that phased out nearly 99% of ozone-depleting substances.",
       "details": {
         "winner": "United Nations Environment Programme (UNEP)",
@@ -6595,11 +6893,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Kigali Amendment (HFC phase-down)",
         "Theme: Advancing Climate Action"
       ],
-      "strategicImportance": "High-yield environmental treaty topic tested regularly in UPSC GS."
+      "strategicImportance": "High-yield environmental treaty topic tested regularly in UPSC GS.",
+      "topicColor": "#ec4899",
+      "subtopic": "Important Days & Global Treaties"
     },
     {
       "id": "sept-2026-016",
-      "topic": "National Infrastructure & Commemoration",
+      "topic": "History, Art & Culture",
       "text": "India observed Engineers' Day on September 15, 2026, commemorating the birth anniversary of Bharat Ratna Sir M. Visvesvaraya, with the Ministry of Defence launching dedicated student innovation challenges under the Innovations for Defence Excellence (iDEX) framework.",
       "details": {
         "winner": "Engineering and R&D Cadres",
@@ -6624,11 +6924,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Krishna Raja Sagara Dam architect",
         "iDEX defence innovation links"
       ],
-      "strategicImportance": "Inspires domestic engineering talent for defence technological independence."
+      "strategicImportance": "Inspires domestic engineering talent for defence technological independence.",
+      "topicColor": "#92400e",
+      "subtopic": "National Infrastructure & Commemoration"
     },
     {
       "id": "sept-2026-017",
-      "topic": "Domestic Sports",
+      "topic": "Sports",
       "text": "India A, captained by Mayank Agarwal, clinched the prestigious **Duleep Trophy 2026** domestic first-class cricket championship in matches held across Anantapur and Bengaluru.",
       "details": {
         "winner": "India A",
@@ -6653,11 +6955,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Captain: Mayank Agarwal",
         "Historic domestic first-class red-ball championship"
       ],
-      "strategicImportance": "Standard sports GK question for AFCAT and CAPF."
+      "strategicImportance": "Standard sports GK question for AFCAT and CAPF.",
+      "topicColor": "#0d9488",
+      "subtopic": "Domestic Sports"
     },
     {
       "id": "sept-2026-018",
-      "topic": "Defence Manufacturing & Make in India",
+      "topic": "Defence & Security",
       "text": "The Ministry of Defence partnered with **Bharat Electronics Limited (BEL)** to scale domestic production of electronic and proximity artillery fuses, eliminating reliance on foreign suppliers for 155mm Dhanush, K9 Vajra, and ATAGS artillery systems.",
       "details": {
         "winner": "Bharat Electronics Limited (BEL)",
@@ -6681,7 +6985,9 @@ window.CURRENT_AFFAIRS_DB = {
         "Navratna CPSE",
         "Supply security for 155mm artillery (K9, ATAGS, Dhanush)"
       ],
-      "strategicImportance": "Eliminates vulnerability of artillery supply chains during prolonged conflict."
+      "strategicImportance": "Eliminates vulnerability of artillery supply chains during prolonged conflict.",
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Manufacturing & Make in India"
     }
   ],
   "October 2026": [
@@ -6779,7 +7085,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Chief of Army Staff is the professional head and commander, responsible for the command, control, and administration of the Indian Army."
         }
-      ]
+      ],
+      "topicColor": "#dc2626"
     },
     {
       "id": "oct-26-2",
@@ -6877,11 +7184,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 3,
           "explanation": "The 'Atmanirbhar Bharat' initiative, promoting self-reliance and indigenous manufacturing, is strongly emphasized."
         }
-      ]
+      ],
+      "topicColor": "#dc2626"
     },
     {
       "id": "oct-26-3",
-      "topic": "Defence & Governance",
+      "topic": "Defence & Security",
       "text": "Maharashtra Approves 10% Reservation for Former Agniveers in State Security and Police Services",
       "publicationDate": "2026-09-29",
       "originalSource": "The New Indian Express",
@@ -6974,11 +7282,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The Agnipath scheme recruits youth for a four-year tenure."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Governance"
     },
     {
       "id": "oct-26-4",
-      "topic": "Defence Technology",
+      "topic": "Defence & Security",
       "text": "DRDO to Unveil IRSA 2.0 and New Software-Defined Radio for Indian Air Force by Year-End",
       "publicationDate": "2026-09-28",
       "originalSource": "Outlook India",
@@ -7070,11 +7380,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "SDRs can be reprogrammed to adapt to different waveforms, frequencies, and encryption standards, offering flexibility and interoperability."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Technology"
     },
     {
       "id": "oct-26-5",
-      "topic": "Space & National Security",
+      "topic": "Science & Technology",
       "text": "India's Space Sector Undergoing Transformation with Private Participation and NavIC Reactivation for Security Forces",
       "publicationDate": "2026-09-27",
       "originalSource": "PIB, The Times of India, Livemint, The Economic Times",
@@ -7170,7 +7482,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The 'orbital shift' signifies the transformation towards greater private sector participation and ISRO's strategic shift to R&D and advanced missions."
         }
-      ]
+      ],
+      "topicColor": "#d97706",
+      "subtopic": "Space & National Security"
     },
     {
       "id": "oct-26-6",
@@ -7267,11 +7581,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 3,
           "explanation": "Strong dollar inflows, not decreasing inflows, are a factor the RBI needs to manage, contributing to the hawkish stance."
         }
-      ]
+      ],
+      "topicColor": "#0891b2"
     },
     {
       "id": "oct-26-7",
-      "topic": "Foreign Policy & Geopolitics",
+      "topic": "International Relations",
       "text": "India's Evolving Foreign Policy Navigates a Shifting Global Order and Regional Dynamics",
       "publicationDate": "2026-10-01",
       "originalSource": "Council on Foreign Relations (CFR), firstpost.com, aljazeera.com, The Hindu, TheWire.in, Foreign Policy, The Times of India, Moneycontrol.com",
@@ -7370,11 +7685,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "BRICS is a platform for economic and political cooperation among Brazil, Russia, India, China, and South Africa."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "Foreign Policy & Geopolitics"
     },
     {
       "id": "oct-26-8",
-      "topic": "Governance & Health",
+      "topic": "Polity & Governance",
       "text": "Digital Health IDs Created, But Lack of Medical Records Raises Implementation Concerns",
       "publicationDate": "2026-10-01",
       "originalSource": "eHealth Magazine",
@@ -7467,11 +7784,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Ayushman Bharat Digital Mission (ABDM) is responsible for this."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5",
+      "subtopic": "Governance & Health"
     },
     {
       "id": "oct-26-9",
-      "topic": "Environment & Governance",
+      "topic": "Environment & Ecology",
       "text": "India Advances Green Energy Policy and Judicial Responses to Climate Change Amidst Monsoon Deficit",
       "publicationDate": "2026-09-30",
       "originalSource": "Sarkaritel.com, Bar and Bench, Down To Earth",
@@ -7567,11 +7886,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "India's Green Energy Policy links climate action directly with economic growth."
         }
-      ]
+      ],
+      "topicColor": "#059669",
+      "subtopic": "Environment & Governance"
     },
     {
       "id": "oct-26-10",
-      "topic": "Education & Skill Development",
+      "topic": "Social Issues & Schemes",
       "text": "Centre Launches PM Research Chair Scheme to Attract Global Talent; Tamil Nadu Introduces '6 Skills per Degree' Program",
       "publicationDate": "2026-09-30",
       "originalSource": "DD News, The Indian Express, India Today, fundsforNGOs",
@@ -7668,11 +7989,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The scheme aims to make scientific knowledge accessible to the public and foster scientific temper."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Education & Skill Development"
     },
     {
       "id": "oct-26-11",
-      "topic": "History & Culture",
+      "topic": "History, Art & Culture",
       "text": "NCERT Textbook Links Sengol to Chola Dynasty and 1947 Transfer of Power, Igniting Historical Debate",
       "publicationDate": "2026-10-01",
       "originalSource": "Telegraph India, Moneycontrol.com",
@@ -7765,11 +8088,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The debate primarily concerns its symbolic role in the transfer of power in 1947."
         }
-      ]
+      ],
+      "topicColor": "#92400e"
     },
     {
       "id": "oct-26-12",
-      "topic": "Governance & Disaster Management",
+      "topic": "Polity & Governance",
       "text": "Parliamentary Committee Recommends Measures to Strengthen India’s Disaster Readiness",
       "publicationDate": "2026-10-01",
       "originalSource": "PRSIndia",
@@ -7864,11 +8188,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Disaster Management Act was enacted in 2005."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5",
+      "subtopic": "Governance & Disaster Management"
     },
     {
       "id": "oct-26-13",
-      "topic": "Governance & Internal Security",
+      "topic": "Polity & Governance",
       "text": "Home and Law Ministries Brief Joint Parliamentary Committee on FCRA Bill",
       "publicationDate": "2026-09-29",
       "originalSource": "The New Indian Express",
@@ -7964,11 +8290,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The FCRA primarily regulates the acceptance and utilization of foreign contributions by individuals, associations, and companies in India."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5",
+      "subtopic": "Governance & Internal Security"
     },
     {
       "id": "oct-26-14",
-      "topic": "Social Justice & Welfare",
+      "topic": "Social Issues & Schemes",
       "text": "PM-AJAY Scheme Expands Livelihoods, Education, and Infrastructure Support for SC Communities",
       "publicationDate": "2026-09-28",
       "originalSource": "ddindia.co.in",
@@ -8063,11 +8391,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The PM-AJAY scheme operates under the Ministry of Social Justice and Empowerment."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Social Justice & Welfare"
     },
     {
       "id": "oct-2026-001",
-      "topic": "International Relations & Defence",
+      "topic": "International Relations",
       "text": "Admiral Paparo, Commander of the US Indo-Pacific Command, visited India in October 2026 to enhance bilateral defence cooperation and operational interoperability.",
       "details": {
         "winner": "India & USA",
@@ -8091,7 +8421,9 @@ window.CURRENT_AFFAIRS_DB = {
         "Focus on maritime interoperability",
         "Strategic partnership"
       ],
-      "strategicImportance": "Crucial for regional security dynamics and fostering a free and open Indo-Pacific."
+      "strategicImportance": "Crucial for regional security dynamics and fostering a free and open Indo-Pacific.",
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Defence"
     },
     {
       "id": "oct-2026-002",
@@ -8119,11 +8451,12 @@ window.CURRENT_AFFAIRS_DB = {
         "Defence procurement diversification",
         "Central European outreach"
       ],
-      "strategicImportance": "Underscores India's expanding diplomatic outreach beyond traditional partners and diversifying its defence sourcing."
+      "strategicImportance": "Underscores India's expanding diplomatic outreach beyond traditional partners and diversifying its defence sourcing.",
+      "topicColor": "#7c3aed"
     },
     {
       "id": "oct-2026-003",
-      "topic": "Military Exercises",
+      "topic": "Defence & Security",
       "text": "The multinational maritime exercise **MALABAR 2026** was conducted in October, featuring navies from India, the USA, Japan, and Australia, focusing on advanced anti-submarine warfare.",
       "details": {
         "winner": "QUAD Nations",
@@ -8147,11 +8480,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Advanced Anti-Submarine Warfare (ASW)",
         "Interoperability"
       ],
-      "strategicImportance": "Projects a united front by QUAD nations to ensure a free, open, and inclusive Indo-Pacific region."
+      "strategicImportance": "Projects a united front by QUAD nations to ensure a free, open, and inclusive Indo-Pacific region.",
+      "topicColor": "#dc2626",
+      "subtopic": "Military Exercises"
     },
     {
       "id": "oct-2026-004",
-      "topic": "Defence Tech & DRDO",
+      "topic": "Defence & Security",
       "text": "DRDO successfully test-fired a new variant of the **Pralay** tactical ballistic missile in October 2026, demonstrating enhanced accuracy and range.",
       "details": {
         "winner": "DRDO",
@@ -8175,11 +8510,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Quasi-ballistic trajectory",
         "Developed by DRDO"
       ],
-      "strategicImportance": "Significantly bolsters India's rocket force and tactical strike capabilities along the borders."
+      "strategicImportance": "Significantly bolsters India's rocket force and tactical strike capabilities along the borders.",
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Tech & DRDO"
     },
     {
       "id": "oct-2026-005",
-      "topic": "Space Missions",
+      "topic": "Science & Technology",
       "text": "ISRO marked a major milestone in the **Gaganyaan** program in October 2026 by completing the crucial uncrewed orbital test flight (G1).",
       "details": {
         "winner": "ISRO",
@@ -8203,11 +8540,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Uncrewed Test Flight (G1)",
         "Human Spaceflight Programme"
       ],
-      "strategicImportance": "Paves the way for India to become the fourth nation to launch human spaceflight independently."
+      "strategicImportance": "Paves the way for India to become the fourth nation to launch human spaceflight independently.",
+      "topicColor": "#d97706",
+      "subtopic": "Space Missions"
     },
     {
       "id": "oct-2026-006",
-      "topic": "Air Force Modernisation",
+      "topic": "Defence & Security",
       "text": "The Indian Air Force officially inducted the first squadron of upgraded **Tejas Mk1A** fighter jets in October 2026, significantly boosting its combat fleet.",
       "details": {
         "winner": "Indian Air Force",
@@ -8231,11 +8570,13 @@ window.CURRENT_AFFAIRS_DB = {
         "AESA Radar & BVR capabilities",
         "Manufactured by HAL"
       ],
-      "strategicImportance": "Crucial step in replacing aging MiG-21 fleets and advancing the 'Make in India' defence initiative."
+      "strategicImportance": "Crucial step in replacing aging MiG-21 fleets and advancing the 'Make in India' defence initiative.",
+      "topicColor": "#dc2626",
+      "subtopic": "Air Force Modernisation"
     },
     {
       "id": "oct-2026-007",
-      "topic": "Internal Security",
+      "topic": "Defence & Security",
       "text": "The Ministry of Home Affairs inaugurated the advanced **National Cyber Security Operations Centre** in New Delhi in October 2026 to counter rising sophisticated state-sponsored cyber threats.",
       "details": {
         "winner": "Ministry of Home Affairs",
@@ -8259,11 +8600,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Counter-state sponsored cyber attacks",
         "NCIIPC coordination"
       ],
-      "strategicImportance": "Enhances national resilience against cyber warfare and protects critical civilian and defence networks."
+      "strategicImportance": "Enhances national resilience against cyber warfare and protects critical civilian and defence networks.",
+      "topicColor": "#dc2626",
+      "subtopic": "Internal Security"
     },
     {
       "id": "oct-2026-008",
-      "topic": "Economy",
+      "topic": "Economy & Finance",
       "text": "In October 2026, the RBI's Monetary Policy Committee maintained the repo rate, citing the need to balance robust economic growth against volatile global energy prices.",
       "details": {
         "winner": "RBI",
@@ -8287,7 +8630,8 @@ window.CURRENT_AFFAIRS_DB = {
         "Repo Rate status quo",
         "Inflation targeting mechanism"
       ],
-      "strategicImportance": "Ensures macroeconomic stability which is foundational for sustained defence spending and national security."
+      "strategicImportance": "Ensures macroeconomic stability which is foundational for sustained defence spending and national security.",
+      "topicColor": "#0891b2"
     },
     {
       "id": "oct-2026-009",
@@ -8315,11 +8659,12 @@ window.CURRENT_AFFAIRS_DB = {
         "High-altitude wetlands",
         "Ladakh ecosystem"
       ],
-      "strategicImportance": "Demonstrates India's commitment to international environmental treaties and border region ecology conservation."
+      "strategicImportance": "Demonstrates India's commitment to international environmental treaties and border region ecology conservation.",
+      "topicColor": "#059669"
     },
     {
       "id": "oct-2026-010",
-      "topic": "Naval Operations",
+      "topic": "Defence & Security",
       "text": "The Indian Navy commissioned **INS Vagir**, the fifth Kalvari-class submarine, highlighting its growing underwater combat capabilities.",
       "details": {
         "winner": "Indian Navy",
@@ -8343,11 +8688,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Kalvari-class / Scorpene-class",
         "Built by Mazagon Dock Shipbuilders Limited (MDL)"
       ],
-      "strategicImportance": "Critical for sea denial operations and protecting India's vast maritime interests in the Indian Ocean."
+      "strategicImportance": "Critical for sea denial operations and protecting India's vast maritime interests in the Indian Ocean.",
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Operations"
     },
     {
       "id": "oct-2026-011",
-      "topic": "Appointments",
+      "topic": "Awards & Appointments",
       "text": "Air Marshal Ashutosh Dixit was appointed as the new Chief of the Air Staff (CAS) of the Indian Air Force, taking over the command of the world's fourth-largest air force.",
       "details": {
         "winner": "Air Marshal Ashutosh Dixit",
@@ -8371,11 +8718,12 @@ window.CURRENT_AFFAIRS_DB = {
         "Indian Air Force Leadership",
         "Defence Appointments"
       ],
-      "strategicImportance": "The CAS is responsible for the operational readiness and modernization of the IAF amidst evolving regional security challenges."
+      "strategicImportance": "The CAS is responsible for the operational readiness and modernization of the IAF amidst evolving regional security challenges.",
+      "topicColor": "#6d28d9"
     },
     {
       "id": "oct-2026-012",
-      "topic": "International Summits",
+      "topic": "International Relations",
       "text": "The BRICS Summit 2026 was hosted in Kazan, Russia, focusing on multipolarity, financial alternative systems, and the inclusion of newly admitted member states in the bloc's security framework.",
       "details": {
         "winner": "BRICS Nations",
@@ -8399,11 +8747,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Kazan, Russia",
         "Multipolarity & Economic integration"
       ],
-      "strategicImportance": "Significant for shifting global economic balance and strengthening non-Western institutional frameworks."
+      "strategicImportance": "Significant for shifting global economic balance and strengthening non-Western institutional frameworks.",
+      "topicColor": "#7c3aed",
+      "subtopic": "International Summits"
     },
     {
       "id": "oct-2026-013",
-      "topic": "Defence Acquisitions",
+      "topic": "Defence & Security",
       "text": "The Defence Acquisition Council (DAC) approved the procurement of 31 MQ-9B SeaGuardian high-altitude long-endurance (HALE) armed drones from the United States to boost ISR capabilities.",
       "details": {
         "winner": "Indian Armed Forces",
@@ -8427,7 +8777,9 @@ window.CURRENT_AFFAIRS_DB = {
         "HALE Drones",
         "India-US Defence Trade"
       ],
-      "strategicImportance": "Enhances Intelligence, Surveillance, and Reconnaissance (ISR) along the LAC and the Indian Ocean."
+      "strategicImportance": "Enhances Intelligence, Surveillance, and Reconnaissance (ISR) along the LAC and the Indian Ocean.",
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Acquisitions"
     },
     {
       "id": "oct-2026-014",
@@ -8455,11 +8807,12 @@ window.CURRENT_AFFAIRS_DB = {
         "Islamabad, Pakistan",
         "Regional Security"
       ],
-      "strategicImportance": "Highlights India's commitment to Eurasian security architectures despite bilateral tensions."
+      "strategicImportance": "Highlights India's commitment to Eurasian security architectures despite bilateral tensions.",
+      "topicColor": "#7c3aed"
     },
     {
       "id": "oct-2026-015",
-      "topic": "Naval Operations",
+      "topic": "Defence & Security",
       "text": "The Indian Navy is set to commission INS Mangrol, the third Anti-Submarine Warfare Shallow Water Craft (ASW-SWC), built by Cochin Shipyard Limited, enhancing coastal surveillance and anti-submarine operations.",
       "details": {
         "winner": "Indian Navy",
@@ -8483,11 +8836,13 @@ window.CURRENT_AFFAIRS_DB = {
         "ASW-SWC",
         "Built by Cochin Shipyard Limited"
       ],
-      "strategicImportance": "Crucial for coastal defence and detecting adversarial submarines in shallow waters."
+      "strategicImportance": "Crucial for coastal defence and detecting adversarial submarines in shallow waters.",
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Operations"
     },
     {
       "id": "oct-2026-016",
-      "topic": "Defence Economics",
+      "topic": "Defence & Security",
       "text": "India's defence exports reached a record ₹38,424 crore in the 2025-26 financial year, marking a massive 60% increase over the previous year, driven strongly by both public and private sector contributions.",
       "details": {
         "winner": "Indian Defence Industry",
@@ -8511,11 +8866,13 @@ window.CURRENT_AFFAIRS_DB = {
         "60% YoY increase",
         "Atmanirbhar Bharat success"
       ],
-      "strategicImportance": "Demonstrates India's transition from a major defence importer to a significant global arms exporter."
+      "strategicImportance": "Demonstrates India's transition from a major defence importer to a significant global arms exporter.",
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Economics"
     },
     {
       "id": "oct-2026-017",
-      "topic": "International Relations & Defence",
+      "topic": "International Relations",
       "text": "A delegation from the Japanese Ground Self-Defense Force (JGSDF) visited India to engage with the Indian Army and DRDO, seeking to strengthen military ties and explore joint emerging defence technologies.",
       "details": {
         "winner": "India & Japan",
@@ -8539,11 +8896,13 @@ window.CURRENT_AFFAIRS_DB = {
         "JGSDF Visit",
         "Emerging Tech Collaboration"
       ],
-      "strategicImportance": "Key step in solidifying the 'Special Strategic and Global Partnership' between India and Japan."
+      "strategicImportance": "Key step in solidifying the 'Special Strategic and Global Partnership' between India and Japan.",
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Defence"
     },
     {
       "id": "oct-2026-018",
-      "topic": "Defence Observance & Heritage",
+      "topic": "Defence & Security",
       "text": "The Indian Air Force celebrated its **92nd Anniversary (Air Force Day)** on October 8, 2026, with a spectacular aerial display over Marina Beach, Chennai, and a ceremonial parade at Air Force Station Tambaram under the theme *'Bharatiya Vayu Sena: Saksham, Sashakt, Atmanirbhar'*.",
       "details": {
         "winner": "Indian Air Force",
@@ -8568,11 +8927,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Theme: 'Bharatiya Vayu Sena: Saksham, Sashakt, Atmanirbhar'",
         "IAF Motto: 'Nabhah Sprisham Deeptam' (Touch the Sky with Glory) from Chapter 11, Bhagavad Gita"
       ],
-      "strategicImportance": "Reiterates the transformation of the IAF into an agile, technologically dominant aerospace power with deep domestic manufacturing roots."
+      "strategicImportance": "Reiterates the transformation of the IAF into an agile, technologically dominant aerospace power with deep domestic manufacturing roots.",
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Observance & Heritage"
     },
     {
       "id": "oct-2026-019",
-      "topic": "Military Exercises",
+      "topic": "Defence & Security",
       "text": "The 8th edition of the joint military exercise **KAZIND-2026** between the Indian Army and the Kazakhstan Armed Forces was conducted at Atyrau, Kazakhstan, focusing on counter-terrorism operations under Chapter VII of the UN Charter.",
       "details": {
         "winner": "India & Kazakhstan",
@@ -8596,11 +8957,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Mandated under Chapter VII of the United Nations Charter",
         "Indian contingent represented by troops of the Kumaon Regiment"
       ],
-      "strategicImportance": "Vital for strengthening India's strategic footprint in Central Asia and enhancing security cooperation against cross-border terrorism."
+      "strategicImportance": "Vital for strengthening India's strategic footprint in Central Asia and enhancing security cooperation against cross-border terrorism.",
+      "topicColor": "#dc2626",
+      "subtopic": "Military Exercises"
     },
     {
       "id": "oct-2026-020",
-      "topic": "Military Exercises",
+      "topic": "Defence & Security",
       "text": "The 5th edition of the India-Oman joint military exercise **Al Najah V** commenced at the Rabkoot Training Area in Oman, aiming to boost interoperability, tactical coordination, and joint counter-terror operations in desert environments.",
       "details": {
         "winner": "India & Oman",
@@ -8624,11 +8987,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Tri-service engagement with Oman: Al Najah (Army), Naseem Al Bahr (Navy), Eastern Bridge (Air Force)",
         "Oman is India's closest defence partner in the Gulf region"
       ],
-      "strategicImportance": "Anchors India's strategic access to the Arabian Sea, Gulf of Oman, and Western Indian Ocean maritime chokepoints (Strait of Hormuz)."
+      "strategicImportance": "Anchors India's strategic access to the Arabian Sea, Gulf of Oman, and Western Indian Ocean maritime chokepoints (Strait of Hormuz).",
+      "topicColor": "#dc2626",
+      "subtopic": "Military Exercises"
     },
     {
       "id": "oct-2026-021",
-      "topic": "Polity & Indian Culture",
+      "topic": "Polity & Governance",
       "text": "The Union Cabinet chaired by Prime Minister Narendra Modi conferred **Classical Language** status to five languages: **Marathi, Pali, Prakrit, Assamese, and Bengali**, increasing the total count of recognized Classical Languages of India from 6 to 11.",
       "details": {
         "winner": "Ministry of Culture, GoI",
@@ -8653,11 +9018,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Criteria: High antiquity of early texts over 1500-2000 years, valuable heritage, original literary tradition",
         "Benefits: Two major annual international awards for scholars, Centres of Excellence, and dedicated university chairs"
       ],
-      "strategicImportance": "Massive cultural preservation policy celebrating linguistic heritage and ancient scholarly texts of ancient India."
+      "strategicImportance": "Massive cultural preservation policy celebrating linguistic heritage and ancient scholarly texts of ancient India.",
+      "topicColor": "#4f46e5",
+      "subtopic": "Polity & Indian Culture"
     },
     {
       "id": "oct-2026-022",
-      "topic": "Science & Awards",
+      "topic": "Science & Technology",
       "text": "The 2026 **Nobel Prize in Physiology or Medicine** was awarded jointly to American scientists **Victor Ambros** and **Gary Ruvkun** for the revolutionary discovery of **microRNA** and its fundamental role in post-transcriptional gene regulation.",
       "details": {
         "winner": "Victor Ambros & Gary Ruvkun",
@@ -8681,11 +9048,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Discovered microRNA using the model organism C. elegans (roundworm)",
         "Crucial for cell differentiation, tissue development, and preventing diseases such as cancer"
       ],
-      "strategicImportance": "Core biomedical breakthrough opening pathways for novel molecular therapeutics and genetic medicine."
+      "strategicImportance": "Core biomedical breakthrough opening pathways for novel molecular therapeutics and genetic medicine.",
+      "topicColor": "#d97706",
+      "subtopic": "Science & Awards"
     },
     {
       "id": "oct-2026-023",
-      "topic": "Science & Awards",
+      "topic": "Science & Technology",
       "text": "The 2026 **Nobel Prize in Physics** was awarded jointly to **John J. Hopfield** (Princeton University) and **Geoffrey E. Hinton** (University of Toronto) for foundational discoveries and inventions that enable **machine learning with artificial neural networks**.",
       "details": {
         "winner": "John J. Hopfield & Geoffrey E. Hinton",
@@ -8709,11 +9078,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Hopfield network utilizes physics principles of atomic spin systems for associative memory",
         "Hinton developed the Boltzmann machine using statistical mechanics for pattern recognition"
       ],
-      "strategicImportance": "Historic recognition of the convergence of physical sciences and computational AI technologies shaping modern defence autonomy."
+      "strategicImportance": "Historic recognition of the convergence of physical sciences and computational AI technologies shaping modern defence autonomy.",
+      "topicColor": "#d97706",
+      "subtopic": "Science & Awards"
     },
     {
       "id": "oct-2026-024",
-      "topic": "Science & Awards",
+      "topic": "Science & Technology",
       "text": "The 2026 **Nobel Prize in Chemistry** was awarded with one half to **David Baker** (University of Washington) for *computational protein design*, and the other half jointly to **Demis Hassabis** and **John M. Jumper** (Google DeepMind) for *protein structure prediction* via the AlphaFold AI model.",
       "details": {
         "winner": "David Baker, Demis Hassabis & John M. Jumper",
@@ -8737,11 +9108,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Baker developed Rosetta software to create entirely new proteins from scratch",
         "DeepMind team created AlphaFold2, making over 200 million protein structures open-source"
       ],
-      "strategicImportance": "Revolutionizes drug discovery, antidote synthesis for chemical/biological warfare agents, and green enzyme engineering."
+      "strategicImportance": "Revolutionizes drug discovery, antidote synthesis for chemical/biological warfare agents, and green enzyme engineering.",
+      "topicColor": "#d97706",
+      "subtopic": "Science & Awards"
     },
     {
       "id": "oct-2026-025",
-      "topic": "Awards & Literature",
+      "topic": "Awards & Appointments",
       "text": "The 2026 **Nobel Prize in Literature** was awarded to South Korean author **Han Kang** *'for her intense poetic prose that confronts historical traumas and exposes the fragility of human life'*, making her the first South Korean writer and the first Asian woman to receive the prize.",
       "details": {
         "winner": "Han Kang",
@@ -8765,11 +9138,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Notable works: 'The Vegetarian', 'Human Acts', 'We Do Not Part'",
         "Awarded by the Swedish Academy, Stockholm"
       ],
-      "strategicImportance": "Historic cultural milestone highlighting contemporary Asian literature on the premier global stage."
+      "strategicImportance": "Historic cultural milestone highlighting contemporary Asian literature on the premier global stage.",
+      "topicColor": "#6d28d9",
+      "subtopic": "Awards & Literature"
     },
     {
       "id": "oct-2026-026",
-      "topic": "International Peace & Disarmament",
+      "topic": "International Relations",
       "text": "The 2026 **Nobel Peace Prize** was awarded to the Japanese organisation **Nihon Hidankyo** (grassroots movement of atomic bomb survivors from Hiroshima and Nagasaki, known as *Hibakusha*) for its decades-long crusade to achieve a world free of nuclear weapons.",
       "details": {
         "winner": "Nihon Hidankyo",
@@ -8794,11 +9169,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Honored for demonstrating through witness testimony that nuclear weapons must never be used again",
         "Comes amid rising geopolitical nuclear tensions in Europe and the Indo-Pacific"
       ],
-      "strategicImportance": "Underscores international nuclear non-proliferation norms and the enduring significance of deterrence stability."
+      "strategicImportance": "Underscores international nuclear non-proliferation norms and the enduring significance of deterrence stability.",
+      "topicColor": "#7c3aed",
+      "subtopic": "International Peace & Disarmament"
     },
     {
       "id": "oct-2026-027",
-      "topic": "Economy & Governance",
+      "topic": "Economy & Finance",
       "text": "The 2026 **Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel** was awarded to **Daron Acemoglu, Simon Johnson, and James A. Robinson** for their ground-breaking comparative research into *how societal institutions are formed and affect national prosperity*.",
       "details": {
         "winner": "Daron Acemoglu, Simon Johnson & James A. Robinson",
@@ -8822,11 +9199,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Authors of seminal book 'Why Nations Fail: The Origins of Power, Prosperity, and Poverty'",
         "Core thesis: Rule of law, property rights, and political accountability are the ultimate drivers of economic prosperity"
       ],
-      "strategicImportance": "Directly relevant for UPSC GS Paper 2 (Governance & Institutions) and Paper 3 (Economic Development & Growth Models)."
+      "strategicImportance": "Directly relevant for UPSC GS Paper 2 (Governance & Institutions) and Paper 3 (Economic Development & Growth Models).",
+      "topicColor": "#0891b2",
+      "subtopic": "Economy & Governance"
     },
     {
       "id": "oct-2026-028",
-      "topic": "National Infrastructure & Culture",
+      "topic": "History, Art & Culture",
       "text": "The Union Cabinet approved the comprehensive master plan for the **National Maritime Heritage Complex (NMHC)** at **Lothal, Gujarat**, under the Sagarmala Programme, establishing a world-class heritage destination celebrating India's 5,000-year-old seafaring history.",
       "details": {
         "winner": "Ministry of Ports, Shipping and Waterways",
@@ -8851,11 +9230,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Features world's tallest lighthouse museum, underwater marine museum, and 14 thematic galleries",
         "Developed under the Ministry of Ports, Shipping and Waterways (MoPSW) Sagarmala initiative"
       ],
-      "strategicImportance": "Projecting India's historical maritime legacy as a pre-eminent seafaring civilisation in the Indian Ocean."
+      "strategicImportance": "Projecting India's historical maritime legacy as a pre-eminent seafaring civilisation in the Indian Ocean.",
+      "topicColor": "#92400e",
+      "subtopic": "National Infrastructure & Culture"
     },
     {
       "id": "oct-2026-029",
-      "topic": "Space Technology & Aeronautics",
+      "topic": "Science & Technology",
       "text": "SpaceX achieved a historic aerospace milestone during **Starship Flight 5** by successfully catching the 71-meter **Super Heavy booster** mid-air at the launch mount using giant mechanical 'chopstick' arms (*Mechazilla*) at Starbase, Texas.",
       "details": {
         "winner": "SpaceX",
@@ -8880,11 +9261,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Uses liquid methane and liquid oxygen (Methalox) propellant with Raptor engines",
         "Foundation for NASA's Artemis III lunar landing and future Mars human exploration missions"
       ],
-      "strategicImportance": "Transforms orbital payload economics and advances global heavy-lift launch capability."
+      "strategicImportance": "Transforms orbital payload economics and advances global heavy-lift launch capability.",
+      "topicColor": "#d97706",
+      "subtopic": "Space Technology & Aeronautics"
     },
     {
       "id": "oct-2026-030",
-      "topic": "Defence & Coastal Security",
+      "topic": "Defence & Security",
       "text": "The Indian Navy, in close coordination with the Indian Coast Guard (ICG), Marine Police, and State Administration, successfully conducted the bi-annual coastal security drill **Exercise Sagar Kavach 02/26** along the coastlines of Andhra Pradesh, Odisha, and West Bengal.",
       "details": {
         "winner": "Indian Navy & Indian Coast Guard",
@@ -8909,11 +9292,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Tests National Automatic Identification System (NAIS) and coastal radar chain",
         "Post-26/11 architecture designated Indian Navy as overall in-charge of maritime & coastal security"
       ],
-      "strategicImportance": "Validates asymmetrical threat deterrence along vital maritime infrastructure, nuclear installations, and naval bases."
+      "strategicImportance": "Validates asymmetrical threat deterrence along vital maritime infrastructure, nuclear installations, and naval bases.",
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Coastal Security"
     },
     {
       "id": "oct-2026-031",
-      "topic": "Defence Procurement & Strategic UAVs",
+      "topic": "Defence & Security",
       "text": "The Cabinet Committee on Security (CCS), chaired by Prime Minister Narendra Modi, formally cleared the landmark government-to-government acquisition of 31 MQ-9B Predator High-Altitude Long-Endurance (HALE) Remotely Piloted Aircraft Systems from the United States (General Atomics) under the Foreign Military Sales (FMS) route, valued at approximately $3.99 billion.",
       "details": {
         "winner": "Indian Armed Forces (Tri-Services)",
@@ -8938,11 +9323,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Includes establishment of a Comprehensive Global Maintenance, Repair, and Overhaul (MRO) facility in India by General Atomics",
         "Drastically upgrades Intelligence, Surveillance, Target Acquisition and Reconnaissance (ISTAR) along the LAC and Indian Ocean Region"
       ],
-      "strategicImportance": "Provides persistent 24/7 high-altitude surveillance deterrence against border incursions and deep maritime sea lane monitoring."
+      "strategicImportance": "Provides persistent 24/7 high-altitude surveillance deterrence against border incursions and deep maritime sea lane monitoring.",
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Procurement & Strategic UAVs"
     },
     {
       "id": "oct-2026-032",
-      "topic": "Naval Nuclear Strategy & Submarines",
+      "topic": "Defence & Security",
       "text": "The Cabinet Committee on Security (CCS) approved Project 77 for the indigenous design and construction of two Nuclear-Powered Attack Submarines (SSNs) at the Ship Building Centre (SBC) in Visakhapatnam at an estimated investment exceeding ₹40,000 crore.",
       "details": {
         "winner": "Indian Navy / DRDO / BARC",
@@ -8967,11 +9354,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Complements the ongoing SSBN Arihant-class program under the Advanced Technology Vessel (ATV) project",
         "Enables unlimited underwater endurance constrained only by crew food supplies and physical stamina"
       ],
-      "strategicImportance": "Counterbalances expanding foreign nuclear submarine deployments across the critical choke points of the Indian Ocean Region."
+      "strategicImportance": "Counterbalances expanding foreign nuclear submarine deployments across the critical choke points of the Indian Ocean Region.",
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Nuclear Strategy & Submarines"
     },
     {
       "id": "oct-2026-033",
-      "topic": "Nuclear Triad & Strategic Deterrence",
+      "topic": "Defence & Security",
       "text": "India achieved a momentous milestone in fortifying its continuous at-sea deterrence with the launch of its fourth Nuclear-Powered Ballistic Missile Submarine (SSBN), codenamed S4*, at the Ship Building Centre (SBC) in Visakhapatnam.",
       "details": {
         "winner": "Indian Navy / Strategic Forces Command",
@@ -8996,11 +9385,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Achieved over 75% indigenisation with indigenous high-strength DMR-249A steel developed by SAIL",
         "Guarantees a credible, survivable second-strike nuclear retaliatory capability adhering to India's 'No First Use' (NFU) nuclear doctrine"
       ],
-      "strategicImportance": "Consolidates the maritime leg of India's Nuclear Triad as the most survivable leg against pre-emptive counter-force strikes."
+      "strategicImportance": "Consolidates the maritime leg of India's Nuclear Triad as the most survivable leg against pre-emptive counter-force strikes.",
+      "topicColor": "#dc2626",
+      "subtopic": "Nuclear Triad & Strategic Deterrence"
     },
     {
       "id": "oct-2026-034",
-      "topic": "Defence Leadership & Maritime Security",
+      "topic": "Defence & Security",
       "text": "Director General Paramesh Sivamani formally assumed charge as the 26th Director General of the Indian Coast Guard (ICG) at Coast Guard Headquarters in New Delhi, succeeding late DG Rakesh Pal.",
       "details": {
         "winner": "DG Paramesh Sivamani",
@@ -9025,11 +9416,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Indian Coast Guard operates a fleet of over 150 offshore patrol vessels, interceptor boats, and over 75 aircraft (Do-228 & ALH Mk-III)",
         "Chairs the Lead Intelligence Agency (LIA) for maritime coastal borders"
       ],
-      "strategicImportance": "Ensures robust operational coordination between the Indian Navy, state police forces, and customs across India's 7,516 km coastline."
+      "strategicImportance": "Ensures robust operational coordination between the Indian Navy, state police forces, and customs across India's 7,516 km coastline.",
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Leadership & Maritime Security"
     },
     {
       "id": "oct-2026-035",
-      "topic": "International Relations & Multilateral Diplomacy",
+      "topic": "International Relations",
       "text": "External Affairs Minister Dr. S. Jaishankar led the Indian delegation to the 23rd Meeting of the SCO Council of Heads of Government (CHG) in Islamabad, Pakistan, marking the first official visit of an Indian External Affairs Minister to Pakistan in nearly nine years.",
       "details": {
         "winner": "SCO Council of Heads of Government",
@@ -9054,11 +9447,13 @@ window.CURRENT_AFFAIRS_DB = {
         "India reiterated that trade and connectivity initiatives must respect the sovereignty and territorial integrity of member states (implicit reference to CPEC)",
         "Belarus participated as the newest 10th full member of the SCO"
       ],
-      "strategicImportance": "Reinforces India's proactive Eurasian multilateral diplomacy while maintaining firm strategic redlines on counter-terrorism and sovereignty."
+      "strategicImportance": "Reinforces India's proactive Eurasian multilateral diplomacy while maintaining firm strategic redlines on counter-terrorism and sovereignty.",
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Multilateral Diplomacy"
     },
     {
       "id": "oct-2026-036",
-      "topic": "Trilateral Naval Exercises",
+      "topic": "Defence & Security",
       "text": "The Indian Navy's frontline guided-missile stealth frigate INS Talwar participated in the 8th edition of the trilateral naval exercise IBSAMAR VIII alongside the Brazilian Navy (BNS Defensora) and South African Navy (SAS Amatola) at Simon’s Town, South Africa.",
       "details": {
         "winner": "India, Brazil, South Africa (IBSA)",
@@ -9083,11 +9478,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Featured complex sea-phase drills: surface firing, air defence, Visit Board Search and Seizure (VBSS), and tactical maneuvers",
         "Highlights India's blue-water operational reach across the South Atlantic Ocean and Southern Indian Ocean"
       ],
-      "strategicImportance": "Deepens South-South maritime defence cooperation and secures vital shipping lanes rounding the Cape of Good Hope."
+      "strategicImportance": "Deepens South-South maritime defence cooperation and secures vital shipping lanes rounding the Cape of Good Hope.",
+      "topicColor": "#dc2626",
+      "subtopic": "Trilateral Naval Exercises"
     },
     {
       "id": "oct-2026-037",
-      "topic": "Bilateral Maritime Exercises",
+      "topic": "Defence & Security",
       "text": "The Indian Navy hosted the 31st edition of the Singapore-India Maritime Bilateral Exercise (SIMBEX 2026) at Visakhapatnam under the aegis of Eastern Naval Command, featuring intense sea maneuvers in the Bay of Bengal with the Republic of Singapore Navy (RSN).",
       "details": {
         "winner": "Indian Navy & Republic of Singapore Navy",
@@ -9112,11 +9509,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Incorporated realistic Anti-Submarine Warfare (ASW) tracking, air defence, and coordinated tactical gunnery drills",
         "Anchors India's Act East Policy and Indo-Pacific maritime security vision (SAGAR)"
       ],
-      "strategicImportance": "Solidifies interoperability in the eastern approaches of the Malacca Strait, one of the world's most critical maritime transit choke points."
+      "strategicImportance": "Solidifies interoperability in the eastern approaches of the Malacca Strait, one of the world's most critical maritime transit choke points.",
+      "topicColor": "#dc2626",
+      "subtopic": "Bilateral Maritime Exercises"
     },
     {
       "id": "oct-2026-038",
-      "topic": "Constitutional Appointments & Judiciary",
+      "topic": "Polity & Governance",
       "text": "President of India approved the appointment of Justice Sanjiv Khanna as the 51st Chief Justice of India (CJI), succeeding Justice Dhananjaya Yeshwant Chandrachud, following constitutional conventions under Article 124(2).",
       "details": {
         "winner": "Justice Sanjiv Khanna",
@@ -9141,11 +9540,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Author of landmark verdicts on electronic voting machine (EVM-VVPAT) verifiability, striking down Electoral Bonds, and RTI applicability to the CJI office",
         "Nephew of legendary jurist Justice H.R. Khanna, famed for his lone courageous dissent in the ADM Jabalpur (Habeas Corpus) case (1976)"
       ],
-      "strategicImportance": "Upholds the independence of the higher judiciary and the rule of law as a foundational pillar of India's constitutional democracy."
+      "strategicImportance": "Upholds the independence of the higher judiciary and the rule of law as a foundational pillar of India's constitutional democracy.",
+      "topicColor": "#4f46e5",
+      "subtopic": "Constitutional Appointments & Judiciary"
     },
     {
       "id": "oct-2026-039",
-      "topic": "Social Indices & Food Security",
+      "topic": "Social Issues & Schemes",
       "text": "The Global Hunger Index (GHI) 2026 was released by European humanitarian organizations Concern Worldwide and Welthungerhilfe, evaluating hunger and malnutrition levels across developing and transitional nations using four multi-dimensional indicators.",
       "details": {
         "winner": "Concern Worldwide & Welthungerhilfe",
@@ -9170,11 +9571,13 @@ window.CURRENT_AFFAIRS_DB = {
         "Indian Government has launched POSHAN Abhiyaan (National Nutrition Mission 2.0) and Pradhan Mantri Garib Kalyan Anna Yojana (PMGKAY) to combat nutritional deficiencies",
         "NFHS-5 (National Family Health Survey) data serves as the domestic benchmark for tracking child nutrition outcomes"
       ],
-      "strategicImportance": "Highlights human capital resilience, public distribution reforms, and sustainable developmental goals (SDG 2: Zero Hunger)."
+      "strategicImportance": "Highlights human capital resilience, public distribution reforms, and sustainable developmental goals (SDG 2: Zero Hunger).",
+      "topicColor": "#db2777",
+      "subtopic": "Social Indices & Food Security"
     },
     {
       "id": "oct-2026-040",
-      "topic": "Important Days & Global Frameworks",
+      "topic": "Important Days & Themes",
       "text": "October 2026 observances highlighted World Food Day (October 16) themed 'Right to foods for a better life and a better future', alongside the International Day for Disaster Risk Reduction (October 13) focusing on youth empowerment under the Sendai Framework.",
       "details": {
         "winner": "UN FAO & UN Office for Disaster Risk Reduction (UNDRR)",
@@ -9199,11 +9602,13 @@ window.CURRENT_AFFAIRS_DB = {
         "National Disaster Management Authority (NDMA) in India is headed ex-officio by the Prime Minister under the Disaster Management Act, 2005",
         "National Disaster Response Force (NDRF) plays a frontline role in humanitarian assistance and disaster relief (HADR)"
       ],
-      "strategicImportance": "Reinforces civilian-military HADR doctrine and institutional disaster resilience across climate-vulnerable coastal and Himalayan regions."
+      "strategicImportance": "Reinforces civilian-military HADR doctrine and institutional disaster resilience across climate-vulnerable coastal and Himalayan regions.",
+      "topicColor": "#ec4899",
+      "subtopic": "Important Days & Global Frameworks"
     },
     {
       "id": "oct-2026-041",
-      "topic": "Defence & Border Security",
+      "topic": "Defence & Security",
       "publicationDate": "2026-10-21",
       "originalSource": "Ministry of External Affairs (MEA) & Ministry of Defence",
       "relatedOfficialDocuments": "31st WMCC & 21st Corps Commander Level Agreement",
@@ -9254,11 +9659,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 0,
         "explanation": "Statements 1 and 2 are correct. Statement 3 is incorrect because the 255-km Darbuk–Shyok–Daulat Beg Oldie (DS-DBO) road is located in Eastern Ladakh (Western Sector of the LAC), connecting Leh to the Karakoram Pass via Shyok village, not in Arunachal Pradesh."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Border Security"
     },
     {
       "id": "oct-2026-042",
-      "topic": "Defence Manufacturing & Aerospace",
+      "topic": "Defence & Security",
       "publicationDate": "2026-10-28",
       "originalSource": "PIB / Ministry of Defence",
       "relatedOfficialDocuments": "₹21,935 Crore C-295 MW Contract (Airbus & TASL)",
@@ -9309,11 +9716,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 0,
         "explanation": "Statements 1 and 2 are correct. Statement 3 is incorrect because the C-295 is a 5-to-10-tonne tactical medium transport aircraft inducted to replace the aging Avro HS-748 fleet (and eventually AN-32s), not heavy-lift strategic airlifters like the C-17 Globemaster III or Il-76."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Manufacturing & Aerospace"
     },
     {
       "id": "oct-2026-043",
-      "topic": "Naval Indigenisation & Innovation",
+      "topic": "Defence & Security",
       "publicationDate": "2026-10-29",
       "originalSource": "PIB / Indian Navy (NIIO)",
       "relatedOfficialDocuments": "Swavlamban 3.0, ADITI 3.0 & DISC 13",
@@ -9363,11 +9772,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 0,
         "explanation": "Pairs 1 and 2 are correctly matched. Pair 3 is incorrect because \"Swavlamban\" is the flagship innovation and indigenisation seminar of the Indian Navy (organised by NIIO), whereas the Indian Air Force's indigenisation/aerospace showcase is \"Mehar Baba Swarm Drone Competition\" / \"Tarang Shakti\" / Aero India."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Indigenisation & Innovation"
     },
     {
       "id": "oct-2026-044",
-      "topic": "Naval Shipbuilding & Coastal Security",
+      "topic": "Defence & Security",
       "publicationDate": "2026-10-28",
       "originalSource": "PIB / Ministry of Defence",
       "relatedOfficialDocuments": "ASW-SWC, SVL & FPV Shipbuilding Projects",
@@ -9417,11 +9828,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three pairs are correctly matched. INS Nirdeshak is the second Sandhayak-class Survey Vessel (Large) built by GRSE; Abhay is the 7th Arnala-class ASW-SWC launched by GRSE/L&T; and Adamya & Akshar are Indian Coast Guard Fast Patrol Vessels built by Goa Shipyard Limited."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Shipbuilding & Coastal Security"
     },
     {
       "id": "oct-2026-045",
-      "topic": "International Relations & Defence",
+      "topic": "International Relations",
       "publicationDate": "2026-10-25",
       "originalSource": "MEA / PIB",
       "relatedOfficialDocuments": "7th India-Germany Intergovernmental Consultations (IGC)",
@@ -9472,11 +9885,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. The 7th IGC produced major agreements on classified defence information, MLAT, green hydrogen, and skilled labour mobility (90,000 visas), alongside the Goa naval engagement."
-      }
+      },
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Defence"
     },
     {
       "id": "oct-2026-046",
-      "topic": "Geography & Disaster Management",
+      "topic": "Geography & Disasters",
       "publicationDate": "2026-10-25",
       "originalSource": "India Meteorological Department (IMD) & NDMA",
       "relatedOfficialDocuments": "WMO / PTCS North Indian Ocean Tropical Cyclone Naming List",
@@ -9525,11 +9940,12 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 0,
         "explanation": "Statements 1 and 2 are correct. Statement 3 is incorrect because Bhitarkanika National Park (Odisha) is located at the estuary of the Brahmani, Baitarani, and Dhamra rivers (not Godavari and Krishna, which are in Andhra Pradesh and host Coringa wildlife sanctuary)."
-      }
+      },
+      "topicColor": "#0369a1"
     },
     {
       "id": "oct-2026-047",
-      "topic": "Environment & Biodiversity (COP16)",
+      "topic": "Environment & Ecology",
       "publicationDate": "2026-10-29",
       "originalSource": "MoEFCC / UN Convention on Biological Diversity (CBD)",
       "relatedOfficialDocuments": "Updated National Biodiversity Strategy and Action Plan (NBSAP 2024–2030) & Cali Fund",
@@ -9578,11 +9994,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. CBD COP16 in Cali, Colombia established the Cali Fund for DSI benefit-sharing, created a permanent body for Indigenous Peoples under Article 8(j), and saw India release its updated NBSAP (23 targets)."
-      }
+      },
+      "topicColor": "#059669",
+      "subtopic": "Environment & Biodiversity (COP16)"
     },
     {
       "id": "oct-2026-048",
-      "topic": "Military Exercises & Maritime Security",
+      "topic": "Defence & Security",
       "publicationDate": "2026-10-18",
       "originalSource": "PIB / Indian Navy",
       "relatedOfficialDocuments": "Exercise Naseem Al Bahr (14th Edition)",
@@ -9630,11 +10048,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 2,
         "explanation": "Exercise Naseem Al Bahr (\"Sea Breeze\") is the biennial bilateral naval exercise between the Indian Navy and the Royal Navy of Oman (instituted in 1993). Notice: Zayed Talwar is with UAE, Al-Mohed Al-Hindi is with Saudi Arabia, and Za'ir-Al-Bahr is with Qatar."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Military Exercises & Maritime Security"
     },
     {
       "id": "oct-2026-049",
-      "topic": "Polity, Governance & Social Welfare",
+      "topic": "Polity & Governance",
       "publicationDate": "2026-10-29",
       "originalSource": "PIB / Ministry of Health & Family Welfare",
       "relatedOfficialDocuments": "Ayushman Vay Vandana Card (AB-PMJAY Expansion) & U-WIN Portal",
@@ -9683,11 +10103,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 1,
         "explanation": "Statement 1 is incorrect because the coverage for senior citizens aged 70 years and above is UNIVERSAL—there is NO income ceiling or socio-economic restriction. Statements 2 and 3 are correct."
-      }
+      },
+      "topicColor": "#4f46e5",
+      "subtopic": "Polity, Governance & Social Welfare"
     },
     {
       "id": "oct-2026-050",
-      "topic": "Polity & Finance Commission",
+      "topic": "Polity & Governance",
       "publicationDate": "2026-10-29",
       "originalSource": "Ministry of Finance / NITI Aayog",
       "relatedOfficialDocuments": "16th Finance Commission & 60th GST Council Updates",
@@ -9738,11 +10160,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. The 16th Finance Commission, chaired by Dr. Arvind Panagariya, covers the 2026–2031 award cycle under Article 280 and includes reviewing disaster management financing (NDRF/SDRF) in its Terms of Reference."
-      }
+      },
+      "topicColor": "#4f46e5",
+      "subtopic": "Polity & Finance Commission"
     },
     {
       "id": "oct-2026-051",
-      "topic": "International Relations & Global Leadership",
+      "topic": "International Relations",
       "publicationDate": "2026-10-22",
       "originalSource": "International Diplomatic Updates / MEA",
       "relatedOfficialDocuments": "ASEAN-India Comprehensive Strategic Partnership",
@@ -9790,11 +10214,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 0,
         "explanation": "Statements 1 and 2 are correct. Statement 3 is incorrect because India gifted the Khukri-class missile corvette INS Kirpan to the Vietnam People's Navy (not Indonesia)."
-      }
+      },
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Global Leadership"
     },
     {
       "id": "oct-2026-052",
-      "topic": "Sports & International Honours",
+      "topic": "Sports",
       "publicationDate": "2026-10-28",
       "originalSource": "France Football / International Sports Desk",
       "relatedOfficialDocuments": "68th Ballon d'Or, ICC Women's T20 WC & Sultan of Johor Cup",
@@ -9845,13 +10271,15 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. Rodri and Aitana Bonmatí swept the 68th Ballon d'Or; New Zealand won their first Women's T20 World Cup in Dubai; and Great Britain (Gold), Australia (Silver), and India (Bronze) topped the 12th Sultan of Johor Cup."
-      }
+      },
+      "topicColor": "#0d9488",
+      "subtopic": "Sports & International Honours"
     }
   ],
   "November 2026": [
     {
       "id": "nov-2026-045",
-      "topic": "Appointments, Culture & Literature",
+      "topic": "Awards & Appointments",
       "publicationDate": "2026-11-25",
       "originalSource": "ADB / Cultural & Literary Bodies",
       "relatedOfficialDocuments": "ADB Chief Economist Karthik Muralidharan, 100th Marathi Sahitya Sammelan & Shillong Cherry Blossom Festival 2026",
@@ -9899,11 +10327,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 1,
         "explanation": "Indian-origin development economist Karthik Muralidharan was appointed Chief Economist of the Asian Development Bank (ADB, HQ: Manila) in November 2026."
-      }
+      },
+      "topicColor": "#6d28d9",
+      "subtopic": "Appointments, Culture & Literature"
     },
     {
       "id": "nov-2026-044",
-      "topic": "Science, Health & Disaster Management",
+      "topic": "Geography & Disasters",
       "publicationDate": "2026-11-29",
       "originalSource": "IMD / PIB / Ministry of Health",
       "relatedOfficialDocuments": "Cyclone 'Akvan' Landfall (Gopalpur, Odisha), 1 Crore HPV Vaccine Milestone, Indigenous H5N1 Vaccine & Bhupen Hazarika Centenary",
@@ -9951,11 +10381,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 1,
         "explanation": "Cyclone 'Akvan' made landfall near Gopalpur on the Odisha coast in late November 2026, prompting rapid IMD/NDRF/state evacuation measures."
-      }
+      },
+      "topicColor": "#0369a1",
+      "subtopic": "Science, Health & Disaster Management"
     },
     {
       "id": "nov-2026-043",
-      "topic": "Sports & Youth Movement",
+      "topic": "Sports",
       "publicationDate": "2026-11-29",
       "originalSource": "FIDE / BWF / PIB (Ministry of Youth Affairs & Sports)",
       "relatedOfficialDocuments": "World Chess Championship 2026 (Geneva), Syed Modi India International 2026 (Lucknow) & 100th Fit India Sundays on Cycle (Nov 29)",
@@ -10003,11 +10435,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 2,
         "explanation": "In the 2026 FIDE World Chess Championship in Geneva, defending champion D. Gukesh (India) is facing 20-year-old challenger Javokhir Sindarov of Uzbekistan."
-      }
+      },
+      "topicColor": "#0d9488",
+      "subtopic": "Sports & Youth Movement"
     },
     {
       "id": "nov-2026-042",
-      "topic": "Awards, Cinema & Global Honours",
+      "topic": "Awards & Appointments",
       "publicationDate": "2026-11-28",
       "originalSource": "PIB / IFFI Goa / Indira Gandhi Memorial Trust",
       "relatedOfficialDocuments": "57th IFFI Goa (Nov 20–28), 75th Miss Universe 2026 & Indira Gandhi Prize for Peace, Disarmament and Development",
@@ -10055,11 +10489,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 1,
         "explanation": "The Portuguese-French drama film 'Aquí', directed by Tiago Guedes and produced by Paulo Branco, won the Golden Peacock for Best Film at the 57th IFFI in Goa (Nov 20–28, 2026)."
-      }
+      },
+      "topicColor": "#6d28d9",
+      "subtopic": "Awards, Cinema & Global Honours"
     },
     {
       "id": "nov-2026-041",
-      "topic": "Tribal Welfare, Governance & Important Days",
+      "topic": "Important Days & Themes",
       "publicationDate": "2026-11-19",
       "originalSource": "PIB / Ministry of Tribal Affairs / PCI / Ministry of Jal Shakti",
       "relatedOfficialDocuments": "Janjatiya Gaurav Divas (Nov 15), National Press Day (Nov 16) & World Toilet Day (Nov 19, 2026)",
@@ -10107,11 +10543,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. Nov 15 honours Birsa Munda and Jharkhand's formation (2000); Nov 16 marked National Press Day under PCI's theme 'Journalism: Populist or Responsible'; and Nov 19 launched India's SSGB campaign."
-      }
+      },
+      "topicColor": "#ec4899",
+      "subtopic": "Tribal Welfare, Governance & Important Days"
     },
     {
       "id": "nov-2026-040",
-      "topic": "Agriculture, Economy & National Awards",
+      "topic": "Economy & Finance",
       "publicationDate": "2026-11-26",
       "originalSource": "PIB / Ministry of Fisheries, Animal Husbandry & Dairying",
       "relatedOfficialDocuments": "National Milk Day 2026 & National Gopal Ratna Awards 2026 (Patna, Bihar)",
@@ -10159,11 +10597,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 1,
         "explanation": "Conferred by the Department of Animal Husbandry and Dairying (DAHD) on National Milk Day (Dr. Verghese Kurien's birth anniversary), the National Gopal Ratna Awards honour top dairy farmers rearing indigenous bovine breeds, dairy cooperatives/FPOs, and Artificial Insemination Technicians."
-      }
+      },
+      "topicColor": "#0891b2",
+      "subtopic": "Agriculture, Economy & National Awards"
     },
     {
       "id": "nov-2026-039",
-      "topic": "Indian Polity & Constitutional Heritage",
+      "topic": "Polity & Governance",
       "publicationDate": "2026-11-26",
       "originalSource": "PIB / Supreme Court of India / Ministry of Parliamentary Affairs",
       "relatedOfficialDocuments": "77th Constitution Day (Samvidhan Diwas — Nov 26, 2026) & Address by 53rd CJI Justice Surya Kant",
@@ -10211,11 +10651,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. The Constitution was adopted on Nov 26, 1949 (77th anniversary in 2026); Samvidhan Diwas was notified in 2015; and Justice Surya Kant is the 53rd Chief Justice of India."
-      }
+      },
+      "topicColor": "#4f46e5",
+      "subtopic": "Indian Polity & Constitutional Heritage"
     },
     {
       "id": "nov-2026-038",
-      "topic": "Economy, Trade & Monetary Policy",
+      "topic": "Economy & Finance",
       "publicationDate": "2026-11-27",
       "originalSource": "RBI / PIB / Ministry of Commerce",
       "relatedOfficialDocuments": "India–New Zealand FTA Implementation (Nov 16) & RBI Governor Sanjay Malhotra Address at SME Finance Summit (Nov 27)",
@@ -10263,11 +10705,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 1,
         "explanation": "The India–New Zealand Free Trade Agreement (FTA) entered into force on October 20, 2026, received New Zealand Parliamentary clearance in November 2026, and rolled out expanded post-study work rights for Indian graduates on November 16, 2026."
-      }
+      },
+      "topicColor": "#0891b2",
+      "subtopic": "Economy, Trade & Monetary Policy"
     },
     {
       "id": "nov-2026-037",
-      "topic": "International Relations & Bilateral Diplomacy",
+      "topic": "International Relations",
       "publicationDate": "2026-11-23",
       "originalSource": "MEA / PMO India",
       "relatedOfficialDocuments": "PM Modi State Visit to Manila, Philippines (Nov 16–17) & Nepal PM Balendra Shah Visit to India (Nov 22–23)",
@@ -10315,11 +10759,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 1,
         "explanation": "Prime Minister Narendra Modi visited Manila, Philippines (Nov 16–17, 2026) and subsequently hosted Nepal's Prime Minister Balendra Shah on a state visit to India on November 22–23, 2026."
-      }
+      },
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Bilateral Diplomacy"
     },
     {
       "id": "nov-2026-036",
-      "topic": "Environment, Climate Diplomacy & Summits",
+      "topic": "Environment & Ecology",
       "publicationDate": "2026-11-22",
       "originalSource": "UNFCCC / PIB (MoEFCC)",
       "relatedOfficialDocuments": "UNFCCC COP31 Summit in Antalya, Türkiye (Nov 9–22, 2026) & Climate Change Performance Index (CCPI) 2027",
@@ -10367,11 +10813,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. COP31 in Antalya (Nov 9–22, 2026) ended without a cover consensus; India championed Big Cat Conservation and country-specific Just Transition; and India ranked 28th in CCPI 2027."
-      }
+      },
+      "topicColor": "#059669",
+      "subtopic": "Environment, Climate Diplomacy & Summits"
     },
     {
       "id": "nov-2026-035",
-      "topic": "Armed Forces Milestones & Defence R&D",
+      "topic": "Defence & Security",
       "publicationDate": "2026-11-29",
       "originalSource": "PIB / Ministry of Defence",
       "relatedOfficialDocuments": "INA Ezhimala POP (Nov 28), 151st NDA POP & 15th DIAT Convocation (Nov 29), 66th NDC Valedictory (Nov 26) & Pralay Trial",
@@ -10419,11 +10867,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 2,
         "explanation": "On November 29, 2026, Raksha Mantri Rajnath Singh addressed the 15th Convocation of the Defence Institute of Advanced Technology (DIAT) in Pune and laid the foundation stone for a new Academic Block."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Armed Forces Milestones & Defence R&D"
     },
     {
       "id": "nov-2026-034",
-      "topic": "Defence Acquisitions & Naval Modernisation",
+      "topic": "Defence & Security",
       "publicationDate": "2026-11-18",
       "originalSource": "PIB / Ministry of Defence",
       "relatedOfficialDocuments": "MoD Contracts for 8 Next-Generation Corvettes (₹53,866.50 Cr), Barak Upgrade (₹1,976.40 Cr) & Draft DAP 2026",
@@ -10471,11 +10921,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. GRSE (5) and GSL (3) are building the 8 NGCs under a ₹53,866.50 Cr contract; MoD signed the ₹1,976.40 Cr Barak upgrade deal with IAI on Nov 18, 2026; and Draft DAP 2026 proposes raising Buy (Indian-IDDM) indigenous content to 60%."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Acquisitions & Naval Modernisation"
     },
     {
       "id": "nov-2026-033",
-      "topic": "Bilateral Military Exercises",
+      "topic": "Defence & Security",
       "publicationDate": "2026-11-19",
       "originalSource": "PIB / Ministry of Defence",
       "relatedOfficialDocuments": "6th Edition of India–Malaysia Joint Military Exercise 'HARIMAU SHAKTI 2026'",
@@ -10522,11 +10974,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 1,
         "explanation": "Harimau Shakti is the bilateral Army exercise between India and Malaysia ('Harimau' means Tiger in Malay). Its 6th edition was held in Ipoh, Malaysia from November 19 to 30, 2026."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Bilateral Military Exercises"
     },
     {
       "id": "nov-2026-032",
-      "topic": "Bilateral Military Exercises",
+      "topic": "Defence & Security",
       "publicationDate": "2026-11-26",
       "originalSource": "PIB / Ministry of Defence",
       "relatedOfficialDocuments": "12th Edition of India–Sri Lanka Joint Military Exercise 'MITRA SHAKTI 2026'",
@@ -10573,11 +11027,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 1,
         "explanation": "Pairs 1 and 2 are correctly matched: Mitra Shakti (India–Sri Lanka, Nov 13–26 at Maduru Oya) and Harimau Shakti (India–Malaysia, Nov 19–30 at Ipoh). Pair 3 is incorrect because Garud Shakti is conducted between India and Indonesia (India–Thailand is Exercise Maitree)."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Bilateral Military Exercises"
     },
     {
       "id": "nov-2026-031",
-      "topic": "Coastal Defence & Naval Operations",
+      "topic": "Defence & Security",
       "publicationDate": "2026-11-19",
       "originalSource": "PIB / Indian Navy",
       "relatedOfficialDocuments": "5th Edition of Pan-India Coastal Defence Exercise 'Sea Vigil-26'",
@@ -10625,11 +11081,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. Sea Vigil-26 (5th edition, Nov 11–19, 2026) spanned India's entire coastline and EEZ in two phases (CDSRE + Sea Phase) as a multi-agency coastal security validation ahead of TROPEX."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Coastal Defence & Naval Operations"
     },
     {
       "id": "nov-2026-030",
-      "topic": "National Education Day, Broadcasting Heritage & Modern History",
+      "topic": "Important Days & Themes",
       "publicationDate": "2026-11-12",
       "originalSource": "PIB / Ministry of Education & Ministry of Information and Broadcasting",
       "relatedOfficialDocuments": "National Education Day (Nov 11 — Maulana Abul Kalam Azad) & Public Service Broadcasting Day (Nov 12 — Mahatma Gandhi's 1947 AIR Address)",
@@ -10677,15 +11135,17 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. Maulana Abul Kalam Azad (National Education Day, Nov 11) edited Al-Hilal, wrote India Wins Freedom, was the youngest INC President in 1923 (and longest-serving from 1940–46), and established IIT Kharagpur, UGC, and ICCR; while Nov 12 commemorates Mahatma Gandhi's 1947 live AIR address to refugees at Kurukshetra."
-      }
+      },
+      "topicColor": "#ec4899",
+      "subtopic": "National Education Day, Broadcasting Heritage & Modern History"
     },
     {
       "id": "nov-2026-029",
-      "topic": "Sports, Literature Awards & Global Honours",
+      "topic": "Sports",
       "publicationDate": "2026-11-12",
       "originalSource": "FIDE / IBSF / Booker Prize Foundation",
       "relatedOfficialDocuments": "Booker Prize 2026 ('Orbital' by Samantha Harvey), Pankaj Advani's 28th World Billiards Title (Doha) & Arjun Erigaisi Crossing 2800 FIDE ELO",
-      "text": "Between November 8 and 12, 2026, three major international cultural and sporting milestones were recorded: (1) British author **Samantha Harvey** won the **2026 Booker Prize** for her space-station novel ***'Orbital'***; (2) Indian cueist **Pankaj Advani** clinched his **28th World Title** at the **IBSF World Billiards Championship in Doha, Qatar**; and (3) Grandmaster **Arjun Erigaisi** became only the **second Indian in history** (after **Viswanathan Anand**) to breach the elite **2800 FIDE Classical Chess Rating** barrier as **Aravindh Chithambaram** won the **Chennai Grand Masters 2026**.",
+      "text": "Key 2026 literary and sporting milestones include **M. John Harrison** winning the **2026 Booker Prize** for *The End of Everything* (becoming at 81 the oldest winner & first sci-fi author), **Harry Kane** and **Alexia Putellas** winning the **2026 Ballon d'Or**, **Pankaj Advani** clinching his **28th career World Title** (IBSF Billiards, Doha), and **Arjun Erigaisi** breaching **2800 FIDE ELO**.",
       "details": {
         "winner": "Samantha Harvey (Booker Prize), Pankaj Advani (28th World Title) & Arjun Erigaisi (2800 ELO)",
         "award": "Booker Prize 2026 ('Orbital'), IBSF World Billiards Title & 2800 FIDE Rating Milestone",
@@ -10699,7 +11159,7 @@ window.CURRENT_AFFAIRS_DB = {
       ],
       "institutionalContext": "Consolidates India's Golden Era in Chess (following the historic Open & Women's Double Gold at the 45th Chess Olympiad in Budapest and D. Gukesh's World Championship challenge against Ding Liren in Singapore).",
       "strategicImportance": "High-yield AFCAT, CDS, and NDA questions on Books & Authors (*Orbital* — Samantha Harvey) and Sports Personalities (Pankaj Advani, Arjun Erigaisi, Aravindh Chithambaram, Sanju Samson).",
-      "quickSummary": "British author <mark class=\"exam-target\">Samantha Harvey</mark> won the <mark class=\"exam-target\">Booker Prize</mark> for her ISS novel <mark class=\"exam-target\">'Orbital'</mark>; <mark class=\"exam-target\">Pankaj Advani</mark> won his <mark class=\"exam-target\">28th World Billiards Title</mark> in Doha; and GM <mark class=\"exam-target\">Arjun Erigaisi</mark> became only the 2nd Indian after Viswanathan Anand to cross the <mark class=\"exam-target\">2800 FIDE ELO</mark> barrier.",
+      "quickSummary": "<strong>M. John Harrison</strong> won the <mark class=\"exam-target\">2026 Booker Prize</mark> (<em>The End of Everything</em>); <strong>Harry Kane &amp; Alexia Putellas</strong> won the <mark class=\"exam-target\">2026 Ballon d'Or</mark>; <mark class=\"exam-target\">Pankaj Advani</mark> won his 28th World Title.",
       "detailedAnalysis": "Keep the two Booker Prizes distinct for exams: (1) The **Booker Prize** (for original English fiction published in the UK/Ireland) was won by **Samantha Harvey** for ***Orbital*** (Nov 2026; Indian-origin winners in history include Salman Rushdie for *Midnight's Children*, Arundhati Roy for *The God of Small Things*, Kiran Desai for *The Inheritance of Loss*, and Aravind Adiga for *The White Tiger*); whereas (2) The **International Booker Prize** (for fiction translated into English) was won by German author **Jenny Erpenbeck** (translated by Michael Hofmann) for ***Kairos*** (and in 2022 by **Geetanjali Shree** & Daisy Rockwell for the Hindi classic ***Tomb of Sand / Ret Samadhi***).",
       "backgroundContext": "Meanwhile, Bihar hosted the **Women's Asian Champions Trophy Hockey 2026** at the newly built **Rajgir Sports Complex** (Nov 11–20), featuring mascot ***'Gudiya'*** (inspired by the endangered State Bird of Bihar, the **House Sparrow**).",
       "stakeholders": [
@@ -10720,20 +11180,22 @@ window.CURRENT_AFFAIRS_DB = {
         "UPSC": "Medium"
       },
       "mcq": {
-        "question": "Consider the following statements regarding major literary and sporting achievements in November 2026:\n1. British author Samantha Harvey won the Booker Prize for her novel \"Orbital\", which follows six astronauts aboard the International Space Station over a single 24-hour period.\n2. Indian cueist Pankaj Advani clinched his 28th career World Title by winning the IBSF World Billiards Championship in Doha, Qatar.\n3. Grandmaster Arjun Erigaisi became only the second Indian chess player in history after Viswanathan Anand to cross the 2800 FIDE Classical ELO rating mark.\nWhich of the statements given above are correct?",
+        "question": "Who won the 2026 Booker Prize for the novel \"The End of Everything\", becoming both the oldest-ever recipient (81) and the first science-fiction writer to win?",
         "options": [
-          "1 and 2 only",
-          "2 and 3 only",
-          "1 and 3 only",
-          "1, 2 and 3"
+          "Samantha Harvey",
+          "M. John Harrison",
+          "Anne Carson",
+          "Paul Lynch"
         ],
-        "correct": 3,
-        "explanation": "All three statements are correct. Samantha Harvey won the Booker Prize for 'Orbital', Pankaj Advani won his 28th World Title at the IBSF World Billiards Championship in Doha, and Arjun Erigaisi became only the 2nd Indian after Viswanathan Anand to breach the 2800 FIDE ELO rating barrier."
-      }
+        "correct": 1,
+        "explanation": "British author M. John Harrison won the 2026 Booker Prize for The End of Everything."
+      },
+      "topicColor": "#0d9488",
+      "subtopic": "Sports, Literature Awards & Global Honours"
     },
     {
       "id": "nov-2026-028",
-      "topic": "Indian Polity, Rule of Law & Fundamental Rights",
+      "topic": "Polity & Governance",
       "publicationDate": "2026-11-12",
       "originalSource": "Supreme Court of India",
       "relatedOfficialDocuments": "Supreme Court Pan-India Guidelines Against 'Bulldozer Justice' (In Re: Directions in the Matter of Demolition of Structures — Articles 14, 21 & 142)",
@@ -10779,11 +11241,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. The Supreme Court invoked Article 142, the Doctrine of Separation of Powers, and the Right to Shelter under Article 21 to prohibit punitive demolitions without a 15-day show-cause notice and due process."
-      }
+      },
+      "topicColor": "#4f46e5",
+      "subtopic": "Indian Polity, Rule of Law & Fundamental Rights"
     },
     {
       "id": "nov-2026-027",
-      "topic": "Armed Forces Institutional Structure & AFCAT 1 2027",
+      "topic": "Defence & Security",
       "publicationDate": "2026-11-12",
       "originalSource": "Indian Air Force (IAF) / CDAC",
       "relatedOfficialDocuments": "Release of AFCAT 01/2027 Official Notification & Indian Air Force Operational Commands Architecture",
@@ -10832,11 +11296,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 1,
         "explanation": "Only two pairs (1 and 2) are correctly matched: Central Air Command is at Prayagraj and Eastern Air Command is at Shillong. Pairs 3 and 4 are interchanged: the IAF Maintenance Command is headquartered at Nagpur (Maharashtra), while the Training Command is headquartered at Bengaluru (Karnataka)."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Armed Forces Institutional Structure & AFCAT 1 2027"
     },
     {
       "id": "nov-2026-026",
-      "topic": "International Relations & Strategic Trade Corridors",
+      "topic": "International Relations",
       "publicationDate": "2026-11-12",
       "originalSource": "Ministry of External Affairs (MEA)",
       "relatedOfficialDocuments": "25th India–Russia IRIGC-TEC Session (New Delhi) & Opening of India's 4th Consulate in Brisbane, Australia",
@@ -10883,15 +11349,17 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 0,
         "explanation": "Statements 1 and 2 are correct. Statement 3 is incorrect because the Chennai–Vladivostok Eastern Maritime Corridor (EMC) sails eastwards through the Bay of Bengal, Strait of Malacca, South China Sea, and Sea of Japan to Russia's Pacific port of Vladivostok (bypassing the Suez/Mediterranean route)."
-      }
+      },
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Strategic Trade Corridors"
     },
     {
       "id": "nov-2026-025",
-      "topic": "Environment, Climate Finance & Global Summits",
+      "topic": "Environment & Ecology",
       "publicationDate": "2026-11-11",
       "originalSource": "UNFCCC / Ministry of Environment, Forest and Climate Change (MoEFCC)",
       "relatedOfficialDocuments": "29th UNFCCC Climate Summit (COP29) in Baku, Azerbaijan — New Collective Quantified Goal (NCQG) & Article 6 Carbon Markets",
-      "text": "The **29th Conference of the Parties (COP29)** to the **UN Framework Convention on Climate Change (UNFCCC)** commenced on **November 11, 2026** in **Baku, Azerbaijan** (Nov 11–22) under the theme **\"In Solidarity for a Green World\"**, focusing on the **New Collective Quantified Goal (NCQG)** on climate finance and operationalizing global carbon markets under **Article 6 of the Paris Agreement**.",
+      "text": "The **31st UN Climate Change Conference (UNFCCC COP31)** took place in **Antalya, Türkiye** (**November 9–22, 2026**), where India and Sweden (joined by Brazil) launched **LeadIT 3.0** and India championed **Big Cat Conservation** and a country-specific Just Transition Mechanism.",
       "details": {
         "winner": "UNFCCC COP29 Presidency (Baku, Azerbaijan — President Mukhtar Babayev)",
         "award": "'Finance COP' — NCQG Climate Finance & Article 6 Carbon Trading Rules",
@@ -10906,7 +11374,7 @@ window.CURRENT_AFFAIRS_DB = {
       ],
       "institutionalContext": "Completes the 2026 'Rio Trio' of COP summits deriving from the 1992 Rio Earth Summit: **CBD COP16 (Cali, Colombia)**, **UNFCCC COP29 (Baku, Azerbaijan)**, and **UNCCD COP16 (Riyadh, Saudi Arabia)**.",
       "strategicImportance": "Guaranteed Environment + World Geography question for UPSC Prelims, CDS, NDA, and CAPF.",
-      "quickSummary": "<mark class=\"exam-target\">UNFCCC COP29</mark> ('Finance COP') opened in <mark class=\"exam-target\">Baku, Azerbaijan</mark> (on the <mark class=\"exam-target\">Caspian Sea</mark>) to negotiate the <mark class=\"exam-target\">New Collective Quantified Goal (NCQG)</mark> on climate finance and operationalize <mark class=\"exam-target\">Article 6.4</mark> UN global carbon markets.",
+      "quickSummary": "<mark class=\"exam-target\">UNFCCC COP31</mark> took place in <mark class=\"exam-target\">Antalya, Türkiye</mark> (Nov 9–22, 2026), where India and Sweden launched <mark class=\"exam-target\">LeadIT 3.0</mark>.",
       "detailedAnalysis": "Memorize the **'Rio Trio' COP Host Cities** and key mechanisms for CDS/NDA/CAPF: (1) **UNCBD COP16** — **Cali, Colombia** (*Cali Fund* for Digital Sequence Information); (2) **UNFCCC COP29** — **Baku, Azerbaijan** (*NCQG Climate Finance* & *Article 6 Carbon Markets*; after Dubai COP28 launched the *Loss and Damage Fund* hosted by the World Bank); and (3) **UNCCD COP16** — **Riyadh, Saudi Arabia** (Combating Desertification & Drought Resilience).",
       "backgroundContext": "India is simultaneously operationalizing its domestic **Carbon Credit Trading Scheme (CCTS)** notified by the Ministry of Power and Bureau of Energy Efficiency (BEE) under the Energy Conservation (Amendment) Act, 2022.",
       "stakeholders": [
@@ -10927,20 +11395,22 @@ window.CURRENT_AFFAIRS_DB = {
         "UPSC": "High"
       },
       "mcq": {
-        "question": "Consider the following statements regarding the 29th UNFCCC Climate Change Conference (COP29) held in November 2026:\n1. It was hosted in Baku, Azerbaijan, a city located on the western coast of the Caspian Sea.\n2. Dubbed the \"Finance COP\", its central agenda was establishing the New Collective Quantified Goal (NCQG) on climate finance to replace the earlier $100 billion-a-year pledge by developed nations.\n3. Article 6 of the Paris Agreement, whose centralized crediting rules were approved at COP29, deals with international carbon market mechanisms and the trading of carbon credits.\nWhich of the statements given above are correct?",
+        "question": "Where was the 31st UN Climate Change Conference (UNFCCC COP31) hosted in November 2026, where India and Sweden launched LeadIT 3.0?",
         "options": [
-          "1 and 2 only",
-          "2 and 3 only",
-          "1 and 3 only",
-          "1, 2 and 3"
+          "Baku, Azerbaijan",
+          "Antalya, Türkiye",
+          "Belém, Brazil",
+          "Cali, Colombia"
         ],
-        "correct": 3,
-        "explanation": "All three statements are correct. COP29 was hosted in Baku, Azerbaijan (on the Caspian Sea), centered on the New Collective Quantified Goal (NCQG) on climate finance, and operationalized global carbon market rules under Article 6 (6.2 and 6.4) of the Paris Agreement."
-      }
+        "correct": 1,
+        "explanation": "UNFCCC COP31 was held in Antalya, Türkiye (Nov 9–22, 2026), where India and Sweden launched LeadIT 3.0."
+      },
+      "topicColor": "#059669",
+      "subtopic": "Environment, Climate Finance & Global Summits"
     },
     {
       "id": "nov-2026-024",
-      "topic": "Indian Polity & Fundamental Rights (Article 30)",
+      "topic": "Polity & Governance",
       "publicationDate": "2026-11-08",
       "originalSource": "Supreme Court of India",
       "relatedOfficialDocuments": "7-Judge Constitution Bench Judgment in Aligarh Muslim University v. Naresh Agarwal (Article 30 Minority Educational Institutions)",
@@ -10988,11 +11458,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 0,
         "explanation": "Statements 1 and 2 are correct. Statement 3 is incorrect because the Constitution of India recognizes ONLY religious and linguistic minorities under Article 30(1) (not ethnic minorities) and does NOT define the term 'minority' or any numerical threshold."
-      }
+      },
+      "topicColor": "#4f46e5",
+      "subtopic": "Indian Polity & Fundamental Rights (Article 30)"
     },
     {
       "id": "nov-2026-023",
-      "topic": "Indian Polity, Judiciary & Constitutional Appointments",
+      "topic": "Polity & Governance",
       "publicationDate": "2026-11-11",
       "originalSource": "PIB / Rashtrapati Bhavan & Supreme Court of India",
       "relatedOfficialDocuments": "Oath-Taking of Justice Sanjiv Khanna as the 51st Chief Justice of India (Article 124) & National Legal Services Day (Nov 9)",
@@ -11041,11 +11513,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 2,
         "explanation": "Statements 1 and 3 are correct. Statement 2 is incorrect because the Constitution does NOT prescribe any fixed minimum tenure for the Chief Justice of India or Supreme Court judges; it only specifies that a judge holds office until attaining the age of 65 years under Article 124(2)."
-      }
+      },
+      "topicColor": "#4f46e5",
+      "subtopic": "Indian Polity, Judiciary & Constitutional Appointments"
     },
     {
       "id": "nov-2026-022",
-      "topic": "Tri-Service Exercises & Space Warfare",
+      "topic": "Defence & Security",
       "publicationDate": "2026-11-11",
       "originalSource": "PIB / HQ Integrated Defence Staff (HQ IDS) & Eastern Command",
       "relatedOfficialDocuments": "Exercise 'POORVI PRAHAR' (Eastern Theatre) & 1st Military Space Exercise 'ANTARIKSHA ABHYAS – 2026' (New Delhi)",
@@ -11092,11 +11566,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 2,
         "explanation": "Both statements 1 and 2 are correct. Antariksha Abhyas – 2026 (Nov 11–13) is India's maiden Tri-Service space war-game conducted by the Defence Space Agency under HQ IDS, while Poorvi Prahar (Nov 10–18) validated Tri-Service air-land-maritime sensor integration across the Eastern Theatre."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Tri-Service Exercises & Space Warfare"
     },
     {
       "id": "nov-2026-021",
-      "topic": "Defence Technology & Missile Systems",
+      "topic": "Defence & Security",
       "publicationDate": "2026-11-12",
       "originalSource": "PIB / Ministry of Defence & DRDO",
       "relatedOfficialDocuments": "Maiden Flight-Test of DRDO's Long Range Land Attack Cruise Missile (LRLACM) from ITR Chandipur",
@@ -11145,11 +11621,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 2,
         "explanation": "Statements 1 and 3 are correct. Statement 2 is incorrect because LRLACM is specifically designed for dual launch—both from mobile articulated ground launchers and from frontline Indian Navy warships using the Universal Vertical Launch Module (UVLM) system."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Technology & Missile Systems"
     },
     {
       "id": "nov-2026-020",
-      "topic": "Science, Health & Important Days",
+      "topic": "Important Days & Themes",
       "publicationDate": "2026-11-07",
       "originalSource": "PIB / Ministry of Health & Family Welfare / DST",
       "relatedOfficialDocuments": "National Cancer Awareness Day (Nov 7), Sir C.V. Raman's Birth Anniversary & World Tsunami Awareness Day (Nov 5)",
@@ -11198,11 +11676,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. November 7 marks both Marie Curie's birth anniversary (National Cancer Awareness Day) and Sir C.V. Raman's birth anniversary; NexCAR19 is India's indigenous CAR-T cell therapy; and the Raman Effect is the inelastic scattering of light."
-      }
+      },
+      "topicColor": "#ec4899",
+      "subtopic": "Science, Health & Important Days"
     },
     {
       "id": "nov-2026-019",
-      "topic": "Sports & Olympic Movement",
+      "topic": "Sports",
       "publicationDate": "2026-11-05",
       "originalSource": "Indian Olympic Association (IOA) / Ministry of Youth Affairs & Sports",
       "relatedOfficialDocuments": "India's Formal 'Letter of Intent' to IOC for Hosting the 2036 Summer Olympics & U-19 World Boxing Championships",
@@ -11251,11 +11731,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 2,
         "explanation": "Statements 1 and 3 are correct. Statement 2 is incorrect (reversed) because the 2028 Summer Olympics will be hosted in Los Angeles (USA), while the 2032 Summer Olympics will be hosted in Brisbane (Australia)."
-      }
+      },
+      "topicColor": "#0d9488",
+      "subtopic": "Sports & Olympic Movement"
     },
     {
       "id": "nov-2026-018",
-      "topic": "Personalities, Art & Culture",
+      "topic": "History, Art & Culture",
       "publicationDate": "2026-11-05",
       "originalSource": "PIB / Ministry of Culture",
       "relatedOfficialDocuments": "Demise of Padma Bhushan Folk Singer Dr. Sharda Sinha ('Bihar Kokila')",
@@ -11304,11 +11786,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 1,
         "explanation": "Dr. Sharda Sinha ('Bihar Kokila') was an iconic folk vocalist celebrated for her Maithili, Bhojpuri, and Magahi folk songs, particularly Chhath Puja devotional music. She was awarded the Padma Shri (1991) and Padma Bhushan (2018)."
-      }
+      },
+      "topicColor": "#92400e",
+      "subtopic": "Personalities, Art & Culture"
     },
     {
       "id": "nov-2026-017",
-      "topic": "Indian Polity, Judiciary & Education Law",
+      "topic": "Polity & Governance",
       "publicationDate": "2026-11-06",
       "originalSource": "Supreme Court of India",
       "relatedOfficialDocuments": "Supreme Court Rulings on UP Board of Madarsa Education Act, 2004 & LMV Driving Licence (5-Judge Constitution Bench)",
@@ -11355,11 +11839,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. Education was moved to the Concurrent List by the 42nd Amendment (1976); Kamil/Fazil higher degrees infringed the UGC Act under Entry 66 of the Union List; and the 5-Judge Bench upheld LMV licence validity for transport vehicles up to 7,500 kg."
-      }
+      },
+      "topicColor": "#4f46e5",
+      "subtopic": "Indian Polity, Judiciary & Education Law"
     },
     {
       "id": "nov-2026-016",
-      "topic": "Art, Culture & Soft Power Diplomacy",
+      "topic": "History, Art & Culture",
       "publicationDate": "2026-11-05",
       "originalSource": "PIB / Ministry of Culture",
       "relatedOfficialDocuments": "1st Asian Buddhist Summit (New Delhi) — 'Role of Buddha Dhamma in Strengthening Asia'",
@@ -11408,11 +11894,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 0,
         "explanation": "Statements 1 and 2 are correct. Statement 3 is incorrect because the Fourth Buddhist Council (which saw the formal division into Mahayana and Hinayana) was convened at Kundalvana in Kashmir under the patronage of Kushan Emperor Kanishka (presided over by Vasumitra), whereas the Third Council was held at Pataliputra under Ashoka."
-      }
+      },
+      "topicColor": "#92400e",
+      "subtopic": "Art, Culture & Soft Power Diplomacy"
     },
     {
       "id": "nov-2026-015",
-      "topic": "Space Technology & Sustainable Aerospace",
+      "topic": "Science & Technology",
       "publicationDate": "2026-11-05",
       "originalSource": "JAXA / Kyoto University & NASA",
       "relatedOfficialDocuments": "Launch of LignoSat — World's First Wooden Satellite",
@@ -11460,11 +11948,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 1,
         "explanation": "LignoSat is the world's first wooden satellite, developed in Japan by Kyoto University and Sumitomo Forestry using Honoki magnolia wood (assembled without screws or glue) so that it burns up cleanly on atmospheric re-entry without releasing ozone-depleting aluminium oxide particles."
-      }
+      },
+      "topicColor": "#d97706",
+      "subtopic": "Space Technology & Sustainable Aerospace"
     },
     {
       "id": "nov-2026-014",
-      "topic": "Space Technology & ISRO-ESA Cooperation",
+      "topic": "Science & Technology",
       "publicationDate": "2026-11-05",
       "originalSource": "ISRO / European Space Agency (ESA)",
       "relatedOfficialDocuments": "Arrival of ESA's Proba-3 Twin Solar Coronagraph Spacecraft at SDSC-SHAR Sriharikota (PSLV-C59)",
@@ -11512,11 +12002,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 0,
         "explanation": "Statements 1 and 2 are correct. Statement 3 is incorrect because Proba-3 operates in a Highly Elliptical Earth Orbit (600 km × 60,530 km), whereas Aditya-L1 is stationed in a Halo Orbit around Lagrange Point 1 (L1) (and James Webb Space Telescope is at L2)."
-      }
+      },
+      "topicColor": "#d97706",
+      "subtopic": "Space Technology & ISRO-ESA Cooperation"
     },
     {
       "id": "nov-2026-013",
-      "topic": "Government Schemes & Social Sector",
+      "topic": "Social Issues & Schemes",
       "publicationDate": "2026-11-06",
       "originalSource": "PIB / Union Cabinet & Ministry of Education",
       "relatedOfficialDocuments": "PM-Vidyalaxmi Scheme for Higher Education Loans (2024–25 to 2030–31)",
@@ -11565,11 +12057,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. PM-Vidyalaxmi (outlay ₹3,600 crore) covers 860 QHEIs, offering collateral-free/guarantor-free loans with a 75% sovereign credit guarantee up to ₹7.5 lakh and 3% interest subvention on loans up to ₹10 lakh for students with annual family income ≤ ₹8 lakh."
-      }
+      },
+      "topicColor": "#db2777",
+      "subtopic": "Government Schemes & Social Sector"
     },
     {
       "id": "nov-2026-012",
-      "topic": "Environment, Renewable Energy & International Summits",
+      "topic": "Environment & Ecology",
       "publicationDate": "2026-11-05",
       "originalSource": "PIB / Ministry of New and Renewable Energy (MNRE)",
       "relatedOfficialDocuments": "7th Session of the International Solar Alliance (ISA) Assembly (New Delhi)",
@@ -11618,11 +12112,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 2,
         "explanation": "Statements 1 and 3 are correct. Statement 2 is incorrect because following the 2020 Framework Agreement Amendment, membership in the ISA is open to ALL member states of the United Nations (including countries outside the Tropics)."
-      }
+      },
+      "topicColor": "#059669",
+      "subtopic": "Environment, Renewable Energy & International Summits"
     },
     {
       "id": "nov-2026-011",
-      "topic": "Indian Polity & Constitutional Law",
+      "topic": "Polity & Governance",
       "publicationDate": "2026-11-05",
       "originalSource": "Supreme Court of India",
       "relatedOfficialDocuments": "9-Judge Constitution Bench Judgment in Property Owners Association vs State of Maharashtra (Article 39(b) & Article 31C)",
@@ -11670,11 +12166,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 2,
         "explanation": "Statements 1 and 3 are correct. Statement 2 is incorrect because the 9-Judge Bench ruled by an 8:1 majority that NOT every privately owned property can be treated as a 'material resource of the community' under Article 39(b); it depends on scarcity, nature of the resource, community impact, and the Public Trust Doctrine."
-      }
+      },
+      "topicColor": "#4f46e5",
+      "subtopic": "Indian Polity & Constitutional Law"
     },
     {
       "id": "nov-2026-010",
-      "topic": "International Relations & Global Geopolitics",
+      "topic": "International Relations",
       "publicationDate": "2026-11-06",
       "originalSource": "International Diplomatic Desk / MEA",
       "relatedOfficialDocuments": "47th Presidential Election of the United States & India-US Strategic Partnership",
@@ -11722,11 +12220,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. Grover Cleveland (22nd & 24th) and Donald Trump (45th & 47th) are the only two US Presidents to win non-consecutive terms; the 4 foundational pacts in chronological order are GSOMIA, LEMOA, COMCASA, and BECA; and SOSA was signed in August 2026."
-      }
+      },
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Global Geopolitics"
     },
     {
       "id": "nov-2026-009",
-      "topic": "Defence Indigenisation & Small Arms",
+      "topic": "Defence & Security",
       "publicationDate": "2026-11-05",
       "originalSource": "Indian Army / DRDO",
       "relatedOfficialDocuments": "Induction of Indigenous 9x19mm 'Asmi' Machine Pistol into Northern Command",
@@ -11775,11 +12275,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. Asmi is an indigenous 9×19mm machine pistol designed by ARDE (Pune) and Lt Col Prasad Bansod, manufactured by Lokesh Machines (Hyderabad), and inducted into the Northern Command."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Defence Indigenisation & Small Arms"
     },
     {
       "id": "nov-2026-008",
-      "topic": "Naval Diplomacy & Indian Ocean Security",
+      "topic": "Defence & Security",
       "publicationDate": "2026-11-05",
       "originalSource": "PIB / Indian Navy",
       "relatedOfficialDocuments": "3rd Edition of MAHASAGAR High-Level Virtual Interaction",
@@ -11828,15 +12330,17 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. MAHASAGAR (Maritime Heads for Active Security And Growth for All in the Region) brought together India and 10 IOR littoral states (Bangladesh, Comoros, Kenya, Madagascar, Maldives, Mauritius, Mozambique, Seychelles, Sri Lanka, Tanzania) under the theme of Training Cooperation."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Naval Diplomacy & Indian Ocean Security"
     },
     {
       "id": "nov-2026-007",
-      "topic": "Military Exercises & QUAD Defence Cooperation",
-      "publicationDate": "2026-11-05",
+      "topic": "Defence & Security",
+      "publicationDate": "2026-11-01",
       "originalSource": "PIB / Ministry of Defence",
       "relatedOfficialDocuments": "3rd Edition of India-Australia Joint Military Exercise AUSTRAHIND 2026",
-      "text": "The **3rd edition** of the India–Australia Joint Military Exercise **AUSTRAHIND** was conducted in November 2026 at the **Foreign Training Node in Aundh (Pune), Maharashtra**, featuring the Indian Army's **DOGRA Regiment**, **Indian Air Force**, and the **Australian Army's 1st Combat Engineer Regiment**.",
+      "text": "The **5th edition** of the India–Australia Joint Military Exercise **AUSTRAHIND 2026** was conducted from **October 19 to November 1, 2026** at the **Foreign Training Node in Thiruvananthapuram, Kerala**, integrating land, sea, and air HADR and sub-conventional counter-terrorism drills under Chapter VII of the UN Mandate.",
       "details": {
         "winner": "Indian Army (DOGRA Regiment) & IAF + Australian Army (1st Brigade)",
         "award": "Exercise AUSTRAHIND 2026 (3rd Edition — Pune)",
@@ -11850,7 +12354,7 @@ window.CURRENT_AFFAIRS_DB = {
       ],
       "institutionalContext": "Operates under the India–Australia Comprehensive Strategic Partnership (2020) and Mutual Logistics Support Agreement (MLSA).",
       "strategicImportance": "High-yield question on QUAD bilateral exercises and participating regiments for CDS and NDA.",
-      "quickSummary": "The 3rd edition of the India–Australia Joint Military Exercise <mark class=\"exam-target\">AUSTRAHIND</mark> took place at <mark class=\"exam-target\">Aundh (Pune), Maharashtra</mark>, involving the <mark class=\"exam-target\">DOGRA Regiment</mark>, IAF, and the Australian Army's 1st Combat Engineer Regiment.",
+      "quickSummary": "The 5th edition of India–Australia Joint Military Exercise <mark class=\"exam-target\">AUSTRAHIND 2026</mark> took place at <mark class=\"exam-target\">Thiruvananthapuram, Kerala</mark> (Oct 19–Nov 1, 2026) with integrated land, sea, and air HADR drills.",
       "detailedAnalysis": "Exercise AUSTRAHIND is conducted in two phases: a combat conditioning and tactical training phase (including special heliborne operations, sniper fire, counter-drone drills, and raid operations), followed by a 48-hour joint validation phase simulating neutralization of terrorist hideouts in semi-urban environments.",
       "backgroundContext": "India and Australia also recently signed an Implementing Arrangement on Hydrography and Air-to-Air Refuelling between the Royal Australian Air Force (KC-30A MRTT) and the IAF.",
       "stakeholders": [
@@ -11871,20 +12375,22 @@ window.CURRENT_AFFAIRS_DB = {
         "UPSC": "Medium"
       },
       "mcq": {
-        "question": "Where was the 3rd edition of the India–Australia Joint Military Exercise \"AUSTRAHIND\" conducted in November 2026?",
+        "question": "Where was the 5th edition of the India–Australia Joint Military Exercise \"AUSTRAHIND 2026\" conducted from October 19 to November 1, 2026?",
         "options": [
           "Mahajan Field Firing Ranges, Rajasthan",
-          "Foreign Training Node, Aundh (Pune), Maharashtra",
-          "Chaubattia, Uttarakhand",
-          "Babina Cantonment, Uttar Pradesh"
+          "Foreign Training Node, Thiruvananthapuram, Kerala",
+          "Aundh, Pune",
+          "Chaubattia, Uttarakhand"
         ],
         "correct": 1,
-        "explanation": "The 3rd edition of Exercise AUSTRAHIND was conducted at the Foreign Training Node in Aundh (Pune), Maharashtra, featuring the Indian Army's DOGRA Regiment, IAF, and the Australian Army."
-      }
+        "explanation": "The 5th edition of Exercise AUSTRAHIND 2026 was held at the Foreign Training Node in Thiruvananthapuram, Kerala (Oct 19–Nov 1, 2026)."
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Military Exercises & QUAD Defence Cooperation"
     },
     {
       "id": "nov-2026-006",
-      "topic": "Military Exercises & Act East Policy",
+      "topic": "Defence & Security",
       "publicationDate": "2026-11-04",
       "originalSource": "PIB / Ministry of Defence",
       "relatedOfficialDocuments": "5th Edition of Vietnam-India Bilateral Army Exercise VINBAX 2026",
@@ -11933,11 +12439,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. The 5th edition of Exercise VINBAX 2026 was held at Ambala & Chandimandir, expanded for the first time to a bi-service (Army + Air Force) format, and focused on UN Peacekeeping engineering and medical tasks under Chapter VII."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Military Exercises & Act East Policy"
     },
     {
       "id": "nov-2026-005",
-      "topic": "Missile Technology & DRDO",
+      "topic": "Defence & Security",
       "publicationDate": "2026-11-02",
       "originalSource": "PIB / DRDO",
       "relatedOfficialDocuments": "Guided Pinaka Multi-Barrel Rocket Launcher (MBRL) System",
@@ -11986,11 +12494,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. Developed by ARDE (DRDO), Pinaka fires 12 rockets in 44 seconds per launcher (72 rockets per 6-launcher battery), its Guided Mk-II variant reaches 75+ km, and Armenia was its first export buyer."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Missile Technology & DRDO"
     },
     {
       "id": "nov-2026-004",
-      "topic": "Economy, Governance & Personalities",
+      "topic": "Economy & Finance",
       "publicationDate": "2026-11-01",
       "originalSource": "PIB / Prime Minister's Office",
       "relatedOfficialDocuments": "Bibek Debroy Committee on Indian Railways Restructuring (2015)",
@@ -12039,11 +12549,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All three statements are correct. Dr. Bibek Debroy chaired the EAC-PM, authored the landmark 2015 Railway Restructuring Report (ending the 1924 Acworth Committee separation of budgets), and translated the unabridged Mahabharata and major Puranas."
-      }
+      },
+      "topicColor": "#0891b2",
+      "subtopic": "Economy, Governance & Personalities"
     },
     {
       "id": "nov-2026-003",
-      "topic": "Space Technology & ISRO",
+      "topic": "Science & Technology",
       "publicationDate": "2026-11-01",
       "originalSource": "ISRO / Human Spaceflight Centre (HSFC)",
       "relatedOfficialDocuments": "Hab-1 Analog Space Mission (Leh, Ladakh)",
@@ -12093,11 +12605,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 0,
         "explanation": "Statements 1 and 2 are correct. Statement 3 is incorrect because Ladakh was chosen for its cold, arid, high-altitude desert environment, rocky/permafrost geology, low atmospheric pressure, and high UV radiation, which closely resemble Martian and Lunar conditions (not a tropical rainforest or Venus)."
-      }
+      },
+      "topicColor": "#d97706",
+      "subtopic": "Space Technology & ISRO"
     },
     {
       "id": "nov-2026-002",
-      "topic": "Military Exercises & Act East Policy",
+      "topic": "Defence & Security",
       "publicationDate": "2026-11-01",
       "originalSource": "PIB / Ministry of Defence",
       "relatedOfficialDocuments": "9th Edition of India-Indonesia Joint Special Forces Exercise GARUD SHAKTI",
@@ -12145,11 +12659,13 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 3,
         "explanation": "All four pairs are correctly matched! Examiners frequently use \"Garuda\" (India-France Air Force) vs \"Garud Shakti\" (India-Indonesia Special Forces) as a high-yield trap."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Military Exercises & Act East Policy"
     },
     {
       "id": "nov-2026-001",
-      "topic": "Military Exercises & Special Forces",
+      "topic": "Defence & Security",
       "publicationDate": "2026-11-02",
       "originalSource": "PIB / Ministry of Defence",
       "relatedOfficialDocuments": "15th Edition of India-US Joint Special Forces Exercise VAJRA PRAHAR",
@@ -12198,7 +12714,9 @@ window.CURRENT_AFFAIRS_DB = {
         ],
         "correct": 0,
         "explanation": "Statements 1 and 2 are correct. Statement 3 is incorrect because \"Exercise Sangam\" is a bilateral naval special forces exercise between the Indian Navy's MARCOS (Marine Commandos) and the US Navy SEALs (not France)."
-      }
+      },
+      "topicColor": "#dc2626",
+      "subtopic": "Military Exercises & Special Forces"
     },
     {
       "id": "nov-2026-feed-01",
@@ -12292,11 +12810,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "A primary concern is that states that have successfully controlled their population growth might lose their relative political weight if delimitation is based on recent population figures."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5"
     },
     {
       "id": "nov-2026-feed-02",
-      "topic": "Defence & Security, Economy",
+      "topic": "Defence & Security",
       "text": "Indian armed forces increasingly collaborate with startups to rapidly develop and procure advanced battlefield technology, boosting indigenous defence manufacturing.",
       "publicationDate": "2026-11-22",
       "originalSource": "Business Standard",
@@ -12388,11 +12907,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Startups are known for their agility, rapid prototyping, and ability to quickly develop innovative solutions."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Security, Economy"
     },
     {
       "id": "nov-2026-feed-03",
-      "topic": "Economy",
+      "topic": "Economy & Finance",
       "text": "RBI maintains repo rate at 5.25% and retains neutral stance amidst global uncertainties, focusing on inflation management and supporting economic growth.",
       "publicationDate": "2026-11-27",
       "originalSource": "DD News",
@@ -12480,11 +13001,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The repo rate is the rate at which the Reserve Bank of India lends money to commercial banks."
         }
-      ]
+      ],
+      "topicColor": "#0891b2"
     },
     {
       "id": "nov-2026-feed-04",
-      "topic": "International Relations, Defence & Security",
+      "topic": "International Relations",
       "text": "India and the European Union hold their 12th Foreign Policy and Security Consultations, reinforcing strategic partnership and cooperation on global issues.",
       "publicationDate": "2026-11-27",
       "originalSource": "Ministry of External Affairs, News On AIR",
@@ -12572,11 +13094,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The India-EU Strategic Partnership was established in 2004."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations, Defence & Security"
     },
     {
       "id": "nov-2026-feed-05",
-      "topic": "Economy, Government Schemes",
+      "topic": "Economy & Finance",
       "text": "Government and RBI boost MSME sector through enhanced procurement from SC/ST MSEs and strengthened credit infrastructure for global competitiveness.",
       "publicationDate": "2026-11-27",
       "originalSource": "PIB, BusinessLine",
@@ -12667,11 +13191,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Limited access to timely and affordable credit is a critical challenge for MSMEs that the RBI's initiative seeks to resolve."
         }
-      ]
+      ],
+      "topicColor": "#0891b2",
+      "subtopic": "Economy, Government Schemes"
     },
     {
       "id": "nov-2026-feed-06",
-      "topic": "International Relations, Science & Technology, Education",
+      "topic": "International Relations",
       "text": "Indian students to visit Japan under the Sakura Science Programme 2026, fostering scientific exchange and bilateral ties.",
       "publicationDate": "2026-11-27",
       "originalSource": "DD News",
@@ -12758,11 +13284,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "Cultural and scientific exchange programs are typically considered a form of soft power, building goodwill and influence."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations, Science & Technology, Education"
     },
     {
       "id": "nov-2026-feed-07",
-      "topic": "Defence & Security, Government Schemes",
+      "topic": "Defence & Security",
       "text": "Up to 98% of Agniveers may opt to continue service in the armed forces, indicating high retention rates for the Agnipath scheme.",
       "publicationDate": "2026-11-27",
       "originalSource": "The Times of India",
@@ -12851,11 +13379,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The scheme aims to lower the age profile of the armed forces and enhance their combat readiness."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Security, Government Schemes"
     },
     {
       "id": "nov-2026-feed-08",
-      "topic": "Environment, International Relations",
+      "topic": "Environment & Ecology",
       "text": "India and Sweden launch LeadIT 3.0 at COP31 to accelerate low-carbon industrial transition, with Brazil joining as a new member.",
       "publicationDate": "2026-11-17",
       "originalSource": "PIB",
@@ -12944,11 +13474,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "Brazil joined LeadIT as its newest country member."
         }
-      ]
+      ],
+      "topicColor": "#059669",
+      "subtopic": "Environment, International Relations"
     },
     {
       "id": "nov-2026-feed-09",
-      "topic": "Environment, Government Policy",
+      "topic": "Environment & Ecology",
       "text": "Cabinet approves India’s climate targets for 2031–35, raising emissions intensity cut target to 47%.",
       "publicationDate": "2026-11-27",
       "originalSource": "DD News",
@@ -13035,11 +13567,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Emissions intensity refers to the amount of greenhouse gas emissions per unit of GDP."
         }
-      ]
+      ],
+      "topicColor": "#059669",
+      "subtopic": "Environment, Government Policy"
     },
     {
       "id": "nov-2026-feed-10",
-      "topic": "Government Schemes, Social Issues, Education",
+      "topic": "Social Issues & Schemes",
       "text": "National Overseas Scholarship Scheme provides financial support for Scheduled Tribe (ST) students to pursue higher education abroad.",
       "publicationDate": "2026-11-27",
       "originalSource": "PIB, DD India",
@@ -13125,7 +13659,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Ministry of Tribal Affairs is the nodal ministry for this scheme."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Government Schemes, Social Issues, Education"
     },
     {
       "id": "nov-2026-feed-11",
@@ -13218,11 +13754,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The National Disaster Management Authority (NDMA) is the apex body for disaster management in India."
         }
-      ]
+      ],
+      "topicColor": "#dc2626"
     },
     {
       "id": "nov-2026-feed-12",
-      "topic": "Environment & Climate Change, International Relations",
+      "topic": "Environment & Ecology",
       "text": "India Advocates for Equity and Climate Justice at UNFCCC COP31, Addresses Clean Energy Goals and Demographic Dividend in Climate Action",
       "publicationDate": "2026-11-25",
       "originalSource": "PIB, The Indian Express, Climate Home News, Carnegie Endowment for International Peace, Boston Consulting Group, TheWire.in, NDTV",
@@ -13324,7 +13861,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Climate change is significantly reshaping India’s demographic dividend, impacting various socio-economic sectors."
         }
-      ]
+      ],
+      "topicColor": "#059669",
+      "subtopic": "Environment & Climate Change, International Relations"
     },
     {
       "id": "nov-2026-feed-13",
@@ -13428,11 +13967,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "India's foreign policy approach that prioritizes relations with its immediate neighbors is known as the 'Neighbourhood First Policy'."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed"
     },
     {
       "id": "nov-2026-feed-14",
-      "topic": "Social Issues, Governance",
+      "topic": "Social Issues & Schemes",
       "text": "India Expands Access to Education with Initiatives for Primary, Medical, and International Education, Alongside Scholarship Schemes and State-Level Free Education Programs",
       "publicationDate": "2026-11-28",
       "originalSource": "BW Education, NDTV, IndiaGazette.com, DD India, ET Education, Telegraph India, PIB",
@@ -13536,11 +14076,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The 'Literacy for All' initiative continues to promote adult literacy and lifelong learning."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Social Issues, Governance"
     },
     {
       "id": "nov-2026-feed-15",
-      "topic": "Defence & Security, International Relations",
+      "topic": "Defence & Security",
       "text": "Germany's New Army Chief and Lessons from Ukraine Offer Strategic Learnings for Indian Military",
       "publicationDate": "2026-11-21",
       "originalSource": "StratNews Global",
@@ -13643,7 +14185,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "These international military developments offer valuable strategic learnings for the Indian military, informing its defence modernization, doctrine, and procurement processes."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Security, International Relations"
     },
     {
       "id": "nov-2026-feed-16",
@@ -13734,11 +14278,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "IORA comprises 23 member states."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed"
     },
     {
       "id": "nov-2026-feed-17",
-      "topic": "Polity & Governance, Judiciary",
+      "topic": "Polity & Governance",
       "text": "Former Chief Justice of India (CJI) Gavai flags concerns about bias in judicial appointments and seeks the President's intervention.",
       "publicationDate": "2026-11-27",
       "originalSource": "Business Standard",
@@ -13828,11 +14373,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 3,
           "explanation": "The former CJI sought the intervention of the President of India."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5",
+      "subtopic": "Polity & Governance, Judiciary"
     },
     {
       "id": "nov-2026-feed-18",
-      "topic": "Science & Technology, Economy, Defence & Security",
+      "topic": "Science & Technology",
       "text": "ISRO announces the first industry-built PSLV rocket is set for launch in Q1 2027, marking a major milestone in private space sector involvement.",
       "publicationDate": "2026-11-25",
       "originalSource": "Sarkaritel.com",
@@ -13922,7 +14469,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "NSIL is the commercial arm of ISRO, mandated to transfer ISRO-developed technologies to Indian industries and promote Indian space industry capabilities globally."
         }
-      ]
+      ],
+      "topicColor": "#d97706",
+      "subtopic": "Science & Technology, Economy, Defence & Security"
     },
     {
       "id": "nov-2026-feed-19",
@@ -14014,11 +14563,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 3,
           "explanation": "NewSpace India Limited (NSIL) is the commercial arm of ISRO, tasked with commercializing ISRO's technologies and services, including launch services for SSLV."
         }
-      ]
+      ],
+      "topicColor": "#d97706"
     },
     {
       "id": "nov-2026-feed-20",
-      "topic": "Governance & Polity, Appointments",
+      "topic": "Polity & Governance",
       "text": "IAS Officer Anurag Jain appointed as the new Chief Executive Officer (CEO) of NITI Aayog.",
       "publicationDate": "2026-11-27",
       "originalSource": "DD News",
@@ -14108,11 +14658,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The CEO of NITI Aayog is usually a senior IAS officer appointed by the Appointments Committee of the Cabinet."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5",
+      "subtopic": "Governance & Polity, Appointments"
     },
     {
       "id": "nov-2026-feed-21",
-      "topic": "Economy, Science & Technology",
+      "topic": "Economy & Finance",
       "text": "RBI Governor estimates AI's potential economic value for MSMEs at $685 billion, advocating for accelerated adoption.",
       "publicationDate": "2026-11-27",
       "originalSource": "The Hindu",
@@ -14202,11 +14754,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The MSME sector is crucial for India's economy, contributing substantially to GDP, employment generation, and exports."
         }
-      ]
+      ],
+      "topicColor": "#0891b2",
+      "subtopic": "Economy, Science & Technology"
     },
     {
       "id": "nov-2026-feed-22",
-      "topic": "Science & Technology, Economy",
+      "topic": "Science & Technology",
       "text": "Indian private space companies ink a landmark deal for satellite systems, signaling a boost for the domestic space industry.",
       "publicationDate": "2026-11-24",
       "originalSource": "The Hindu",
@@ -14295,11 +14849,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "IN-SPACe (Indian National Space Promotion and Authorization Centre) is the nodal agency established to promote, authorize, and supervise private space activities in India."
         }
-      ]
+      ],
+      "topicColor": "#d97706",
+      "subtopic": "Science & Technology, Economy"
     },
     {
       "id": "nov-2026-feed-23",
-      "topic": "International Relations, Science & Technology",
+      "topic": "International Relations",
       "text": "India to host the ITU Plenipotentiary Conference in 2030, with Union Minister Jyotiraditya M. Scindia inviting global telecom stakeholders.",
       "publicationDate": "2026-11-24",
       "originalSource": "Ministry of Communications (Implied)",
@@ -14388,11 +14944,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The ITU deals with telecommunications and ICTs, so hosting its conference provides a platform for India to showcase its progress in these areas, including its digital public infrastructure."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations, Science & Technology"
     },
     {
       "id": "nov-2026-feed-24",
-      "topic": "Environment & International Relations",
+      "topic": "Environment & Ecology",
       "text": "COP31: India Welcomes Climate Fund Pledge, Emphasizes Greater Adaptation Needs",
       "publicationDate": "2026-11-27",
       "originalSource": "ET EnergyWorld, The Indian Express",
@@ -14485,11 +15043,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Conference of the Parties (COP) is the supreme decision-making body of the United Nations Framework Convention on Climate Change (UNFCCC)."
         }
-      ]
+      ],
+      "topicColor": "#059669",
+      "subtopic": "Environment & International Relations"
     },
     {
       "id": "nov-2026-feed-25",
-      "topic": "International Relations & Economy",
+      "topic": "International Relations",
       "text": "European Parliament Blocks EU Approval for Two Indian Alang Shipyards Over Environmental Concerns",
       "publicationDate": "2026-11-27",
       "originalSource": "ChemAnalyst",
@@ -14582,7 +15142,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "EU approval is crucial for European-flagged vessels to be recycled at these yards. Without it, these vessels cannot use the non-approved facilities."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Economy"
     },
     {
       "id": "nov-2026-feed-26",
@@ -14677,11 +15239,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Establishing a common currency is not a primary objective of IORA; its focus is on regional cooperation, sustainable development, and security."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed"
     },
     {
       "id": "nov-2026-feed-27",
-      "topic": "Government Schemes & Social Issues",
+      "topic": "Social Issues & Schemes",
       "text": "Ministry of Women and Child Development and Ministry of Skill Development and Entrepreneurship to Jointly Launch 'Navya 2.0' in Haridwar",
       "publicationDate": "2026-11-28",
       "originalSource": "PIB",
@@ -14774,11 +15337,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Navya 2.0 is expected to be an initiative focused on skill development and empowerment for women and children."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Government Schemes & Social Issues"
     },
     {
       "id": "nov-2026-feed-28",
-      "topic": "International Relations & Environment",
+      "topic": "International Relations",
       "text": "BRICS Senior Officials Discuss Environment, Climate Change, and Sustainable Development Priorities in New Delhi",
       "publicationDate": "2026-11-25",
       "originalSource": "DD News",
@@ -14869,11 +15434,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The meeting aimed to foster greater cooperation and common positions among BRICS members on global environmental issues."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Environment"
     },
     {
       "id": "nov-2026-feed-29",
-      "topic": "Social Issues & Government Schemes",
+      "topic": "Social Issues & Schemes",
       "text": "Ministry of Women and Child Development Celebrates Two Years of 'Bal Vivah Mukt Bharat' Campaign",
       "publicationDate": "2026-11-21",
       "originalSource": "PIB",
@@ -14966,11 +15533,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The campaign aims to eradicate child marriage through a multi-pronged approach including awareness, community mobilization, and enforcement of laws."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Social Issues & Government Schemes"
     },
     {
       "id": "nov-2026-feed-30",
-      "topic": "Education & Social Schemes",
+      "topic": "Social Issues & Schemes",
       "text": "PM SHRI Scheme: Transforming Schools into Model Institutions for Future-Ready Education",
       "publicationDate": "2026-11-25",
       "originalSource": "DD News",
@@ -15065,7 +15634,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "PM SHRI schools focus on holistic development, experiential learning, skill integration, green initiatives, and digital infrastructure, not an exclusive focus on competitive exam preparation."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Education & Social Schemes"
     },
     {
       "id": "nov-2026-feed-31",
@@ -15165,7 +15736,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The secondary market is where existing securities, including corporate bonds, are bought and sold among investors after their initial issuance in the primary market."
         }
-      ]
+      ],
+      "topicColor": "#0891b2"
     },
     {
       "id": "nov-2026-feed-32",
@@ -15263,7 +15835,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "Strategic autonomy means India makes its foreign policy decisions independently, based on its own national interests, without being tied to any particular bloc or power."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed"
     },
     {
       "id": "nov-2026-feed-33",
@@ -15360,7 +15933,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "Repatriating gold reserves primarily aims to enhance financial security and reduce geopolitical risks associated with holding assets in foreign jurisdictions."
         }
-      ]
+      ],
+      "topicColor": "#0891b2"
     },
     {
       "id": "nov-2026-feed-34",
@@ -15460,7 +16034,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "FPI reversal from outflows to inflows indicates that foreign portfolio investors are gaining confidence in the Indian market and are investing more, which is a positive sign for capital inflows and market stability."
         }
-      ]
+      ],
+      "topicColor": "#0891b2"
     },
     {
       "id": "nov-2026-feed-35",
@@ -15558,11 +16133,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The Indian Space Policy 2023 is designed to encourage and facilitate greater private sector involvement in India's space activities."
         }
-      ]
+      ],
+      "topicColor": "#dc2626"
     },
     {
       "id": "nov-2026-feed-36",
-      "topic": "Law & Governance",
+      "topic": "Polity & Governance",
       "text": "Supreme Court Suggests Parliamentary Amendment to Section 26E of SARFAESI Act",
       "publicationDate": "2026-11-26",
       "originalSource": "The New Indian Express",
@@ -15658,7 +16234,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "Clearer laws regarding secured creditors' priority directly benefit banks and financial institutions by providing certainty in debt recovery and encouraging lending."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5",
+      "subtopic": "Law & Governance"
     },
     {
       "id": "nov-2026-feed-37",
@@ -15757,7 +16335,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The need for a CDS was first recommended by the Kargil Review Committee in 1999."
         }
-      ]
+      ],
+      "topicColor": "#dc2626"
     },
     {
       "id": "nov-2026-feed-38",
@@ -15854,7 +16433,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "India's foreign policy towards its immediate neighbors is termed the 'Neighbourhood First Policy'."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed"
     },
     {
       "id": "nov-2026-feed-39",
@@ -15953,7 +16533,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Nari Shakti Vandan Adhiniyam reserves one-third (approximately 33%) of seats for women."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5"
     },
     {
       "id": "nov-2026-feed-40",
@@ -16052,11 +16633,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The islands are strategically located, commanding key international shipping lanes and serving as a vital outpost for maritime domain awareness and power projection in the Indian Ocean."
         }
-      ]
+      ],
+      "topicColor": "#dc2626"
     },
     {
       "id": "nov-2026-feed-41",
-      "topic": "Education & Social Schemes",
+      "topic": "Social Issues & Schemes",
       "text": "PM-YASASVI Scheme: Scholarship for OBC, EBC, and DNT Students",
       "publicationDate": "2026-11-24",
       "originalSource": "India Today, The Times of India",
@@ -16150,7 +16732,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The scholarship is awarded based on merit, determined through a national entrance test (YASASVI Entrance Test - YET)."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Education & Social Schemes"
     },
     {
       "id": "nov-2026-feed-42",
@@ -16248,7 +16832,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "ISRO's Chandrayaan missions (Chandrayaan-1, -2, -3) have significantly advanced its expertise in lunar exploration."
         }
-      ]
+      ],
+      "topicColor": "#d97706"
     },
     {
       "id": "nov-2026-feed-43",
@@ -16346,7 +16931,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 3,
           "explanation": "The exercise Tiger Triumph was launched in Visakhapatnam."
         }
-      ]
+      ],
+      "topicColor": "#dc2626"
     },
     {
       "id": "nov-2026-feed-44",
@@ -16445,11 +17031,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "India's 'AI for All' strategy aims to leverage AI for social good, focusing on various sectors like healthcare, agriculture, and education, while also driving economic growth."
         }
-      ]
+      ],
+      "topicColor": "#d97706"
     },
     {
       "id": "nov-2026-feed-45",
-      "topic": "Education & Social Schemes",
+      "topic": "Social Issues & Schemes",
       "text": "Key Initiatives to Improve Primary Education in India",
       "publicationDate": "2026-11-21",
       "originalSource": "BW Education",
@@ -16545,11 +17132,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "NEP 2020 aims to overhaul the education system with a strong focus on early childhood care and education (ECCE) and foundational literacy and numeracy (FLN)."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Education & Social Schemes"
     },
     {
       "id": "nov-2026-feed-46",
-      "topic": "Education & Social Schemes",
+      "topic": "Social Issues & Schemes",
       "text": "Literacy for All: India's Commitment to Universal Education",
       "publicationDate": "2026-11-25",
       "originalSource": "PIB",
@@ -16644,7 +17233,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The NILP leverages digital technology through an online system and relies heavily on volunteer teachers for its implementation."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Education & Social Schemes"
     },
     {
       "id": "nov-2026-feed-47",
@@ -16743,11 +17334,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The collaboration supports India's 'Atmanirbhar Bharat' and 'Make in India' initiatives in the defence sector, aiming for self-reliance and boosting indigenous production."
         }
-      ]
+      ],
+      "topicColor": "#dc2626"
     },
     {
       "id": "nov-2026-feed-48",
-      "topic": "Governance & Economy",
+      "topic": "Polity & Governance",
       "text": "Indian Post Modernization: Cabinet Approves ₹2,632 Crore Financial Outlay for Transformation",
       "publicationDate": "2026-11-26",
       "originalSource": "PIB",
@@ -16842,11 +17434,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The modernization is expected to bolster financial inclusion and support the growth of e-commerce, especially through enhanced last-mile connectivity."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5",
+      "subtopic": "Governance & Economy"
     },
     {
       "id": "nov-2026-feed-49",
-      "topic": "Law & Governance",
+      "topic": "Polity & Governance",
       "text": "Supreme Court Collegium Recommends Justice Vibhu Bakhru as Jharkhand HC Chief Justice",
       "publicationDate": "2026-11-24",
       "originalSource": "Live Law",
@@ -16941,11 +17535,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Collegium system is designed to ensure judicial independence and merit-based appointments, free from executive interference."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5",
+      "subtopic": "Law & Governance"
     },
     {
       "id": "nov-2026-feed-50",
-      "topic": "Environment & Governance",
+      "topic": "Environment & Ecology",
       "text": "Uncomfortable Truths: India's Domestic Challenges in Fighting Global Warming",
       "publicationDate": "2026-11-26",
       "originalSource": "TheWire.in",
@@ -17040,7 +17636,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 3,
           "explanation": "Addressing domestic climate challenges aims to reduce, not increase, dependence on foreign fossil fuel imports by promoting renewable energy and energy efficiency."
         }
-      ]
+      ],
+      "topicColor": "#059669",
+      "subtopic": "Environment & Governance"
     },
     {
       "id": "nov-2026-feed-51",
@@ -17138,11 +17736,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The TV-D1 mission successfully demonstrated the in-flight abort system, a crucial safety feature for the crew."
         }
-      ]
+      ],
+      "topicColor": "#d97706"
     },
     {
       "id": "nov-2026-feed-52",
-      "topic": "Polity & Governance, National Events",
+      "topic": "Polity & Governance",
       "text": "India Observes Constitution Day with Collective Reading of Preamble and Tributes to Dr. B.R. Ambedkar.",
       "publicationDate": "2026-11-26",
       "originalSource": "PIB",
@@ -17229,11 +17828,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Preamble, along with the Constitution, was adopted by the Constituent Assembly on November 26, 1949."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5",
+      "subtopic": "Polity & Governance, National Events"
     },
     {
       "id": "nov-2026-feed-53",
-      "topic": "Economy, Agriculture",
+      "topic": "Economy & Finance",
       "text": "Union Agriculture Minister Releases Final Estimates for Major Crops (2025-26) and First Advance Estimates for Kharif Season (2026-27).",
       "publicationDate": "2026-11-26",
       "originalSource": "PIB",
@@ -17321,11 +17922,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "Advance estimates are crucial for government planning, policy formulation, procurement strategies, and managing market supply and demand."
         }
-      ]
+      ],
+      "topicColor": "#0891b2",
+      "subtopic": "Economy, Agriculture"
     },
     {
       "id": "nov-2026-feed-54",
-      "topic": "Science & Technology, Digital India",
+      "topic": "Science & Technology",
       "text": "India AI Mission Launches 'Chariot-1' Foundation Models to Empower Indigenous AI Capabilities.",
       "publicationDate": "2026-11-26",
       "originalSource": "PIB",
@@ -17413,7 +18016,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Indigenous AI capabilities are vital for India's digital sovereignty and technological self-reliance in the global AI landscape."
         }
-      ]
+      ],
+      "topicColor": "#d97706",
+      "subtopic": "Science & Technology, Digital India"
     },
     {
       "id": "nov-2026-feed-55",
@@ -17503,11 +18108,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Western Ghats is one of the world's eight \"hottest hotspots\" of biological diversity and is a UNESCO World Heritage Site."
         }
-      ]
+      ],
+      "topicColor": "#059669"
     },
     {
       "id": "nov-2026-feed-56",
-      "topic": "Art & Culture",
+      "topic": "History, Art & Culture",
       "text": "India wins 'Visitors Lion' award for Best National Participation at 61st Venice Art Biennale",
       "publicationDate": "2026-11-25",
       "originalSource": "Press Information Bureau",
@@ -17590,11 +18196,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Such awards enhance a nation's soft power and cultural diplomacy by showcasing its artistic and cultural prowess on a global stage."
         }
-      ]
+      ],
+      "topicColor": "#92400e"
     },
     {
       "id": "nov-2026-feed-57",
-      "topic": "International Relations & Trade, Environment",
+      "topic": "International Relations",
       "text": "European Parliament rejects proposal to include Indian recyclers in approved list for hazardous waste exports",
       "publicationDate": "2026-11-25",
       "originalSource": "TradeWinds News",
@@ -17677,11 +18284,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The rejection puts pressure on India to improve its waste management and recycling standards to meet international requirements."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Trade, Environment"
     },
     {
       "id": "nov-2026-feed-58",
-      "topic": "Defence & Security, International Relations",
+      "topic": "Defence & Security",
       "text": "India to open military firing ranges for Japan, deepening defence cooperation",
       "publicationDate": "2026-11-20",
       "originalSource": "The Hindu",
@@ -17764,11 +18373,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "ACSA is a pact that allows the armed forces of India and Japan to provide each other with supplies and services on a reciprocal basis during joint exercises, UN peacekeeping operations, and other humanitarian relief efforts."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Security, International Relations"
     },
     {
       "id": "nov-2026-feed-59",
-      "topic": "Education, Health, Government Policy",
+      "topic": "Social Issues & Schemes",
       "text": "Centre plans to expand medical seats by 75,000, boosting healthcare infrastructure",
       "publicationDate": "2026-11-20",
       "originalSource": "NDTV",
@@ -17852,11 +18463,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "Ensuring adequate infrastructure, qualified faculty, and quality clinical training are major challenges with rapid expansion."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Education, Health, Government Policy"
     },
     {
       "id": "nov-2026-feed-60",
-      "topic": "Government Schemes, Skill Development, Water Resources",
+      "topic": "Social Issues & Schemes",
       "text": "MSDE and Jal Shakti Ministry partner to skill 1 lakh youth under Jal Jeevan Mission 2.0",
       "publicationDate": "2026-11-25",
       "originalSource": "PIB",
@@ -17941,11 +18554,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The training will focus on trades essential for water infrastructure development, maintenance, and water quality management, such as plumbing and water quality testing."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Government Schemes, Skill Development, Water Resources"
     },
     {
       "id": "nov-2026-feed-61",
-      "topic": "Sports, Government Policy",
+      "topic": "Sports",
       "text": "Sports Ministry forms high-level committee to create framework for sports league development in India",
       "publicationDate": "2026-11-19",
       "originalSource": "Sportstar, BMI",
@@ -18031,11 +18646,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 3,
           "explanation": "The committee's role is to create a framework for leagues, not to directly manage national sports teams, which falls under National Sports Federations."
         }
-      ]
+      ],
+      "topicColor": "#0d9488",
+      "subtopic": "Sports, Government Policy"
     },
     {
       "id": "nov-2026-feed-62",
-      "topic": "Space Technology",
+      "topic": "Science & Technology",
       "text": "ISRO confirms human spaceflight mission 'Gaganyaan' is on track, significant progress made",
       "publicationDate": "2026-11-25",
       "originalSource": "Deccan Herald, ISRO",
@@ -18119,11 +18736,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Geosynchronous Satellite Launch Vehicle Mark III (GSLV Mk III), now known as LVM3, is being modified for the Gaganyaan mission."
         }
-      ]
+      ],
+      "topicColor": "#d97706",
+      "subtopic": "Space Technology"
     },
     {
       "id": "nov-2026-feed-63",
-      "topic": "Defence & Security, Government Policy",
+      "topic": "Defence & Security",
       "text": "Defence Acquisition Council (DAC) clears proposals worth Rs 1.10 lakh crore for indigenous defence procurement",
       "publicationDate": "2026-11-25",
       "originalSource": "DD News",
@@ -18209,11 +18828,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "AoN is the initial approval given by the DAC for a defence acquisition proposal, signifying its necessity."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Security, Government Policy"
     },
     {
       "id": "nov-2026-feed-64",
-      "topic": "Sports, International Events",
+      "topic": "Sports",
       "text": "India concludes Asian Games 2026 with a historic tally of 85 medals, including Gold in Cricket, Hockey, and Kabaddi",
       "publicationDate": "2026-11-25",
       "originalSource": "DD News",
@@ -18298,11 +18919,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Asian Games are held among athletes from all over Asia."
         }
-      ]
+      ],
+      "topicColor": "#0d9488",
+      "subtopic": "Sports, International Events"
     },
     {
       "id": "nov-2026-feed-65",
-      "topic": "International Relations, Economy, Trade",
+      "topic": "International Relations",
       "text": "United States proposes 25% tariffs on Indian goods, raising concerns over trade relations",
       "publicationDate": "2026-11-25",
       "originalSource": "NDTV",
@@ -18386,11 +19009,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "Tariffs increase the cost of imported goods, making them less competitive and potentially leading to reduced exports from the affected country."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations, Economy, Trade"
     },
     {
       "id": "nov-2026-feed-66",
-      "topic": "Environment & Climate Change",
+      "topic": "Environment & Ecology",
       "text": "India Navigates Climate Change Challenges: Defence Resilience, COP31 Stance, and Socio-Economic Impacts",
       "publicationDate": "2026-11-24",
       "originalSource": "Carnegie Endowment, Australia India Institute, IMPRI, The Indian Express, Greater Kashmir, Down To Earth",
@@ -18502,7 +19127,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Climate change is projected to reshape India’s demographic dividend by impacting migration, health, and economic productivity."
         }
-      ]
+      ],
+      "topicColor": "#059669"
     },
     {
       "id": "nov-2026-feed-67",
@@ -18614,11 +19240,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The announcement during a high-level visit reflects renewed diplomatic engagement and India's commitment to strengthening bilateral ties."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed"
     },
     {
       "id": "nov-2026-feed-68",
-      "topic": "International Relations & Awards",
+      "topic": "International Relations",
       "text": "Israeli Parliament Confers 'Speaker of the Knesset Medal' on PM Modi, Highlighting Strong Bilateral Ties",
       "publicationDate": "2026-11-23",
       "originalSource": "DD News",
@@ -18727,11 +19354,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The award signifies the deepening strategic partnership and strong bilateral relations between India and Israel."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Awards"
     },
     {
       "id": "nov-2026-feed-69",
-      "topic": "Defence & Security, Governance, National Policy",
+      "topic": "Defence & Security",
       "text": "Gaganyaan Mission Faces Further Delays, First Uncrewed Launch Now Expected No Earlier Than February 2027",
       "publicationDate": "2026-11-20",
       "originalSource": "India Today (reporting on official statements/sources)",
@@ -18821,11 +19450,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Vyommitra is the female humanoid robot developed by ISRO to be part of the uncrewed Gaganyaan test flights, simulating human functions in space."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Security, Governance, National Policy"
     },
     {
       "id": "nov-2026-feed-70",
-      "topic": "Science & Technology, Space Economy, National Policy",
+      "topic": "Science & Technology",
       "text": "India Aims to Increase Share in Global Space Economy to 8-9%: Former ISRO Chief S. Somanath",
       "publicationDate": "2026-11-17",
       "originalSource": "The Times of India (quoting former ISRO chief)",
@@ -18917,11 +19548,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The National Space Policy 2023 is the key framework guiding and enabling private sector involvement and growth in India's space sector."
         }
-      ]
+      ],
+      "topicColor": "#d97706",
+      "subtopic": "Science & Technology, Space Economy, National Policy"
     },
     {
       "id": "nov-2026-feed-71",
-      "topic": "Science & Technology, Space Industry, International Relations",
+      "topic": "Science & Technology",
       "text": "Indian Space Association (ISpA) to Host 5th India International Space Conclave 2026",
       "publicationDate": "2026-11-17",
       "originalSource": "Bisinfotech",
@@ -19015,7 +19648,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "IN-SPACe (Indian National Space Promotion and Authorization Centre) is the nodal agency for promoting and regulating private sector participation in the Indian space sector, working closely with industry bodies like ISpA."
         }
-      ]
+      ],
+      "topicColor": "#d97706",
+      "subtopic": "Science & Technology, Space Industry, International Relations"
     },
     {
       "id": "nov-2026-feed-72",
@@ -19130,11 +19765,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 3,
           "explanation": "India aims to raise its share in the global space economy to 8-9%."
         }
-      ]
+      ],
+      "topicColor": "#d97706"
     },
     {
       "id": "nov-2026-feed-73",
-      "topic": "Environment & Climate Change",
+      "topic": "Environment & Ecology",
       "text": "India's Climate Vulnerability and Global Stance on Climate Justice Highlighted at COP31",
       "publicationDate": "2026-11-22",
       "originalSource": "News On AIR, The Indian Express, Down To Earth, PIB, Carnegie Endowment for International Peace",
@@ -19234,11 +19870,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "India was ranked 28th in the Climate Change Performance Index (CCPI) 2027."
         }
-      ]
+      ],
+      "topicColor": "#059669"
     },
     {
       "id": "nov-2026-feed-74",
-      "topic": "Economy & Governance",
+      "topic": "Economy & Finance",
       "text": "India's Economic Outlook: GDP Growth, RBI Policy, Fiscal Year Shift, and Financial Market Reforms",
       "publicationDate": "2026-11-20",
       "originalSource": "Elets BFSI, DD News, Fortune India, Business Standard, Reuters, Moneycontrol.com",
@@ -19350,7 +19987,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Goldman Sachs forecasts RBI repo rate hikes by 75 bps to 6.25% by mid-2027."
         }
-      ]
+      ],
+      "topicColor": "#0891b2",
+      "subtopic": "Economy & Governance"
     },
     {
       "id": "nov-2026-feed-75",
@@ -19457,11 +20096,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "A 'showdown' is anticipated over the Delimitation Bill."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5"
     },
     {
       "id": "nov-2026-feed-76",
-      "topic": "Social Issues & Education",
+      "topic": "Social Issues & Schemes",
       "text": "Major Reforms and Expansion Plans in India's Education Sector",
       "publicationDate": "2026-11-21",
       "originalSource": "The New Indian Express, NDTV, Telegraph India, PIB",
@@ -19563,11 +20203,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The 'Literacy for All' initiative emphasizes foundational literacy and lifelong learning, typically targeting adult illiteracy."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Social Issues & Education"
     },
     {
       "id": "nov-2026-feed-77",
-      "topic": "Internal Security & Governance",
+      "topic": "Defence & Security",
       "text": "Home Minister Reviews Law & Order, Internal Security, and Border Management in Arunachal Pradesh",
       "publicationDate": "2026-11-13",
       "originalSource": "PIB",
@@ -19666,11 +20308,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The meeting also reviewed the progress of development works in Arunachal Pradesh."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Internal Security & Governance"
     },
     {
       "id": "nov-2026-feed-78",
-      "topic": "International Relations & Culture",
+      "topic": "International Relations",
       "text": "India and Spain Explore Media & Entertainment Cooperation at IFFI 2026; SCO Highlights Cultural Heritage",
       "publicationDate": "2026-11-20",
       "originalSource": "PIB",
@@ -19768,11 +20412,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 3,
           "explanation": "IFFI stands for International Film Festival of India, focusing on film art."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Culture"
     },
     {
       "id": "nov-2026-feed-79",
-      "topic": "Social Issues & Governance",
+      "topic": "Social Issues & Schemes",
       "text": "Prime Minister's Address on Skill Development at 'Kaushal Deekshant Samaroh'",
       "publicationDate": "2026-11-15",
       "originalSource": "PIB",
@@ -19871,11 +20517,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 3,
           "explanation": "The skill development initiative aligns with the broader Skill India Mission."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Social Issues & Governance"
     },
     {
       "id": "nov-2026-feed-80",
-      "topic": "International Relations & Economy",
+      "topic": "International Relations",
       "text": "Italian Industry Leaders Seek Joint Ventures and MRO Expansion in India, Highlighting Market Interest",
       "publicationDate": "2026-11-17",
       "originalSource": "https://www.indiagazette.com/",
@@ -19975,11 +20623,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The focus on MRO expansion aligns with India's 'Make in India' and 'Atmanirbhar Bharat' initiatives."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Economy"
     },
     {
       "id": "nov-2026-feed-81",
-      "topic": "Social Justice & Polity",
+      "topic": "Social Issues & Schemes",
       "text": "Parliament to Consider Jobs Quota for Economically Weaker Sections Not Covered by Affirmative Action",
       "publicationDate": "2026-11-19",
       "originalSource": "Yeni Safak English",
@@ -20077,11 +20727,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The primary aim of such quotas for 'less well-off' is to address economic disparities."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Social Justice & Polity"
     },
     {
       "id": "nov-2026-feed-82",
-      "topic": "Social Development & Economy",
+      "topic": "Social Issues & Schemes",
       "text": "PM Modi Highlights India's Poverty Reduction and Swachh Bharat Achievements, Citing World Bank Report.",
       "publicationDate": "2026-11-21",
       "originalSource": "Open Magazine",
@@ -20172,11 +20824,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The World Bank's recognition of poverty reduction bolsters India's global standing and its progress towards achieving Sustainable Development Goals (SDGs)."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Social Development & Economy"
     },
     {
       "id": "nov-2026-feed-83",
-      "topic": "Defence & Women Empowerment",
+      "topic": "Defence & Security",
       "text": "Rise in Women Officers in Armed Forces to 11,000; Yashaswi B Solankee Becomes First Woman to Head a Services Selection Board.",
       "publicationDate": "2026-11-13",
       "originalSource": "Fintechbiznews.com / The Times of India",
@@ -20267,11 +20921,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "This appointment signifies increased meritocracy and gender equality, breaking traditional barriers in officer selection processes."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Women Empowerment"
     },
     {
       "id": "nov-2026-feed-84",
-      "topic": "Polity & Youth Affairs",
+      "topic": "Polity & Governance",
       "text": "National Youth Parliament at MGAHV Wardha Promotes Democratic Values and Parliamentary Practices.",
       "publicationDate": "2026-11-17",
       "originalSource": "PIB",
@@ -20362,7 +21018,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Ministry of Parliamentary Affairs is primarily responsible for organizing Youth Parliament competitions and festivals."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5",
+      "subtopic": "Polity & Youth Affairs"
     },
     {
       "id": "nov-2026-feed-85",
@@ -20459,11 +21117,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The National Statistical Office (NSO) under the Ministry of Statistics and Programme Implementation releases GDP data."
         }
-      ]
+      ],
+      "topicColor": "#0891b2"
     },
     {
       "id": "nov-2026-feed-86",
-      "topic": "Environment & Science",
+      "topic": "Environment & Ecology",
       "text": "Climate Science Into Services For India Forum (CSSIF) 2026 Convenes to Bridge Gap Between Climate Research and Action.",
       "publicationDate": "2026-11-21",
       "originalSource": "IMPRI Impact and Policy Research Institute",
@@ -20558,11 +21217,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Ministry of Earth Sciences oversees agencies like IMD, which are central to climate science and meteorology."
         }
-      ]
+      ],
+      "topicColor": "#059669",
+      "subtopic": "Environment & Science"
     },
     {
       "id": "nov-2026-feed-87",
-      "topic": "International Relations & Space",
+      "topic": "International Relations",
       "text": "US Expresses Desire for India's Partnership in Lunar Missions as it Returns to the Moon.",
       "publicationDate": "2026-11-20",
       "originalSource": "DD News",
@@ -20654,11 +21315,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "India's Chandrayaan missions have demonstrated its advanced lunar exploration capabilities."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Space"
     },
     {
       "id": "nov-2026-feed-88",
-      "topic": "Environment & Science",
+      "topic": "Environment & Ecology",
       "text": "Himalayan Marmot Droppings Could Help Track Climate Change, Reveals New Research.",
       "publicationDate": "2026-11-21",
       "originalSource": "The Times of India",
@@ -20750,11 +21413,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Scientists analyze fecal samples to study the marmots' diet and stress levels, which are influenced by environmental shifts."
         }
-      ]
+      ],
+      "topicColor": "#059669",
+      "subtopic": "Environment & Science"
     },
     {
       "id": "nov-2026-feed-89",
-      "topic": "Economy & Governance",
+      "topic": "Economy & Finance",
       "text": "Prime Minister Pitches for Shifting India's Fiscal Year at NITI Aayog Meeting.",
       "publicationDate": "2026-11-17",
       "originalSource": "Elets BFSI",
@@ -20848,11 +21513,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "A key argument is to align it better with the monsoon cycle and agricultural patterns for more accurate budgeting."
         }
-      ]
+      ],
+      "topicColor": "#0891b2",
+      "subtopic": "Economy & Governance"
     },
     {
       "id": "nov-2026-feed-90",
-      "topic": "Environment & Disaster Management",
+      "topic": "Environment & Ecology",
       "text": "Climate Change Cost India 78,000 Lives and Billions in Economic Losses, Reveals Report.",
       "publicationDate": "2026-11-19",
       "originalSource": "The Indian Express",
@@ -20945,11 +21612,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The report highlights India's high vulnerability to climate change impacts, emphasizing the need for action."
         }
-      ]
+      ],
+      "topicColor": "#059669",
+      "subtopic": "Environment & Disaster Management"
     },
     {
       "id": "nov-2026-feed-91",
-      "topic": "Awards & Sports",
+      "topic": "Awards & Appointments",
       "text": "TIME100 Next India 2026 List Features 9 Indian Sports Personalities, Including Lovlina Borgohain.",
       "publicationDate": "2026-11-20",
       "originalSource": "Jagran Josh",
@@ -21042,11 +21711,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The TIME100 Next list spotlights emerging leaders and influential figures who are shaping the future."
         }
-      ]
+      ],
+      "topicColor": "#6d28d9",
+      "subtopic": "Awards & Sports"
     },
     {
       "id": "nov-2026-feed-92",
-      "topic": "Economy & International Relations",
+      "topic": "Economy & Finance",
       "text": "Sixth Round of India-Canada Comprehensive Economic Partnership Agreement (CEPA) Talks Concludes in New Delhi.",
       "publicationDate": "2026-11-18",
       "originalSource": "PIB",
@@ -21139,11 +21810,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The primary objective is to boost bilateral trade, investment, and economic cooperation."
         }
-      ]
+      ],
+      "topicColor": "#0891b2",
+      "subtopic": "Economy & International Relations"
     },
     {
       "id": "nov-2026-feed-93",
-      "topic": "Environment & International Relations",
+      "topic": "Environment & Ecology",
       "text": "India Puts Historical Climate Responsibility Back on Negotiation Table at UNFCCC COP31.",
       "publicationDate": "2026-11-18",
       "originalSource": "Down To Earth",
@@ -21236,7 +21909,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "India expects climate finance, technology transfer, and leadership in emission reductions, not increased fossil fuel consumption."
         }
-      ]
+      ],
+      "topicColor": "#059669",
+      "subtopic": "Environment & International Relations"
     },
     {
       "id": "nov-2026-feed-94",
@@ -21333,11 +22008,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Successful launches by ISRO reinforce India's self-reliance in space technology."
         }
-      ]
+      ],
+      "topicColor": "#d97706"
     },
     {
       "id": "nov-2026-feed-95",
-      "topic": "Art & Culture",
+      "topic": "History, Art & Culture",
       "text": "Prasar Bharati Launches 'Page to Pitch' Initiative at 57th IFFI to Discover New Storytelling Talent.",
       "publicationDate": "2026-11-18",
       "originalSource": "PIB",
@@ -21430,11 +22106,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "Prasar Bharati comprises Doordarshan (television) and All India Radio (radio)."
         }
-      ]
+      ],
+      "topicColor": "#92400e"
     },
     {
       "id": "nov-2026-feed-96",
-      "topic": "Economy & Resources",
+      "topic": "Economy & Finance",
       "text": "India's Critical Minerals Campaign: Securing Supply Chains Domestically and Globally",
       "publicationDate": "2026-11-20",
       "originalSource": "Ministry of Mines (Statement by Secretary, Mines)",
@@ -21547,7 +22224,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The campaign directly supports 'Aatmanirbhar Bharat' by aiming for self-reliance in critical raw materials."
         }
-      ]
+      ],
+      "topicColor": "#0891b2",
+      "subtopic": "Economy & Resources"
     },
     {
       "id": "nov-2026-feed-97",
@@ -21662,7 +22341,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The increasing role of women contributes to modernizing the armed forces, promoting gender equality, and leveraging a wider talent pool."
         }
-      ]
+      ],
+      "topicColor": "#dc2626"
     },
     {
       "id": "nov-2026-feed-98",
@@ -21759,11 +22439,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The index assesses the extent to which countries have been affected by weather-related loss events, thus highlighting their vulnerability to climate change impacts."
         }
-      ]
+      ],
+      "topicColor": "#059669"
     },
     {
       "id": "nov-2026-feed-99",
-      "topic": "Science & Technology, Economy, Governance",
+      "topic": "Science & Technology",
       "text": "Private Sector Participation Boosts India's Space Economy",
       "publicationDate": "2026-11-16",
       "originalSource": "Ministry of Space / ISRO / IN-SPACe",
@@ -21855,11 +22536,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "While private players contribute to many aspects, large-scale planetary exploration missions are typically strategic, government-led initiatives, though private companies might provide components or services."
         }
-      ]
+      ],
+      "topicColor": "#d97706",
+      "subtopic": "Science & Technology, Economy, Governance"
     },
     {
       "id": "nov-2026-feed-100",
-      "topic": "Health, Environment & Ecology, Public Policy",
+      "topic": "Social Issues & Schemes",
       "text": "India Achieves 80% Reduction in Malaria Cases, But Climate Change Poses Threat to Gains",
       "publicationDate": "2026-11-18",
       "originalSource": "NDTV / Ministry of Health & Family Welfare / WHO",
@@ -21953,11 +22636,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The National Framework for Malaria Elimination (NFME) was launched with the goal of eliminating malaria by 2030."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Health, Environment & Ecology, Public Policy"
     },
     {
       "id": "nov-2026-feed-101",
-      "topic": "Defence & Security, Science & Technology, Disaster Management",
+      "topic": "Defence & Security",
       "text": "Garuda Aerospace Showcases Indigenous Defence Drone Capabilities at HADR Exercise 2026",
       "publicationDate": "2026-11-20",
       "originalSource": "sUAS News / Ministry of Defence",
@@ -22050,7 +22735,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Indigenous defence development is a core component of the 'Aatmanirbhar Bharat' initiative."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Security, Science & Technology, Disaster Management"
     },
     {
       "id": "nov-2026-feed-102",
@@ -22157,11 +22844,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The demand for sub-quotas, particularly for OBC women, has been a significant point of contention that has often stalled the bill's passage."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5"
     },
     {
       "id": "nov-2026-feed-103",
-      "topic": "International Relations & Economy",
+      "topic": "International Relations",
       "text": "India and Indonesia review trade and economic cooperation during the 2nd meeting of the Trade and Investment Working Group in New Delhi.",
       "publicationDate": "2026-11-19",
       "originalSource": "Ministry of Commerce & Industry (implied)",
@@ -22263,11 +22951,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The focus was on trade and economic cooperation."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Economy"
     },
     {
       "id": "nov-2026-feed-104",
-      "topic": "Polity & International Relations",
+      "topic": "Polity & Governance",
       "text": "The Parliamentary Standing Committee on External Affairs is scheduled to meet to discuss India-Europe ties.",
       "publicationDate": "2026-11-20",
       "originalSource": "ANI News",
@@ -22370,11 +23060,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The EU is a major partner for India across various sectors, especially trade, investment, and technology."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5",
+      "subtopic": "Polity & International Relations"
     },
     {
       "id": "nov-2026-feed-105",
-      "topic": "International Relations & Environment",
+      "topic": "International Relations",
       "text": "Pakistan's climate change minister visits New Delhi for the SCO Civilisational Forum amidst opposition criticism.",
       "publicationDate": "2026-11-20",
       "originalSource": "India Today",
@@ -22477,11 +23169,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "A 'Civilisational Forum' typically focuses on cultural, historical, and potentially environmental aspects, which are less contentious than political or security issues."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Environment"
     },
     {
       "id": "nov-2026-feed-106",
-      "topic": "Environment & International Relations",
+      "topic": "Environment & Ecology",
       "text": "India asserts at the United Nations Climate Change Conference that developing countries should not be burdened with the consequences of historical emissions.",
       "publicationDate": "2026-11-18",
       "originalSource": "Deccan Herald",
@@ -22585,7 +23279,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "India often champions the cause and interests of the Global South (developing countries) in international forums."
         }
-      ]
+      ],
+      "topicColor": "#059669",
+      "subtopic": "Environment & International Relations"
     },
     {
       "id": "nov-2026-feed-107",
@@ -22693,11 +23389,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "NITI Aayog functions as a policy 'think tank' providing strategic and technical advice."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5"
     },
     {
       "id": "nov-2026-feed-108",
-      "topic": "Governance & Social Policy",
+      "topic": "Polity & Governance",
       "text": "Prime Minister Narendra Modi presides over the full session of the 'Inclusive Policy Resolution 2026'.",
       "publicationDate": "2026-11-20",
       "originalSource": "Prime Minister's Office (implied)",
@@ -22802,11 +23499,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "While space exploration is important, it is not a direct focus of 'inclusive policy' which primarily targets social and economic equity for the masses."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5",
+      "subtopic": "Governance & Social Policy"
     },
     {
       "id": "nov-2026-feed-109",
-      "topic": "International Relations, Defence & Security, Bilateral Relations",
+      "topic": "International Relations",
       "text": "India and Japan hold 19th Foreign Ministers’ Strategic Dialogue and Defence Ministers’ bilateral talks in Tokyo.",
       "publicationDate": "2026-11-19",
       "originalSource": "Ministry of Foreign Affairs of Japan, DD News (reporting on Defence Minister talks)",
@@ -22892,11 +23591,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "Defence talks focus on military-to-military cooperation, joint exercises, and defence equipment."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations, Defence & Security, Bilateral Relations"
     },
     {
       "id": "nov-2026-feed-110",
-      "topic": "International Relations, Defence & Security, Bilateral Relations",
+      "topic": "International Relations",
       "text": "India and South Korea hold 6th Foreign Policy and Security Dialogue in Seoul.",
       "publicationDate": "2026-11-18",
       "originalSource": "DD News",
@@ -22981,11 +23682,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "South Korea's policy is known as the 'New Southern Policy'."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations, Defence & Security, Bilateral Relations"
     },
     {
       "id": "nov-2026-feed-111",
-      "topic": "National Security, Economy, International Relations, Energy Security",
+      "topic": "Defence & Security",
       "text": "Government assures Parliament on India's secured energy supplies amidst ongoing West Asia conflict.",
       "publicationDate": "2026-11-17",
       "originalSource": "News On AIR",
@@ -23072,7 +23775,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "India imports over 80% of its crude oil requirements."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "National Security, Economy, International Relations, Energy Security"
     },
     {
       "id": "nov-2026-feed-112",
@@ -23167,7 +23872,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "As a 'naval defense system', the upgrade directly benefits the Indian Navy."
         }
-      ]
+      ],
+      "topicColor": "#dc2626"
     },
     {
       "id": "nov-2026-feed-113",
@@ -23264,7 +23970,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Bhashini is an initiative of the Ministry of Electronics and Information Technology (MeitY)."
         }
-      ]
+      ],
+      "topicColor": "#d97706"
     },
     {
       "id": "nov-2026-feed-114",
@@ -23360,7 +24067,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The Women's Reservation Bill (108th Amendment Bill) was first introduced in 1996."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5"
     },
     {
       "id": "nov-2026-feed-115",
@@ -23459,11 +24167,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Green India Mission is one of the eight missions under the National Action Plan on Climate Change (NAPCC)."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5"
     },
     {
       "id": "nov-2026-feed-116",
-      "topic": "International Relations & Geopolitics",
+      "topic": "International Relations",
       "text": "Quad Leaders’ Summit Reinforces India's Security Pivot in the Indo-Pacific",
       "publicationDate": "2026-11-19",
       "originalSource": "Ministry of Foreign Affairs of Japan / The Times of India",
@@ -23556,11 +24265,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The Indo-Pacific is vital due to its major sea lanes, critical trade routes, and significant economic activity."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Geopolitics"
     },
     {
       "id": "nov-2026-feed-117",
-      "topic": "Health & Governance",
+      "topic": "Social Issues & Schemes",
       "text": "Health Ministry Proposes Regulatory Amendments for Antimicrobials and Bulk Drugs",
       "publicationDate": "2026-11-18",
       "originalSource": "PIB (inferred from similar past events)",
@@ -23653,11 +24364,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The initiatives target combating antimicrobial resistance (AMR) and streamlining pharma regulations."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Health & Governance"
     },
     {
       "id": "nov-2026-feed-118",
-      "topic": "Economy & Digital Payments",
+      "topic": "Economy & Finance",
       "text": "UPI MDR: Proposed Flat ₹5 Fee Likely for Merchant-to-Merchant Payments",
       "publicationDate": "2026-11-19",
       "originalSource": "Elets BFSI",
@@ -23751,11 +24464,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "UPI was developed by the National Payments Corporation of India (NPCI)."
         }
-      ]
+      ],
+      "topicColor": "#0891b2",
+      "subtopic": "Economy & Digital Payments"
     },
     {
       "id": "nov-2026-feed-119",
-      "topic": "Defence & Governance",
+      "topic": "Defence & Security",
       "text": "Karnataka Revises Army Recruitment Training Tender Amidst Backlash Over Minority-Focused Scheme",
       "publicationDate": "2026-11-17",
       "originalSource": "coastaldigest.com",
@@ -23849,11 +24564,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Recruitment into the Indian Armed Forces is based on merit and is open to all eligible citizens, irrespective of caste, creed, religion, or region."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Governance"
     },
     {
       "id": "nov-2026-feed-120",
-      "topic": "Sports & International Relations",
+      "topic": "Sports",
       "text": "Indian Cricket Team's Qualification Pathway for LA 2028 Olympics Explained; India and Namibia Sign Sports Development Deal.",
       "publicationDate": "2026-11-15",
       "originalSource": "Olympics, Africa News Agency",
@@ -23947,11 +24664,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The T20 format is expected to be played at the LA 2028 Olympics due to its shorter duration and wider appeal."
         }
-      ]
+      ],
+      "topicColor": "#0d9488",
+      "subtopic": "Sports & International Relations"
     },
     {
       "id": "nov-2026-feed-121",
-      "topic": "International Relations & Defence Diplomacy",
+      "topic": "International Relations",
       "text": "Sanjay Seth Meets Japanese Defence Minister and European Parliament President at Schuman Forum in Brussels.",
       "publicationDate": "2026-11-18",
       "originalSource": "Defence Watch",
@@ -24043,11 +24762,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The engagements focused on strengthening defence cooperation and strategic partnerships, fostering multilateral dialogue on global security challenges."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Defence Diplomacy"
     },
     {
       "id": "nov-2026-feed-122",
-      "topic": "Agriculture & Environment",
+      "topic": "Environment & Ecology",
       "text": "Strengthening Community Seed Banks in India: Mapping and Capacity Building",
       "publicationDate": "2026-11-15",
       "originalSource": "PIB",
@@ -24138,7 +24859,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Protection of Plant Varieties and Farmers' Rights Act, 2001, specifically addresses the rights of farmers over their traditional varieties and breeders' rights."
         }
-      ]
+      ],
+      "topicColor": "#059669",
+      "subtopic": "Agriculture & Environment"
     },
     {
       "id": "nov-2026-feed-123",
@@ -24234,7 +24957,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The development of an indigenous vaccine promotes self-reliance and domestic production, which are core tenets of the 'Make in India' initiative, often referred to as 'Aatmanirbhar Bharat'."
         }
-      ]
+      ],
+      "topicColor": "#d97706"
     },
     {
       "id": "nov-2026-feed-124",
@@ -24328,11 +25052,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "APEC has had a moratorium on new members since 1997, which is a key challenge for India's long-standing aspiration to join."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed"
     },
     {
       "id": "nov-2026-feed-125",
-      "topic": "Environment & International Relations",
+      "topic": "Environment & Ecology",
       "text": "India pledges deeper partnership with Small Island Developing States (SIDS) for resilient coasts and oceans at COP31.",
       "publicationDate": "2026-11-17",
       "originalSource": "PIB",
@@ -24423,11 +25148,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The Coalition for Disaster Resilient Infrastructure (CDRI), an Indian initiative, has a strong focus on supporting SIDS."
         }
-      ]
+      ],
+      "topicColor": "#059669",
+      "subtopic": "Environment & International Relations"
     },
     {
       "id": "nov-2026-feed-126",
-      "topic": "Environment & Social Issues",
+      "topic": "Environment & Ecology",
       "text": "India among top ten nations most affected by climate change, with 78,000 deaths in 30 years.",
       "publicationDate": "2026-11-17",
       "originalSource": "The Times of India, Deccan Herald (quoting reports)",
@@ -24520,11 +25247,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Earthquakes are geological events and are not directly caused or exacerbated by climate change, unlike heatwaves, floods, and cyclones."
         }
-      ]
+      ],
+      "topicColor": "#059669",
+      "subtopic": "Environment & Social Issues"
     },
     {
       "id": "nov-2026-feed-127",
-      "topic": "Environment & Social Issues",
+      "topic": "Environment & Ecology",
       "text": "Climate change is reshaping India’s demographic dividend, posing new challenges.",
       "publicationDate": "2026-11-16",
       "originalSource": "Carnegie Endowment for International Peace",
@@ -24616,11 +25345,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The analysis suggests a holistic approach that integrates climate action with human development policies to address this complex challenge."
         }
-      ]
+      ],
+      "topicColor": "#059669",
+      "subtopic": "Environment & Social Issues"
     },
     {
       "id": "nov-2026-feed-128",
-      "topic": "Governance & Public Administration",
+      "topic": "Polity & Governance",
       "text": "Cabinet Secretary Launches 'Karmayogi Sankalp' at NITI Aayog's National Workshop on 'Leadership as a Mission'",
       "publicationDate": "2026-11-15",
       "originalSource": "PIB (implied)",
@@ -24714,11 +25445,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Mission Karmayogi aims to transform Indian bureaucracy into a more citizen-centric, efficient, and future-ready workforce."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5",
+      "subtopic": "Governance & Public Administration"
     },
     {
       "id": "nov-2026-feed-129",
-      "topic": "Environment & Wildlife",
+      "topic": "Environment & Ecology",
       "text": "Minister Bhupender Yadav Highlights India's Big Cat Conservation as a Model for Ecosystem Protection",
       "publicationDate": "2026-11-18",
       "originalSource": "The New Indian Express",
@@ -24812,11 +25545,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The concept described is the 'umbrella species' concept."
         }
-      ]
+      ],
+      "topicColor": "#059669",
+      "subtopic": "Environment & Wildlife"
     },
     {
       "id": "nov-2026-auto-01",
-      "topic": "Environment & Climate Change",
+      "topic": "Environment & Ecology",
       "text": "India Advocates Big Cat Conservation as Climate Mitigation Tool and Demands Country-Based Just Transition Mechanism at UNFCCC COP31 in Antalya, Türkiye.",
       "publicationDate": "2026-11-15",
       "originalSource": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
@@ -24904,11 +25639,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "While ecotourism is a benefit of conservation, it is not a direct mechanism for climate change mitigation in the same way as carbon sequestration or ecosystem resilience."
         }
-      ]
+      ],
+      "topicColor": "#059669"
     },
     {
       "id": "nov-2026-auto-02",
-      "topic": "Economy & Energy",
+      "topic": "Economy & Finance",
       "text": "India's Solar Energy Sector Enters New Era with Significant Growth and Policy Support.",
       "publicationDate": "2026-11-10",
       "originalSource": "Ministry of New and Renewable Energy (MNRE)",
@@ -24998,11 +25734,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The International Solar Alliance (ISA) was jointly launched by India and France at the COP21 in Paris in 2015."
         }
-      ]
+      ],
+      "topicColor": "#0891b2",
+      "subtopic": "Economy & Energy"
     },
     {
       "id": "nov-2026-auto-03",
-      "topic": "Defence & Social Issues",
+      "topic": "Defence & Security",
       "text": "Number of Women Officers in Indian Armed Forces Rises to 11,000, Signifying Greater Gender Inclusion.",
       "publicationDate": "2026-11-13",
       "originalSource": "Ministry of Defence (MoD)",
@@ -25090,7 +25828,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Supreme Court of India's landmark judgments played a crucial role in mandating permanent commission for women officers."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Social Issues"
     },
     {
       "id": "nov-2026-auto-04",
@@ -25182,7 +25922,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Delimitation Commission is appointed by the President of India."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5"
     },
     {
       "id": "nov-2026-auto-05",
@@ -25274,11 +26015,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Myanmar is a crucial neighbour and partner under India's 'Act East Policy'."
         }
-      ]
+      ],
+      "topicColor": "#dc2626"
     },
     {
       "id": "nov-2026-auto-06",
-      "topic": "Defence & Appointments",
+      "topic": "Defence & Security",
       "text": "Air Marshal Inderpal Singh Walia Appointed as the New Vice Chief of Air Staff.",
       "publicationDate": "2026-10-30",
       "originalSource": "Ministry of Defence (MoD)",
@@ -25362,11 +26104,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Appointments to senior positions like VCAS are made by the Appointments Committee of the Cabinet (ACC)."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Appointments"
     },
     {
       "id": "nov-2026-auto-07",
-      "topic": "Economy & Appointments",
+      "topic": "Economy & Finance",
       "text": "Sanjay Malhotra Assumes Charge as the 26th Governor of the Reserve Bank of India.",
       "publicationDate": "2026-11-12",
       "originalSource": "Reserve Bank of India (RBI)",
@@ -25454,11 +26198,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The Reserve Bank of India was established under the Reserve Bank of India Act, 1934."
         }
-      ]
+      ],
+      "topicColor": "#0891b2",
+      "subtopic": "Economy & Appointments"
     },
     {
       "id": "nov-2026-auto-08",
-      "topic": "Defence & Technology",
+      "topic": "Defence & Security",
       "text": "Sarvam AI Secures Deal to Develop Advanced Artificial Intelligence Systems for the Indian Military.",
       "publicationDate": "2026-10-29",
       "originalSource": "Ministry of Defence (MoD) / Sarvam AI",
@@ -25545,11 +26291,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 3,
           "explanation": "While AI can assist in record-keeping, its primary advanced applications in military operations are in areas like ISR, logistics, and autonomous systems, not traditional manual record-keeping."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Technology"
     },
     {
       "id": "nov-2026-auto-09",
-      "topic": "Science & Technology (Space)",
+      "topic": "Science & Technology",
       "text": "ISRO Successfully Launches GSLV-F18/NVS-03 Mission to Boost India's Indigenous Navigation System (NavIC), Strengthening Space Sovereignty.",
       "publicationDate": "2026-10-30",
       "originalSource": "ISRO / PIB",
@@ -25637,11 +26385,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "NavIC provides SPS for civilian users and RS for authorized users, and is used in disaster management, but global weather forecasting is not its primary service."
         }
-      ]
+      ],
+      "topicColor": "#d97706",
+      "subtopic": "Science & Technology (Space)"
     },
     {
       "id": "nov-2026-auto-10",
-      "topic": "Cybersecurity & Technology",
+      "topic": "Science & Technology",
       "text": "National Conference on Cyber Security and Digital Forensics (NCCDFI 2026) Concludes, Reinforcing India's Digital Ecosystem.",
       "publicationDate": "2026-11-14",
       "originalSource": "Ministry of Electronics and Information Technology (MeitY) / National Cyber Security Coordinator",
@@ -25730,11 +26480,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "Digital forensics involves the recovery and investigation of material found in digital devices, often in relation to computer crime."
         }
-      ]
+      ],
+      "topicColor": "#d97706",
+      "subtopic": "Cybersecurity & Technology"
     },
     {
       "id": "nov-2026-auto-11",
-      "topic": "Defence & Appointments",
+      "topic": "Defence & Security",
       "text": "Lieutenant General Ranbir Singh Lamba Assumes Charge as Chief of Staff of Army Training Command (ARTRAC).",
       "publicationDate": "2026-11-02",
       "originalSource": "Ministry of Defence (MoD)",
@@ -25818,11 +26570,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "ARTRAC's primary role is to evolve and disseminate concepts and doctrines for the conduct of operations and training of the Army."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Appointments"
     },
     {
       "id": "nov-2026-auto-12",
-      "topic": "Polity & International Relations",
+      "topic": "Polity & Governance",
       "text": "Parliamentary Panel to Scrutinize India-Pakistan Relations and India's Bid for a Permanent Seat in UN Security Council.",
       "publicationDate": "2026-11-16",
       "originalSource": "Parliament of India / Ministry of External Affairs (MEA)",
@@ -25909,11 +26663,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Germany is not a permanent member; the P5 are China, France, Russia, UK, and USA."
         }
-      ]
+      ],
+      "topicColor": "#4f46e5",
+      "subtopic": "Polity & International Relations"
     },
     {
       "id": "nov-2026-auto-13",
-      "topic": "Economy & Social Justice",
+      "topic": "Economy & Finance",
       "text": "Ministry of MSME Holds Round Table to Enhance Procurement from SC/ST Micro and Small Enterprises (MSEs) by CPSEs.",
       "publicationDate": "2026-11-10",
       "originalSource": "PIB / Ministry of Micro, Small and Medium Enterprises (MSME)",
@@ -26000,11 +26756,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "While reducing expenditure might be a general goal, the primary objective of this specific policy is to promote MSE participation and inclusive growth, not necessarily to reduce overall government expenditure."
         }
-      ]
+      ],
+      "topicColor": "#0891b2",
+      "subtopic": "Economy & Social Justice"
     },
     {
       "id": "nov-2026-auto-14",
-      "topic": "Science & Technology (Space) & Governance",
+      "topic": "Science & Technology",
       "text": "India's Space Sector Undergoing Significant Reforms, Encouraging Private Participation Amidst Discussions on ISRO's Evolving Role and Space Sovereignty.",
       "publicationDate": "2026-11-16",
       "originalSource": "ISRO / Department of Space (DoS) / Government of India",
@@ -26093,11 +26851,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "Space sovereignty refers to a nation's ability to independently develop and utilize space assets for its national interests, reducing reliance on foreign systems."
         }
-      ]
+      ],
+      "topicColor": "#d97706",
+      "subtopic": "Science & Technology (Space) & Governance"
     },
     {
       "id": "nov-2026-auto-15",
-      "topic": "Defence & National Security",
+      "topic": "Defence & Security",
       "text": "Indian Armed Forces Chiefs Stress 'Aatmanirbharta' (Self-Reliance) as Foundation for Combat Readiness in Future Wars.",
       "publicationDate": "2026-11-16",
       "originalSource": "Ministry of Defence (MoD) / Armed Forces Leadership",
@@ -26184,11 +26944,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "DAP 2020 prioritizes indigenous design, development, and manufacturing to boost self-reliance."
         }
-      ]
+      ],
+      "topicColor": "#dc2626"
     },
     {
       "id": "nov-2026-auto-16",
-      "topic": "Economy & Governance",
+      "topic": "Economy & Finance",
       "text": "Finance Ministry Increases Cash Transaction Reporting Threshold to Rs. 30 Million to Streamline Compliance.",
       "publicationDate": "2026-11-13",
       "originalSource": "Ministry of Finance",
@@ -26276,11 +27037,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The primary aim is to streamline and reduce the burden of compliance for legitimate transactions."
         }
-      ]
+      ],
+      "topicColor": "#0891b2",
+      "subtopic": "Economy & Governance"
     },
     {
       "id": "nov-2026-auto-17",
-      "topic": "Defence & Governance",
+      "topic": "Defence & Security",
       "text": "Analysis of Agnipath Scheme Continues, Highlighting Debates on its Impact on Military Ethos and Recruitment.",
       "publicationDate": "2026-11-12",
       "originalSource": "Defence Analysts / TheWire.in (as reported)",
@@ -26368,11 +27131,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 3,
           "explanation": "The scheme aims to reduce the age profile and pension bills, and create a youthful force, but it does not aim to increase the overall size of the permanent cadre; rather, it introduces a short-term model."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Governance"
     },
     {
       "id": "nov-2026-auto-18",
-      "topic": "Defence & Security, Military Exercises",
+      "topic": "Defence & Security",
       "text": "Indian Armed Forces Conduct Tri-Service Electronic Warfare Exercise to Enhance Joint Combat Readiness.",
       "publicationDate": "2026-11-07",
       "originalSource": "SSBCrack",
@@ -26461,11 +27226,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 3,
           "explanation": "Electronic Warfare primarily deals with the electromagnetic spectrum, not the physical destruction of infrastructure using conventional bombs, which falls under kinetic operations."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Security, Military Exercises"
     },
     {
       "id": "nov-2026-auto-19",
-      "topic": "Science & Technology, International Relations",
+      "topic": "Science & Technology",
       "text": "CSIR and Belarus National Academy of Sciences Renew Scientific Partnership.",
       "publicationDate": "2026-11-15",
       "originalSource": "PIB (Implied)",
@@ -26555,11 +27322,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "CSIR operates under the Ministry of Science & Technology, Government of India."
         }
-      ]
+      ],
+      "topicColor": "#d97706",
+      "subtopic": "Science & Technology, International Relations"
     },
     {
       "id": "nov-2026-auto-20",
-      "topic": "Education, Governance, Skill Development",
+      "topic": "Social Issues & Schemes",
       "text": "AICTE Launches New Schemes, Including MERITE, to Enhance Technical Education in India.",
       "publicationDate": "2026-10-27",
       "originalSource": "Telegraph India, IMPRI Impact and Policy Research Institute",
@@ -26651,7 +27420,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The new schemes align with the broader objectives of the National Education Policy (NEP) 2020."
         }
-      ]
+      ],
+      "topicColor": "#db2777",
+      "subtopic": "Education, Governance, Skill Development"
     },
     {
       "id": "nov-2026-auto-21",
@@ -26758,11 +27529,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The RBI raised its FY27 GDP growth projection by 40 bps to 7.1%."
         }
-      ]
+      ],
+      "topicColor": "#0891b2"
     },
     {
       "id": "nov-2026-auto-22",
-      "topic": "International Relations & Diplomacy",
+      "topic": "International Relations",
       "text": "Prime Minister Modi attends ASEAN-India and East Asia Summits in Manila, reaffirming ASEAN's centrality to India's Act East Policy.",
       "publicationDate": "2026-11-16",
       "originalSource": "Open Magazine, PMO India",
@@ -26859,7 +27631,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 3,
           "explanation": "The East Asia Summit comprises 18 member countries."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Diplomacy"
     },
     {
       "id": "nov-2026-auto-23",
@@ -26963,7 +27737,8 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The consistent absence of countries in the top three ranks indicates that no country is performing well enough to meet the Paris Agreement goals."
         }
-      ]
+      ],
+      "topicColor": "#059669"
     },
     {
       "id": "nov-2026-auto-24",
@@ -27065,11 +27840,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "Major military powers like the United States and China operate under integrated theatre commands."
         }
-      ]
+      ],
+      "topicColor": "#dc2626"
     },
     {
       "id": "nov-2026-auto-25",
-      "topic": "International Relations & Diplomacy",
+      "topic": "International Relations",
       "text": "India intensifies its diplomatic efforts regarding the Ukraine War, navigating complex geopolitical dynamics and advocating for dialogue and peace.",
       "publicationDate": "2026-11-12",
       "originalSource": "Foreign Policy",
@@ -27170,7 +27946,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "PM Modi made this statement during a meeting with Russian President Vladimir Putin."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations & Diplomacy"
     },
     {
       "id": "nov-2026-auto-26",
@@ -27259,11 +28037,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The funds are earmarked for scientific exchanges, joint doctoral programmes and development of accelerator components."
         }
-      ]
+      ],
+      "topicColor": "#d97706"
     },
     {
       "id": "nov-2026-auto-27",
-      "topic": "Environment & Climate",
+      "topic": "Environment & Ecology",
       "text": "India promotes cycling at the Climate Summit, urging citizens to adopt two‑wheel mobility",
       "publicationDate": "2026-11-15",
       "originalSource": "Ministry of Environment, Forest and Climate Change, PIB",
@@ -27348,11 +28127,12 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "The programme estimates a reduction of 1.2 million tonnes of CO₂ per year."
         }
-      ]
+      ],
+      "topicColor": "#059669"
     },
     {
       "id": "nov-2026-auto-28",
-      "topic": "Infrastructure & Transport",
+      "topic": "Economy & Finance",
       "text": "India Taxi Services launched in Pune by Home Minister Amit Shah, marking a regulated app‑based taxi ecosystem",
       "publicationDate": "2026-11-15",
       "originalSource": "Ministry of Housing and Urban Affairs, PIB",
@@ -27437,11 +28217,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The pilot projects creation of about 30,000 direct employment opportunities."
         }
-      ]
+      ],
+      "topicColor": "#0891b2",
+      "subtopic": "Infrastructure & Transport"
     },
     {
       "id": "nov-2026-auto-29",
-      "topic": "Defence & Security, Government Schemes",
+      "topic": "Defence & Security",
       "text": "Indian Navy and Coast Guard to Pass Out Largest-Ever Batch of Over 3,300 Agniveers and Naviks.",
       "publicationDate": "2026-11-11",
       "originalSource": "Marine Insight",
@@ -27532,11 +28314,13 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 2,
           "explanation": "The Agnipath scheme aims to lower the average age of the armed forces, enhance their combat readiness, and create a more youthful and tech-savvy military."
         }
-      ]
+      ],
+      "topicColor": "#dc2626",
+      "subtopic": "Defence & Security, Government Schemes"
     },
     {
       "id": "nov-2026-auto-30",
-      "topic": "International Relations, Economy",
+      "topic": "International Relations",
       "text": "New Zealand Parliament Clears Free Trade Agreement (FTA) with India.",
       "publicationDate": "2026-11-13",
       "originalSource": "DD News",
@@ -27625,7 +28409,9 @@ window.CURRENT_AFFAIRS_DB = {
           "correct": 1,
           "explanation": "FTAs are pacts between countries to reduce barriers to imports and exports among them."
         }
-      ]
+      ],
+      "topicColor": "#7c3aed",
+      "subtopic": "International Relations, Economy"
     }
   ]
 };

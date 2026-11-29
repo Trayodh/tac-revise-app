@@ -149,23 +149,23 @@ const CAPSULE_OCT_2026 = `
   <ul style="color:#e2e8f0; line-height:1.7;">
     <li><strong>India-China LAC Patrolling Agreement (Depsang &amp; Demchok):</strong> Landmark disengagement and patrolling restoration pact along the Line of Actual Control (LAC) in Eastern Ladakh.
       <ul style="color:#cbd5e1; margin-top:4px;">
-        <li>Restores coordinated patrolling rights up to traditional Patrolling Points (PP-10 to PP-13 in Depsang Bulge near Daulat Beg Oldie/Sub-Sector North, and Charding Ninglung Nallah junction in Demchok) to pre-April 2020 status.</li>
-        <li>Paved the way for the formal bilateral summit between PM Modi and Chinese President Xi Jinping on the sidelines of the <strong>16th BRICS Summit in Kazan, Russia</strong>.</li>
+        <li>Restores coordinated patrolling rights up to traditional Patrolling Points (PP-10 to PP-13 in Depsang Bulge near Daulat Beg Oldie/Sub-Sector North, and Charding Ninglung Nallah junction in Demchok).</li>
+        <li>Complements India's active global diplomacy following the <strong>2026 BRICS Summit hosted in New Delhi</strong> (New Delhi Leaders' Declaration).</li>
       </ul>
     </li>
-    <li><strong>7th India-Germany Intergovernmental Consultations (IGC):</strong> Co-chaired by PM Modi and German Chancellor Olaf Scholz in New Delhi alongside the 18th Asia-Pacific Conference of German Business (APK 2026). Germany released its <em>'Focus on India'</em> strategic policy document and raised the skilled visa quota for Indians from 20,000 to <strong>90,000 per year</strong>.</li>
-    <li><strong>23rd SCO Council of Heads of Government (Islamabad):</strong> EAM Dr. S. Jaishankar represented India, emphasizing territorial integrity and the 'Three Evils' counter-terror framework.</li>
-    <li><strong>New Global Leadership Transitions:</strong> Former Defence Minister <strong>Prabowo Subianto</strong> sworn in as the 8th President of Indonesia; General <strong>Lương Cường</strong> elected President of Vietnam by the National Assembly.</li>
+    <li><strong>Polish PM Donald Tusk's Visit to India (Oct 21–23, 2026):</strong> Reinforced the India–Poland Strategic Partnership (2024–2028 Action Plan) and follow-up on the concluded <strong>India–EU Free Trade Agreement</strong> framework.</li>
+    <li><strong>EAM Dr. S. Jaishankar's Engagements (Oct 2026):</strong> Strategic visits to the <strong>UAE (Oct 14–16)</strong> and <strong>Baku, Azerbaijan (Oct 23)</strong> strengthening West Asian and South Caucasus connectivity.</li>
+    <li><strong>India–UK CETA &amp; India–Oman CEPA In Force (2026):</strong> India–UK Comprehensive Economic and Trade Agreement (in force July 15, 2026) and India–Oman CEPA (in force June 1, 2026) expanded tariff-free market access.</li>
   </ul>
 
   <h4 style="color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;">4. Joint Military Exercises Tracker (October 2026)</h4>
   <ul style="color:#e2e8f0; line-height:1.7;">
-    <li><strong>Exercise MALABAR 2026:</strong> QUAD multilateral naval drill (India, USA, Japan, Australia) hosted in Visakhapatnam / Bay of Bengal.</li>
-    <li><strong>Exercise SIMBEX 2026 (31st Edition):</strong> Singapore-India Maritime Bilateral Exercise (Eastern Fleet, Visakhapatnam). Longest uninterrupted bilateral naval exercise of the Indian Navy.</li>
+    <li><strong>Exercise SIMBEX-2026 (33rd Edition — Oct 21–26):</strong> Singapore-India Maritime Bilateral Exercise at Visakhapatnam &amp; Bay of Bengal featuring RSN ship <em>RSS Supreme</em> across Harbour and Sea Phases (ASW, anti-air, surface drills). Longest uninterrupted bilateral naval exercise of the Indian Navy.</li>
+    <li><strong>Exercise AUSTRAHIND 2026 (5th Edition — Oct 19–Nov 1):</strong> India–Australia joint military exercise at Foreign Training Node, <strong>Thiruvananthapuram (Kerala)</strong> focusing on coastal, island, and semi-urban HADR/sub-conventional operations.</li>
+    <li><strong>Exercise Mountain Guardian 2026 (Oct 5–18):</strong> India–UAE joint military exercise at Foreign Training Node, <strong>Chaubattia (Uttarakhand)</strong> focusing on high-altitude mountain warfare and drone/surveillance integration.</li>
     <li><strong>Exercise Naseem Al Bahr (14th Edition):</strong> Bilateral naval exercise between Indian Navy (<em>INS Trikand</em>, Dornier MPA) and Royal Navy of Oman (<em>RNOV Al Seeb</em>) off Goa.</li>
-    <li><strong>Indo-German Maritime Partnership Exercise:</strong> Indian Navy destroyer <em>INS Delhi</em> conducted joint drills in the Indian Ocean with German Navy frigate <em>FGS Baden-Württemberg</em> and combat support ship <em>FGS Frankfurt am Main</em>.</li>
     <li><strong>Exercise IBSAMAR VIII:</strong> Trilateral exercise between India (<em>INS Talwar</em>), Brazil, and South Africa at Simon's Town, South Africa.</li>
-    <li><strong>Exercise KAZIND-2026 (8th Edition):</strong> India-Kazakhstan joint counter-terrorism drill; <strong>Exercise Al Najah V:</strong> India-Oman army exercise at Rabkoot.</li>
+    <li><strong>Exercise KAZIND-2026 (9th Edition — Sept 28–Oct 11):</strong> India–Kazakhstan joint counter-terrorism drill in <strong>Oskemen, Kazakhstan</strong>; <strong>Exercise Al Najah V:</strong> India–Oman army exercise at Rabkoot.</li>
   </ul>
 
   <h4 style="color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;">5. Nobel Prizes 2026 &amp; Major Awards Summary</h4>
@@ -179,44 +179,44 @@ const CAPSULE_OCT_2026 = `
     </thead>
     <tbody style="color:#e2e8f0;">
       <tr style="background:rgba(255,255,255,0.02);">
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Medicine</strong></td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Victor Ambros &amp; Gary Ruvkun (USA)</td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Discovery of <em>microRNA</em> and its role in post-transcriptional gene regulation.</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Medicine 2026</strong></td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Karl Deisseroth (USA), Peter Hegemann &amp; Georg Nagel (Germany)</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Discoveries concerning light-gated ion channels and <em>optogenetics</em>.</td>
       </tr>
       <tr style="background:rgba(255,255,255,0.04);">
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Physics</strong></td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">John J. Hopfield &amp; Geoffrey E. Hinton</td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Foundational discoveries enabling machine learning with artificial neural networks.</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Physics 2026</strong></td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Francis Halzen (USA)</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Decisive contributions to the <em>IceCube Neutrino Observatory</em> and high-energy astrophysical neutrinos.</td>
       </tr>
       <tr style="background:rgba(255,255,255,0.02);">
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Chemistry</strong></td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">David Baker (1/2) &amp; Demis Hassabis / John M. Jumper (1/2)</td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Computational protein design (Baker) and protein structure prediction via <em>AlphaFold2</em> (Hassabis &amp; Jumper).</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Chemistry 2026</strong></td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Henri B. Kagan (France) &amp; Kenso Soai (Japan)</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Discovery of non-linear effects and autocatalysis in asymmetric organic synthesis.</td>
       </tr>
       <tr style="background:rgba(255,255,255,0.04);">
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Literature</strong></td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Han Kang (South Korea)</td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">First South Korean and first Asian female laureate; intense poetic prose confronting historical trauma.</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Literature 2026</strong></td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Anne Carson (Canada)</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Bold, inventive oeuvre in playful dialogue with the classical tradition creating new literary forms.</td>
       </tr>
       <tr style="background:rgba(255,255,255,0.02);">
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Peace</strong></td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Nihon Hidankyo (Japan)</td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Grassroots movement of atomic bomb survivors (<em>Hibakusha</em>) working for a nuclear-free world.</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Peace 2026</strong></td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Navanethem "Navi" Pillay (South Africa)</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Promoting peace, international law, and prosecuting war crimes, crimes against humanity, and genocide.</td>
       </tr>
       <tr style="background:rgba(255,255,255,0.04);">
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Economics</strong></td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Daron Acemoglu, Simon Johnson &amp; James A. Robinson</td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Studies on how societal institutions are formed and affect national prosperity (inclusive vs extractive).</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Economics 2026</strong></td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Robert E. Hall &amp; Michael Woodford (USA)</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Microeconomic foundations of macroeconomic stabilisation.</td>
       </tr>
       <tr style="background:rgba(255,255,255,0.02);">
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>54th Dadasaheb Phalke Award</strong></td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Mithun Chakraborty (India)</td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">India's highest cinema honour conferred at the 70th National Film Awards (Debut: <em>Mrigayaa</em>, 1976).</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Dadasaheb Phalke Award</strong></td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Anant Nag (India)</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">India's highest cinema honour conferred for decades of excellence in Kannada and Indian cinema.</td>
       </tr>
       <tr style="background:rgba(255,255,255,0.04);">
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>IAF World Space Award</strong></td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">ISRO (Chandrayaan-3 Team)</td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Presented at 75th International Astronautical Congress (Milan) for historic lunar south pole landing.</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Ballon d'Or 2026</strong></td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Harry Kane (England) &amp; Alexia Putellas (Spain)</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Kane became 1st Englishman in 25 years to win; Putellas won her 3rd Ballon d'Or Féminin.</td>
       </tr>
     </tbody>
   </table>
@@ -254,7 +254,7 @@ const CAPSULE_NOV_2026 = `
     <li><strong>INA Ezhimala POP (Nov 28), 151st NDA POP &amp; DIAT Pune Convocation (Nov 29):</strong> President Droupadi Murmu reviewed 427 trainees (69 women, 18 foreign) at INA Ezhimala; RM Rajnath Singh reviewed NDA Khadakwasla's 151st Course, addressed <strong>DIAT Pune's 15th Convocation</strong> &amp; <strong>66th NDC Valedictory (Nov 26)</strong>; <strong>INS Chilka</strong> passed out 3,300+ Agniveers/Naviks (Nov 13); women officers in Armed Forces crossed <strong>11,000</strong>.</li>
     <li><strong>DRDO LRLACM (Nov 12) &amp; Pralay (Nov 5) Flight Tests:</strong> Maiden flight-test of <strong>1,000+ km Long Range Land Attack Cruise Missile (LRLACM)</strong> from ITR Chandipur (ADE Bengaluru + BDL + BEL; ground &amp; naval UVLM launch) and user-evaluation flight test of <strong>Pralay</strong> quasi-ballistic missile from Dr. APJ Abdul Kalam Island.</li>
     <li><strong>Tri-Service Exercises 'POORVI PRAHAR' (Nov 10–18) &amp; 'ANTARIKSHA ABHYAS – 2026' (Nov 11–13):</strong> Eastern Command high-altitude Arunachal LAC exercise integrating Navy P-8I &amp; IAF Prachand/Rafale; India's 1st Tri-Service military space exercise by <strong>Defence Space Agency (DSA, HQ IDS)</strong>.</li>
-    <li><strong>Early-November Bilateral Exercises &amp; Indigenisation:</strong> <strong>15th Vajra Prahar</strong> (Idaho, USA), <strong>9th Garud Shakti</strong> (Jakarta, Indonesia), <strong>5th VINBAX</strong> (first Bi-Service Army+IAF format at Ambala), <strong>3rd AUSTRAHIND</strong> (Aundh, Pune — DOGRA Regt), <strong>3rd MAHASAGAR</strong> (10 IOR nations), <strong>550 'ASMI' 9&times;19mm</strong> pistols (Northern Command), <strong>Air Marshal Inderpal Singh Walia</strong> as <strong>52nd VCAS</strong>, and <strong>AFCAT 01/2027 Notification</strong>.</li>
+    <li><strong>Early-November Bilateral Exercises &amp; Indigenisation:</strong> <strong>15th Vajra Prahar</strong> (Idaho, USA), <strong>9th Garud Shakti</strong> (Jakarta, Indonesia), <strong>5th VINBAX</strong> (first Bi-Service Army+IAF format at Ambala), <strong>5th AUSTRAHIND 2026</strong> (Oct 19–Nov 1, Thiruvananthapuram, Kerala), <strong>Mountain Guardian 2026</strong> (India–UAE at Chaubattia, Uttarakhand), <strong>3rd MAHASAGAR</strong> (10 IOR nations), <strong>550 'ASMI' 9&times;19mm</strong> pistols (Northern Command), <strong>Air Marshal Inderpal Singh Walia</strong> as <strong>52nd VCAS</strong>, and <strong>AFCAT 01/2027 Notification</strong>.</li>
   </ul>
 
   <h4 style="color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;">2. Climate Summits, Space, Science &amp; Disaster Management</h4>
@@ -267,8 +267,8 @@ const CAPSULE_NOV_2026 = `
 
   <h4 style="color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;">3. Diplomacy, Economy, Polity &amp; Governance</h4>
   <ul style="color:#e2e8f0; line-height:1.7;">
-    <li><strong>PM Modi Visits Manila (Nov 16–17) &amp; Hosts Nepal PM Balendra Shah (Nov 22–23):</strong> Reaffirmed ASEAN centrality at the ASEAN–India &amp; East Asia Summits in Manila; hosted Nepal PM Balendra Shah in New Delhi under Neighbourhood First (energy, UPI, 1,751 km SSB-guarded border).</li>
-    <li><strong>India–New Zealand FTA &amp; 26th RBI Governor Sanjay Malhotra:</strong> India–NZ FTA (in force Oct 20) cleared NZ Parliament and activated expanded post-study work rights (Nov 16). Speaking on Nov 27, <strong>26th RBI Governor Sanjay Malhotra</strong> projected <strong>$685B AI value</strong> for MSMEs; <strong>Q2 FY27 GDP</strong> estimated at <strong>7.8%</strong> and Forex reserves at ~$705.34B.</li>
+    <li><strong>PM Modi Visits Manila (Nov 16–17), Hosts Nepal PM Balendra Shah (Nov 22–23) &amp; 25th IORA (New Delhi):</strong> Proposed ASEAN tourist e-Visa fee waiver in Manila; unveiled 10-pillar Joint Vision &amp; <strong>₹15,000 crore package</strong> with Nepal PM Balendra Shah; hosted <strong>25th IORA Council of Ministers</strong> advancing MAHASAGAR.</li>
+    <li><strong>India's 2026 Trade Deals &amp; FTAs + 26th RBI Governor Sanjay Malhotra:</strong> <strong>India–UK CETA</strong> (in force July 15, 2026), <strong>India–Oman CEPA</strong> (in force June 1, 2026), <strong>India–EU FTA</strong> (negotiations concluded Jan 27, 2026; legal scrubbing), <strong>India–New Zealand FTA</strong> (post-study work rights Nov 16), and <strong>India–Chile CEPA</strong> upgrade talks. 26th RBI Governor <strong>Sanjay Malhotra</strong> maintained repo rate at 5.25% and projected $685B AI value for MSMEs.</li>
     <li><strong>77th Constitution Day / Samvidhan Diwas (Nov 26) &amp; 53rd CJI Justice Surya Kant:</strong> Celebrated under theme <em>"The Constitution @77: Dr. B.R. Ambedkar's Constitutional Vision and the Future of Indian Democracy"</em> with Preamble readings in <strong>23 languages</strong>; <strong>53rd CJI Justice Surya Kant</strong> highlighted Supreme Court tech upgrades and broader access to justice.</li>
     <li><strong>Major Nov 2026 SC Verdicts &amp; Schemes:</strong> 9-Judge Bench on <strong>Article 39(b)</strong> (8:1, <em>Property Owners Association</em>); 7-Judge Bench on <strong>AMU Article 30(1)</strong> (4:3, overruling <em>Azeez Basha</em>); <strong>Article 142</strong> pan-India anti-bulldozer guidelines (15-day notice); <strong>LMV licence</strong> up to 7,500 kg; <strong>PM-Vidyalaxmi Scheme</strong> (₹3,600 Cr, 75% guarantee up to ₹7.5L).</li>
     <li><strong>Key Appointments:</strong> <strong>Karthik Muralidharan</strong> appointed Chief Economist of the <strong>Asian Development Bank (ADB, Manila)</strong>; <strong>Dr. Sharan Kumar Limbale</strong> elected President of the <strong>100th Marathi Sahitya Sammelan</strong>.</li>
@@ -276,8 +276,8 @@ const CAPSULE_NOV_2026 = `
 
   <h4 style="color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;">4. Awards, Sports, Culture &amp; Complete November Important Days</h4>
   <ul style="color:#e2e8f0; line-height:1.7;">
-    <li><strong>57th IFFI Goa (Nov 20–28), Miss Universe 2026 &amp; Indira Gandhi Peace Prize:</strong> Portuguese-French film <em><strong>Aquí</strong></em> (dir. <strong>Tiago Guedes</strong>) won the <strong>Golden Peacock</strong> at 57th IFFI (Theme: <em>"Stories Without Borders"</em>; Spain Country of Honour; Russia Partner Country); <strong>Jennifer Barreto</strong> (Puerto Rico) won <strong>75th Miss Universe 2026</strong>; <strong>Graça Machel</strong> selected for the <strong>Indira Gandhi Prize for Peace, Disarmament and Development</strong>; Assamese film <em>Adishakti</em> won Las Vegas Indie Best Film; <strong>Dr. Colleen Begg</strong> won the Prince William Conservation Award 2026.</li>
-    <li><strong>Sports Highlights:</strong> Defending World Champion <strong>D. Gukesh</strong> tied after 4 games vs Uzbekistan's <strong>Javokhir Sindarov</strong> in the <strong>FIDE World Chess Championship 2026 (Geneva)</strong>; <strong>Syed Modi Super 300 (Lucknow, Nov 24–29)</strong> won by Arnaud Merklé (MS) &amp; Supanida Katethong (WS, def. Tanvi Sharma); <strong>100th Fit India Sundays on Cycle (Nov 29)</strong>; <strong>Telangana</strong> confirmed for <strong>KIYG 2026</strong>; <strong>Pankaj Advani</strong> won 28th World Billiards title (Doha); <strong>Arjun Erigaisi</strong> crossed 2800 FIDE ELO.</li>
+    <li><strong>57th IFFI Goa (Nov 20–28), Booker Prize 2026, Miss Universe 2026 &amp; Indira Gandhi Peace Prize:</strong> Portuguese-French film <em><strong>Aquí</strong></em> (dir. <strong>Tiago Guedes</strong>) won the <strong>Golden Peacock</strong> at 57th IFFI; <strong>M. John Harrison</strong> won the <strong>Booker Prize 2026</strong> for <em>The End of Everything</em>; <strong>Anant Nag</strong> named for Dadasaheb Phalke Award; <strong>Jennifer Barreto</strong> (Puerto Rico) won <strong>75th Miss Universe 2026</strong>; <strong>Graça Machel</strong> selected for the <strong>Indira Gandhi Prize for Peace, Disarmament and Development</strong>.</li>
+    <li><strong>Sports Highlights (Aug–Nov 2026):</strong> Defending World Champion <strong>D. Gukesh</strong> vs Uzbekistan's <strong>Javokhir Sindarov</strong> in <strong>FIDE World Chess Championship 2026 (Geneva)</strong>; <strong>46th Chess Olympiad (Samarkand)</strong> — India Open Silver, Women's Bronze &amp; Nona Gaprindashvili Cup; <strong>20th Asian Games (Aichi-Nagoya)</strong> — India 4th with <strong>85 medals (21G, 27S, 37B)</strong>; <strong>Ballon d'Or 2026</strong> — Harry Kane &amp; Alexia Putellas; <strong>US Open 2026</strong> — Alexander Zverev &amp; Elena Rybakina; <strong>Syed Modi Super 300 (Lucknow, Nov 24–29)</strong>; <strong>100th Fit India Sundays on Cycle (Nov 29)</strong>; <strong>Pankaj Advani</strong> (28th World Billiards title).</li>
     <li><strong>Important Days (Nov 1–29):</strong> <strong>Nov 5</strong> World Tsunami Day; <strong>Nov 7</strong> National Cancer Awareness Day (<em>NexCAR19</em>) &amp; Sir C.V. Raman Jayanti; <strong>Nov 9</strong> National Legal Services Day &amp; Uttarakhand Day; <strong>Nov 11</strong> National Education Day (Maulana Azad); <strong>Nov 12</strong> Public Service Broadcasting Day; <strong>Nov 14</strong> Children's Day &amp; World Diabetes Day; <strong>Nov 15</strong> <strong>Janjatiya Gaurav Divas</strong> (151st Birsa Munda Jayanti, PM-JANMAN/DAJGUA) &amp; Jharkhand Day; <strong>Nov 16</strong> <strong>National Press Day</strong> (PCI: <em>"Journalism: Populist or Responsible"</em>); <strong>Nov 19</strong> <strong>World Toilet Day</strong> (<em>"Safe toilets. Equal futures."</em> / India <strong>SSGB</strong> campaign); <strong>Nov 26</strong> <strong>77th Constitution Day</strong> &amp; <strong>National Milk Day</strong> (Dr. Verghese Kurien / <strong>National Gopal Ratna Awards 2026</strong> in Patna); <strong>Nov 29</strong> Bhupen Hazarika Birth Centenary Closing (New Delhi) &amp; 100th Fit India Cycle.</li>
   </ul>
 </div>
@@ -385,7 +385,7 @@ const THEMATIC_UPDATES = {
   'ca-schemes': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–NOV 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>Janjatiya Gaurav Pakhwada (Nov 1–15, 2026) &amp; SSGB Campaign (Nov 19–Dec 10):</strong> Accelerated last-mile saturation under <strong>PM-JANMAN</strong> (75 PVTGs) and <strong>DAJGUA</strong> on Bhagwan Birsa Munda's 151st birth anniversary; Ministry of Jal Shakti launched <em>Swachh Shauchalay – Garimamay Bhavishya</em> on World Toilet Day (Nov 19).</li><li><strong>PM-Vidyalaxmi Scheme (Nov 6, 2026 — ₹3,600 Cr):</strong> Collateral-free higher education loans for top <strong>860 QHEIs</strong>, with <strong>75% credit guarantee</strong> (up to ₹7.5L) and <strong>3% interest subvention</strong> (up to ₹10L loan for family income &le; ₹8L).</li><li><strong>Ayushman Vay Vandana Card &amp; 1 Cr HPV Doses:</strong> Universal ₹5 lakh/year free health cover for <strong>70+ senior citizens</strong> under AB PM-JAY; India crossed <strong>1 crore HPV vaccination doses</strong> in Nov 2026.</li></ul></div>`,
   'ca-relations': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–NOV 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>PM Modi Visits Manila (Nov 16–17) &amp; Hosts Nepal PM Balendra Shah (Nov 22–23, 2026):</strong> Reaffirmed ASEAN centrality at ASEAN–India &amp; East Asia Summits in Manila; deepened hydropower, UPI &amp; connectivity ties with Nepal under Neighbourhood First.</li><li><strong>India–New Zealand FTA Operational (Oct–Nov 2026):</strong> Entered into force Oct 20; NZ Parliament cleared implementation &amp; expanded post-study work rights rolled out Nov 16.</li><li><strong>3rd MAHASAGAR Naval Interaction (Nov 5) &amp; Rahat Mitra (Chennai):</strong> CNS Admiral Dinesh K. Tripathi hosted Maritime Heads of <strong>10 IOR littoral nations</strong>; inaugural India-Myanmar Tri-Services HADR exercise <em>Rahat Mitra</em> concluded in Chennai.</li><li><strong>India–China LAC Patrolling Pact &amp; 7th India–Germany IGC:</strong> Pre-April 2020 patrolling restored at <strong>Depsang Plains &amp; Demchok</strong>; Germany raised skilled Indian visa cap from 20,000 to 90,000/year.</li></ul></div>`,
   'ca-summits': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–NOV 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>UNFCCC COP31 in Antalya, Türkiye (Nov 9–22, 2026):</strong> Concluded without an overarching cover consensus over fossil-fuel phase-out disputes while advancing Just Transition tracks; India championed <strong>Big Cat Conservation</strong> and ranked <strong>28th in CCPI 2027</strong>.</li><li><strong>7th International Solar Alliance (ISA) Assembly (Nov 3–6, New Delhi):</strong> Hosted under India's Presidency and France's Co-Presidency; <strong>Ashish Khanna</strong> elected 3rd Director General of ISA (HQ: Gurugram).</li><li><strong>1st Asian Buddhist Summit (Nov 5–6, New Delhi) &amp; ASEAN/EAS Manila (Nov 16–17):</strong> Hosted by Ministry of Culture &amp; IBC on <em>'Role of Buddha Dhamma in Strengthening Asia'</em>; PM Modi attended ASEAN-India &amp; East Asia Summits in Manila.</li></ul></div>`,
-  'ca-awards': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–NOV 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>57th IFFI Goa (Nov 20–28), Miss Universe 2026 &amp; Indira Gandhi Peace Prize:</strong> Portuguese-French drama <em><strong>Aquí</strong></em> (dir. Tiago Guedes) won the Golden Peacock; <strong>Jennifer Barreto</strong> (Puerto Rico) won 75th Miss Universe 2026; <strong>Graça Machel</strong> selected for Indira Gandhi Prize for Peace, Disarmament and Development.</li><li><strong>National Gopal Ratna Awards 2026 (Nov 26, Patna) &amp; Culture Honours:</strong> Conferred on National Milk Day; <strong>Dr. Sharan Kumar Limbale</strong> elected President of 100th Marathi Sahitya Sammelan; Assamese film <em>Adishakti</em> won Las Vegas Indie Best Film; <strong>Dr. Colleen Begg</strong> won Prince William Conservation Award 2026.</li><li><strong>Nobel Prizes 2026 &amp; 54th Dadasaheb Phalke Award:</strong> Peace — <em>Nihon Hidankyo</em>; Literature — <em>Han Kang</em>; Medicine — <em>Ambros &amp; Ruvkun</em>; Physics — <em>Hopfield &amp; Hinton</em>; Chemistry — <em>Baker, Hassabis &amp; Jumper</em>; Economics — <em>Acemoglu, Johnson &amp; Robinson</em>; Mithun Chakraborty (Dadasaheb Phalke).</li></ul></div>`,
+  'ca-awards': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–NOV 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>57th IFFI Goa (Nov 20–28), Miss Universe 2026 &amp; Indira Gandhi Peace Prize:</strong> Portuguese-French drama <em><strong>Aquí</strong></em> (dir. Tiago Guedes) won the Golden Peacock; <strong>Jennifer Barreto</strong> (Puerto Rico) won 75th Miss Universe 2026; <strong>Graça Machel</strong> selected for Indira Gandhi Prize for Peace, Disarmament and Development.</li><li><strong>Nobel Prizes 2026 &amp; Booker Prize 2026:</strong> Physics — <em>Francis Halzen</em> (IceCube); Chemistry — <em>Henri Kagan &amp; Kenso Soai</em>; Medicine — <em>Karl Deisseroth, Peter Hegemann &amp; Georg Nagel</em> (optogenetics); Literature — <em>Anne Carson</em>; Peace — <em>Navanethem 'Navi' Pillay</em>; Economics — <em>Robert Hall &amp; Michael Woodford</em>; Booker Prize — <strong>M. John Harrison</strong> (<em>The End of Everything</em>).</li><li><strong>National Gopal Ratna Awards 2026, Dadasaheb Phalke &amp; Padma Vibhushan 2026:</strong> <strong>Anant Nag</strong> honoured with Dadasaheb Phalke Award; <strong>Harry Kane &amp; Alexia Putellas</strong> won Ballon d'Or 2026; Padma Vibhushan 2026 to Dharmendra Singh Deol, V.S. Achuthanandan, Justice K.T. Thomas, Dr. N. Rajam &amp; P. Narayanan.</li></ul></div>`,
   'ca-science-tech-space': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–NOV 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>ISRO GSLV-F18 / NVS-03, Hab-1 Analog Mission &amp; 4 Launch Pads by 2029:</strong> GSLV-F18 placed NavIC satellite NVS-03; India's 1st analog interplanetary habitat mission (<em>Hab-1</em>) launched in Leh, Ladakh; DIAT Pune (15th Convocation, Nov 29) tasked with AI, quantum, autonomous &amp; cyber R&amp;D.</li><li><strong>ESA 'Proba-3' at Sriharikota &amp; Japan's 'LignoSat':</strong> Proba-3 twin formation-flying solar coronagraph satellites arrived for PSLV launch; Kyoto University launched the world's 1st wooden satellite (<em>LignoSat</em>).</li><li><strong>DRDO LRLACM (1,000+ km), Pralay &amp; Biotech Milestones:</strong> Maiden LRLACM flight-test from ITR Chandipur (Nov 12) &amp; Pralay test (Nov 5); India crossed 1 Cr HPV vaccine doses &amp; developed indigenous H5N1 bird flu vaccine.</li></ul></div>`,
   'ca-defense-acquisitions': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–NOV 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>8 Next-Generation Corvettes (₹53,866.50 Cr) &amp; Barak Upgrade (₹1,976.40 Cr, Nov 18):</strong> Contracts signed with <strong>GRSE (5 NGCs)</strong> &amp; <strong>GSL (3 NGCs)</strong>; <strong>IAI (Israel)</strong> contracted for Barak Point Defence Missile System upgrades; <strong>Draft DAP 2026</strong> raises <em>Buy (Indian-IDDM)</em> content to <strong>60%</strong>.</li><li><strong>DRDO LRLACM Maiden Flight-Test (Nov 12) &amp; 550 'ASMI' Pistols:</strong> 1,000+ km subsonic cruise missile tested at ITR Chandipur (ADE + BDL + BEL); Northern Command inducted 550 indigenous 9&times;19mm <em>Asmi</em> machine pistols.</li><li><strong>4th SSBN S4*, Project 77 &amp; 31 MQ-9B Predators:</strong> S4* launched at SBC Visakhapatnam; CCS cleared ₹40,000+ Cr for 2 SSNs under Project 77; $3.99B LoA for 31 MQ-9B drones.</li></ul></div>`
 };
@@ -517,10 +517,10 @@ const NOV_SITREP_QUESTIONS = [
     topicId: "bilateral-exercises"
   },
   {
-    question: "Where was the 3rd edition of the India–Australia Joint Military Exercise 'AUSTRAHIND' conducted in November 2026?",
-    options: ["Mahajan Field Firing Ranges, Rajasthan", "Foreign Training Node, Aundh (Pune), Maharashtra", "Perth, Western Australia", "Chaubattia, Uttarakhand"],
+    question: "Where was the 5th edition of the India–Australia Joint Military Exercise 'AUSTRAHIND 2026' conducted from October 19 to November 1, 2026?",
+    options: ["Mahajan Field Firing Ranges, Rajasthan", "Foreign Training Node, Thiruvananthapuram, Kerala", "Perth, Western Australia", "Chaubattia, Uttarakhand"],
     correct: 1,
-    explanation: "The 3rd edition of Exercise AUSTRAHIND was conducted at the Foreign Training Node in Aundh (Pune), Maharashtra, involving the Indian Army's DOGRA Regiment, IAF, and the Australian Army.",
+    explanation: "The 5th edition of Exercise AUSTRAHIND 2026 was conducted from Oct 19 to Nov 1, 2026 at the Foreign Training Node in Thiruvananthapuram, Kerala, integrating land, sea, and air HADR drills.",
     topicId: "bilateral-exercises"
   },
   {
@@ -580,11 +580,11 @@ const NOV_SITREP_QUESTIONS = [
     topicId: "ca-summits"
   },
   {
-    question: "By winning election as the 47th President of the United States in November 2026, Donald J. Trump became only the second President in US history to serve two non-consecutive terms. Who was the first US President to do so?",
-    options: ["Theodore Roosevelt", "Grover Cleveland (22nd and 24th President)", "Woodrow Wilson", "William Howard Taft"],
+    question: "Where was the 46th FIDE Chess Olympiad 2026 held in September 2026, where India won Silver in the Open section, Bronze in the Women's section, and the Nona Gaprindashvili Cup?",
+    options: ["Budapest, Hungary", "Samarkand, Uzbekistan", "Chennai, India", "Geneva, Switzerland"],
     correct: 1,
-    explanation: "Grover Cleveland served as the 22nd (1885–1889) and 24th (1893–1897) President of the United States before Donald Trump (45th and 47th President).",
-    topicId: "ca-relations"
+    explanation: "The 46th FIDE Chess Olympiad (Sept 16–27, 2026) was held in Samarkand, Uzbekistan: Uzbekistan won Open Gold (India Silver), China won Women's Gold (India Bronze), and India lifted the Nona Gaprindashvili Cup for best combined performance.",
+    topicId: "ca-sports"
   },
   {
     question: "Padma Shri Dr. Bibek Debroy, Chairman of the Economic Advisory Council to the Prime Minister (EAC-PM) who passed away in November 2026, chaired the landmark 2015 committee that recommended:",
@@ -664,17 +664,17 @@ const NOV_SITREP_QUESTIONS = [
     topicId: "polity-fr"
   },
   {
-    question: "Where was the 29th Conference of the Parties to the UN Framework Convention on Climate Change (UNFCCC COP29 — 'Finance COP') held from November 11 to 22, 2026?",
-    options: ["Cali, Colombia", "Baku, Azerbaijan", "Riyadh, Saudi Arabia", "Belém, Brazil"],
+    question: "How many total medals did India win at the 20th Asian Games 2026 in Aichi-Nagoya, Japan, finishing 4th in the overall medal tally?",
+    options: ["68 medals (15 Gold, 22 Silver, 31 Bronze)", "85 medals (21 Gold, 27 Silver, 37 Bronze)", "107 medals (28 Gold, 38 Silver, 41 Bronze)", "74 medals (18 Gold, 26 Silver, 30 Bronze)"],
     correct: 1,
-    explanation: "UNFCCC COP29 was hosted in Baku, Azerbaijan (on the Caspian Sea). Note that CBD COP16 was held in Cali (Colombia), UNCCD COP16 in Riyadh (Saudi Arabia), and UNFCCC COP30 is scheduled for Belém (Brazil).",
-    topicId: "ca-summits"
+    explanation: "At the 2026 Asian Games in Aichi-Nagoya, Japan, India finished 4th overall with 85 medals (21 Gold, 27 Silver, and 37 Bronze).",
+    topicId: "ca-sports"
   },
   {
-    question: "Who won the 2026 Booker Prize (announced in November 2026) for the novel 'Orbital', which follows six astronauts aboard the International Space Station over a single 24-hour period?",
-    options: ["Paul Lynch", "Samantha Harvey", "Shehan Karunatilaka", "Jenny Erpenbeck"],
+    question: "Who won the 2026 Booker Prize for the dystopian satirical novel 'The End of Everything', becoming at age 81 both the oldest-ever recipient and the first science-fiction writer to win the prize?",
+    options: ["Samantha Harvey", "M. John Harrison", "Anne Carson", "Salman Rushdie"],
     correct: 1,
-    explanation: "British author Samantha Harvey won the Booker Prize for 'Orbital'—the first book set in outer space to win the prestigious literary prize.",
+    explanation: "British author M. John Harrison won the 2026 Booker Prize for 'The End of Everything' at age 81, becoming both the oldest winner and the first science-fiction writer to win.",
     topicId: "ca-awards"
   },
   {
@@ -813,8 +813,341 @@ const NOV_SITREP_QUESTIONS = [
   ...LATE_OCT_QUESTIONS
 ];
 
-// Remove any prior nov2026 tests if re-running
-cbtDb = cbtDb.filter(t => !['cds-ca-nov2026', 'nda-ca-nov2026', 'afcat-ca-nov2026'].includes(t.id));
+// Patch any 2024 holdover questions inside Oct 2026 tests with verified 2026 cycle questions
+const OCT_2026_VERIFIED_REPLACEMENTS = {
+  7: {
+    question: "Where was the 2026 BRICS Summit hosted in September 2026, adopting the Leaders' Declaration alongside PM Modi's bilateral meeting with Vietnamese PM Le Minh Hung?",
+    options: ["Kazan, Russia", "New Delhi, India", "Rio de Janeiro, Brazil", "Johannesburg, South Africa"],
+    correct: 1,
+    explanation: "India hosted the 2026 BRICS Summit in New Delhi in September 2026, adopting the New Delhi Leaders' Declaration.",
+    topicId: "ca-summits"
+  },
+  10: {
+    question: "Who was awarded the 2026 Nobel Peace Prize for her lifelong efforts to promote peace, international law, and the prosecution of war crimes, crimes against humanity, and genocide?",
+    options: ["Nihon Hidankyo", "Navanethem 'Navi' Pillay (South Africa)", "Graça Machel (Mozambique)", "María Corina Machado (Venezuela)"],
+    correct: 1,
+    explanation: "South African jurist Navanethem 'Navi' Pillay won the 2026 Nobel Peace Prize for promoting peace, international law, and prosecuting war crimes, crimes against humanity, and genocide.",
+    topicId: "ca-awards"
+  },
+  11: {
+    question: "Francis Halzen (USA) was awarded the 2026 Nobel Prize in Physics for decisive contributions to which landmark astrophysical facility and discovery?",
+    options: ["LIGO Gravitational Wave Interferometer", "James Webb Space Telescope infrared exoplanet imaging", "IceCube Neutrino Observatory and high-energy astrophysical neutrinos", "Artificial neural networks and associative memory"],
+    correct: 2,
+    explanation: "Francis Halzen won the 2026 Nobel Prize in Physics for his decisive contributions to the IceCube Neutrino Observatory (Antarctica) and the discovery of high-energy neutrinos of astrophysical origin.",
+    topicId: "ca-awards"
+  },
+  12: {
+    question: "Henri B. Kagan (France) and Kenso Soai (Japan) shared the 2026 Nobel Prize in Chemistry for their pioneering discoveries in:",
+    options: ["Computational protein design and AlphaFold2", "Non-linear effects and autocatalysis in asymmetric organic synthesis", "Click chemistry and bioorthogonal reactions", "Quantum dots synthesis"],
+    correct: 1,
+    explanation: "Henri B. Kagan and Kenso Soai won the 2026 Nobel Prize in Chemistry for discovering non-linear effects and autocatalysis in asymmetric organic synthesis.",
+    topicId: "ca-awards"
+  },
+  13: {
+    question: "Karl Deisseroth (USA), Peter Hegemann (Germany), and Georg Nagel (Germany) were awarded the 2026 Nobel Prize in Physiology or Medicine for discoveries concerning:",
+    options: ["microRNA and post-transcriptional gene regulation", "Light-gated ion channels and optogenetics", "mRNA nucleoside base modifications", "CRISPR-Cas9 genome editing"],
+    correct: 1,
+    explanation: "Karl Deisseroth, Peter Hegemann, and Georg Nagel won the 2026 Nobel Prize in Physiology or Medicine for discoveries concerning light-gated ion channels and optogenetics.",
+    topicId: "ca-awards"
+  },
+  14: {
+    question: "Who won the 2026 Nobel Prize in Literature for a 'bold and inventive oeuvre that, in playful dialogue with the classical tradition, has created new forms for contemporary literature'?",
+    options: ["Han Kang (South Korea)", "Anne Carson (Canada)", "Jon Fosse (Norway)", "Salman Rushdie (UK)"],
+    correct: 1,
+    explanation: "Canadian poet, essayist, and classicist Anne Carson won the 2026 Nobel Prize in Literature.",
+    topicId: "ca-awards"
+  },
+  15: {
+    question: "Robert E. Hall and Michael Woodford were awarded the 2026 Nobel Memorial Prize in Economic Sciences for their work on:",
+    options: ["Inclusive vs. extractive institutions", "Microeconomic foundations of macroeconomic stabilisation", "Experimental alleviation of global poverty", "Auction theory and new auction formats"],
+    correct: 1,
+    explanation: "Robert E. Hall (Stanford) and Michael Woodford (Columbia) won the 2026 Economics Nobel for microeconomic foundations of macroeconomic stabilisation.",
+    topicId: "ca-awards"
+  },
+  29: {
+    question: "Veteran Kannada actor Anant Nag was honoured with which prestigious lifetime Indian cinema award in the 2026 cycle?",
+    options: ["Padma Vibhushan", "Dadasaheb Phalke Award", "57th IFFI Golden Peacock", "Satyajit Ray Lifetime Achievement Award"],
+    correct: 1,
+    explanation: "Veteran Kannada actor Anant Nag was named for the prestigious Dadasaheb Phalke Award for his lifetime contribution to Indian cinema.",
+    topicId: "ca-awards"
+  }
+};
+
+['cds-ca-oct2026', 'nda-ca-oct2026', 'afcat-ca-oct2026'].forEach(testId => {
+  const testObj = cbtDb.find(t => t.id === testId);
+  if (testObj) {
+    const examTag = testObj.exam;
+    testObj.questions = testObj.questions.map((q, idx) =>
+      OCT_2026_VERIFIED_REPLACEMENTS[idx]
+        ? { ...OCT_2026_VERIFIED_REPLACEMENTS[idx], exam: examTag }
+        : q
+    );
+  }
+});
+
+// Remove any prior nov2026 or cycle-master tests if re-running
+cbtDb = cbtDb.filter(t => ![
+  'cds-ca-nov2026', 'nda-ca-nov2026', 'afcat-ca-nov2026',
+  'cds-ca-cycle-master-2026', 'nda-ca-cycle-master-2026', 'afcat-ca-cycle-master-2026'
+].includes(t.id));
+
+// Curated 35-Q Current Cycle Master Test (Aug–Nov 2026: Military Exercises, Defence Tests, Awards, Visits, FTAs & Sports)
+const CURRENT_CYCLE_MASTER_QUESTIONS = [
+  // Military Exercises & Defence Tests (12 Qs)
+  {
+    question: "Where was the 22nd edition of the India–US joint military exercise 'Yudh Abhyas 2026' conducted in September 2026, featuring the US MLIDS counter-drone system and high-altitude/multi-domain drills?",
+    options: ["Bakloh, Himachal Pradesh", "Auli (Uttarakhand) and Mahajan Field Firing Range (Rajasthan)", "Joint Base Lewis-McChord, Washington", "Umroi, Meghalaya"],
+    correct: 1,
+    explanation: "The 22nd edition of Exercise Yudh Abhyas (Sept 2026) took place at Auli Foreign Training Node (Uttarakhand) and Mahajan Field Firing Range (Rajasthan), integrating counter-UAS (MLIDS) and SkyStriker loitering munitions.",
+    topicId: "bilateral-exercises"
+  },
+  {
+    question: "The joint military exercise 'Mountain Guardian 2026' (October 5–18, 2026) at Chaubattia, Uttarakhand was conducted between the Indian Army and which partner nation?",
+    options: ["Saudi Arabia", "Oman", "United Arab Emirates (UAE)", "Egypt"],
+    correct: 2,
+    explanation: "Exercise Mountain Guardian 2026 between India and the UAE was held at Chaubattia, Uttarakhand (Oct 5–18, 2026), focusing on high-altitude mountain warfare and drone surveillance.",
+    topicId: "bilateral-exercises"
+  },
+  {
+    question: "Which Republic of Singapore Navy stealth frigate participated in the 33rd edition of 'SIMBEX-2026' (October 21–26, 2026) at Visakhapatnam and the Bay of Bengal?",
+    options: ["RSS Tenacious", "RSS Supreme", "RSS Formidable", "RSS Intrepid"],
+    correct: 1,
+    explanation: "RSN Formidable-class stealth frigate RSS Supreme participated in the 33rd edition of SIMBEX-2026 (Oct 21–26, 2026) at Visakhapatnam.",
+    topicId: "bilateral-exercises"
+  },
+  {
+    question: "Which Indian Navy indigenous guided-missile stealth frigate represented India at Exercise MALABAR 2026 hosted in Yokosuka, Japan in November 2026?",
+    options: ["INS Shivalik", "INS Sahyadri", "INS Satpura", "INS Talwar"],
+    correct: 1,
+    explanation: "Indigenous Project 17 stealth frigate INS Sahyadri represented the Indian Navy at Exercise Malabar 2026 in Yokosuka, Japan (Nov 2026).",
+    topicId: "bilateral-exercises"
+  },
+  {
+    question: "On November 5, 2026, DRDO conducted a successful user-evaluation flight test of which indigenous solid-fueled quasi-ballistic missile from Dr. APJ Abdul Kalam Island, Odisha?",
+    options: ["Agni-Prime", "Pralay", "Nirbhay", "RudraM-II"],
+    correct: 1,
+    explanation: "On November 5, 2026, DRDO successfully flight-tested the indigenous quasi-ballistic missile 'Pralay' (150–500 km range, developed by RCI and produced by BDL) off Odisha.",
+    topicId: "missiles-systems"
+  },
+  {
+    question: "Where was the 9th edition of the India–Kazakhstan joint military exercise 'KAZIND-2026' conducted from September 28 to October 11, 2026?",
+    options: ["Atyrau, Kazakhstan", "Oskemen, Kazakhstan", "Pithoragarh, Uttarakhand", "Almaty, Kazakhstan"],
+    correct: 1,
+    explanation: "The 9th edition of Exercise KAZIND-2026 was held in Oskemen, Kazakhstan (Sept 28 – Oct 11, 2026), focusing on counter-terrorism, air mobility, and UAS integration.",
+    topicId: "bilateral-exercises"
+  },
+  {
+    question: "In November 2026, the Indian Navy coordinated the 5th edition of Exercise 'Sea Vigil-26' across India's entire coastline and EEZ. What are its two operational phases?",
+    options: ["Harbour Phase and Amphibious Phase", "Coastal Defence and Security Readiness Evaluation (CDSRE) Phase and Sea Phase", "Anti-Submarine Phase and Air Defence Phase", "Table-Top Phase and Live Fire Phase"],
+    correct: 1,
+    explanation: "Sea Vigil-26 (Nov 11–19, 2026) was conducted in two phases: CDSRE (Nov 11–17) and a tactical Sea Phase (Nov 18–19) as a precursor to TROPEX.",
+    topicId: "bilateral-exercises"
+  },
+  {
+    question: "Match the following November 2026 military exercises with their locations:\n1. 12th Mitra Shakti (India–Sri Lanka) — Maduru Oya\n2. 6th Harimau Shakti (India–Malaysia) — Ipoh\n3. Inaugural Rahat Mitra (India–Myanmar HADR) — Chennai\nWhich of the above pairs are correctly matched?",
+    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+    correct: 3,
+    explanation: "All three are correctly matched: Mitra Shakti (Maduru Oya, Sri Lanka), Harimau Shakti (Ipoh, Malaysia), and inaugural India–Myanmar Tri-Services HADR Exercise Rahat Mitra (Chennai).",
+    topicId: "bilateral-exercises"
+  },
+  {
+    question: "In November 2026, the Ministry of Defence signed contracts worth ₹53,866.50 crore for eight indigenous Next-Generation Corvettes (NGCs) and ₹1,976.40 crore (Nov 18) for Barak upgrades. Which yards will build the 8 NGCs?",
+    options: ["MDL (5) and CSL (3)", "GRSE Kolkata (5) and GSL Goa (3)", "HSL Visakhapatnam (5) and GRSE (3)", "L&T Kattupalli (5) and MDL (3)"],
+    correct: 1,
+    explanation: "GRSE Kolkata will build 5 NGCs and Goa Shipyard Limited (GSL) 3 NGCs, while Israel Aerospace Industries (IAI) won the ₹1,976.40 crore Barak Point Defence Missile System upgrade contract.",
+    topicId: "ca-defense-acquisitions"
+  },
+  {
+    question: "Which institution hosted India's 1st Tri-Service Military Space Exercise 'Antariksha Abhyas – 2026' (Nov 11–13, New Delhi), and which Command spearheaded Tri-Service Exercise 'Poorvi Prahar' (Nov 10–18, Arunachal Pradesh)?",
+    options: ["ISRO; Northern Command", "Defence Space Agency (HQ IDS); Eastern Command", "DRDO; Southern Command", "Army Training Command; Western Command"],
+    correct: 1,
+    explanation: "Antariksha Abhyas – 2026 was conducted by the Defence Space Agency (DSA, HQ IDS), while Exercise Poorvi Prahar was spearheaded by the Eastern Command in Arunachal Pradesh.",
+    topicId: "bilateral-exercises"
+  },
+  {
+    question: "Where did President Droupadi Murmu review the Autumn Term 2026 Passing Out Parade (427 trainees, including 69 women) on November 28, 2026, and where did RM Rajnath Singh address the 15th Convocation on November 29?",
+    options: ["OTA Chennai; CME Pune", "INA Ezhimala (Kerala); DIAT Pune", "AFA Dundigal; IMA Dehradun", "INS Chilka; NDC New Delhi"],
+    correct: 1,
+    explanation: "President Murmu reviewed the Autumn Term POP at INA Ezhimala (Nov 28), while RM Rajnath Singh reviewed the 151st NDA Khadakwasla POP and addressed the 15th Convocation of DIAT Pune (Nov 29).",
+    topicId: "ca-defense-acquisitions"
+  },
+  {
+    question: "During August–November 2026, which two air/bi-service exercises featured India–Malaysia Sukhoi cooperation (Kuantan) and India–Vietnam's first Bi-Service Army+IAF peacekeeping drill (Ambala)?",
+    options: ["Garuda & Indra", "Udara Shakti 2026 & VINBAX 2026", "Pitch Black & Dharma Guardian", "Desert Knight & Cope India"],
+    correct: 1,
+    explanation: "Udara Shakti 2026 (Aug 2026, Kuantan, Malaysia) paired IAF Su-30MKI with RMAF Su-30MKM, while 5th VINBAX 2026 (Nov 4–23, Ambala) marked the first Bi-Service India–Vietnam Army+IAF format.",
+    topicId: "bilateral-exercises"
+  },
+
+  // Awards (7 Qs)
+  {
+    question: "Which scientist won the 2026 Nobel Prize in Physics for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy astrophysical neutrinos?",
+    options: ["John J. Hopfield", "Francis Halzen", "Geoffrey E. Hinton", "Alain Aspect"],
+    correct: 1,
+    explanation: "Francis Halzen (University of Wisconsin–Madison) won the 2026 Nobel Prize in Physics for the IceCube Neutrino Observatory and astrophysical neutrinos.",
+    topicId: "ca-awards"
+  },
+  {
+    question: "Who were awarded the 2026 Nobel Prize in Physiology or Medicine for their discoveries concerning light-gated ion channels and optogenetics?",
+    options: ["Victor Ambros and Gary Ruvkun", "Karl Deisseroth, Peter Hegemann, and Georg Nagel", "Katalin Karikó and Drew Weissman", "David Baker and Demis Hassabis"],
+    correct: 1,
+    explanation: "Karl Deisseroth, Peter Hegemann, and Georg Nagel won the 2026 Nobel Prize in Physiology or Medicine for light-gated ion channels and optogenetics.",
+    topicId: "ca-awards"
+  },
+  {
+    question: "Who won the 2026 Nobel Peace Prize, and who won the 2026 Nobel Prize in Literature respectively?",
+    options: ["Nihon Hidankyo (Peace); Han Kang (Literature)", "Navanethem 'Navi' Pillay (Peace); Anne Carson (Literature)", "Graça Machel (Peace); M. John Harrison (Literature)", "María Corina Machado (Peace); Jon Fosse (Literature)"],
+    correct: 1,
+    explanation: "South African jurist Navanethem 'Navi' Pillay won the 2026 Nobel Peace Prize, and Canadian author Anne Carson won the 2026 Nobel Prize in Literature.",
+    topicId: "ca-awards"
+  },
+  {
+    question: "Henri B. Kagan and Kenso Soai won the 2026 Nobel Prize in Chemistry, while Robert E. Hall and Michael Woodford won the 2026 Economics Nobel. What were their respective fields of breakthrough?",
+    options: ["AlphaFold2 protein structure; institutional economics", "Asymmetric organic synthesis (non-linear effects & autocatalysis); microeconomic foundations of macroeconomic stabilisation", "Click chemistry; banking crisis models", "Quantum dots; auction theory"],
+    correct: 1,
+    explanation: "Kagan & Soai won Chemistry for non-linear effects and autocatalysis in asymmetric organic synthesis; Hall & Woodford won Economics for microeconomic foundations of macroeconomic stabilisation.",
+    topicId: "ca-awards"
+  },
+  {
+    question: "Which 81-year-old British author won the 2026 Booker Prize for 'The End of Everything', becoming both the oldest winner and the first science-fiction writer to win?",
+    options: ["Samantha Harvey", "M. John Harrison", "Paul Lynch", "Ian McEwan"],
+    correct: 1,
+    explanation: "M. John Harrison won the 2026 Booker Prize for his dystopian satirical novel 'The End of Everything'.",
+    topicId: "ca-awards"
+  },
+  {
+    question: "Which Portuguese-French film directed by Tiago Guedes won the Golden Peacock at the 57th IFFI Goa (Nov 20–28, 2026), and which veteran Kannada actor was named for the Dadasaheb Phalke Award?",
+    options: ["Adishakti; Mithun Chakraborty", "Aquí; Anant Nag", "Ramayana; Rajinikanth", "Orbital; Kamal Haasan"],
+    correct: 1,
+    explanation: "Tiago Guedes' 'Aquí' won the Golden Peacock at the 57th IFFI Goa, while veteran Kannada actor Anant Nag was named for the Dadasaheb Phalke Award.",
+    topicId: "ca-awards"
+  },
+  {
+    question: "Which Mozambican stateswoman was selected for the Indira Gandhi Prize for Peace, Disarmament and Development in November 2026, and who won the 75th Miss Universe 2026 title?",
+    options: ["Graça Machel; Jennifer Barreto (Puerto Rico)", "Ellen Johnson Sirleaf; Victoria Kjær Theilvig", "Navi Pillay; Jennifer Barreto", "Amina J. Mohammed; Sheynnis Palacios"],
+    correct: 0,
+    explanation: "Graça Machel was selected for the Indira Gandhi Prize for Peace, Disarmament and Development, while Jennifer Barreto of Puerto Rico won the 75th Miss Universe 2026.",
+    topicId: "ca-awards"
+  },
+
+  // Bilateral Visits & Summits (6 Qs)
+  {
+    question: "During Nepalese Prime Minister Balendra Shah's state visit to India on November 22–23, 2026, India unveiled a 10-pillar 'Joint Vision' and announced a development assistance package of what total value?",
+    options: ["₹5,000 crore", "₹10,000 crore", "₹15,000 crore (₹3,500 Cr grants + ₹11,500 Cr Rupee LoC)", "₹25,000 crore"],
+    correct: 2,
+    explanation: "During Nepal PM Balendra Shah's first overseas visit to India (Nov 22–23, 2026), India announced a ₹15,000 crore package (₹3,500 Cr grants + ₹11,500 Cr Rupee Line of Credit) and 8 MoUs.",
+    topicId: "ca-relations"
+  },
+  {
+    question: "At the 23rd ASEAN–India Summit and 21st East Asia Summit in Manila (November 16–17, 2026), what major connectivity proposal did PM Narendra Modi announce for all 11 ASEAN member states?",
+    options: ["Visa-on-arrival only for business travellers", "Waiving tourist e-Visa fees for citizens of all 11 ASEAN member states", "A unified ASEAN-India currency", "Suspension of AITIGA review"],
+    correct: 1,
+    explanation: "At the 23rd ASEAN–India Summit in Manila (Nov 16–17, 2026), PM Modi proposed waiving tourist e-Visa fees for citizens of all 11 ASEAN member states.",
+    topicId: "ca-summits"
+  },
+  {
+    question: "Which Central Asian country did PM Narendra Modi visit on August 29–30, 2026, elevating bilateral ties to a Comprehensive Strategic Partnership with President Shavkat Mirziyoyev?",
+    options: ["Kazakhstan", "Uzbekistan (Tashkent)", "Turkmenistan", "Kyrgyzstan"],
+    correct: 1,
+    explanation: "PM Modi visited Tashkent, Uzbekistan on August 29–30, 2026 at the invitation of President Shavkat Mirziyoyev, elevating ties to a Comprehensive Strategic Partnership.",
+    topicId: "ca-relations"
+  },
+  {
+    question: "Which European Prime Minister paid an official visit to India from October 21 to 23, 2026, strengthening the 2024–2028 Strategic Partnership Action Plan and post-FTA EU engagement?",
+    options: ["Olaf Scholz (Germany)", "Donald Tusk (Poland)", "Pedro Sánchez (Spain)", "Giorgia Meloni (Italy)"],
+    correct: 1,
+    explanation: "Polish Prime Minister Donald Tusk visited India from October 21 to 23, 2026 with a major business delegation.",
+    topicId: "ca-relations"
+  },
+  {
+    question: "At UNFCCC COP31 in Antalya, Türkiye (Nov 9–22, 2026), India partnered with Sweden (with Brazil joining) to launch which industrial decarbonisation initiative?",
+    options: ["International Solar Alliance 2.0", "LeadIT 3.0 (Leadership Group for Industry Transition)", "Global Biofuels Alliance II", "Green Grids Initiative"],
+    correct: 1,
+    explanation: "India and Sweden launched LeadIT 3.0 at COP31 in Antalya (with Brazil joining) to accelerate low-carbon industrial transition; COP31 ended without an overarching cover consensus.",
+    topicId: "ca-summits"
+  },
+  {
+    question: "Which regional maritime grouping's 25th Council of Ministers Meeting was hosted by India in New Delhi in late November 2026 to advance the MAHASAGAR vision?",
+    options: ["BIMSTEC", "Indian Ocean Rim Association (IORA)", "QUAD", "SCO"],
+    correct: 1,
+    explanation: "India hosted the 25th Meeting of the Indian Ocean Rim Association (IORA) Council of Ministers in New Delhi in late November 2026.",
+    topicId: "ca-summits"
+  },
+
+  // Trade Deals & FTAs (5 Qs)
+  {
+    question: "When did the landmark India–United Kingdom Comprehensive Economic and Trade Agreement (CETA) officially enter into force, eliminating/reducing tariffs on ~99% of Indian goods entering the UK?",
+    options: ["January 27, 2026", "June 1, 2026", "July 15, 2026", "October 20, 2026"],
+    correct: 2,
+    explanation: "The India–UK Comprehensive Economic and Trade Agreement (CETA) entered into force on July 15, 2026 alongside a Double Contribution Convention.",
+    topicId: "ca-relations"
+  },
+  {
+    question: "Which West Asian partner's Comprehensive Economic Partnership Agreement (CEPA) with India entered into force on June 1, 2026, granting zero-duty access across 98–99% of tariff lines?",
+    options: ["Saudi Arabia", "Qatar", "Oman", "Kuwait"],
+    correct: 2,
+    explanation: "The India–Oman CEPA (signed Dec 2025) officially entered into force on June 1, 2026 with a fully digitalized Certificate of Origin framework.",
+    topicId: "ca-relations"
+  },
+  {
+    question: "What is the status of the India–European Union Free Trade Agreement (FTA) as of November 2026?",
+    options: ["Negotiations abandoned due to CBAM", "Negotiations concluded (Jan 27, 2026); undergoing legal scrubbing and translation ahead of signing", "In force since 2025", "Only at initial feasibility study stage"],
+    correct: 1,
+    explanation: "Formal conclusion of negotiations for the India–EU FTA was announced on January 27, 2026, and as of November 2026 the text is undergoing final legal scrubbing and translation.",
+    topicId: "ca-relations"
+  },
+  {
+    question: "Which European trade bloc signed the TEPA with India (in force since October 1, 2025) featuring a $100 billion FDI target over 15 years?",
+    options: ["European Union (EU)", "EFTA (Switzerland, Norway, Iceland, Liechtenstein)", "Mercosur", "Visegrád Group"],
+    correct: 1,
+    explanation: "The India–EFTA Trade and Economic Partnership Agreement (TEPA) with Switzerland, Norway, Iceland, and Liechtenstein entered into force on October 1, 2025.",
+    topicId: "ca-relations"
+  },
+  {
+    question: "Which Latin American partner is actively negotiating with India in 2026 to upgrade an existing Preferential Trade Agreement (PTA) into a full-fledged CEPA, alongside India's trade talks with Peru?",
+    options: ["Argentina", "Brazil", "Chile", "Mexico"],
+    correct: 2,
+    explanation: "India and Chile are actively negotiating to upgrade their existing Preferential Trade Agreement (PTA) into a comprehensive CEPA.",
+    topicId: "ca-relations"
+  },
+
+  // Sports (5 Qs)
+  {
+    question: "Who won the Men's and Women's 2026 Ballon d'Or awards respectively?",
+    options: ["Rodri and Aitana Bonmatí", "Harry Kane (Bayern Munich/England) and Alexia Putellas (Barcelona/Spain)", "Kylian Mbappé and Aitana Bonmatí", "Vinícius Júnior and Sam Kerr"],
+    correct: 1,
+    explanation: "Harry Kane became the first Englishman in 25 years to win the Men's Ballon d'Or in 2026, while Alexia Putellas claimed her 3rd Women's Ballon d'Or.",
+    topicId: "ca-sports"
+  },
+  {
+    question: "At the 46th FIDE Chess Olympiad held in Samarkand, Uzbekistan (Sept 16–27, 2026), how did India perform?",
+    options: ["Gold in both Open and Women's sections", "Silver in Open, Bronze in Women's, and won the Nona Gaprindashvili Cup", "Bronze in Open and Silver in Women's", "4th in both sections"],
+    correct: 1,
+    explanation: "At the 46th Chess Olympiad in Samarkand (Sept 2026), Uzbekistan won Open Gold (India Silver), China won Women's Gold (India Bronze), and India won the Nona Gaprindashvili Cup for best overall combined performance.",
+    topicId: "ca-sports"
+  },
+  {
+    question: "Who won the Men's and Women's Singles titles at the US Open 2026 Tennis Grand Slam?",
+    options: ["Jannik Sinner and Aryna Sabalenka", "Alexander Zverev (def. Ben Shelton) and Elena Rybakina (def. Aryna Sabalenka)", "Carlos Alcaraz and Coco Gauff", "Novak Djokovic and Iga Świątek"],
+    correct: 1,
+    explanation: "Alexander Zverev defeated Ben Shelton in Men's Singles, while Elena Rybakina defeated Aryna Sabalenka in Women's Singles at the US Open 2026.",
+    topicId: "ca-sports"
+  },
+  {
+    question: "What was India's final rank and medal tally at the 20th Asian Games 2026 in Aichi-Nagoya, Japan?",
+    options: ["3rd overall — 92 medals", "4th overall — 85 medals (21 Gold, 27 Silver, 37 Bronze)", "5th overall — 70 medals", "2nd overall — 107 medals"],
+    correct: 1,
+    explanation: "India finished 4th in the overall medal tally at the 2026 Asian Games in Aichi-Nagoya, Japan with 85 medals (21 Gold, 27 Silver, 37 Bronze).",
+    topicId: "ca-sports"
+  },
+  {
+    question: "At the Syed Modi India International 2026 (BWF Super 300, Lucknow, Nov 24–29), which Indian players reached the Women's Singles and Women's Doubles finals respectively?",
+    options: ["P.V. Sindhu and Ashwini Ponnappa/Tanisha Crasto", "Tanvi Sharma (WS runner-up) and Treesa Jolly & Gayatri Gopichand (WD runners-up)", "Saina Nehwal and Jwala Gutta", "Unnati Hooda and Rutaparna Panda"],
+    correct: 1,
+    explanation: "At Syed Modi 2026 in Lucknow, India's Tanvi Sharma finished runner-up in Women's Singles (to Supanida Katethong) and Treesa Jolly & Gayatri Gopichand finished runners-up in Women's Doubles.",
+    topicId: "ca-sports"
+  }
+];
 
 cbtDb.push(
   {
@@ -843,12 +1176,39 @@ cbtDb.push(
     duration: 45,
     rules: { correctMarks: 3.0, incorrectMarks: -1.0 },
     questions: NOV_SITREP_QUESTIONS.map(q => ({ ...q, exam: 'AFCAT' }))
+  },
+  {
+    id: 'cds-ca-cycle-master-2026',
+    exam: 'CDS',
+    subject: 'Current Affairs',
+    title: 'CDS Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Nov 2026)',
+    duration: 35,
+    rules: { correctMarks: 0.83, incorrectMarks: -0.27 },
+    questions: CURRENT_CYCLE_MASTER_QUESTIONS.map(q => ({ ...q, exam: 'CDS' }))
+  },
+  {
+    id: 'nda-ca-cycle-master-2026',
+    exam: 'NDA',
+    subject: 'Current Affairs',
+    title: 'NDA Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Nov 2026)',
+    duration: 35,
+    rules: { correctMarks: 4.0, incorrectMarks: -1.33 },
+    questions: CURRENT_CYCLE_MASTER_QUESTIONS.map(q => ({ ...q, exam: 'NDA' }))
+  },
+  {
+    id: 'afcat-ca-cycle-master-2026',
+    exam: 'AFCAT',
+    subject: 'Current Affairs',
+    title: 'AFCAT Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Nov 2026)',
+    duration: 35,
+    rules: { correctMarks: 3.0, incorrectMarks: -1.0 },
+    questions: CURRENT_CYCLE_MASTER_QUESTIONS.map(q => ({ ...q, exam: 'AFCAT' }))
   }
 );
 
 const qOut = `const CBT_EXAMS_DATABASE = ${JSON.stringify(cbtDb, null, 2)};\n`;
 fs.writeFileSync('questions_data.js', qOut, 'utf8');
-console.log(`Updated questions_data.js with expanded Oct 2026 tests and ${NOV_SITREP_QUESTIONS.length}-Q Nov 2026 tests`);
+console.log(`Updated questions_data.js with verified Oct/Nov 2026 tests (${NOV_SITREP_QUESTIONS.length}-Q Nov) and 35-Q Current Cycle Master Tests`);
 
 // 7. Also synchronize data.js and ca_db_extracted.json
 const meLive = require('./military_exercises_db.js');

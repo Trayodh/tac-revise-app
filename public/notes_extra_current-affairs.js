@@ -24,7 +24,7 @@ window.EXPANDED_NOTES_DATA["ca-november-2026-capsule"] = `<div class="revision-c
     <li><strong>INA Ezhimala POP (Nov 28), 151st NDA POP &amp; DIAT Pune Convocation (Nov 29):</strong> President Droupadi Murmu reviewed 427 trainees (69 women, 18 foreign) at INA Ezhimala; RM Rajnath Singh reviewed NDA Khadakwasla's 151st Course, addressed <strong>DIAT Pune's 15th Convocation</strong> &amp; <strong>66th NDC Valedictory (Nov 26)</strong>; <strong>INS Chilka</strong> passed out 3,300+ Agniveers/Naviks (Nov 13); women officers in Armed Forces crossed <strong>11,000</strong>.</li>
     <li><strong>DRDO LRLACM (Nov 12) &amp; Pralay (Nov 5) Flight Tests:</strong> Maiden flight-test of <strong>1,000+ km Long Range Land Attack Cruise Missile (LRLACM)</strong> from ITR Chandipur (ADE Bengaluru + BDL + BEL; ground &amp; naval UVLM launch) and user-evaluation flight test of <strong>Pralay</strong> quasi-ballistic missile from Dr. APJ Abdul Kalam Island.</li>
     <li><strong>Tri-Service Exercises 'POORVI PRAHAR' (Nov 10–18) &amp; 'ANTARIKSHA ABHYAS – 2026' (Nov 11–13):</strong> Eastern Command high-altitude Arunachal LAC exercise integrating Navy P-8I &amp; IAF Prachand/Rafale; India's 1st Tri-Service military space exercise by <strong>Defence Space Agency (DSA, HQ IDS)</strong>.</li>
-    <li><strong>Early-November Bilateral Exercises &amp; Indigenisation:</strong> <strong>15th Vajra Prahar</strong> (Idaho, USA), <strong>9th Garud Shakti</strong> (Jakarta, Indonesia), <strong>5th VINBAX</strong> (first Bi-Service Army+IAF format at Ambala), <strong>3rd AUSTRAHIND</strong> (Aundh, Pune — DOGRA Regt), <strong>3rd MAHASAGAR</strong> (10 IOR nations), <strong>550 'ASMI' 9&times;19mm</strong> pistols (Northern Command), <strong>Air Marshal Inderpal Singh Walia</strong> as <strong>52nd VCAS</strong>, and <strong>AFCAT 01/2027 Notification</strong>.</li>
+    <li><strong>Early-November Bilateral Exercises &amp; Indigenisation:</strong> <strong>15th Vajra Prahar</strong> (Idaho, USA), <strong>9th Garud Shakti</strong> (Jakarta, Indonesia), <strong>5th VINBAX</strong> (first Bi-Service Army+IAF format at Ambala), <strong>5th AUSTRAHIND 2026</strong> (Oct 19–Nov 1, Thiruvananthapuram, Kerala), <strong>Mountain Guardian 2026</strong> (India–UAE at Chaubattia, Uttarakhand), <strong>3rd MAHASAGAR</strong> (10 IOR nations), <strong>550 'ASMI' 9&times;19mm</strong> pistols (Northern Command), <strong>Air Marshal Inderpal Singh Walia</strong> as <strong>52nd VCAS</strong>, and <strong>AFCAT 01/2027 Notification</strong>.</li>
   </ul>
 
   <h4 style="color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;">2. Climate Summits, Space, Science &amp; Disaster Management</h4>
@@ -37,8 +37,8 @@ window.EXPANDED_NOTES_DATA["ca-november-2026-capsule"] = `<div class="revision-c
 
   <h4 style="color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;">3. Diplomacy, Economy, Polity &amp; Governance</h4>
   <ul style="color:#e2e8f0; line-height:1.7;">
-    <li><strong>PM Modi Visits Manila (Nov 16–17) &amp; Hosts Nepal PM Balendra Shah (Nov 22–23):</strong> Reaffirmed ASEAN centrality at the ASEAN–India &amp; East Asia Summits in Manila; hosted Nepal PM Balendra Shah in New Delhi under Neighbourhood First (energy, UPI, 1,751 km SSB-guarded border).</li>
-    <li><strong>India–New Zealand FTA &amp; 26th RBI Governor Sanjay Malhotra:</strong> India–NZ FTA (in force Oct 20) cleared NZ Parliament and activated expanded post-study work rights (Nov 16). Speaking on Nov 27, <strong>26th RBI Governor Sanjay Malhotra</strong> projected <strong>$685B AI value</strong> for MSMEs; <strong>Q2 FY27 GDP</strong> estimated at <strong>7.8%</strong> and Forex reserves at ~$705.34B.</li>
+    <li><strong>PM Modi Visits Manila (Nov 16–17), Hosts Nepal PM Balendra Shah (Nov 22–23) &amp; 25th IORA (New Delhi):</strong> Proposed ASEAN tourist e-Visa fee waiver in Manila; unveiled 10-pillar Joint Vision &amp; <strong>₹15,000 crore package</strong> with Nepal PM Balendra Shah; hosted <strong>25th IORA Council of Ministers</strong> advancing MAHASAGAR.</li>
+    <li><strong>India's 2026 Trade Deals &amp; FTAs + 26th RBI Governor Sanjay Malhotra:</strong> <strong>India–UK CETA</strong> (in force July 15, 2026), <strong>India–Oman CEPA</strong> (in force June 1, 2026), <strong>India–EU FTA</strong> (negotiations concluded Jan 27, 2026; legal scrubbing), <strong>India–New Zealand FTA</strong> (post-study work rights Nov 16), and <strong>India–Chile CEPA</strong> upgrade talks. 26th RBI Governor <strong>Sanjay Malhotra</strong> maintained repo rate at 5.25% and projected $685B AI value for MSMEs.</li>
     <li><strong>77th Constitution Day / Samvidhan Diwas (Nov 26) &amp; 53rd CJI Justice Surya Kant:</strong> Celebrated under theme <em>"The Constitution @77: Dr. B.R. Ambedkar's Constitutional Vision and the Future of Indian Democracy"</em> with Preamble readings in <strong>23 languages</strong>; <strong>53rd CJI Justice Surya Kant</strong> highlighted Supreme Court tech upgrades and broader access to justice.</li>
     <li><strong>Major Nov 2026 SC Verdicts &amp; Schemes:</strong> 9-Judge Bench on <strong>Article 39(b)</strong> (8:1, <em>Property Owners Association</em>); 7-Judge Bench on <strong>AMU Article 30(1)</strong> (4:3, overruling <em>Azeez Basha</em>); <strong>Article 142</strong> pan-India anti-bulldozer guidelines (15-day notice); <strong>LMV licence</strong> up to 7,500 kg; <strong>PM-Vidyalaxmi Scheme</strong> (₹3,600 Cr, 75% guarantee up to ₹7.5L).</li>
     <li><strong>Key Appointments:</strong> <strong>Karthik Muralidharan</strong> appointed Chief Economist of the <strong>Asian Development Bank (ADB, Manila)</strong>; <strong>Dr. Sharan Kumar Limbale</strong> elected President of the <strong>100th Marathi Sahitya Sammelan</strong>.</li>
@@ -46,8 +46,8 @@ window.EXPANDED_NOTES_DATA["ca-november-2026-capsule"] = `<div class="revision-c
 
   <h4 style="color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;">4. Awards, Sports, Culture &amp; Complete November Important Days</h4>
   <ul style="color:#e2e8f0; line-height:1.7;">
-    <li><strong>57th IFFI Goa (Nov 20–28), Miss Universe 2026 &amp; Indira Gandhi Peace Prize:</strong> Portuguese-French film <em><strong>Aquí</strong></em> (dir. <strong>Tiago Guedes</strong>) won the <strong>Golden Peacock</strong> at 57th IFFI (Theme: <em>"Stories Without Borders"</em>; Spain Country of Honour; Russia Partner Country); <strong>Jennifer Barreto</strong> (Puerto Rico) won <strong>75th Miss Universe 2026</strong>; <strong>Graça Machel</strong> selected for the <strong>Indira Gandhi Prize for Peace, Disarmament and Development</strong>; Assamese film <em>Adishakti</em> won Las Vegas Indie Best Film; <strong>Dr. Colleen Begg</strong> won the Prince William Conservation Award 2026.</li>
-    <li><strong>Sports Highlights:</strong> Defending World Champion <strong>D. Gukesh</strong> tied after 4 games vs Uzbekistan's <strong>Javokhir Sindarov</strong> in the <strong>FIDE World Chess Championship 2026 (Geneva)</strong>; <strong>Syed Modi Super 300 (Lucknow, Nov 24–29)</strong> won by Arnaud Merklé (MS) &amp; Supanida Katethong (WS, def. Tanvi Sharma); <strong>100th Fit India Sundays on Cycle (Nov 29)</strong>; <strong>Telangana</strong> confirmed for <strong>KIYG 2026</strong>; <strong>Pankaj Advani</strong> won 28th World Billiards title (Doha); <strong>Arjun Erigaisi</strong> crossed 2800 FIDE ELO.</li>
+    <li><strong>57th IFFI Goa (Nov 20–28), Booker Prize 2026, Miss Universe 2026 &amp; Indira Gandhi Peace Prize:</strong> Portuguese-French film <em><strong>Aquí</strong></em> (dir. <strong>Tiago Guedes</strong>) won the <strong>Golden Peacock</strong> at 57th IFFI; <strong>M. John Harrison</strong> won the <strong>Booker Prize 2026</strong> for <em>The End of Everything</em>; <strong>Anant Nag</strong> named for Dadasaheb Phalke Award; <strong>Jennifer Barreto</strong> (Puerto Rico) won <strong>75th Miss Universe 2026</strong>; <strong>Graça Machel</strong> selected for the <strong>Indira Gandhi Prize for Peace, Disarmament and Development</strong>.</li>
+    <li><strong>Sports Highlights (Aug–Nov 2026):</strong> Defending World Champion <strong>D. Gukesh</strong> vs Uzbekistan's <strong>Javokhir Sindarov</strong> in <strong>FIDE World Chess Championship 2026 (Geneva)</strong>; <strong>46th Chess Olympiad (Samarkand)</strong> — India Open Silver, Women's Bronze &amp; Nona Gaprindashvili Cup; <strong>20th Asian Games (Aichi-Nagoya)</strong> — India 4th with <strong>85 medals (21G, 27S, 37B)</strong>; <strong>Ballon d'Or 2026</strong> — Harry Kane &amp; Alexia Putellas; <strong>US Open 2026</strong> — Alexander Zverev &amp; Elena Rybakina; <strong>Syed Modi Super 300 (Lucknow, Nov 24–29)</strong>; <strong>100th Fit India Sundays on Cycle (Nov 29)</strong>; <strong>Pankaj Advani</strong> (28th World Billiards title).</li>
     <li><strong>Important Days (Nov 1–29):</strong> <strong>Nov 5</strong> World Tsunami Day; <strong>Nov 7</strong> National Cancer Awareness Day (<em>NexCAR19</em>) &amp; Sir C.V. Raman Jayanti; <strong>Nov 9</strong> National Legal Services Day &amp; Uttarakhand Day; <strong>Nov 11</strong> National Education Day (Maulana Azad); <strong>Nov 12</strong> Public Service Broadcasting Day; <strong>Nov 14</strong> Children's Day &amp; World Diabetes Day; <strong>Nov 15</strong> <strong>Janjatiya Gaurav Divas</strong> (151st Birsa Munda Jayanti, PM-JANMAN/DAJGUA) &amp; Jharkhand Day; <strong>Nov 16</strong> <strong>National Press Day</strong> (PCI: <em>"Journalism: Populist or Responsible"</em>); <strong>Nov 19</strong> <strong>World Toilet Day</strong> (<em>"Safe toilets. Equal futures."</em> / India <strong>SSGB</strong> campaign); <strong>Nov 26</strong> <strong>77th Constitution Day</strong> &amp; <strong>National Milk Day</strong> (Dr. Verghese Kurien / <strong>National Gopal Ratna Awards 2026</strong> in Patna); <strong>Nov 29</strong> Bhupen Hazarika Birth Centenary Closing (New Delhi) &amp; 100th Fit India Cycle.</li>
   </ul>
 </div>`;
@@ -123,23 +123,23 @@ window.EXPANDED_NOTES_DATA["ca-october-2026-capsule"] = `<div class="revision-ca
   <ul style="color:#e2e8f0; line-height:1.7;">
     <li><strong>India-China LAC Patrolling Agreement (Depsang &amp; Demchok):</strong> Landmark disengagement and patrolling restoration pact along the Line of Actual Control (LAC) in Eastern Ladakh.
       <ul style="color:#cbd5e1; margin-top:4px;">
-        <li>Restores coordinated patrolling rights up to traditional Patrolling Points (PP-10 to PP-13 in Depsang Bulge near Daulat Beg Oldie/Sub-Sector North, and Charding Ninglung Nallah junction in Demchok) to pre-April 2020 status.</li>
-        <li>Paved the way for the formal bilateral summit between PM Modi and Chinese President Xi Jinping on the sidelines of the <strong>16th BRICS Summit in Kazan, Russia</strong>.</li>
+        <li>Restores coordinated patrolling rights up to traditional Patrolling Points (PP-10 to PP-13 in Depsang Bulge near Daulat Beg Oldie/Sub-Sector North, and Charding Ninglung Nallah junction in Demchok).</li>
+        <li>Complements India's active global diplomacy following the <strong>2026 BRICS Summit hosted in New Delhi</strong> (New Delhi Leaders' Declaration).</li>
       </ul>
     </li>
-    <li><strong>7th India-Germany Intergovernmental Consultations (IGC):</strong> Co-chaired by PM Modi and German Chancellor Olaf Scholz in New Delhi alongside the 18th Asia-Pacific Conference of German Business (APK 2026). Germany released its <em>'Focus on India'</em> strategic policy document and raised the skilled visa quota for Indians from 20,000 to <strong>90,000 per year</strong>.</li>
-    <li><strong>23rd SCO Council of Heads of Government (Islamabad):</strong> EAM Dr. S. Jaishankar represented India, emphasizing territorial integrity and the 'Three Evils' counter-terror framework.</li>
-    <li><strong>New Global Leadership Transitions:</strong> Former Defence Minister <strong>Prabowo Subianto</strong> sworn in as the 8th President of Indonesia; General <strong>Lương Cường</strong> elected President of Vietnam by the National Assembly.</li>
+    <li><strong>Polish PM Donald Tusk's Visit to India (Oct 21–23, 2026):</strong> Reinforced the India–Poland Strategic Partnership (2024–2028 Action Plan) and follow-up on the concluded <strong>India–EU Free Trade Agreement</strong> framework.</li>
+    <li><strong>EAM Dr. S. Jaishankar's Engagements (Oct 2026):</strong> Strategic visits to the <strong>UAE (Oct 14–16)</strong> and <strong>Baku, Azerbaijan (Oct 23)</strong> strengthening West Asian and South Caucasus connectivity.</li>
+    <li><strong>India–UK CETA &amp; India–Oman CEPA In Force (2026):</strong> India–UK Comprehensive Economic and Trade Agreement (in force July 15, 2026) and India–Oman CEPA (in force June 1, 2026) expanded tariff-free market access.</li>
   </ul>
 
   <h4 style="color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;">4. Joint Military Exercises Tracker (October 2026)</h4>
   <ul style="color:#e2e8f0; line-height:1.7;">
-    <li><strong>Exercise MALABAR 2026:</strong> QUAD multilateral naval drill (India, USA, Japan, Australia) hosted in Visakhapatnam / Bay of Bengal.</li>
-    <li><strong>Exercise SIMBEX 2026 (31st Edition):</strong> Singapore-India Maritime Bilateral Exercise (Eastern Fleet, Visakhapatnam). Longest uninterrupted bilateral naval exercise of the Indian Navy.</li>
+    <li><strong>Exercise SIMBEX-2026 (33rd Edition — Oct 21–26):</strong> Singapore-India Maritime Bilateral Exercise at Visakhapatnam &amp; Bay of Bengal featuring RSN ship <em>RSS Supreme</em> across Harbour and Sea Phases (ASW, anti-air, surface drills). Longest uninterrupted bilateral naval exercise of the Indian Navy.</li>
+    <li><strong>Exercise AUSTRAHIND 2026 (5th Edition — Oct 19–Nov 1):</strong> India–Australia joint military exercise at Foreign Training Node, <strong>Thiruvananthapuram (Kerala)</strong> focusing on coastal, island, and semi-urban HADR/sub-conventional operations.</li>
+    <li><strong>Exercise Mountain Guardian 2026 (Oct 5–18):</strong> India–UAE joint military exercise at Foreign Training Node, <strong>Chaubattia (Uttarakhand)</strong> focusing on high-altitude mountain warfare and drone/surveillance integration.</li>
     <li><strong>Exercise Naseem Al Bahr (14th Edition):</strong> Bilateral naval exercise between Indian Navy (<em>INS Trikand</em>, Dornier MPA) and Royal Navy of Oman (<em>RNOV Al Seeb</em>) off Goa.</li>
-    <li><strong>Indo-German Maritime Partnership Exercise:</strong> Indian Navy destroyer <em>INS Delhi</em> conducted joint drills in the Indian Ocean with German Navy frigate <em>FGS Baden-Württemberg</em> and combat support ship <em>FGS Frankfurt am Main</em>.</li>
     <li><strong>Exercise IBSAMAR VIII:</strong> Trilateral exercise between India (<em>INS Talwar</em>), Brazil, and South Africa at Simon's Town, South Africa.</li>
-    <li><strong>Exercise KAZIND-2026 (8th Edition):</strong> India-Kazakhstan joint counter-terrorism drill; <strong>Exercise Al Najah V:</strong> India-Oman army exercise at Rabkoot.</li>
+    <li><strong>Exercise KAZIND-2026 (9th Edition — Sept 28–Oct 11):</strong> India–Kazakhstan joint counter-terrorism drill in <strong>Oskemen, Kazakhstan</strong>; <strong>Exercise Al Najah V:</strong> India–Oman army exercise at Rabkoot.</li>
   </ul>
 
   <h4 style="color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;">5. Nobel Prizes 2026 &amp; Major Awards Summary</h4>
@@ -153,44 +153,44 @@ window.EXPANDED_NOTES_DATA["ca-october-2026-capsule"] = `<div class="revision-ca
     </thead>
     <tbody style="color:#e2e8f0;">
       <tr style="background:rgba(255,255,255,0.02);">
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Medicine</strong></td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Victor Ambros &amp; Gary Ruvkun (USA)</td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Discovery of <em>microRNA</em> and its role in post-transcriptional gene regulation.</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Medicine 2026</strong></td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Karl Deisseroth (USA), Peter Hegemann &amp; Georg Nagel (Germany)</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Discoveries concerning light-gated ion channels and <em>optogenetics</em>.</td>
       </tr>
       <tr style="background:rgba(255,255,255,0.04);">
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Physics</strong></td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">John J. Hopfield &amp; Geoffrey E. Hinton</td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Foundational discoveries enabling machine learning with artificial neural networks.</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Physics 2026</strong></td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Francis Halzen (USA)</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Decisive contributions to the <em>IceCube Neutrino Observatory</em> and high-energy astrophysical neutrinos.</td>
       </tr>
       <tr style="background:rgba(255,255,255,0.02);">
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Chemistry</strong></td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">David Baker (1/2) &amp; Demis Hassabis / John M. Jumper (1/2)</td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Computational protein design (Baker) and protein structure prediction via <em>AlphaFold2</em> (Hassabis &amp; Jumper).</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Chemistry 2026</strong></td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Henri B. Kagan (France) &amp; Kenso Soai (Japan)</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Discovery of non-linear effects and autocatalysis in asymmetric organic synthesis.</td>
       </tr>
       <tr style="background:rgba(255,255,255,0.04);">
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Literature</strong></td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Han Kang (South Korea)</td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">First South Korean and first Asian female laureate; intense poetic prose confronting historical trauma.</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Literature 2026</strong></td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Anne Carson (Canada)</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Bold, inventive oeuvre in playful dialogue with the classical tradition creating new literary forms.</td>
       </tr>
       <tr style="background:rgba(255,255,255,0.02);">
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Peace</strong></td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Nihon Hidankyo (Japan)</td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Grassroots movement of atomic bomb survivors (<em>Hibakusha</em>) working for a nuclear-free world.</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Peace 2026</strong></td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Navanethem "Navi" Pillay (South Africa)</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Promoting peace, international law, and prosecuting war crimes, crimes against humanity, and genocide.</td>
       </tr>
       <tr style="background:rgba(255,255,255,0.04);">
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Economics</strong></td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Daron Acemoglu, Simon Johnson &amp; James A. Robinson</td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Studies on how societal institutions are formed and affect national prosperity (inclusive vs extractive).</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Nobel Economics 2026</strong></td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Robert E. Hall &amp; Michael Woodford (USA)</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Microeconomic foundations of macroeconomic stabilisation.</td>
       </tr>
       <tr style="background:rgba(255,255,255,0.02);">
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>54th Dadasaheb Phalke Award</strong></td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Mithun Chakraborty (India)</td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">India's highest cinema honour conferred at the 70th National Film Awards (Debut: <em>Mrigayaa</em>, 1976).</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Dadasaheb Phalke Award</strong></td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Anant Nag (India)</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">India's highest cinema honour conferred for decades of excellence in Kannada and Indian cinema.</td>
       </tr>
       <tr style="background:rgba(255,255,255,0.04);">
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>IAF World Space Award</strong></td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">ISRO (Chandrayaan-3 Team)</td>
-        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Presented at 75th International Astronautical Congress (Milan) for historic lunar south pole landing.</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);"><strong>Ballon d'Or 2026</strong></td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Harry Kane (England) &amp; Alexia Putellas (Spain)</td>
+        <td style="padding:10px; border:1px solid rgba(255,255,255,0.1);">Kane became 1st Englishman in 25 years to win; Putellas won her 3rd Ballon d'Or Féminin.</td>
       </tr>
     </tbody>
   </table>
