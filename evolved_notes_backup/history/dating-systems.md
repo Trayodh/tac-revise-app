@@ -85,7 +85,7 @@ The Gupta Era encapsulates a period of unparalleled achievements in Indian histo
 
 The Gupta Era therefore functions not merely as a chronological marker but as a symbol of intellectual, artistic, and administrative zenith in ancient India. It provided a stable framework for dating the numerous edicts, land grants, literary works, and scientific treatises produced during this vibrant period.
 
-![The Gupta Empire: The Golden Age of India](/assets/diagrams/history_3_ancient_india_gupta_period_gupta_empire_infographic.png)
+![The Gupta Empire: The Golden Age of India](/assets/diagrams/gupta_period_gupta_empire_infographic.png)
 
 ### Usage and Decline
 

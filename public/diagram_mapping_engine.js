@@ -230,7 +230,8 @@ async function runEngine() {
             const item = toKeep[i];
             const ext = path.extname(item.originalPath).toLowerCase();
             const safeDesc = slugify(item.analysis.description_for_filename);
-            const newName = `${slugify(topicInfo.subject)}_${slugify(topicInfo.chapter)}_${slugify(topicInfo.title)}_${safeDesc}${ext}`;
+            // Folder path already encodes subject/chapter; omit them from filename to stay well under Windows MAX_PATH.
+            const newName = `${slugify(topicInfo.title)}_${safeDesc}${ext}`;
             const newPath = path.join(targetDir, newName);
             
             // Move file

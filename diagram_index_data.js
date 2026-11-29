@@ -3,7 +3,7 @@ window.DIAGRAM_INDEX = {
     "Cell Biology & Genetics": {
       "Cell Structure & Cell Division": [
         {
-          "file": "biology_cell_biology_genetics_cell_structure_cell_division_plant_animal_cell.png",
+          "file": "cell_structure_cell_division_plant_animal_cell.png",
           "title": "Plant and Animal Cell Comparison Diagram",
           "keywords": [
             "plant cell",
@@ -19,7 +19,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "cell-structure"
         },
         {
-          "file": "biology_cell_biology_genetics_cell_structure_cell_division_prokaryotic_eukaryotic_cells.png",
+          "file": "cell_structure_cell_division_prokaryotic_eukaryotic_cells.png",
           "title": "Prokaryotic vs Eukaryotic Cell Structure",
           "keywords": [
             "prokaryote",
@@ -34,7 +34,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "cell-structure"
         },
         {
-          "file": "biology_cell_biology_genetics_cell_structure_cell_division_mitosis_meiosis_comparison.png",
+          "file": "cell_structure_cell_division_mitosis_meiosis_comparison.png",
           "title": "Mitosis and Meiosis Comparison",
           "keywords": [
             "cell division",
@@ -49,7 +49,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "cell-structure"
         },
         {
-          "file": "biology_cell_biology_genetics_cell_structure_cell_division_dna_and_rna.png",
+          "file": "cell_structure_cell_division_dna_and_rna.png",
           "title": "Comparison of DNA and RNA Structure and Nucleobases",
           "keywords": [
             "DNA",
@@ -72,7 +72,7 @@ window.DIAGRAM_INDEX = {
     "Human Physiology": {
       "Vital Human Systems & Organs": [
         {
-          "file": "biology_human_physiology_vital_human_systems_organs_human_blood_circulation.png",
+          "file": "vital_human_systems_organs_human_blood_circulation.png",
           "title": "Human Blood Circulation System",
           "keywords": [
             "blood circulation",
@@ -86,7 +86,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "human-systems"
         },
         {
-          "file": "biology_human_physiology_vital_human_systems_organs_central_nervous_system_neuron.png",
+          "file": "vital_human_systems_organs_central_nervous_system_neuron.png",
           "title": "Central and Peripheral Nervous System with Neuron Structure",
           "keywords": [
             "nervous system",
@@ -103,7 +103,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "human-systems"
         },
         {
-          "file": "biology_human_physiology_vital_human_systems_organs_human_digestive_system.png",
+          "file": "vital_human_systems_organs_human_digestive_system.png",
           "title": "Human Digestive System",
           "keywords": [
             "digestive system",
@@ -117,7 +117,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "human-systems"
         },
         {
-          "file": "biology_human_physiology_vital_human_systems_organs_endocrine_system_glands.png",
+          "file": "vital_human_systems_organs_endocrine_system_glands.png",
           "title": "The Endocrine System Diagram",
           "keywords": [
             "endocrine system",
@@ -137,7 +137,7 @@ window.DIAGRAM_INDEX = {
     "Plant Physiology & Reproduction": {
       "Plant Reproduction & Hormones": [
         {
-          "file": "biology_plant_physiology_reproduction_plant_reproduction_hormones_parts_of_flower.png",
+          "file": "plant_reproduction_hormones_parts_of_flower.png",
           "title": "Parts of a Flower Anatomy",
           "keywords": [
             "flower anatomy",
@@ -156,7 +156,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "plant-reproduction"
         },
         {
-          "file": "biology_plant_physiology_reproduction_plant_reproduction_hormones_seed_germination_growth.png",
+          "file": "plant_reproduction_hormones_seed_germination_growth.png",
           "title": "Seed Germination and Plant Growth Stages",
           "keywords": [
             "seed germination",
@@ -172,7 +172,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "plant-reproduction"
         },
         {
-          "file": "biology_plant_physiology_reproduction_plant_reproduction_hormones_leaf_anatomy_structure.png",
+          "file": "plant_reproduction_hormones_leaf_anatomy_structure.png",
           "title": "Structure of a Leaf and Leaf Anatomy",
           "keywords": [
             "leaf structure",
@@ -192,7 +192,7 @@ window.DIAGRAM_INDEX = {
     "Ecology & Ecosystems": {
       "Ecology Basics & Pyramids": [
         {
-          "file": "biology_ecology_ecosystems_ecology_basics_pyramids_food_chain_ecosystem.png",
+          "file": "ecology_basics_pyramids_food_chain_ecosystem.png",
           "title": "Food Chain Ecosystem Diagram",
           "keywords": [
             "food chain",
@@ -205,7 +205,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "biology-ecology-basics"
         },
         {
-          "file": "biology_ecology_ecosystems_ecology_basics_pyramids_ecological_food_pyramid.png",
+          "file": "ecology_basics_pyramids_ecological_food_pyramid.png",
           "title": "Ecological Food Pyramid and Energy Transfer",
           "keywords": [
             "food pyramid",
@@ -220,7 +220,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "biology-ecology-basics"
         },
         {
-          "file": "biology_ecology_ecosystems_ecology_basics_pyramids_food_web_ecosystem.png",
+          "file": "ecology_basics_pyramids_food_web_ecosystem.png",
           "title": "Food Web Diagram",
           "keywords": [
             "food web",
@@ -234,7 +234,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "biology-ecology-basics"
         },
         {
-          "file": "biology_ecology_ecosystems_ecology_basics_pyramids_nitrogen_cycle.png",
+          "file": "ecology_basics_pyramids_nitrogen_cycle.png",
           "title": "Nitrogen Cycle Diagram",
           "keywords": [
             "nitrogen cycle",
@@ -252,7 +252,7 @@ window.DIAGRAM_INDEX = {
     "Plant & Animal Kingdoms": {
       "Plant Kingdom Classification": [
         {
-          "file": "biology_plant_animal_kingdoms_plant_kingdom_classification_plant_root_types.png",
+          "file": "plant_kingdom_classification_plant_root_types.png",
           "title": "Types of Plant Roots: Tap Root and Fibrous Root Systems",
           "keywords": [
             "tap root",
@@ -266,7 +266,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "plant-kingdom"
         },
         {
-          "file": "biology_plant_animal_kingdoms_plant_kingdom_classification_stem_modifications.png",
+          "file": "plant_kingdom_classification_stem_modifications.png",
           "title": "Stem Modifications Diagram",
           "keywords": [
             "stem modifications",
@@ -285,7 +285,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "plant-kingdom"
         },
         {
-          "file": "biology_plant_animal_kingdoms_plant_kingdom_classification_xylem_phloem_transport.png",
+          "file": "plant_kingdom_classification_xylem_phloem_transport.png",
           "title": "Xylem and Phloem Transport System in Plants",
           "keywords": [
             "xylem",
@@ -305,7 +305,7 @@ window.DIAGRAM_INDEX = {
     "Acids, Bases & Salts": {
       "Acids, Bases & pH Indicators": [
         {
-          "file": "chemistry_acids_bases_salts_acids_bases_ph_indicators_ph_scale_substances.png",
+          "file": "acids_bases_ph_indicators_ph_scale_substances.png",
           "title": "pH Scale with Common Substances",
           "keywords": [
             "pH scale",
@@ -323,7 +323,7 @@ window.DIAGRAM_INDEX = {
     "Chemical Bonding": {
       "Chemical Bonding & Periodic Table": [
         {
-          "file": "chemistry_chemical_bonding_chemical_bonding_periodic_table_types_of_bonds.png",
+          "file": "chemical_bonding_periodic_table_types_of_bonds.png",
           "title": "Types of Chemical Bonds: Covalent, Ionic, and Metallic",
           "keywords": [
             "chemical bonding",
@@ -338,7 +338,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "syl-numerical"
         },
         {
-          "file": "chemistry_chemical_bonding_chemical_bonding_periodic_table_periodic_table.png",
+          "file": "chemical_bonding_periodic_table_periodic_table.png",
           "title": "Periodic Table of the Elements",
           "keywords": [
             "periodic table",
@@ -352,7 +352,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "syl-numerical"
         },
         {
-          "file": "chemistry_chemical_bonding_chemical_bonding_periodic_table_periodic_table_trends.png",
+          "file": "chemical_bonding_periodic_table_periodic_table_trends.png",
           "title": "Periodic Trends in Properties of Elements",
           "keywords": [
             "periodic table",
@@ -367,7 +367,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "syl-numerical"
         },
         {
-          "file": "chemistry_chemical_bonding_chemical_bonding_periodic_table_electronic_configuration_valency.png",
+          "file": "chemical_bonding_periodic_table_electronic_configuration_valency.png",
           "title": "Electronic Configuration and Valency of Elements",
           "keywords": [
             "atomic structure",
@@ -384,7 +384,7 @@ window.DIAGRAM_INDEX = {
     "Everyday & Environmental Chemistry": {
       "Everyday Chemistry, Fertilisers & Fuels": [
         {
-          "file": "chemistry_everyday_environmental_chemistry_everyday_chemistry_fertilisers_fuels_haber_process_ammonia.png",
+          "file": "everyday_chemistry_fertilisers_fuels_haber_process_ammonia.png",
           "title": "The Haber Process for Ammonia Synthesis",
           "keywords": [
             "Haber process",
@@ -400,7 +400,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "chemistry-everyday-fertilisers"
         },
         {
-          "file": "chemistry_everyday_environmental_chemistry_everyday_chemistry_fertilisers_fuels_contact_process_sulphuric_acid.png",
+          "file": "everyday_chemistry_fertilisers_fuels_contact_process_sulphuric_acid.png",
           "title": "The Contact Process for Sulphuric Acid Manufacture",
           "keywords": [
             "contact process",
@@ -416,7 +416,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Environmental Chemistry & Pollution": [
         {
-          "file": "chemistry_everyday_environmental_chemistry_environmental_chemistry_pollution_greenhouse_effect_comparison.png",
+          "file": "environmental_chemistry_pollution_greenhouse_effect_comparison.png",
           "title": "Natural vs. Human-Enhanced Greenhouse Effect Comparison",
           "keywords": [
             "greenhouse effect",
@@ -436,7 +436,7 @@ window.DIAGRAM_INDEX = {
     "Carbon Compounds & Numericals": {
       "Mole Concept & Concentration Terms": [
         {
-          "file": "chemistry_carbon_compounds_numericals_mole_concept_concentration_terms_mole_concept_formulas.png",
+          "file": "mole_concept_concentration_terms_mole_concept_formulas.png",
           "title": "Mole Concept Formulas",
           "keywords": [
             "mole concept",
@@ -455,7 +455,7 @@ window.DIAGRAM_INDEX = {
     "Modern Physics & Units": {
       "Nuclear Physics & Radioactivity": [
         {
-          "file": "physics_modern_physics_units_nuclear_physics_radioactivity_fission_and_fusion.png",
+          "file": "nuclear_physics_radioactivity_fission_and_fusion.png",
           "title": "Nuclear Fission and Fusion Reactions",
           "keywords": [
             "nuclear fission",
@@ -470,7 +470,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "physics-nuclear-basics"
         },
         {
-          "file": "physics_modern_physics_units_nuclear_physics_radioactivity_bohrs_atomic_model.png",
+          "file": "nuclear_physics_radioactivity_bohrs_atomic_model.png",
           "title": "Bohr's Model of the Atom",
           "keywords": [
             "bohr model",
@@ -483,7 +483,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "physics-nuclear-basics"
         },
         {
-          "file": "physics_modern_physics_units_nuclear_physics_radioactivity_evolution_of_atomic_models.png",
+          "file": "nuclear_physics_radioactivity_evolution_of_atomic_models.png",
           "title": "Evolution of Atomic Models",
           "keywords": [
             "atomic models",
@@ -499,7 +499,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "physics-nuclear-basics"
         },
         {
-          "file": "physics_modern_physics_units_nuclear_physics_radioactivity_structure_of_atom.png",
+          "file": "nuclear_physics_radioactivity_structure_of_atom.png",
           "title": "Structure of the Atom: Nucleus and Orbitals",
           "keywords": [
             "atom",
@@ -518,7 +518,7 @@ window.DIAGRAM_INDEX = {
     "Electricity & Magnetism": {
       "Electricity, Circuits & Magnetism": [
         {
-          "file": "physics_electricity_magnetism_electricity_circuits_magnetism_dc_electric_motor.png",
+          "file": "electricity_circuits_magnetism_dc_electric_motor.png",
           "title": "Principles of a Simple DC Electric Motor",
           "keywords": [
             "dc motor",
@@ -533,7 +533,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "physics-electricity-magnetism"
         },
         {
-          "file": "physics_electricity_magnetism_electricity_circuits_magnetism_electrical_distribution_system.png",
+          "file": "electricity_circuits_magnetism_electrical_distribution_system.png",
           "title": "Professional Electrical Distribution System Schematic",
           "keywords": [
             "electrical system",
@@ -549,7 +549,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "physics-electricity-magnetism"
         },
         {
-          "file": "physics_electricity_magnetism_electricity_circuits_magnetism_series_parallel_circuits.png",
+          "file": "electricity_circuits_magnetism_series_parallel_circuits.png",
           "title": "Series vs Parallel Electrical Circuits Comparison",
           "keywords": [
             "series circuit",
@@ -563,7 +563,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "physics-electricity-magnetism"
         },
         {
-          "file": "physics_electricity_magnetism_electricity_circuits_magnetism_transformer_circuit_diagram.png",
+          "file": "electricity_circuits_magnetism_transformer_circuit_diagram.png",
           "title": "Fundamentals of Electromagnetic Induction and Voltage Transformation: Transformer",
           "keywords": [
             "transformer",
@@ -585,7 +585,7 @@ window.DIAGRAM_INDEX = {
     "Heat & Thermodynamics": {
       "Thermodynamics & Heat Transfer": [
         {
-          "file": "physics_heat_thermodynamics_thermodynamics_heat_transfer_methods_of_heat_transfer.png",
+          "file": "thermodynamics_heat_transfer_methods_of_heat_transfer.png",
           "title": "Methods of Heat Transfer: Conduction, Convection, and Radiation",
           "keywords": [
             "heat transfer",
@@ -599,7 +599,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "physics-heat"
         },
         {
-          "file": "physics_heat_thermodynamics_thermodynamics_heat_transfer_thermal_expansion_kinetic.png",
+          "file": "thermodynamics_heat_transfer_thermal_expansion_kinetic.png",
           "title": "The Kinetic Theory of Thermal Expansion in Solids, Liquids, and Gases",
           "keywords": [
             "thermal expansion",
@@ -619,7 +619,7 @@ window.DIAGRAM_INDEX = {
     "Optics & Light": {
       "Reflection, Refraction & Lenses": [
         {
-          "file": "physics_optics_light_reflection_refraction_lenses_concave_mirror_object_inside_focus.png",
+          "file": "reflection_refraction_lenses_concave_mirror_object_inside_focus.png",
           "title": "Image Formation by a Concave Mirror with Object Inside Focal Point",
           "keywords": [
             "concave mirror",
@@ -633,7 +633,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "reflection-refraction"
         },
         {
-          "file": "physics_optics_light_reflection_refraction_lenses_convex_concave_lenses.png",
+          "file": "reflection_refraction_lenses_convex_concave_lenses.png",
           "title": "Convex and Concave Lenses Refraction Diagram",
           "keywords": [
             "convex lens",
@@ -648,7 +648,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "reflection-refraction"
         },
         {
-          "file": "physics_optics_light_reflection_refraction_lenses_convex_mirror_ray_diagram.png",
+          "file": "reflection_refraction_lenses_convex_mirror_ray_diagram.png",
           "title": "Ray Diagram for a Convex Mirror",
           "keywords": [
             "convex mirror",
@@ -664,7 +664,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "reflection-refraction"
         },
         {
-          "file": "physics_optics_light_reflection_refraction_lenses_hypermetropia_eye_correction.png",
+          "file": "reflection_refraction_lenses_hypermetropia_eye_correction.png",
           "title": "Understanding Hypermetropia and Its Correction",
           "keywords": [
             "hypermetropia",
@@ -682,7 +682,7 @@ window.DIAGRAM_INDEX = {
     "Energy & Gravitation": {
       "Work, Power, Energy & Gravitation": [
         {
-          "file": "physics_energy_gravitation_work_power_energy_gravitation_classes_of_levers.png",
+          "file": "work_power_energy_gravitation_classes_of_levers.png",
           "title": "The Three Classes of Levers in Biomechanics and Mechanics",
           "keywords": [
             "levers",
@@ -699,7 +699,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "syl-exercises"
         },
         {
-          "file": "physics_energy_gravitation_work_power_energy_gravitation_pulley_system.png",
+          "file": "work_power_energy_gravitation_pulley_system.png",
           "title": "Pulley Systems and Mechanical Advantage",
           "keywords": [
             "pulley",
@@ -714,7 +714,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "syl-exercises"
         },
         {
-          "file": "physics_energy_gravitation_work_power_energy_gravitation_types_of_pulleys.png",
+          "file": "work_power_energy_gravitation_types_of_pulleys.png",
           "title": "Types of Pulley Systems in Mechanics",
           "keywords": [
             "pulley",
@@ -730,7 +730,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "syl-exercises"
         },
         {
-          "file": "physics_energy_gravitation_work_power_energy_gravitation_wheel_and_axle.png",
+          "file": "work_power_energy_gravitation_wheel_and_axle.png",
           "title": "Wheel and Axle Simple Machine",
           "keywords": [
             "wheel and axle",
@@ -748,7 +748,7 @@ window.DIAGRAM_INDEX = {
     "Mechanics & Motion": {
       "Newton's Laws of Motion": [
         {
-          "file": "physics_mechanics_motion_newton_s_laws_of_motion_free_body_diagram.png",
+          "file": "newton_s_laws_of_motion_free_body_diagram.png",
           "title": "Free Body Diagram of Forces on a Mass",
           "keywords": [
             "free body diagram",
@@ -762,7 +762,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "newtons-laws"
         },
         {
-          "file": "physics_mechanics_motion_newton_s_laws_of_motion_parallelogram_law_forces.png",
+          "file": "newton_s_laws_of_motion_parallelogram_law_forces.png",
           "title": "Parallelogram Law of Forces",
           "keywords": [
             "parallelogram law",
@@ -775,7 +775,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "newtons-laws"
         },
         {
-          "file": "physics_mechanics_motion_newton_s_laws_of_motion_inclined_plane_forces.png",
+          "file": "newton_s_laws_of_motion_inclined_plane_forces.png",
           "title": "Vector Decomposition on an Inclined Plane",
           "keywords": [
             "inclined plane",
@@ -789,7 +789,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "newtons-laws"
         },
         {
-          "file": "physics_mechanics_motion_newton_s_laws_of_motion_projectile_motion_diagram.png",
+          "file": "newton_s_laws_of_motion_projectile_motion_diagram.png",
           "title": "Projectile Motion and Trajectories",
           "keywords": [
             "projectile",
@@ -810,7 +810,7 @@ window.DIAGRAM_INDEX = {
     "Indian Geography": {
       "National Parks of India (Map Guide)": [
         {
-          "file": "geography_indian_geography_national_parks_of_india_map_guide_national_parks_india_map.png",
+          "file": "national_parks_of_india_map_guide_national_parks_india_map.png",
           "title": "List and Distribution of National Parks in India",
           "keywords": [
             "National Parks",
@@ -823,7 +823,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "india-national-parks"
         },
         {
-          "file": "geography_indian_geography_national_parks_of_india_map_guide_national_parks_india_map.png",
+          "file": "national_parks_of_india_map_guide_national_parks_india_map.png",
           "title": "Map of National Parks of India",
           "keywords": [
             "national parks",
@@ -837,7 +837,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "india-national-parks"
         },
         {
-          "file": "geography_indian_geography_national_parks_of_india_map_guide_tiger_reserves_map.png",
+          "file": "national_parks_of_india_map_guide_tiger_reserves_map.png",
           "title": "Map of Indian Tiger Reserves",
           "keywords": [
             "tiger reserves",
@@ -851,7 +851,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "india-national-parks"
         },
         {
-          "file": "geography_indian_geography_national_parks_of_india_map_guide_tiger_reserves_india.png",
+          "file": "national_parks_of_india_map_guide_tiger_reserves_india.png",
           "title": "Tiger Reserves of India Map Guide",
           "keywords": [
             "tiger reserves",
@@ -865,7 +865,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "india-national-parks"
         },
         {
-          "file": "geography_indian_geography_national_parks_of_india_map_guide_wildlife_sanctuaries_india.png",
+          "file": "national_parks_of_india_map_guide_wildlife_sanctuaries_india.png",
           "title": "Wildlife Sanctuaries of India Map Guide",
           "keywords": [
             "wildlife sanctuaries",
@@ -878,7 +878,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "india-national-parks"
         },
         {
-          "file": "geography_indian_geography_national_parks_of_india_map_guide_indian_biosphere_reserves.png",
+          "file": "national_parks_of_india_map_guide_indian_biosphere_reserves.png",
           "title": "Indian Biosphere Reserves Map",
           "keywords": [
             "Biosphere Reserves",
@@ -894,7 +894,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Forests, Trees & Wetlands of India": [
         {
-          "file": "geography_indian_geography_forests_trees_wetlands_of_india_ramsar_sites_india_map.png",
+          "file": "forests_trees_wetlands_of_india_ramsar_sites_india_map.png",
           "title": "Ramsar Sites of India Map",
           "keywords": [
             "Ramsar sites",
@@ -909,7 +909,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "india-forests-wetlands"
         },
         {
-          "file": "geography_indian_geography_forests_trees_wetlands_of_india_ramsar_sites_india.png",
+          "file": "forests_trees_wetlands_of_india_ramsar_sites_india.png",
           "title": "Ramsar Sites of India Map",
           "keywords": [
             "ramsar sites",
@@ -925,7 +925,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Indian Geography (Rivers, Passes & Soils)": [
         {
-          "file": "geography_indian_geography_indian_geography_rivers_passes_soils_indian_soil_types.png",
+          "file": "indian_geography_rivers_passes_soils_indian_soil_types.png",
           "title": "Indian Soil Types and Distribution Map",
           "keywords": [
             "Indian soils",
@@ -941,7 +941,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "syl-geog"
         },
         {
-          "file": "geography_indian_geography_indian_geography_rivers_passes_soils_indian_mountain_passes.png",
+          "file": "indian_geography_rivers_passes_soils_indian_mountain_passes.png",
           "title": "Important Mountain Passes of India",
           "keywords": [
             "passes",
@@ -958,7 +958,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "syl-geog"
         },
         {
-          "file": "geography_indian_geography_indian_geography_rivers_passes_soils_india_physical_map.png",
+          "file": "indian_geography_rivers_passes_soils_india_physical_map.png",
           "title": "Physical Map of India showing Rivers, Mountains and Relief",
           "keywords": [
             "india physical map",
@@ -972,7 +972,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "syl-geog"
         },
         {
-          "file": "geography_indian_geography_indian_geography_rivers_passes_soils_rivers_of_india.png",
+          "file": "indian_geography_rivers_passes_soils_rivers_of_india.png",
           "title": "India Rivers Map",
           "keywords": [
             "rivers",
@@ -986,7 +986,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "syl-geog"
         },
         {
-          "file": "geography_indian_geography_indian_geography_rivers_passes_soils_indian_monsoon_mechanism.png",
+          "file": "indian_geography_rivers_passes_soils_indian_monsoon_mechanism.png",
           "title": "Indian Monsoon Mechanism",
           "keywords": [
             "monsoon",
@@ -1001,7 +1001,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "syl-geog"
         },
         {
-          "file": "geography_indian_geography_indian_geography_rivers_passes_soils_indian_rainfall_map.png",
+          "file": "indian_geography_rivers_passes_soils_indian_rainfall_map.png",
           "title": "India Average Annual Rainfall Map",
           "keywords": [
             "rainfall",
@@ -1018,7 +1018,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Borders, Capitals & Mapping": [
         {
-          "file": "geography_indian_geography_borders_capitals_mapping_india_political_map.png",
+          "file": "borders_capitals_mapping_india_political_map.png",
           "title": "India Political Map with States, UTs, and Capitals",
           "keywords": [
             "India",
@@ -1033,7 +1033,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "mapping-borders-capitals"
         },
         {
-          "file": "geography_indian_geography_borders_capitals_mapping_indian_plateaus_map.png",
+          "file": "borders_capitals_mapping_indian_plateaus_map.png",
           "title": "Indian Plateaus Map",
           "keywords": [
             "plateaus of india",
@@ -1048,7 +1048,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "mapping-borders-capitals"
         },
         {
-          "file": "geography_indian_geography_borders_capitals_mapping_world_continents_oceans.png",
+          "file": "borders_capitals_mapping_world_continents_oceans.png",
           "title": "World Map: Continents and Oceans",
           "keywords": [
             "world map",
@@ -1061,7 +1061,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "mapping-borders-capitals"
         },
         {
-          "file": "geography_indian_geography_borders_capitals_mapping_indian_mountains_map.png",
+          "file": "borders_capitals_mapping_indian_mountains_map.png",
           "title": "India Mountains Map: Major Mountain Ranges & Peaks",
           "keywords": [
             "India",
@@ -1078,7 +1078,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Transport Routes: Highways & Waterways": [
         {
-          "file": "geography_indian_geography_transport_routes_highways_waterways_indian_airports_map.png",
+          "file": "transport_routes_highways_waterways_indian_airports_map.png",
           "title": "Map of Major Airports across India",
           "keywords": [
             "airports",
@@ -1092,7 +1092,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "india-transport-routes"
         },
         {
-          "file": "geography_indian_geography_transport_routes_highways_waterways_indian_ports_map.png",
+          "file": "transport_routes_highways_waterways_indian_ports_map.png",
           "title": "Major Ports, Intermediate Ports & Minor Ports of India",
           "keywords": [
             "Indian Ports",
@@ -1107,7 +1107,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Mineral Resources & Types of Farming": [
         {
-          "file": "geography_indian_geography_mineral_resources_types_of_farming_indian_crops_map.png",
+          "file": "mineral_resources_types_of_farming_indian_crops_map.png",
           "title": "Indian Crops Map and Growing Regions",
           "keywords": [
             "Indian crops",
@@ -1123,7 +1123,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "india-resources-farming"
         },
         {
-          "file": "geography_indian_geography_mineral_resources_types_of_farming_indian_mineral_resources.png",
+          "file": "mineral_resources_types_of_farming_indian_mineral_resources.png",
           "title": "India Mineral Resources Distribution Map",
           "keywords": [
             "india",
@@ -1142,7 +1142,7 @@ window.DIAGRAM_INDEX = {
     "Physical & World Geography": {
       "Earth Structure & Atmosphere": [
         {
-          "file": "geography_physical_world_geography_earth_structure_atmosphere_atmospheric_layers_diagram.png",
+          "file": "earth_structure_atmosphere_atmospheric_layers_diagram.png",
           "title": "Layers of the Atmosphere",
           "keywords": [
             "atmosphere",
@@ -1157,7 +1157,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "earth-atmosphere"
         },
         {
-          "file": "geography_physical_world_geography_earth_structure_atmosphere_pressure_belts_earth.png",
+          "file": "earth_structure_atmosphere_pressure_belts_earth.png",
           "title": "Global Pressure Belts and Atmospheric Circulation",
           "keywords": [
             "pressure belts",
@@ -1171,7 +1171,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "earth-atmosphere"
         },
         {
-          "file": "geography_physical_world_geography_earth_structure_atmosphere_internal_structure_earth.png",
+          "file": "earth_structure_atmosphere_internal_structure_earth.png",
           "title": "Earth's Internal Models: Chemical Composition and Mechanical Behavior",
           "keywords": [
             "earth interior",
@@ -1187,7 +1187,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "earth-atmosphere"
         },
         {
-          "file": "geography_physical_world_geography_earth_structure_atmosphere_ozone_layer_depletion.png",
+          "file": "earth_structure_atmosphere_ozone_layer_depletion.png",
           "title": "Atmospheric Ozone Layer: Dynamics and Depletion",
           "keywords": [
             "ozone layer",
@@ -1201,7 +1201,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "earth-atmosphere"
         },
         {
-          "file": "geography_physical_world_geography_earth_structure_atmosphere_anticyclone_pressure_system.png",
+          "file": "earth_structure_atmosphere_anticyclone_pressure_system.png",
           "title": "Anticyclone Structure, Wind Patterns and Types",
           "keywords": [
             "anticyclone",
@@ -1216,7 +1216,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "earth-atmosphere"
         },
         {
-          "file": "geography_physical_world_geography_earth_structure_atmosphere_jet_streams_diagram.png",
+          "file": "earth_structure_atmosphere_jet_streams_diagram.png",
           "title": "Jet Streams: Structure, Types and Weather Effects",
           "keywords": [
             "jet stream",
@@ -1230,7 +1230,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "earth-atmosphere"
         },
         {
-          "file": "geography_physical_world_geography_earth_structure_atmosphere_planetary_winds_circulation.png",
+          "file": "earth_structure_atmosphere_planetary_winds_circulation.png",
           "title": "Planetary Winds and Global Atmospheric Circulation",
           "keywords": [
             "planetary winds",
@@ -1249,7 +1249,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "earth-atmosphere"
         },
         {
-          "file": "geography_physical_world_geography_earth_structure_atmosphere_cyclone_structure_formation.png",
+          "file": "earth_structure_atmosphere_cyclone_structure_formation.png",
           "title": "Cyclone Structure, Formation, and Classification Infographic",
           "keywords": [
             "cyclone",
@@ -1266,7 +1266,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Climatology: Climatic Zones & Clouds": [
         {
-          "file": "geography_physical_world_geography_climatology_climatic_zones_clouds_world_climatic_zones.png",
+          "file": "climatology_climatic_zones_clouds_world_climatic_zones.png",
           "title": "World Map of Important Climatic Zones",
           "keywords": [
             "climatic zones",
@@ -1281,7 +1281,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "climatology-clouds"
         },
         {
-          "file": "geography_physical_world_geography_climatology_climatic_zones_clouds_water_cycle_diagram.png",
+          "file": "climatology_climatic_zones_clouds_water_cycle_diagram.png",
           "title": "The Water Cycle",
           "keywords": [
             "water cycle",
@@ -1295,7 +1295,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "climatology-clouds"
         },
         {
-          "file": "geography_physical_world_geography_climatology_climatic_zones_clouds_climate_of_india.png",
+          "file": "climatology_climatic_zones_clouds_climate_of_india.png",
           "title": "Indian Climate Map showing Climatic Types and Controls",
           "keywords": [
             "climate of India",
@@ -1311,7 +1311,7 @@ window.DIAGRAM_INDEX = {
       ],
       "The Universe & Solar System": [
         {
-          "file": "geography_physical_world_geography_the_universe_solar_system_earth_rotation_seasons.png",
+          "file": "the_universe_solar_system_earth_rotation_seasons.png",
           "title": "Earth's Rotation and Orbital Causes of Seasons",
           "keywords": [
             "earth rotation",
@@ -1325,7 +1325,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "universe-solar-system"
         },
         {
-          "file": "geography_physical_world_geography_the_universe_solar_system_earths_rotation_mechanics.png",
+          "file": "the_universe_solar_system_earths_rotation_mechanics.png",
           "title": "Earth's Rotation: Mechanics and Effects",
           "keywords": [
             "Earth rotation",
@@ -1339,7 +1339,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "universe-solar-system"
         },
         {
-          "file": "geography_physical_world_geography_the_universe_solar_system_international_date_line.png",
+          "file": "the_universe_solar_system_international_date_line.png",
           "title": "Understanding the International Date Line (IDL)",
           "keywords": [
             "International Date Line",
@@ -1353,7 +1353,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "universe-solar-system"
         },
         {
-          "file": "geography_physical_world_geography_the_universe_solar_system_longitudes_prime_meridian_globe.png",
+          "file": "the_universe_solar_system_longitudes_prime_meridian_globe.png",
           "title": "Understanding Longitude: Key Concepts and Characteristics",
           "keywords": [
             "longitudes",
@@ -1368,7 +1368,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "universe-solar-system"
         },
         {
-          "file": "geography_physical_world_geography_the_universe_solar_system_geographic_lines_latitude.png",
+          "file": "the_universe_solar_system_geographic_lines_latitude.png",
           "title": "Geography of Lines of Latitude",
           "keywords": [
             "latitude",
@@ -1381,7 +1381,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "universe-solar-system"
         },
         {
-          "file": "geography_physical_world_geography_the_universe_solar_system_world_time_zones.png",
+          "file": "the_universe_solar_system_world_time_zones.png",
           "title": "World Time Zones Map",
           "keywords": [
             "time zones",
@@ -1395,7 +1395,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "universe-solar-system"
         },
         {
-          "file": "geography_physical_world_geography_the_universe_solar_system_spring_neap_tides.png",
+          "file": "the_universe_solar_system_spring_neap_tides.png",
           "title": "Understanding Tidal Cycles: Spring and Neap Tides",
           "keywords": [
             "tides",
@@ -1412,7 +1412,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "universe-solar-system"
         },
         {
-          "file": "geography_physical_world_geography_the_universe_solar_system_world_time_zones.png",
+          "file": "the_universe_solar_system_world_time_zones.png",
           "title": "Global Standard Time Zones Map",
           "keywords": [
             "time zones",
@@ -1428,7 +1428,7 @@ window.DIAGRAM_INDEX = {
       ],
       "World Geography: Mountains, Forests & Rivers": [
         {
-          "file": "geography_physical_world_geography_world_geography_mountains_forests_rivers_fold_mountains_structure.png",
+          "file": "world_geography_mountains_forests_rivers_fold_mountains_structure.png",
           "title": "Fold Mountains: Formation, Structure, and Examples",
           "keywords": [
             "fold mountains",
@@ -1445,7 +1445,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "world-geography-mountains"
         },
         {
-          "file": "geography_physical_world_geography_world_geography_mountains_forests_rivers_river_landforms_course.png",
+          "file": "world_geography_mountains_forests_rivers_river_landforms_course.png",
           "title": "River Landforms in Upper, Middle, and Lower Courses",
           "keywords": [
             "river landforms",
@@ -1461,7 +1461,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "world-geography-mountains"
         },
         {
-          "file": "geography_physical_world_geography_world_geography_mountains_forests_rivers_world_mountains_map.png",
+          "file": "world_geography_mountains_forests_rivers_world_mountains_map.png",
           "title": "Important Mountains of the World",
           "keywords": [
             "world mountains",
@@ -1476,7 +1476,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "world-geography-mountains"
         },
         {
-          "file": "geography_physical_world_geography_world_geography_mountains_forests_rivers_world_rivers_map.png",
+          "file": "world_geography_mountains_forests_rivers_world_rivers_map.png",
           "title": "Major Rivers of the World",
           "keywords": [
             "world rivers",
@@ -1489,7 +1489,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "world-geography-mountains"
         },
         {
-          "file": "geography_physical_world_geography_world_geography_mountains_forests_rivers_glacier_landforms.png",
+          "file": "world_geography_mountains_forests_rivers_glacier_landforms.png",
           "title": "Glacial Landforms: Erosional and Depositional Features",
           "keywords": [
             "glacier",
@@ -1507,7 +1507,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "world-geography-mountains"
         },
         {
-          "file": "geography_physical_world_geography_world_geography_mountains_forests_rivers_coastal_landforms.png",
+          "file": "world_geography_mountains_forests_rivers_coastal_landforms.png",
           "title": "Coastal Landforms: Erosional and Depositional Features",
           "keywords": [
             "coastal landforms",
@@ -1526,7 +1526,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Straits, Canals, Deserts & Seas": [
         {
-          "file": "geography_physical_world_geography_straits_canals_deserts_seas_desert_landforms.png",
+          "file": "straits_canals_deserts_seas_desert_landforms.png",
           "title": "Desert Landforms: Aeolian, Fluvial and Weathering Features",
           "keywords": [
             "desert landforms",
@@ -1548,7 +1548,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "world-geography-straits-deserts"
         },
         {
-          "file": "geography_physical_world_geography_straits_canals_deserts_seas_world_canals_map.png",
+          "file": "straits_canals_deserts_seas_world_canals_map.png",
           "title": "Important Canals of the World",
           "keywords": [
             "world canals",
@@ -1563,7 +1563,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "world-geography-straits-deserts"
         },
         {
-          "file": "geography_physical_world_geography_straits_canals_deserts_seas_world_deserts_map.png",
+          "file": "straits_canals_deserts_seas_world_deserts_map.png",
           "title": "Major Deserts of the World Map",
           "keywords": [
             "deserts",
@@ -1578,7 +1578,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "world-geography-straits-deserts"
         },
         {
-          "file": "geography_physical_world_geography_straits_canals_deserts_seas_world_straits_map.png",
+          "file": "straits_canals_deserts_seas_world_straits_map.png",
           "title": "Important Straits of the World",
           "keywords": [
             "straits",
@@ -1592,7 +1592,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "world-geography-straits-deserts"
         },
         {
-          "file": "geography_physical_world_geography_straits_canals_deserts_seas_indian_deserts_map.png",
+          "file": "straits_canals_deserts_seas_indian_deserts_map.png",
           "title": "Indian Deserts: Thar Desert and Ladakh Cold Desert",
           "keywords": [
             "Indian Deserts",
@@ -1607,7 +1607,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "world-geography-straits-deserts"
         },
         {
-          "file": "geography_physical_world_geography_straits_canals_deserts_seas_ocean_currents_world.png",
+          "file": "straits_canals_deserts_seas_ocean_currents_world.png",
           "title": "Major Ocean Currents of the World",
           "keywords": [
             "ocean currents",
@@ -1621,7 +1621,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "world-geography-straits-deserts"
         },
         {
-          "file": "geography_physical_world_geography_straits_canals_deserts_seas_seafloor_topography_features.png",
+          "file": "straits_canals_deserts_seas_seafloor_topography_features.png",
           "title": "Major Seafloor Topographic Features",
           "keywords": [
             "continental shelf",
@@ -1637,7 +1637,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "world-geography-straits-deserts"
         },
         {
-          "file": "geography_physical_world_geography_straits_canals_deserts_seas_world_ocean_currents.png",
+          "file": "straits_canals_deserts_seas_world_ocean_currents.png",
           "title": "Global Ocean Current Systems",
           "keywords": [
             "ocean currents",
@@ -1654,7 +1654,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Geomorphology: Rocks, Plate Tectonics & Volcanism": [
         {
-          "file": "geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_earthquake_anatomy_seismic_waves.png",
+          "file": "geomorphology_rocks_plate_tectonics_volcanism_earthquake_anatomy_seismic_waves.png",
           "title": "Earthquake Anatomy and Seismic Waves",
           "keywords": [
             "earthquake",
@@ -1672,7 +1672,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "geomorphology-rocks"
         },
         {
-          "file": "geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_plate_tectonics_infographic.png",
+          "file": "geomorphology_rocks_plate_tectonics_volcanism_plate_tectonics_infographic.png",
           "title": "Plate Tectonics Infographic",
           "keywords": [
             "plate tectonics",
@@ -1688,7 +1688,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "geomorphology-rocks"
         },
         {
-          "file": "geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_rock_cycle_process.png",
+          "file": "geomorphology_rocks_plate_tectonics_volcanism_rock_cycle_process.png",
           "title": "The Rock Cycle Diagram",
           "keywords": [
             "rock cycle",
@@ -1703,7 +1703,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "geomorphology-rocks"
         },
         {
-          "file": "geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_rock_cycle.png",
+          "file": "geomorphology_rocks_plate_tectonics_volcanism_rock_cycle.png",
           "title": "The Rock Cycle",
           "keywords": [
             "geography",
@@ -1719,7 +1719,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "geomorphology-rocks"
         },
         {
-          "file": "geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_volcano_anatomy.png",
+          "file": "geomorphology_rocks_plate_tectonics_volcanism_volcano_anatomy.png",
           "title": "Volcano Anatomy and Features",
           "keywords": [
             "volcano",
@@ -1733,7 +1733,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "geomorphology-rocks"
         },
         {
-          "file": "geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_weathering_of_rocks.png",
+          "file": "geomorphology_rocks_plate_tectonics_volcanism_weathering_of_rocks.png",
           "title": "Weathering of Rocks: Physical, Chemical, and Biological Types",
           "keywords": [
             "weathering",
@@ -1749,7 +1749,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "geomorphology-rocks"
         },
         {
-          "file": "geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_world_earthquake_belts.png",
+          "file": "geomorphology_rocks_plate_tectonics_volcanism_world_earthquake_belts.png",
           "title": "World Map - Important Earthquake Belts",
           "keywords": [
             "earthquake belts",
@@ -1765,7 +1765,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "geomorphology-rocks"
         },
         {
-          "file": "geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_world_volcano_belts.png",
+          "file": "geomorphology_rocks_plate_tectonics_volcanism_world_volcano_belts.png",
           "title": "World Important Volcano Belts and Major Volcanoes",
           "keywords": [
             "volcanoes",
@@ -1785,7 +1785,7 @@ window.DIAGRAM_INDEX = {
     "3. Ancient India": {
       "Mauryan Period": [
         {
-          "file": "history_3_ancient_india_mauryan_period_ashokan_pillar_edicts.png",
+          "file": "mauryan_period_ashokan_pillar_edicts.png",
           "title": "Ashokan Pillar Anatomy and Inscriptions",
           "keywords": [
             "Ashoka",
@@ -1799,7 +1799,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "mauryan-period"
         },
         {
-          "file": "history_3_ancient_india_mauryan_period_mauryan_empire_infographic.png",
+          "file": "mauryan_period_mauryan_empire_infographic.png",
           "title": "The Mauryan Empire Overview & Administration",
           "keywords": [
             "Mauryan Empire",
@@ -1816,7 +1816,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Buddhism & Jainism": [
         {
-          "file": "history_3_ancient_india_buddhism_jainism_buddhism_teachings_origins.png",
+          "file": "buddhism_jainism_buddhism_teachings_origins.png",
           "title": "Buddhism: The Path of Enlightenment",
           "keywords": [
             "Buddhism",
@@ -1832,7 +1832,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Gupta Period": [
         {
-          "file": "history_3_ancient_india_gupta_period_gupta_empire_infographic.png",
+          "file": "gupta_period_gupta_empire_infographic.png",
           "title": "The Gupta Empire: The Golden Age of India",
           "keywords": [
             "Gupta Empire",
@@ -1849,7 +1849,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Indus Valley Civilization": [
         {
-          "file": "history_3_ancient_india_indus_valley_civilization_indus_valley_city_plan.png",
+          "file": "indus_valley_civilization_indus_valley_city_plan.png",
           "title": "Indus Valley Civilization - City Plan & Architecture",
           "keywords": [
             "Indus Valley Civilization",
@@ -1868,7 +1868,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Vedic Age": [
         {
-          "file": "history_3_ancient_india_vedic_age_vedic_social_hierarchy.png",
+          "file": "vedic_age_vedic_social_hierarchy.png",
           "title": "Vedic Society Hierarchy & Varna System",
           "keywords": [
             "vedic age",
@@ -1888,7 +1888,7 @@ window.DIAGRAM_INDEX = {
     "4. Medieval India": {
       "Early Medieval India": [
         {
-          "file": "history_4_medieval_india_early_medieval_india_battle_formations.png",
+          "file": "early_medieval_india_battle_formations.png",
           "title": "Battle Formations in Medieval History",
           "keywords": [
             "battle formations",
@@ -1907,7 +1907,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Delhi Sultanate": [
         {
-          "file": "history_4_medieval_india_delhi_sultanate_delhi_sultanate_timeline.png",
+          "file": "delhi_sultanate_delhi_sultanate_timeline.png",
           "title": "Delhi Sultanate Timeline & Five Dynasties",
           "keywords": [
             "Delhi Sultanate",
@@ -1924,7 +1924,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Mughal Empire": [
         {
-          "file": "history_4_medieval_india_mughal_empire_mansabdari_system_mughal.png",
+          "file": "mughal_empire_mansabdari_system_mughal.png",
           "title": "Mansabdari System in the Mughal Empire",
           "keywords": [
             "Mansabdari",
@@ -1937,7 +1937,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "mughal-empire"
         },
         {
-          "file": "history_4_medieval_india_mughal_empire_mughal_administration_chart.png",
+          "file": "mughal_empire_mughal_administration_chart.png",
           "title": "Mughal Administration Overview",
           "keywords": [
             "Mughal Administration",
@@ -1953,7 +1953,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Marathas": [
         {
-          "file": "history_4_medieval_india_marathas_maratha_empire_infographic.png",
+          "file": "marathas_maratha_empire_infographic.png",
           "title": "Rise and Fall of the Maratha Empire",
           "keywords": [
             "Marathas",
@@ -1971,7 +1971,7 @@ window.DIAGRAM_INDEX = {
     "5. Modern India (Highest Priority)": {
       "Freedom Movement": [
         {
-          "file": "history_5_modern_india_highest_priority_freedom_movement_gandhian_era_timeline.png",
+          "file": "freedom_movement_gandhian_era_timeline.png",
           "title": "The Gandhian Era: Major Movements in India's Freedom Struggle (1915-1948)",
           "keywords": [
             "Gandhian Era",
@@ -1987,7 +1987,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "freedom-movement"
         },
         {
-          "file": "history_5_modern_india_highest_priority_freedom_movement_inc_sessions_map.png",
+          "file": "freedom_movement_inc_sessions_map.png",
           "title": "Indian National Congress Sessions Map",
           "keywords": [
             "Indian National Congress",
@@ -2004,7 +2004,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Governor-Generals & Viceroys": [
         {
-          "file": "history_5_modern_india_highest_priority_governor_generals_viceroys_governor_generals_viceroys_timeline.png",
+          "file": "governor_generals_viceroys_governor_generals_viceroys_timeline.png",
           "title": "Timeline of Governors-General of India & Viceroys (1773-1948)",
           "keywords": [
             "Governor-General",
@@ -2020,7 +2020,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Revolt of 1857": [
         {
-          "file": "history_5_modern_india_highest_priority_revolt_of_1857_revolt_1857_centres.png",
+          "file": "revolt_of_1857_revolt_1857_centres.png",
           "title": "Major Centres of the Revolt of 1857",
           "keywords": [
             "Revolt of 1857",
@@ -2040,7 +2040,7 @@ window.DIAGRAM_INDEX = {
     "6. World History": {
       "Revolutions": [
         {
-          "file": "history_6_world_history_revolutions_french_revolution_causes.png",
+          "file": "revolutions_french_revolution_causes.png",
           "title": "Causes of the French Revolution Mind Map",
           "keywords": [
             "French Revolution",
@@ -2054,7 +2054,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "revolutions"
         },
         {
-          "file": "history_6_world_history_revolutions_russian_revolution_timeline.png",
+          "file": "revolutions_russian_revolution_timeline.png",
           "title": "The Path of the Revolution: Russian Timeline",
           "keywords": [
             "Russian Revolution",
@@ -2067,7 +2067,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "revolutions"
         },
         {
-          "file": "history_6_world_history_revolutions_industrial_revolution_inventions.png",
+          "file": "revolutions_industrial_revolution_inventions.png",
           "title": "Chronicles of Industrial Innovation: Key Inventions and Their Creators",
           "keywords": [
             "Industrial Revolution",
@@ -2084,7 +2084,7 @@ window.DIAGRAM_INDEX = {
       ],
       "International Institutions": [
         {
-          "file": "history_6_world_history_international_institutions_league_of_nations_infographic.png",
+          "file": "international_institutions_league_of_nations_infographic.png",
           "title": "Key Facts on the League of Nations",
           "keywords": [
             "league of nations",
@@ -2098,7 +2098,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "international-institutions"
         },
         {
-          "file": "history_6_world_history_international_institutions_united_nations_system.png",
+          "file": "international_institutions_united_nations_system.png",
           "title": "The United Nations System: Principal Organs and Agencies",
           "keywords": [
             "United Nations",
@@ -2115,7 +2115,7 @@ window.DIAGRAM_INDEX = {
       ],
       "World War I": [
         {
-          "file": "history_6_world_history_world_war_i_world_war_1_alliances.png",
+          "file": "world_war_i_world_war_1_alliances.png",
           "title": "Major European Alliances and Conflict Zones on the Eve of WWI",
           "keywords": [
             "World War 1",
@@ -2130,7 +2130,7 @@ window.DIAGRAM_INDEX = {
       ],
       "World War II": [
         {
-          "file": "history_6_world_history_world_war_ii_world_war_ii_powers.png",
+          "file": "world_war_ii_world_war_ii_powers.png",
           "title": "Major Powers of World War II",
           "keywords": [
             "World War II",
@@ -2154,7 +2154,7 @@ window.DIAGRAM_INDEX = {
     "Coordinate Geometry (2D & 3D)": {
       "Straight Lines": [
         {
-          "file": "mathematics_coordinate_geometry_2d_3d_straight_lines_coordinate_geometry_formulas.png",
+          "file": "straight_lines_coordinate_geometry_formulas.png",
           "title": "Coordinate Geometry Formulas",
           "keywords": [
             "coordinate geometry",
@@ -2170,7 +2170,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "straight-lines"
         },
         {
-          "file": "mathematics_coordinate_geometry_2d_3d_straight_lines_distance_formula_coordinate_geometry.png",
+          "file": "straight_lines_distance_formula_coordinate_geometry.png",
           "title": "The Distance Formula in Coordinate Geometry",
           "keywords": [
             "distance formula",
@@ -2183,7 +2183,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "straight-lines"
         },
         {
-          "file": "mathematics_coordinate_geometry_2d_3d_straight_lines_coordinate_system_quadrants.png",
+          "file": "straight_lines_coordinate_system_quadrants.png",
           "title": "Cartesian Coordinate System and Quadrants",
           "keywords": [
             "coordinate system",
@@ -2198,7 +2198,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "straight-lines"
         },
         {
-          "file": "mathematics_coordinate_geometry_2d_3d_straight_lines_midpoint_formula_coordinate_geometry.png",
+          "file": "straight_lines_midpoint_formula_coordinate_geometry.png",
           "title": "The Midpoint Formula in Coordinate Geometry",
           "keywords": [
             "midpoint",
@@ -2215,7 +2215,7 @@ window.DIAGRAM_INDEX = {
     "Geometry": {
       "Circles & Polygons": [
         {
-          "file": "mathematics_geometry_circles_polygons_angle_arc_measures_circles.png",
+          "file": "circles_polygons_angle_arc_measures_circles.png",
           "title": "Angle and Arc Measures in Circles",
           "keywords": [
             "circles",
@@ -2231,7 +2231,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "circles-polygons"
         },
         {
-          "file": "mathematics_geometry_circles_polygons_circle_properties_anatomy.png",
+          "file": "circles_polygons_circle_properties_anatomy.png",
           "title": "Circle Anatomy and Properties",
           "keywords": [
             "circle",
@@ -2247,7 +2247,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "circles-polygons"
         },
         {
-          "file": "mathematics_geometry_circles_polygons_cyclic_quadrilateral_properties.png",
+          "file": "circles_polygons_cyclic_quadrilateral_properties.png",
           "title": "Properties of a Cyclic Quadrilateral",
           "keywords": [
             "cyclic quadrilateral",
@@ -2262,7 +2262,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "circles-polygons"
         },
         {
-          "file": "mathematics_geometry_circles_polygons_regular_polygons_shapes.png",
+          "file": "circles_polygons_regular_polygons_shapes.png",
           "title": "Regular Polygons from n=3 to n=8",
           "keywords": [
             "polygons",
@@ -2281,7 +2281,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Lines, Angles & Triangles": [
         {
-          "file": "mathematics_geometry_lines_angles_triangles_congruence_of_triangles.png",
+          "file": "lines_angles_triangles_congruence_of_triangles.png",
           "title": "Congruence Criteria for Triangles",
           "keywords": [
             "congruence",
@@ -2297,7 +2297,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "lines-angles-triangles"
         },
         {
-          "file": "mathematics_geometry_lines_angles_triangles_similar_triangles_geometry.jpeg",
+          "file": "lines_angles_triangles_similar_triangles_geometry.jpeg",
           "title": "Similar Triangles Properties and Tests",
           "keywords": [
             "similar triangles",
@@ -2312,7 +2312,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "lines-angles-triangles"
         },
         {
-          "file": "mathematics_geometry_lines_angles_triangles_types_of_triangles.png",
+          "file": "lines_angles_triangles_types_of_triangles.png",
           "title": "Types of Triangles Based on Sides and Angles",
           "keywords": [
             "triangles",
@@ -2328,7 +2328,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "lines-angles-triangles"
         },
         {
-          "file": "mathematics_geometry_lines_angles_triangles_pythagoras_theorem_triangle.png",
+          "file": "lines_angles_triangles_pythagoras_theorem_triangle.png",
           "title": "The Pythagorean Theorem",
           "keywords": [
             "pythagorean theorem",
@@ -2346,7 +2346,7 @@ window.DIAGRAM_INDEX = {
     "Mensuration": {
       "3D Solids: Surface Area & Volume": [
         {
-          "file": "mathematics_mensuration_3d_solids_surface_area_volume_cone_and_frustum.png",
+          "file": "3d_solids_surface_area_volume_cone_and_frustum.png",
           "title": "Mensuration of Cone and Frustum",
           "keywords": [
             "cone",
@@ -2360,7 +2360,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "surface-area-volume"
         },
         {
-          "file": "mathematics_mensuration_3d_solids_surface_area_volume_cube_surface_area_volume.png",
+          "file": "3d_solids_surface_area_volume_cube_surface_area_volume.png",
           "title": "Cube Formulas and Properties",
           "keywords": [
             "cube",
@@ -2373,7 +2373,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "surface-area-volume"
         },
         {
-          "file": "mathematics_mensuration_3d_solids_surface_area_volume_cuboid_surface_area_volume.png",
+          "file": "3d_solids_surface_area_volume_cuboid_surface_area_volume.png",
           "title": "Cuboid Geometry Formulas and Applications",
           "keywords": [
             "cuboid",
@@ -2387,7 +2387,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "surface-area-volume"
         },
         {
-          "file": "mathematics_mensuration_3d_solids_surface_area_volume_cylinder_surface_area_volume.png",
+          "file": "3d_solids_surface_area_volume_cylinder_surface_area_volume.png",
           "title": "Solid and Hollow Cylinder Surface Area and Volume Formulas",
           "keywords": [
             "cylinder",
@@ -2406,7 +2406,7 @@ window.DIAGRAM_INDEX = {
     "Probability & Statistics": {
       "Probability Theory & Bayes Theorem": [
         {
-          "file": "mathematics_probability_statistics_probability_theory_bayes_theorem_probability_tree_diagram.png",
+          "file": "probability_theory_bayes_theorem_probability_tree_diagram.png",
           "title": "Tree Diagram Notation for Independent Events",
           "keywords": [
             "probability",
@@ -2419,7 +2419,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "syl-probability"
         },
         {
-          "file": "mathematics_probability_statistics_probability_theory_bayes_theorem_venn_diagram_set_operations.png",
+          "file": "probability_theory_bayes_theorem_venn_diagram_set_operations.png",
           "title": "Venn Diagrams for Set Operations and Probability",
           "keywords": [
             "venn diagram",
@@ -2438,7 +2438,7 @@ window.DIAGRAM_INDEX = {
     "Statistics & Probability": {
       "Data Interpretation: Tables, Bar & Pie Charts": [
         {
-          "file": "mathematics_statistics_probability_data_interpretation_tables_bar_pie_charts_statistical_data_visualizations.png",
+          "file": "data_interpretation_tables_bar_pie_charts_statistical_data_visualizations.png",
           "title": "Statistical Data Visualizations",
           "keywords": [
             "histogram",
@@ -2456,7 +2456,7 @@ window.DIAGRAM_INDEX = {
     "Trigonometry": {
       "Trigonometric Identities & Values": [
         {
-          "file": "mathematics_trigonometry_trigonometric_identities_values_pi_unit_circle.png",
+          "file": "trigonometric_identities_values_pi_unit_circle.png",
           "title": "Unit Circle with Trigonometric Values and Angles",
           "keywords": [
             "unit circle",
@@ -2471,7 +2471,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "trig-identities"
         },
         {
-          "file": "mathematics_trigonometry_trigonometric_identities_values_trig_ratios_table.png",
+          "file": "trigonometric_identities_values_trig_ratios_table.png",
           "title": "Trigonometric Ratios and Standard Values Table",
           "keywords": [
             "trigonometric ratios",
@@ -2485,7 +2485,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "trig-identities"
         },
         {
-          "file": "mathematics_trigonometry_trigonometric_identities_values_angle_of_elevation.png",
+          "file": "trigonometric_identities_values_angle_of_elevation.png",
           "title": "Trigonometry Explained: Angle of Elevation",
           "keywords": [
             "trigonometry",
@@ -2498,7 +2498,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "trig-identities"
         },
         {
-          "file": "mathematics_trigonometry_trigonometric_identities_values_angle_of_depression.png",
+          "file": "trigonometric_identities_values_angle_of_depression.png",
           "title": "Trigonometry Explained: Angle of Depression",
           "keywords": [
             "trigonometry",
@@ -2515,7 +2515,7 @@ window.DIAGRAM_INDEX = {
     "Arithmetic": {
       "Time, Speed, Distance & Work": [
         {
-          "file": "mathematics_arithmetic_time_speed_distance_work_clock_angle_movement.png",
+          "file": "time_speed_distance_work_clock_angle_movement.png",
           "title": "Clock Hand Angular Movement and Position Names",
           "keywords": [
             "clock",
@@ -2536,7 +2536,7 @@ window.DIAGRAM_INDEX = {
     "Advanced Polity Structures & Bodies": {
       "Constitutional & Non-Constitutional Bodies": [
         {
-          "file": "polity_advanced_polity_structures_bodies_constitutional_non_constitutional_bodies_constitutional_bodies_articles.png",
+          "file": "constitutional_non_constitutional_bodies_constitutional_bodies_articles.png",
           "title": "Articles Related to Constitutional Bodies in India",
           "keywords": [
             "constitutional bodies",
@@ -2551,7 +2551,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "constitutional-bodies"
         },
         {
-          "file": "polity_advanced_polity_structures_bodies_constitutional_non_constitutional_bodies_comptroller_auditor_general_cag.png",
+          "file": "constitutional_non_constitutional_bodies_comptroller_auditor_general_cag.png",
           "title": "Comptroller & Auditor General of India (CAG)",
           "keywords": [
             "CAG",
@@ -2566,7 +2566,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "constitutional-bodies"
         },
         {
-          "file": "polity_advanced_polity_structures_bodies_constitutional_non_constitutional_bodies_finance_commission.png",
+          "file": "constitutional_non_constitutional_bodies_finance_commission.png",
           "title": "Finance Commission of India - Structure, Functions and Constitutional Basis",
           "keywords": [
             "Finance Commission",
@@ -2581,7 +2581,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "constitutional-bodies"
         },
         {
-          "file": "polity_advanced_polity_structures_bodies_constitutional_non_constitutional_bodies_upsc_structure_composition.png",
+          "file": "constitutional_non_constitutional_bodies_upsc_structure_composition.png",
           "title": "UPSC Structure, Composition and Functions",
           "keywords": [
             "UPSC",
@@ -2598,7 +2598,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Elections, Appointments & Terms of Office": [
         {
-          "file": "polity_advanced_polity_structures_bodies_elections_appointments_terms_of_office_vice_president_election.png",
+          "file": "elections_appointments_terms_of_office_vice_president_election.png",
           "title": "Election of the Vice President of India",
           "keywords": [
             "Vice President",
@@ -2616,7 +2616,7 @@ window.DIAGRAM_INDEX = {
     "Constitutional Framework": {
       "Fundamental Rights (Art 12-35)": [
         {
-          "file": "polity_constitutional_framework_fundamental_rights_art_12_35_constitution_fundamental_rights.png",
+          "file": "fundamental_rights_art_12_35_constitution_fundamental_rights.png",
           "title": "Fundamental Rights of the Indian Constitution",
           "keywords": [
             "constitution of india",
@@ -2635,7 +2635,7 @@ window.DIAGRAM_INDEX = {
       ],
       "DPSP & Fundamental Duties (Art 36-51A)": [
         {
-          "file": "polity_constitutional_framework_dpsp_fundamental_duties_art_36_51a_fundamental_duties_article_51a.png",
+          "file": "dpsp_fundamental_duties_art_36_51a_fundamental_duties_article_51a.png",
           "title": "The 11 Fundamental Duties of Indian Citizens",
           "keywords": [
             "Fundamental Duties",
@@ -2650,7 +2650,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Preamble & Sources": [
         {
-          "file": "polity_constitutional_framework_preamble_sources_preamble_constitution_india.png",
+          "file": "preamble_sources_preamble_constitution_india.png",
           "title": "Preamble of the Constitution of India",
           "keywords": [
             "preamble",
@@ -2674,7 +2674,7 @@ window.DIAGRAM_INDEX = {
     "Union Government": {
       "Integrated Judiciary: SC & HC": [
         {
-          "file": "polity_union_government_integrated_judiciary_sc_hc_hierarchy_of_courts.png",
+          "file": "integrated_judiciary_sc_hc_hierarchy_of_courts.png",
           "title": "Hierarchy of Courts in India",
           "keywords": [
             "Supreme Court",
@@ -2690,7 +2690,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Executives: PM, CM & Governor": [
         {
-          "file": "polity_union_government_executives_pm_cm_governor_governor_powers_qualifications.png",
+          "file": "executives_pm_cm_governor_governor_powers_qualifications.png",
           "title": "Governor of India Constitutional Powers and Qualifications",
           "keywords": [
             "Governor",
@@ -2705,7 +2705,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "goverment-executives"
         },
         {
-          "file": "polity_union_government_executives_pm_cm_governor_structure_union_executive.png",
+          "file": "executives_pm_cm_governor_structure_union_executive.png",
           "title": "Structure of the Union Executive",
           "keywords": [
             "union executive",
@@ -2723,7 +2723,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Parliament of India (Art 79-122)": [
         {
-          "file": "polity_union_government_parliament_of_india_art_79_122_legislative_process_india.png",
+          "file": "parliament_of_india_art_79_122_legislative_process_india.png",
           "title": "The Legislative Process in India",
           "keywords": [
             "parliament",
@@ -2738,7 +2738,7 @@ window.DIAGRAM_INDEX = {
           "topic_id": "parliament"
         },
         {
-          "file": "polity_union_government_parliament_of_india_art_79_122_structure_indian_parliament.png",
+          "file": "parliament_of_india_art_79_122_structure_indian_parliament.png",
           "title": "Structure of Indian Parliament",
           "keywords": [
             "parliament",
@@ -2754,7 +2754,7 @@ window.DIAGRAM_INDEX = {
       ],
       "Local Self-Govt & Panchayati Raj": [
         {
-          "file": "polity_union_government_local_self_govt_panchayati_raj_panchayati_raj_municipal_corps.png",
+          "file": "local_self_govt_panchayati_raj_panchayati_raj_municipal_corps.png",
           "title": "Panchayati Raj Institutions and Municipal Corporations",
           "keywords": [
             "Panchayati Raj",
@@ -2775,7 +2775,7 @@ window.DIAGRAM_INDEX = {
     "Federal Structure & Election Law": {
       "Representation of People Act & Election Commission": [
         {
-          "file": "polity_federal_structure_election_law_representation_of_people_act_election_commission_types_of_elections.png",
+          "file": "representation_of_people_act_election_commission_types_of_elections.png",
           "title": "Types of Elections: Direct vs Indirect Election Systems in India",
           "keywords": [
             "direct election",

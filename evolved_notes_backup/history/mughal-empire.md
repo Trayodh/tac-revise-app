@@ -68,7 +68,7 @@ The last of the "Great Mughals." His reign marked the territorial zenith of the 
 ### The Mansabdari System
 Introduced by [[Akbar]], this was the unique military and civil administrative system of the Mughals.
 
-![Mansabdari System in the Mughal Empire](/assets/diagrams/history_4_medieval_india_mughal_empire_mansabdari_system_mughal.png)
+![Mansabdari System in the Mughal Empire](/assets/diagrams/mughal_empire_mansabdari_system_mughal.png)
 
 *   Every officer was assigned a **Mansab** (rank), which determined his salary and status.
 *   The rank had two components:
@@ -83,7 +83,7 @@ Developed by [[Akbar]]'s finance minister, **Raja Todar Mal**.
 *   The state's share was generally fixed at one-third of the average produce.
 
 ### Central Administration
-![Mughal Administration Overview](/assets/diagrams/history_4_medieval_india_mughal_empire_mughal_administration_chart.png)
+![Mughal Administration Overview](/assets/diagrams/mughal_empire_mughal_administration_chart.png)
 
 *   **Wazir (Diwan):** Head of the revenue and finance department.
 *   **Mir Bakhshi:** Head of the military department and intelligence (responsible for the Mansabdari system).

@@ -19,7 +19,7 @@ Geographically, it was the largest among its contemporaries, covering parts of m
 ## 2. Town Planning and Architecture
 The most striking feature of the IVC was its advanced and standardized urban planning, which was unparalleled in the ancient world.
 
-![Indus Valley Civilization - City Plan & Architecture](/assets/diagrams/history_3_ancient_india_indus_valley_civilization_indus_valley_city_plan.png)
+![Indus Valley Civilization - City Plan & Architecture](/assets/diagrams/indus_valley_civilization_indus_valley_city_plan.png)
 
 *   **Grid System:** Streets and lanes cut across one another almost at right angles, dividing the city into several rectangular blocks.
 *   **City Division:** Most cities were divided into two parts:

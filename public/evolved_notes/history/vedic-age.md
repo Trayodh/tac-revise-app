@@ -55,7 +55,7 @@ The Later Vedic period is marked by the discovery and widespread use of **Iron**
 ### Social Changes and the Varna System
 Society became rigidly stratified based on birth rather than occupation.
 
-![Vedic Society Hierarchy & Varna System](/assets/diagrams/history_3_ancient_india_vedic_age_vedic_social_hierarchy.png)
+![Vedic Society Hierarchy & Varna System](/assets/diagrams/vedic_age_vedic_social_hierarchy.png)
 
 *   **Varna System:** The fourfold division solidified:
     1.  **Brahmanas:** Priests and teachers.

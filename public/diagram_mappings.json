@@ -15,7 +15,7 @@
     "reasoning": "The diagram visually depicts and describes the processes of Mitosis and Meiosis, which are fundamental concepts of cell division and structure, directly aligning with the 'Cell Biology & Genetics' chapter."
   },
   {
-    "diagram_id": "biology_cell_biology_genetics_cell_structure_cell_division_dna_and_rna.png",
+    "diagram_id": "cell_structure_cell_division_dna_and_rna.png",
     "mapped_chapter_id": "biology-cell",
     "confidence_score": 0.95,
     "matched_indicators": [
@@ -36,7 +36,7 @@
     "reasoning": "The diagram explicitly illustrates the structures of RNA and DNA, including their nucleobases (Cytosine, Guanine, Adenine, Uracil, Thymine), sugars (ribose, deoxyribose), and the double helix structure. These are core concepts within Cell Biology and Genetics, specifically related to the molecular basis of genetic information."
   },
   {
-    "diagram_id": "biology_cell_biology_genetics_cell_structure_cell_division_mitosis_meiosis_comparison.png",
+    "diagram_id": "cell_structure_cell_division_mitosis_meiosis_comparison.png",
     "mapped_chapter_id": "biology-cell",
     "confidence_score": 1,
     "matched_indicators": [
@@ -51,7 +51,7 @@
     "reasoning": "The diagram explicitly illustrates and defines Mitosis and Meiosis, which are core concepts of Cell Division, directly aligning with the key topics of the 'Cell Biology & Genetics' chapter."
   },
   {
-    "diagram_id": "biology_cell_biology_genetics_cell_structure_cell_division_plant_animal_cell.png",
+    "diagram_id": "cell_structure_cell_division_plant_animal_cell.png",
     "mapped_chapter_id": "biology-cell",
     "confidence_score": 0.95,
     "matched_indicators": [
@@ -67,7 +67,7 @@
     "reasoning": "The diagram explicitly labels and illustrates the structures of both animal and plant cells, which directly aligns with the 'Cell Structure' key topic within the 'Cell Biology & Genetics' chapter."
   },
   {
-    "diagram_id": "biology_cell_biology_genetics_cell_structure_cell_division_prokaryotic_eukaryotic_cells.png",
+    "diagram_id": "cell_structure_cell_division_prokaryotic_eukaryotic_cells.png",
     "mapped_chapter_id": "biology-cell",
     "confidence_score": 1,
     "matched_indicators": [
@@ -102,7 +102,7 @@
     "reasoning": "The diagram clearly illustrates the Nitrogen Cycle, which is a fundamental concept in ecology. The key topics listed for the 'Ecology & Ecosystems' chapter include 'Ecology Basics', making this the most appropriate classification."
   },
   {
-    "diagram_id": "biology_ecology_ecosystems_ecology_basics_pyramids_ecological_food_pyramid.png",
+    "diagram_id": "ecology_basics_pyramids_ecological_food_pyramid.png",
     "mapped_chapter_id": "biology-ecology",
     "confidence_score": 0.98,
     "matched_indicators": [
@@ -118,7 +118,7 @@
     "reasoning": "The diagram clearly illustrates an ecological food pyramid, depicting trophic levels from producers to quaternary consumers, along with energy transfer and biomass decrease. This aligns directly with the key topics of 'Ecology Basics & Pyramids' within the 'Ecology & Ecosystems' chapter."
   },
   {
-    "diagram_id": "biology_ecology_ecosystems_ecology_basics_pyramids_food_chain_ecosystem.png",
+    "diagram_id": "ecology_basics_pyramids_food_chain_ecosystem.png",
     "mapped_chapter_id": "biology-ecology",
     "confidence_score": 0.95,
     "matched_indicators": [
@@ -133,7 +133,7 @@
     "reasoning": "The diagram clearly illustrates a food chain, showing the flow of energy from producers to consumers, which is a fundamental concept in ecology. The key topics for the 'Ecology & Ecosystems' chapter include 'Ecology Basics & Pyramids', directly aligning with the diagram's content."
   },
   {
-    "diagram_id": "biology_ecology_ecosystems_ecology_basics_pyramids_food_web_ecosystem.png",
+    "diagram_id": "ecology_basics_pyramids_food_web_ecosystem.png",
     "mapped_chapter_id": "biology-ecology",
     "confidence_score": 0.95,
     "matched_indicators": [
@@ -153,7 +153,7 @@
     "reasoning": "The diagram clearly illustrates a food web, which is a fundamental concept in ecology. The key topics for the 'Ecology & Ecosystems' chapter include 'Ecology Basics & Pyramids', directly aligning with the visual representation of predator-prey relationships and energy flow within an ecosystem."
   },
   {
-    "diagram_id": "biology_ecology_ecosystems_ecology_basics_pyramids_nitrogen_cycle.png",
+    "diagram_id": "ecology_basics_pyramids_nitrogen_cycle.png",
     "mapped_chapter_id": "biology-ecology",
     "confidence_score": 0.95,
     "matched_indicators": [
@@ -185,7 +185,7 @@
     "reasoning": "The diagram illustrates relationships and family structures, which are fundamental concepts within human physiology and the study of vital human systems. The terms used directly relate to familial connections and lineage, aligning with the 'Vital Human Systems & Organs' key topic."
   },
   {
-    "diagram_id": "biology_human_physiology_vital_human_systems_organs_central_nervous_system_neuron.png",
+    "diagram_id": "vital_human_systems_organs_central_nervous_system_neuron.png",
     "mapped_chapter_id": "biology-physiology",
     "confidence_score": 0.95,
     "matched_indicators": [
@@ -208,7 +208,7 @@
     "reasoning": "The diagram illustrates the human nervous system, including the brain, spinal cord, nerves, and a detailed view of a neuron, which are all key components of human physiology and vital systems."
   },
   {
-    "diagram_id": "biology_human_physiology_vital_human_systems_organs_endocrine_system_glands.png",
+    "diagram_id": "vital_human_systems_organs_endocrine_system_glands.png",
     "mapped_chapter_id": "biology-physiology",
     "confidence_score": 0.95,
     "matched_indicators": [
@@ -227,7 +227,7 @@
     "reasoning": "The diagram clearly illustrates the endocrine system, which is a vital human system. The labels for various glands and organs directly align with the key topics of 'Vital Human Systems & Organs' within the 'Human Physiology' chapter."
   },
   {
-    "diagram_id": "biology_human_physiology_vital_human_systems_organs_human_blood_circulation.png",
+    "diagram_id": "vital_human_systems_organs_human_blood_circulation.png",
     "mapped_chapter_id": "biology-physiology",
     "confidence_score": 0.95,
     "matched_indicators": [
@@ -238,7 +238,7 @@
     "reasoning": "The diagram clearly illustrates the circulatory system, including the heart, lungs, liver, and kidneys, which directly aligns with the key topics of 'Vital Human Systems & Organs' within the 'Human Physiology' chapter."
   },
   {
-    "diagram_id": "biology_human_physiology_vital_human_systems_organs_human_digestive_system.png",
+    "diagram_id": "vital_human_systems_organs_human_digestive_system.png",
     "mapped_chapter_id": "biology-physiology",
     "confidence_score": 0.95,
     "matched_indicators": [
@@ -272,7 +272,7 @@
     "reasoning": "The diagram explicitly illustrates the functions of xylem and phloem in plants, detailing the transport of water, minerals, and food (sugars) produced during photosynthesis. This directly aligns with the key topics of 'Plant Physiology & Reproduction' in the 'biology-botany' chapter."
   },
   {
-    "diagram_id": "biology_plant_animal_kingdoms_plant_kingdom_classification_plant_root_types.png",
+    "diagram_id": "plant_kingdom_classification_plant_root_types.png",
     "mapped_chapter_id": "biology-kingdoms",
     "confidence_score": 0.95,
     "matched_indicators": [
@@ -287,7 +287,7 @@
     "reasoning": "The diagram illustrates different types of plant roots (dicot and monocot) and their classifications, which directly aligns with the key topic 'Plant Kingdom Classification' within the 'Plant & Animal Kingdoms' chapter."
   },
   {
-    "diagram_id": "chemistry_carbon_compounds_numericals_mole_concept_concentration_terms_mole_concept_formulas.png",
+    "diagram_id": "mole_concept_concentration_terms_mole_concept_formulas.png",
     "mapped_chapter_id": "chemistry-carbon-numericals",
     "confidence_score": 0.95,
     "matched_indicators": [

@@ -9,7 +9,7 @@
 ## 1. Establishment and Expansion
 The Mauryan Empire marks a turning point in Indian history as the first pan-Indian empire. It was founded by [[Chandragupta]] Maurya, who overthrew the unpopular Nanda dynasty of Magadha with the strategic brilliance of his mentor, **Chanakya** (Kautilya/Vishnugupta).
 
-![The Mauryan Empire Overview & Administration](/assets/diagrams/history_3_ancient_india_mauryan_period_mauryan_empire_infographic.png)
+![The Mauryan Empire Overview & Administration](/assets/diagrams/mauryan_period_mauryan_empire_infographic.png)
 
 ### Key Rulers
 1.  **[[Chandragupta]] Maurya (322 – 298 BCE):**
@@ -28,7 +28,7 @@ The Mauryan Empire marks a turning point in Indian history as the first pan-Indi
 
 He propagated his Dhamma through royal edicts carved on [[rocks]] and highly polished sandstone pillars placed across the empire.
 
-![Ashokan Pillar Anatomy and Inscriptions](/assets/diagrams/history_3_ancient_india_mauryan_period_ashokan_pillar_edicts.png)
+![Ashokan Pillar Anatomy and Inscriptions](/assets/diagrams/mauryan_period_ashokan_pillar_edicts.png)
 
 ### Key Ashokan Edicts (Highly Tested)
 *   **Major Rock Edict XIII:** Mentions the Kalinga War and [[Ashoka]]'s subsequent change of [[heart]]. Also mentions five contemporary Greek kings (including Antiochus and Ptolemy).

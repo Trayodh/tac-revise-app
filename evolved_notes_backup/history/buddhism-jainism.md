@@ -38,7 +38,7 @@ The 6th century BCE witnessed profound intellectual and religious ferment in the
 ## 3. Buddhism
 [[Buddhism]] was founded by Siddhartha Gautama, aiming to find the root cause of human suffering.
 
-![Buddhism: The Path of Enlightenment](/assets/diagrams/history_3_ancient_india_buddhism_jainism_buddhism_teachings_origins.png)
+![Buddhism: The Path of Enlightenment](/assets/diagrams/buddhism_jainism_buddhism_teachings_origins.png)
 
 ### Gautama Buddha (563 BCE – 483 BCE)
 *   **Birth:** Lumbini (Nepal). He belonged to the Shakya Kshatriya clan of Kapilavastu (hence called *Shakyamuni*).

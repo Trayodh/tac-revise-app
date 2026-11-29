@@ -25,7 +25,7 @@ The rebellion was not a sudden occurrence but the culmination of a century of ac
 
 ### Major Centres and Leaders
 
-![Major Centres of the Revolt of 1857](/assets/diagrams/history_5_modern_india_highest_priority_revolt_of_1857_revolt_1857_centres.png)
+![Major Centres of the Revolt of 1857](/assets/diagrams/revolt_of_1857_revolt_1857_centres.png)
 
 | Centre | Indian Leader | British Suppressor | Notes |
 | :--- | :--- | :--- | :--- |

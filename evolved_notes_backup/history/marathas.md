@@ -9,7 +9,7 @@
 ## 1. Rise of the Maratha Power under Shivaji
 The [[Marathas]] were a martial community in the Deccan who initially served in the armies of the Bahmani Sultanate and its successor states (Bijapur and Ahmadnagar). They rose to prominence as an independent [[sovereign]] [[power]] under the leadership of **Chhatrapati [[Shivaji]] Maharaj**.
 
-![Rise and Fall of the Maratha Empire](/assets/diagrams/history_4_medieval_india_marathas_maratha_empire_infographic.png)
+![Rise and Fall of the Maratha Empire](/assets/diagrams/marathas_maratha_empire_infographic.png)
 
 ### Shivaji (1627 – 1680)
 *   **Early Life:** Born at Shivneri Fort. His father, Shahaji Bhonsle, was a jagirdar in Bijapur, and his mother was Jijabai. He was deeply influenced by his mother and his guardian, Dadaji Kondadev, as well as Bhakti saints like Tukaram and Ramdas.

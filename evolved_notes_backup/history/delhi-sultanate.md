@@ -9,7 +9,7 @@
 ## 1. Introduction
 The period between 1206 CE and 1526 CE in Indian history is known as the [[Delhi Sultanate]] period. During these 320 years, five distinct Turkic and Afghan dynasties ruled from Delhi.
 
-![Delhi Sultanate Timeline & Five Dynasties](/assets/diagrams/history_4_medieval_india_delhi_sultanate_delhi_sultanate_timeline.png)
+![Delhi Sultanate Timeline & Five Dynasties](/assets/diagrams/delhi_sultanate_delhi_sultanate_timeline.png)
 
 The five dynasties of the [[Delhi Sultanate]] were:
 1.  **Slave Dynasty (Mamluk Dynasty):** 1206 – 1290

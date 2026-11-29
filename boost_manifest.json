@@ -1,0 +1,725 @@
+{
+  "count": 90,
+  "targets": [
+    {
+      "id": "data-interpretation",
+      "title": "Data Interpretation: Tables, Bar & Pie Charts",
+      "subject": "mathematics",
+      "core_words": 898,
+      "total_words": 11242,
+      "syllabus_desc": "1. Sub-topics: Analysis of tables, bar charts, pie charts, and histograms. 2. Standard: Class 10th level. 3. Exams: CDS, AFCAT. 4. Key Concepts: Percentage change, ratio analysis, and extraction of specific data points from visual representations."
+    },
+    {
+      "id": "syl-matrices",
+      "title": "Matrices and Determinants",
+      "subject": "mathematics",
+      "core_words": 1035,
+      "total_words": 17019,
+      "syllabus_desc": "1. Sub-topics: Types of matrices, operations on matrices, determinant of a square matrix, adjoint and inverse of a matrix, solution of linear equations using Cramer's rule or matrix method. 2. Standard: Class 12th level. 3. Exams: NDA, CDS. 4. Key Concepts: Singular/non-singular matrices, properties of determinants, and rank of a matrix."
+    },
+    {
+      "id": "synonyms-antonyms-detailed",
+      "title": "High-Frequency Synonyms/Antonyms",
+      "subject": "english",
+      "core_words": 1599,
+      "total_words": 48498,
+      "syllabus_desc": "Sub-topics: Root words, prefixes, suffixes, contextual vocabulary, nuances of meaning. Standard: Graduation level. Exams: NDA, CDS, AFCAT. Key Concepts: High-frequency words from editorial sections of newspapers, archaic vs modern usage."
+    },
+    {
+      "id": "idioms-phrases",
+      "title": "Idioms & Phrases",
+      "subject": "english",
+      "core_words": 2158,
+      "total_words": 13551,
+      "syllabus_desc": "Sub-topics: Animal idioms, color idioms, body part idioms, legal/business phrases. Standard: Graduation level. Exams: NDA, CDS, AFCAT. Key Concepts: Understanding figurative meaning vs literal meaning, common usage in military/formal contexts."
+    },
+    {
+      "id": "reading-comprehension",
+      "title": "Reading Comprehension",
+      "subject": "english",
+      "core_words": 1474,
+      "total_words": 9032,
+      "syllabus_desc": "Sub-topics: Inference-based questions, main idea identification, tone of the passage, vocabulary in context. Standard: Graduation level. Exams: CDS, AFCAT. Key Concepts: Speed reading, identifying logical flow, and distinguishing between facts and opinions."
+    },
+    {
+      "id": "error-detection",
+      "title": "Spotting Errors",
+      "subject": "english",
+      "core_words": 1148,
+      "total_words": 52570,
+      "syllabus_desc": "Sub-topics: Application of all grammar rules (parts of speech, tenses, etc.) in a single sentence. Standard: Class 12th-Graduation level. Exams: NDA, CDS, AFCAT. Key Concepts: Identifying subtle errors in syntax, morphology, and usage."
+    },
+    {
+      "id": "sentence-improvement",
+      "title": "Sentence Improvement",
+      "subject": "english",
+      "core_words": 906,
+      "total_words": 13831,
+      "syllabus_desc": "Sub-topics: Replacing underlined segments with grammatically correct alternatives. Standard: Class 12th level. Exams: NDA, CDS. Key Concepts: Conciseness, clarity, and grammatical precision."
+    },
+    {
+      "id": "positions-tenures",
+      "title": "Elections, Appointments & Terms of Office",
+      "subject": "polity",
+      "core_words": 2216,
+      "total_words": 4218,
+      "syllabus_desc": "Sub-topics: Eligibility criteria, term of office, removal process for President, VP, PM, Governor, CAG, Election Commissioners, UPSC Chairman, Judges. Standard: Class 12th. Exams: All. Key Concepts: Age limits, oath of office, and constitutional safeguards."
+    },
+    {
+      "id": "polity-rpa",
+      "title": "Representation of People Act & Election Commission",
+      "subject": "polity",
+      "core_words": 2651,
+      "total_words": 4530,
+      "syllabus_desc": "Sub-topics: Representation of People Act 1950 & 1951, Qualifications/Disqualifications of MPs/MLAs, Election Commission powers, Model Code of Conduct, Anti-defection law (10th Schedule). Standard: Graduation. Exams: All. Key Concepts: Electoral reforms, delimitation, and disqualification grounds."
+    },
+    {
+      "id": "ancient-indian-culture",
+      "title": "Ancient Indian Culture",
+      "subject": "history",
+      "core_words": 3403,
+      "total_words": 4619,
+      "syllabus_desc": "Sub-topics: Philosophy (6 schools), education (Nalanda, Taxila), science, medicine (Charaka, Sushruta). Standard: Class 12th. Exams: CDS, NDA. Key Concepts: Cultural synthesis, intellectual achievements."
+    },
+    {
+      "id": "history-pyq-trends-topic",
+      "title": "History PYQ Trends (NDA/CDS)",
+      "subject": "history",
+      "core_words": 2102,
+      "total_words": 25531,
+      "syllabus_desc": "Sub-topics: Analysis of weightage (Modern India > Ancient > Medieval), recurring themes (Acts, Reformers, Battles). Standard: Graduation level (Analysis). Exams: CDS, NDA. Key Concepts: Strategic preparation."
+    },
+    {
+      "id": "metals-alloys",
+      "title": "Metals, Ores, Alloys & Metallurgy",
+      "subject": "chemistry",
+      "core_words": 2123,
+      "total_words": 16298,
+      "syllabus_desc": "1. Sub-topics: Physical and chemical properties of metals and non-metals; Extraction of metals (metallurgy); Roasting, calcination, and electrolytic refining; Alloys (composition and uses of brass, bronze, solder, stainless steel, amalgam). 2. Standard: Class 10th level. 3. Exam: All (NDA, CDS, AFCAT). 4. Key Concepts: Ores of common metals (Iron, Aluminum, Copper), corrosion and its prevention (galvanization, alloying)."
+    },
+    {
+      "id": "all-equipment",
+      "title": "Comprehensive Equipment Database",
+      "subject": "military-aptitude",
+      "core_words": 1457,
+      "total_words": 4869,
+      "syllabus_desc": "Comprehensive Equipment Database"
+    },
+    {
+      "id": "rank-equivalence",
+      "title": "Equivalent Officer Ranks (Tri-Services)",
+      "subject": "military-aptitude",
+      "core_words": 1357,
+      "total_words": 9626,
+      "syllabus_desc": "1. Sub-topics: Hierarchy of Commissioned Officers (Army, Navy, Air Force), Junior Commissioned Officers (JCOs), Non-Commissioned Officers (NCOs), and equivalent civilian ranks in the Ministry of Defence. 2. Standard: General Awareness (Class 10th level). 3. Exams: NDA, CDS, AFCAT. 4. Key Concepts: Comparison of ranks from Field Marshal/Admiral of the Fleet/Marshal of the IAF down to Second Lieutenant/Pilot Officer; insignia recognition; order of precedence."
+    },
+    {
+      "id": "commands",
+      "title": "Operational Commands of Services",
+      "subject": "military-aptitude",
+      "core_words": 1452,
+      "total_words": 13428,
+      "syllabus_desc": "1. Sub-topics: Geographical distribution of Operational and Functional Commands of the Indian Army, Indian Navy, and Indian Air Force; Headquarters locations; roles of the Integrated Defence Staff (IDS) and Chief of Defence Staff (CDS). 2. Standard: General Awareness (Class 10th level). 3. Exams: NDA, CDS, AFCAT. 4. Key Concepts: Command headquarters locations (e.g., Western Air Command, Southern Naval Command), role of the tri-service theatre commands."
+    },
+    {
+      "id": "defence-organisations-weapons",
+      "title": "Defence Organisations, Weapons & Agreements",
+      "subject": "military-aptitude",
+      "core_words": 1544,
+      "total_words": 7073,
+      "syllabus_desc": "1. Sub-topics: Roles of DRDO, HAL, BEL, OFB; Indigenous weapon systems (Tejas, Arjun, INS Vikrant); International defence agreements (e.g., LEMOA, BECA, GSOMIA). 2. Standard: General Awareness (Class 12th level). 3. Exams: NDA, CDS, AFCAT. 4. Key Concepts: Strategic partnerships, indigenization projects (Make in India), and major procurement deals."
+    },
+    {
+      "id": "bilateral-exercises",
+      "title": "Joint Military Exercises of India",
+      "subject": "military-aptitude",
+      "core_words": 1321,
+      "total_words": 6469,
+      "syllabus_desc": "1. Sub-topics: Names of joint exercises (e.g., Yudh Abhyas, Malabar, Garuda, Varuna, Hand-in-Hand); participating nations; objectives and locations. 2. Standard: General Awareness (Class 10th level). 3. Exams: NDA, CDS, AFCAT. 4. Key Concepts: Frequency of exercises, host countries, and specific domains (Naval, Air, or Counter-insurgency)."
+    },
+    {
+      "id": "missiles-systems",
+      "title": "Integrated Guided Missile Program (IGMDP)",
+      "subject": "military-aptitude",
+      "core_words": 1934,
+      "total_words": 7643,
+      "syllabus_desc": "1. Sub-topics: The five missiles of IGMDP (Patna: Prithvi, Agni, Trishul, Nag, Akash); classification by range, propulsion (solid/liquid fuel), and guidance systems (IR, Radar, Laser). 2. Standard: General Science/GK (Class 12th level). 3. Exams: NDA, CDS, AFCAT. 4. Key Concepts: Ballistic vs. Cruise missiles, BrahMos (joint venture), and strategic deterrence capabilities."
+    },
+    {
+      "id": "syl-verbal-reasoning",
+      "title": "Verbal Reasoning & OIR",
+      "subject": "military-aptitude",
+      "core_words": 1640,
+      "total_words": 7211,
+      "syllabus_desc": "1. Sub-topics: Analogy, Classification, Coding-Decoding, Blood Relations, Direction Sense, Syllogism, Seating Arrangement, Data Sufficiency. 2. Standard: Competitive Aptitude (Class 10th level). 3. Exams: CDS (OTA), AFCAT, SSB OIR. 4. Key Concepts: Logical deduction, pattern recognition, and speed-based problem solving."
+    },
+    {
+      "id": "syl-nonverbal-reasoning",
+      "title": "Non-Verbal Reasoning & OIR",
+      "subject": "military-aptitude",
+      "core_words": 2564,
+      "total_words": 4066,
+      "syllabus_desc": "1. Sub-topics: Series completion, Mirror images, Water images, Paper folding/cutting, Embedded figures, Figure matrix. 2. Standard: Competitive Aptitude (Class 10th level). 3. Exams: CDS (OTA), AFCAT, SSB OIR. 4. Key Concepts: Visual perception, rotation, and symmetry."
+    },
+    {
+      "id": "afcat-r-analogy",
+      "title": "Ch.1 — Analogy (Verbal Reasoning)",
+      "subject": "military-aptitude",
+      "core_words": 1436,
+      "total_words": 5156,
+      "syllabus_desc": "1. Sub-topics: Word Analogy (synonym, antonym, country-capital, tool-worker, young-ones, dwelling), Letter Analogy (positional shift, opposite-letter pairs), Number Analogy (squares, cubes, arithmetic operations), Mixed Analogy (letter-to-number coding). 2. Standard: Competitive Aptitude (Class 10th level). 3. Exams: AFCAT, CDS (OTA). 4. Key Concepts: Opposite letter formula (27 - position), forward/backward letter rank, identifying the exact rule before scanning options."
+    },
+    {
+      "id": "afcat-r-coding",
+      "title": "Ch.4 — Coding and Decoding (Verbal)",
+      "subject": "military-aptitude",
+      "core_words": 3625,
+      "total_words": 4327,
+      "syllabus_desc": "1. Sub-topics: Letter Coding (positional shift +n/-n), Number Coding (letter positions summed), Substitution Coding (chain replacement), Message Coding (common word identification across sentences). 2. Standard: Competitive Aptitude (Class 10th level). 3. Exams: AFCAT, CDS (OTA). 4. Key Concepts: Intersection method for message coding; chain tracing for substitution; verify code rule with multiple examples before applying."
+    },
+    {
+      "id": "afcat-r-venn",
+      "title": "Ch.7 — Logical Venn Diagrams (Verbal)",
+      "subject": "military-aptitude",
+      "core_words": 1847,
+      "total_words": 4413,
+      "syllabus_desc": "1. Sub-topics: 10 standard Venn Diagram cases for three categories (nested, disjoint, partially overlapping in all combinations), Venn Diagram analysis questions with numerical data in overlapping regions. 2. Standard: Competitive Aptitude (Class 10th level). 3. Exams: AFCAT (3-5 questions, high frequency). 4. Key Concepts: Identifying subset vs. intersection vs. disjoint relationship for each pair of categories before selecting diagram type."
+    },
+    {
+      "id": "afcat-r-embedded",
+      "title": "Ch.15 — Embedded Figures (Non-Verbal)",
+      "subject": "military-aptitude",
+      "core_words": 4504,
+      "total_words": 4799,
+      "syllabus_desc": "1. Sub-topics: Identifying a simple target shape hidden within a complex cluttered figure; orientation rule (target must appear in original orientation, no rotation). 2. Standard: Competitive Aptitude (Class 10th level). 3. Exams: AFCAT (2-4 questions). 4. Key Concepts: Focus on the unique junction, corner, or curve of the target; mentally un-draw extraneous lines; trace the exact outline to confirm."
+    },
+    {
+      "id": "afcat-r-dot",
+      "title": "Ch.16 — Dot Situation (Non-Verbal)",
+      "subject": "military-aptitude",
+      "core_words": 3799,
+      "total_words": 4350,
+      "syllabus_desc": "1. Sub-topics: Identifying the region where a dot is placed by specifying which shapes it is inside and outside; finding the answer option that has a region satisfying exactly the same conditions. 2. Standard: Competitive Aptitude (Class 10th level). 3. Exams: AFCAT (3-4 questions). 4. Key Concepts: Write the condition as In(A) AND In(B) AND Out(C) before scanning options; eliminate options where the required region does not physically exist."
+    },
+    {
+      "id": "ca-schemes",
+      "title": "Major Government Schemes",
+      "subject": "current-affairs",
+      "core_words": 2606,
+      "total_words": 4627,
+      "syllabus_desc": "1. Sub-topics: Ministry-wise flagship schemes (e.g., PM-KISAN, Jal Jeevan Mission, Ayushman Bharat), eligibility criteria, budgetary allocations, and implementation agencies. 2. Standard: Graduation level (Analytical approach required for CDS/AFCAT; factual for NDA). 3. Exams: All (NDA, CDS, AFCAT). 4. Key Concepts: Beneficiary identification, nodal ministries, 'Sabka Saath Sabka Vikas' initiatives, and socio-economic impact metrics."
+    },
+    {
+      "id": "ca-science-tech-space",
+      "title": "Science, Tech & Space Missions",
+      "subject": "current-affairs",
+      "core_words": 2274,
+      "total_words": 4814,
+      "syllabus_desc": "1. Sub-topics: ISRO missions (Chandrayaan, Aditya-L1), DRDO missile systems (Agni, BrahMos), AI developments, and biotechnology breakthroughs. 2. Standard: Class 12th level (Physics/Biology basics). 3. Exams: All. 4. Key Concepts: Launch vehicles, orbit types (LEO/GEO), indigenous defence production, and emerging tech (Quantum/AI)."
+    },
+    {
+      "id": "ca-defense-acquisitions",
+      "title": "India-US Tech Cooperation & MQ-9B Drones",
+      "subject": "current-affairs",
+      "core_words": 3902,
+      "total_words": 4839,
+      "syllabus_desc": "1. Sub-topics: Rafale-M fighter jet procurement, integration with INS Vikrant/Vikramaditya (STOBAR). 2. Submarines: Kalvari-class Scorpene expansion at Mazagon Dock (MDL), AIP system, Project-75I. 3. Air Defense: S-400 Triumf capabilities. 4. Agreements: Reciprocal Logistics Pacts (RELOS with Russia, LEMOA with US). 5. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "env-renewable",
+      "title": "Renewable Energy & Green Initiatives",
+      "subject": "environment",
+      "core_words": 2398,
+      "total_words": 3067,
+      "syllabus_desc": "Sub-topics: Solar energy (ISA), Wind energy, Biofuels (National Policy on Biofuels), Hydrogen Mission, Geothermal and Tidal energy, Energy efficiency standards (BEE). Standard: Class 10th-12th level. Exams: CDS, NDA, AFCAT. Key Concepts: Photovoltaic cells, grid parity, renewable purchase obligations, energy security."
+    },
+    {
+      "id": "universe-solar-system",
+      "title": "The Universe, Solar System & Earth Motions",
+      "subject": "geography",
+      "core_words": 1831,
+      "total_words": 15865,
+      "syllabus_desc": "Sub-topics: Origin of the Universe (Big Bang Theory), Solar System components (Sun, Planets, Dwarf Planets, Asteroids, Comets, Meteors), Earth's rotation and revolution, Solstices and Equinoxes, Phases of the Moon, Eclipses (Solar/Lunar). Standard: Class 10th-12th NCERT. Exams: NDA, CDS, AFCAT. Key Concepts: Kepler’s Laws of Planetary Motion, Orbital velocity, Perihelion/Aphelion, International Date Line, Time Zones."
+    },
+    {
+      "id": "geo-latitudes-longitudes-time",
+      "title": "Latitudes, Longitudes, Time Zones & Map Projections",
+      "subject": "geography",
+      "core_words": 1397,
+      "total_words": 5984,
+      "syllabus_desc": "Sub-topics: Parallels of Latitude, Meridians of Longitude, Great Circles, Prime Meridian, Greenwich Mean Time, Indian Standard Time 82.5°E, International Date Line calculation rules, Antipodes, Map Projections.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-earth-interior",
+      "title": "Interior Structure of the Earth & Discontinuities",
+      "subject": "geography",
+      "core_words": 1378,
+      "total_words": 5129,
+      "syllabus_desc": "Sub-topics: Direct and indirect sources, Seismic waves P and S, Crust SIAL and SIMA, Mantle, Asthenosphere, Core NIFE, Discontinuities: Conrad, Mohorovicic, Repetti, Gutenberg, Lehmann, Earth's Magnetic Field & Geodynamo.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-earthquakes-tsunamis",
+      "title": "Earthquakes, Seismic Waves & Tsunamis",
+      "subject": "geography",
+      "core_words": 1215,
+      "total_words": 4761,
+      "syllabus_desc": "Sub-topics: Elastic Rebound Theory, Focus, Epicentre, Body waves P and S, Surface waves Love and Rayleigh, P-wave and S-wave shadow zones, Seismographs, Richter vs Mercalli intensity scales, Tsunami generation physics and early warning systems.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-volcanoes-intrusive-forms",
+      "title": "Volcanism, Volcanic Landforms & Deccan Traps",
+      "subject": "geography",
+      "core_words": 1131,
+      "total_words": 4542,
+      "syllabus_desc": "Sub-topics: Volcano classification: Shield, Composite/Stratovolcano, Caldera, Flood Basalt, Mid-Ocean Ridge; Intrusive igneous landforms: Batholith, Laccolith, Lopolith, Phacolith, Sill, Sheet, Dyke; Hotspot volcanism, Reunion hotspot, Deccan Traps.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-rocks-minerals-cycle",
+      "title": "Rocks, Major Minerals & The Rock Cycle",
+      "subject": "geography",
+      "core_words": 954,
+      "total_words": 5280,
+      "syllabus_desc": "Sub-topics: Major rock-forming minerals: Feldspar, Quartz, Pyroxene, Amphibole, Mica, Olivine; Igneous rocks: Plutonic granite vs Volcanic basalt; Sedimentary rocks: Mechanically, organically, chemically formed; Metamorphic rocks: Foliated vs non-foliated, Thermal and dynamic metamorphism; The Rock Cycle.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-fluvial-landforms",
+      "title": "Fluvial Geomorphology & River Valley Landforms",
+      "subject": "geography",
+      "core_words": 1073,
+      "total_words": 3791,
+      "syllabus_desc": "Sub-topics: River profile, Upper youth stage: V-shaped valleys, gorges, canyons, waterfalls, potholes, river piracy; Middle mature stage: Meanders, oxbow lakes, alluvial fans; Lower old stage: Floodplains, natural levees, braided channels, deltas: arcuate, bird's foot, estuarine.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "earth-atmosphere",
+      "title": "Atmospheric Structure, Composition & Heat Budget",
+      "subject": "geography",
+      "core_words": 1324,
+      "total_words": 9966,
+      "syllabus_desc": "Sub-topics: Interior of the Earth (Crust, Mantle, Core), Lithosphere, Composition and Structure of the Atmosphere (Troposphere to Exosphere), Heat Budget of the Earth, Temperature Inversion. Standard: Class 11th NCERT (Fundamentals of Physical Geography). Exams: NDA, CDS. Key Concepts: Seismic waves (P, S, L waves), Lapse rate, Greenhouse effect, Albedo."
+    },
+    {
+      "id": "geo-atmospheric-pressure-planetary-winds",
+      "title": "Atmospheric Pressure Belts & Global Wind Systems",
+      "subject": "geography",
+      "core_words": 1506,
+      "total_words": 8483,
+      "syllabus_desc": "Sub-topics: Pressure gradient force, Coriolis force, Ferrel's law; Global pressure belts: Equatorial Low ITCZ Doldrums, Subtropical High Horse Latitudes, Subpolar Low, Polar High; Planetary winds: NE and SE Trade Winds, Westerlies, Polar Easterlies; Geostrophic wind.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-local-winds-jet-streams",
+      "title": "Local Winds of the World & Jet Streams",
+      "subject": "geography",
+      "core_words": 1283,
+      "total_words": 4841,
+      "syllabus_desc": "Sub-topics: Warm local winds: Loo (India), Chinook (Rockies snow-eater), Foehn (Alps), Sirocco (Sahara to Mediterranean blood rain), Harmattan (Doctor wind West Africa), Khamsin; Cold local winds: Mistral (France), Bora (Adriatic), Blizzard, Pampero; Land and sea breezes, Mountain and valley winds; Jet streams: Polar front and subtropical westerly jet streams, Rossby waves.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-humidity-clouds-precipitation",
+      "title": "Atmospheric Humidity, Cloud Types & Rainfall",
+      "subject": "geography",
+      "core_words": 2167,
+      "total_words": 5921,
+      "syllabus_desc": "Sub-topics: Absolute, specific and relative humidity, Dew point; Forms of condensation: Dew, frost, fog, mist, smog (photochemical vs classical); Cloud classification: High cirrus, Middle alto, Low stratus, Vertical cumulus and cumulonimbus; Rainfall types: Convectional, Orographic relief, Cyclonic frontal.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-cyclones-anticyclones-fronts",
+      "title": "Air Masses, Fronts, Tropical & Temperate Cyclones",
+      "subject": "geography",
+      "core_words": 3294,
+      "total_words": 4994,
+      "syllabus_desc": "Sub-topics: Air masses classification: cP, mP, cT, mT; Fronts: Cold front, warm front, stationary front, occluded front; Temperate extra-tropical cyclones: Polar front theory, lifecycle; Tropical cyclones: Necessary conditions (27°C sea temperature, Coriolis force), Eye, Eye wall, Spiral bands, Storm surges, Regional names: Typhoon, Hurricane, Willy-Willy, Cyclone; Anticyclones.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-world-climatic-regions-koppen",
+      "title": "World Climatic Regions & Köppen Classification",
+      "subject": "geography",
+      "core_words": 1226,
+      "total_words": 6960,
+      "syllabus_desc": "Sub-topics: Köppen climate classification scheme: Group A Tropical (Af Equatorial, Am Monsoon, Aw Savanna), Group B Dry (BWh Hot desert, BWk Cold desert, BSh/BSk Steppe), Group C Warm temperate (Cs Mediterranean winter rain, Cw China type, Cf Marine West coast), Group D Continental (Df/Dw Taiga Boreal), Group E Polar (ET Tundra, EF Ice cap); Biomes and natural vegetation.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-climate-change-global-warming",
+      "title": "Climate Change, Global Warming & Ozone Depletion",
+      "subject": "geography",
+      "core_words": 874,
+      "total_words": 6036,
+      "syllabus_desc": "Sub-topics: Natural vs anthropogenic greenhouse effect, Carbon dioxide, Methane, Nitrous oxide, Chlorofluorocarbons, Global Warming Potential, Ozone layer depletion, Polar stratospheric clouds, Montreal Protocol, Kigali Amendment, IPCC reports, Urban heat island effect.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-el-nino-la-nina-iod",
+      "title": "El Niño, La Niña, ENSO & Indian Ocean Dipole",
+      "subject": "geography",
+      "core_words": 3996,
+      "total_words": 4730,
+      "syllabus_desc": "Sub-topics: Walker circulation, Normal conditions in tropical Pacific, El Niño warm phase, Suppression of Peruvian upwelling, Southern Oscillation Index SOI, La Niña cold phase, ENSO cycle, Indian Ocean Dipole positive and negative phases, Madden-Julian Oscillation MJO, Direct impacts on Indian monsoon.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-ocean-temperature-salinity",
+      "title": "Ocean Water Temperature, Salinity & Density",
+      "subject": "geography",
+      "core_words": 1036,
+      "total_words": 5154,
+      "syllabus_desc": "Sub-topics: Horizontal and vertical distribution of ocean temperature, Thermocline; Salinity factors: Evaporation, precipitation, river runoff, freezing; Halocline; Highest salinity water bodies: Lake Van, Dead Sea, Great Salt Lake, Red Sea, Mediterranean; Pycnocline density stratification, Ocean water masses.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-ocean-currents-gyres",
+      "title": "Ocean Currents of Atlantic, Pacific & Indian Oceans",
+      "subject": "geography",
+      "core_words": 1087,
+      "total_words": 6476,
+      "syllabus_desc": "Sub-topics: Forces driving currents: Wind, density, temperature, Coriolis, land configuration; Atlantic Ocean: Gulf Stream, North Atlantic Drift, Canaries, Labrador, Benguela, Brazil, Falkland; Pacific Ocean: Kuroshio, Oyashio, California, Humboldt/Peru, East Australian; Indian Ocean: Somali current, Agulhas, West Australian, seasonal monsoon reversal; Gyres, Sargasso Sea, Upwelling marine productivity.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-ocean-tides-waves-coral-reefs",
+      "title": "Tides, Oceanic Waves & Coral Reef Ecosystems",
+      "subject": "geography",
+      "core_words": 1066,
+      "total_words": 4743,
+      "syllabus_desc": "Sub-topics: Tidal theory: Gravitational pull of Moon and Sun, Spring tides (Syzygy conjunction and opposition), Neap tides (Quadrature), Semi-diurnal, diurnal and mixed tides, Tidal bores; Ocean wave anatomy; Coral Reefs: Ecology, Zooxanthellae symbiosis, Types: Fringing reef, Barrier reef (Great Barrier Reef), Atoll (Lakshadweep), Coral Bleaching triggers.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-india-physiography-himalayas",
+      "title": "Geology of India & The Northern Himalayas",
+      "subject": "geography",
+      "core_words": 945,
+      "total_words": 5470,
+      "syllabus_desc": "Sub-topics: Geological divisions: Peninsular Shield, Himalayas Extra-Peninsula, Indo-Gangetic Alluvial Plain; Longitudinal zones: Trans-Himalayas (Karakoram, Ladakh, Zaskar), Greater Himalayas (Himadri - Everest, Kanchenjunga, Makalu), Lesser Himalayas (Himachal - Pir Panjal, Dhauladhar, Mussoorie), Shiwaliks (Outer Himalayas, Duns and Duars), Purvanchal (Patkai Bum, Naga, Mizo hills).. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-india-northern-plains-desert",
+      "title": "The Great Northern Plains & The Thar Desert",
+      "subject": "geography",
+      "core_words": 1498,
+      "total_words": 7195,
+      "syllabus_desc": "Sub-topics: Origin and extent of Indo-Gangetic-Brahmaputra plain; Morphological divisions: Bhabar (porous pebble zone, sinking streams), Terai (marshy belt, dense vegetation), Bhangar (older alluvium, calcareous Kankar nodules), Khadar (newer fertile alluvium, annual floods); Deltaic plains, The Great Indian Desert (Thar, Marusthali, Dhrians, Barkhans, Luni river basin, Sambhar salt lake).. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-india-islands-boundaries",
+      "title": "Indian Islands, Maritime Zones & Strategic Borders",
+      "subject": "geography",
+      "core_words": 1228,
+      "total_words": 4478,
+      "syllabus_desc": "Sub-topics: Andaman and Nicobar Islands: Submerged Arakan Yoma mountain chain, Volcanic Barren Island and Narcondam, Duncan Passage, 10 Degree Channel, Great Nicobar biosphere reserve, Indira Point (6°45'N); Lakshadweep Islands: Atoll coral origin, 9 Degree Channel, 8 Degree Channel (separates Minicoy and Maldives); Land borders: Bangladesh, China, Pakistan, Nepal, Myanmar, Bhutan; Radcliffe, McMahon, Durand lines, Sir Creek.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-india-drainage-himalayan",
+      "title": "Himalayan Rivers: Indus, Ganga & Brahmaputra Systems",
+      "subject": "geography",
+      "core_words": 1996,
+      "total_words": 9705,
+      "syllabus_desc": "Sub-topics: Antecedent and perennial drainage; Indus System: Origin Bokhar Chu, Jhelum (Verinag, Wular lake), Chenab (Chandra-Bhaga), Ravi, Beas, Satluj (Rakas lake, Bhakra dam), Indus Water Treaty 1960; Ganga System: Bhagirathi and Alaknanda confluence at Devprayag, Panch Prayags, Tributaries: Yamuna, Son, Ramganga, Gomti, Ghaghara, Gandak, Kosi; Brahmaputra System: Tsangpo, Dihang, Majuli river island, Subansiri, Manas, Teesta, Lohit.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-india-monsoon-system",
+      "title": "The Indian Monsoon: Mechanism, Seasons & Distribution",
+      "subject": "geography",
+      "core_words": 2092,
+      "total_words": 5306,
+      "syllabus_desc": "Sub-topics: Thermal and dynamic theories of monsoon, Differential heating of land and sea, Tibetan plateau heating, Tropical Easterly Jet, Mascarene High pressure cell; South-West Monsoon: Arabian Sea branch and Bay of Bengal branch, Burst of monsoon, Break in monsoon; Retreating Monsoon (North-East Monsoon): October Heat, Cyclone activity, Tamil Nadu coastal rainfall; Western disturbances.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-india-soils-classification",
+      "title": "Soils of India: Classification, Characteristics & Erosion",
+      "subject": "geography",
+      "core_words": 1516,
+      "total_words": 6909,
+      "syllabus_desc": "Sub-topics: ICAR 8-fold classification: Alluvial soils (40% area, Khadar vs Bhangar, rich in potash, poor in nitrogen/phosphorus), Black Regur soils (Deccan trap, self-ploughing, montmorillonite clay, cotton soil), Red and Yellow soils (crystalline metamorphic rocks, ferric oxide), Laterite soils (leached, bauxite/iron rich, plantation crops), Arid Desert soils, Saline Alkaline soils (Kallar/Reh), Peaty organic soils, Mountain forest soils; Soil erosion and conservation.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-india-natural-vegetation-forests",
+      "title": "Natural Vegetation of India & Forest Report (ISFR)",
+      "subject": "geography",
+      "core_words": 2019,
+      "total_words": 8467,
+      "syllabus_desc": "Sub-topics: Champion & Seth forest types: Tropical Wet Evergreen (Western Ghats, NE, Ebony, Mahogany, Rosewood), Tropical Moist Deciduous (Teak, Sal, Sandalwood), Tropical Dry Deciduous (most widespread, Tendu, Palas, Bel), Tropical Thorn & Scrub, Montane Subtropical and Temperate forests (Chir Pine, Deodar, Oak), Mangrove Tidal forests (Sundarbans, Heritiera fomes); India State of Forest Report ISFR forest cover statistics.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-india-lakes-water-resources",
+      "title": "Lakes, Waterfalls & Multipurpose River Valley Projects",
+      "subject": "geography",
+      "core_words": 1330,
+      "total_words": 7557,
+      "syllabus_desc": "Sub-topics: Freshwater lakes: Wular (tectonic), Dal, Loktak (Keibul Lamjao floating national park, Phumdis), Nainital, Kolleru; Saltwater and lagoon lakes: Chilika (largest brackish lagoon), Pulicat, Sambhar (largest inland saline lake), Lonar (meteor impact crater lake); Major Waterfalls: Kunchikal, Jog/Gersoppa, Shivanasamudra, Dudhsagar; Multipurpose projects: Bhakra-Nangal, Tehri (highest), Hirakud (longest), Sardar Sarovar, DVC, Ken-Betwa river interlink.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-india-agriculture-crops",
+      "title": "Indian Agriculture: Seasons, Cropping Patterns & Green Revolution",
+      "subject": "geography",
+      "core_words": 1965,
+      "total_words": 6323,
+      "syllabus_desc": "Sub-topics: Cropping seasons: Kharif (monsoon crops: Rice, Maize, Jowar, Bajra, Cotton, Jute, Groundnut), Rabi (winter crops: Wheat, Barley, Gram, Mustard, Peas), Zaid (summer crops: Watermelon, Cucumber, Fodder); Major food crops: Rice (West Bengal, UP, Punjab), Wheat (UP, Punjab, MP), Millets (Nutri-cereals: Jowar, Bajra, Ragi); Cash crops: Sugarcane, Cotton, Jute, Tea (Assam), Coffee (Karnataka); Green Revolution, Operation Flood, Blue Revolution.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-india-minerals-energy-resources",
+      "title": "Mineral Belts & Energy Resources of India",
+      "subject": "geography",
+      "core_words": 1341,
+      "total_words": 21340,
+      "syllabus_desc": "Sub-topics: Major mineral belts: North-Eastern Peninsular (Chota Nagpur: Coal, Iron, Manganese, Mica), Central Belt, Southern Belt, North-Western Belt; Metallic minerals: Iron ore (Haematite, Magnetite: Odisha, Chhattisgarh, Kudremukh Karnataka), Bauxite, Manganese, Copper (Khetri); Non-metallic: Mica (Koderma), Limestone; Energy resources: Coal (Gondwana 98% vs Tertiary, Jharia, Raniganj), Petroleum (Digboi oldest, Mumbai High, KG Basin), Natural Gas, Nuclear Uranium (Jaduguda) & Thorium (Monazite sands).. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-india-industries-corridors",
+      "title": "Major Industries, Industrial Clusters & Corridors of India",
+      "subject": "geography",
+      "core_words": 1138,
+      "total_words": 5722,
+      "syllabus_desc": "Sub-topics: Factors of industrial location; Iron and Steel Industry: TISCO Jamshedpur, IISCO Burnpur, SAIL plants: Bhilai (Russian collaboration), Rourkela (German), Durgapur (British), Bokaro, Visakhapatnam shore-based; Cotton textile industry: Mumbai, Ahmedabad (Manchester of India), Coimbatore; Sugar industry shift from North to South; Major Industrial Regions of India, Delhi-Mumbai Industrial Corridor DMIC, Bharatmala and Sagarmala.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-india-transport-infrastructure",
+      "title": "Transport Infrastructure: Highways, Railways, Ports & Waterways",
+      "subject": "geography",
+      "core_words": 1697,
+      "total_words": 8192,
+      "syllabus_desc": "Sub-topics: Road network: NHAI, NH-44 (longest Srinagar to Kanyakumari), Golden Quadrilateral (Delhi-Mumbai-Chennai-Kolkata), Expressways, Bharatmala Pariyojana; Indian Railways: 18 Zones and HQs, Dedicated Freight Corridors WDFC and EDFC, Vande Bharat; Inland Waterways Authority IWAI: National Waterway 1 (Ganga: Prayagraj to Haldia), NW-2 (Brahmaputra), NW-3; Major Sea Ports: Kandla Deendayal, Mumbai, JNPT Nhava Sheva, Mormugao, Cochin, Chennai, Paradip, Kolkata-Haldia.. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "geo-india-census-demography-tribes",
+      "title": "Census 2011, Demography, Urbanisation & Tribes of India",
+      "subject": "geography",
+      "core_words": 2127,
+      "total_words": 6683,
+      "syllabus_desc": "Sub-topics: Census 2011 demographic indicators: Population 1.21 billion, Decadal growth rate 17.7%, Density 382/sq km (Bihar highest, Arunachal lowest), Sex ratio 943 (Kerala highest, Haryana lowest), Child sex ratio 919, Literacy rate 73% (Male 80.9%, Female 64.6%, Kerala highest, Bihar lowest); Urbanisation trends; Major Scheduled Tribes: Bhil (largest), Gond, Santhal, Munda, Toda (Nilgiris pastoralists), Gujjar and Bakarwal (transhumance J&K), Jarawa and Sentinelese (Andaman), Lepcha (Sikkim).. Standard: Class 11th & 12th NCERT / Majid Husain. Exams: CDS, NDA, AFCAT."
+    },
+    {
+      "id": "world-geography-straits-deserts",
+      "title": "World Strategic Chokepoints, Canals, Deserts & Seas",
+      "subject": "geography",
+      "core_words": 1289,
+      "total_words": 23985,
+      "syllabus_desc": "Sub-topics: Major Straits (Malacca, Hormuz, Gibraltar, Bab-el-Mandeb), Canals (Suez, Panama, Kiel), Hot and Cold Deserts, Major Seas and Gulfs. Standard: Class 10th-12th NCERT. Exams: NDA, CDS, AFCAT. Key Concepts: Strategic chokepoints, Trade routes, Desertification, Salinity of seas."
+    },
+    {
+      "id": "env-biogeochemical-cycles",
+      "title": "Biogeochemical Cycles (Carbon, Nitrogen, Phosphorus & Sulphur)",
+      "subject": "environment",
+      "core_words": 2553,
+      "total_words": 2726,
+      "syllabus_desc": "Sub-topics: Gaseous cycles (Water, Carbon, Nitrogen: fixation, nitrification, denitrification, Rhizobium, Azotobacter, Anabaena) and sedimentary cycles (Phosphorus, Sulphur), eutrophication, algal blooms and biological magnification.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "env-terrestrial-aquatic-biomes",
+      "title": "Terrestrial & Aquatic Biomes (Tundra, Taiga, Savanna, Estuaries)",
+      "subject": "environment",
+      "core_words": 2577,
+      "total_words": 2649,
+      "syllabus_desc": "Sub-topics: Tundra, Taiga/Boreal, Temperate grasslands (Steppes, Prairies, Pampas, Downs, Velds), Tropical rainforests, Savanna, Desert adaptations; Aquatic ecosystems: Lentic vs Lotic, Limnetic/Profundal zones, Estuaries, Eutrophic vs Oligotrophic lakes.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "env-mangroves-coral-reefs",
+      "title": "Mangrove Ecosystems, Coral Reefs & Coastal Regulation (CRZ)",
+      "subject": "environment",
+      "core_words": 2975,
+      "total_words": 3040,
+      "syllabus_desc": "Sub-topics: Mangrove adaptations (pneumatophores, viviparity, salt-secreting glands), Sundarbans, Bhitarkanika, Pichavaram, MISHTI initiative; Coral reefs (zooxanthellae symbiosis, fringing, barrier, atoll), coral bleaching triggers, CRZ I-IV notification norms.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "env-sustainable-sdgs",
+      "title": "Sustainable Development Goals (SDGs), Circular Economy & Carbon Markets",
+      "subject": "environment",
+      "core_words": 3298,
+      "total_words": 4070,
+      "syllabus_desc": "Sub-topics: Brundtland Report 1987, Agenda 21, 17 UN SDGs (2015-2030), NITI Aayog SDG India Index, Carbon Credit Trading Scheme (CCTS), Green Credit Programme, Mission LiFE, Panchamrit pledges (Net Zero 2070), ESG & Sovereign Green Bonds.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "chem-periodic-trends",
+      "title": "Modern Periodic Table & Trends (Ionization Enthalpy, Electronegativity, Radius)",
+      "subject": "chemistry",
+      "core_words": 1992,
+      "total_words": 6746,
+      "syllabus_desc": "Sub-topics: Dobereiner triads, Newlands octaves, Mendeleev periodic law, Moseley Modern Periodic Law, s/p/d/f blocks, diagonal relationships (Li-Mg, Be-Al), periodic trends across periods & down groups: atomic/ionic radii, ionization enthalpy, electron gain enthalpy, electronegativity, valency.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "chem-thermodynamics-energetics",
+      "title": "Chemical Thermodynamics, Enthalpy, Hess's Law & Gibbs Free Energy",
+      "subject": "chemistry",
+      "core_words": 2026,
+      "total_words": 6457,
+      "syllabus_desc": "Sub-topics: Open, closed & isolated systems, state vs path functions, extensive vs intensive properties, First Law (dU = q + w), Enthalpy (dH), Endothermic vs Exothermic, Hess law of constant heat summation, Entropy (dS), Gibbs free energy (dG = dH - TdS) & spontaneity criteria.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "chem-equilibrium-kinetics",
+      "title": "Chemical & Ionic Equilibrium, Le Chatelier's Principle & Reaction Kinetics",
+      "subject": "chemistry",
+      "core_words": 1988,
+      "total_words": 6637,
+      "syllabus_desc": "Sub-topics: Law of mass action, Kp vs Kc relation, Le Chatelier principle (Haber & Contact processes), Arrhenius/Bronsted-Lowry/Lewis acids & bases, Ostwald dilution law, buffer solutions, solubility product (Ksp), rate of reaction, order vs molecularity, zero & first order half-life, catalysts & Arrhenius equation.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "chem-solutions-colligative",
+      "title": "Solutions, Solubility, Henry's & Raoult's Law & Colligative Properties",
+      "subject": "chemistry",
+      "core_words": 2050,
+      "total_words": 2893,
+      "syllabus_desc": "Sub-topics: Molarity, molality, normality, mole fraction, ppm; Henry law (scuba divers bends, carbonated drinks), Raoult law, ideal vs non-ideal solutions & azeotropes, Colligative properties (relative lowering of vapour pressure, boiling point elevation, freezing point depression, osmotic pressure & reverse osmosis), van t Hoff factor.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "chem-hydrogen-s-block",
+      "title": "Hydrogen, Water Hardness, Heavy Water & s-Block Elements (Alkali & Alkaline Earth)",
+      "subject": "chemistry",
+      "core_words": 1826,
+      "total_words": 14959,
+      "syllabus_desc": "Sub-topics: Isotopes of hydrogen (Protium, Deuterium, Tritium), temporary vs permanent hardness of water (Clark, Calgon, Permutit/Zeolite methods), Heavy water (D2O), Hydrogen peroxide (H2O2); Group 1 Alkali metals & Group 2 Alkaline Earth metals, plaster of Paris, gypsum, washing/baking soda, bleaching powder.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "chem-p-d-block-coordination",
+      "title": "p-Block (Groups 13-18), d-Block Transition Metals & Coordination Compounds",
+      "subject": "chemistry",
+      "core_words": 1988,
+      "total_words": 8634,
+      "syllabus_desc": "Sub-topics: Group 13-18 highlights: Borax, Silicones, Allotropes of P/S, Haber ammonia, Ostwald nitric acid, Contact sulphuric acid, Interhalogens, Noble gases (Xe compounds); d & f-block properties (variable valency, colored ions, lanthanoid contraction, KMnO4, K2Cr2O7); Werner theory, ligands & coordination complexes (chlorophyll, haemoglobin, vitamin B12).. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "chem-hydrocarbons-functional",
+      "title": "Hydrocarbons (Alkanes, Alkenes, Alkynes, Benzene), Isomerism & Functional Groups",
+      "subject": "chemistry",
+      "core_words": 1816,
+      "total_words": 6771,
+      "syllabus_desc": "Sub-topics: IUPAC nomenclature, structural & stereoisomerism, inductive/resonance/hyperconjugation effects, Alkanes (combustion, substitution), Alkenes (Markovnikov rule, Bayer test, ozonolysis), Alkynes (acidic character), Aromaticity (Huckel 4n+2 rule), Alcohols, Aldehydes, Ketones, Carboxylic acids & Esters.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "chem-biomolecules-polymers",
+      "title": "Biomolecules (Carbohydrates, Proteins, Vitamins, Nucleic Acids) & Polymers",
+      "subject": "chemistry",
+      "core_words": 2126,
+      "total_words": 6249,
+      "syllabus_desc": "Sub-topics: Monosaccharides, disaccharides, polysaccharides (starch, cellulose, glycogen); Amino acids, peptide bonds, denaturation of proteins; DNA vs RNA; Addition vs Condensation polymers (Polythene, PVC, Teflon, Nylon-6,6, Bakelite, Melamine, Buna-S, Neoprene), biodegradable polymers.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "bio-biomolecules-enzymes",
+      "title": "Biomolecules, Enzymes, ATP Bioenergetics & Cellular Respiration",
+      "subject": "biology",
+      "core_words": 1903,
+      "total_words": 5236,
+      "syllabus_desc": "Sub-topics: Carbohydrates, lipids, proteins, nucleic acids, primary vs secondary metabolites; Enzymes (lock-and-key, induced fit, cofactors, coenzymes, optimum pH/temp); Glycolysis, Krebs cycle, Electron Transport Chain, Aerobic (38 ATP) vs Anaerobic respiration & fermentation, Respiratory Quotient (RQ).. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "bio-plant-morphology-anatomy",
+      "title": "Plant Morphology (Root, Stem, Leaf, Flower) & Plant Tissues (Xylem/Phloem)",
+      "subject": "biology",
+      "core_words": 1749,
+      "total_words": 15708,
+      "syllabus_desc": "Sub-topics: Modifications of roots, stems (rhizome, tuber, bulb, corm) & leaves; Inflorescence, placentation, aestivation, fruits (true vs false, parthenocarpic); Meristematic vs Permanent tissues (Parenchyma, Collenchyma, Sclerenchyma), Xylem (tracheids, vessels) vs Phloem (sieve tubes, companion cells), secondary growth & annual rings.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "bio-photosynthesis-nutrition",
+      "title": "Photosynthesis (Light/Dark Reactions, C3/C4), Mineral Nutrition & Transpiration",
+      "subject": "biology",
+      "core_words": 1797,
+      "total_words": 7083,
+      "syllabus_desc": "Sub-topics: Chloroplast structure, Chlorophyll a/b & accessory pigments, Light reaction (PSI, PSII, photolysis of water), Calvin cycle (C3) vs Hatch-Slack pathway (C4 Kranz anatomy) & CAM plants; Macro vs Micronutrients (NPK, Mg in chlorophyll), transpiration pull, guttation & stomatal opening mechanism.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "bio-digestive-nutrition",
+      "title": "Human Digestive System, Enzymes, Balanced Diet & Deficiency Disorders",
+      "subject": "biology",
+      "core_words": 1969,
+      "total_words": 11828,
+      "syllabus_desc": "Sub-topics: Alimentary canal anatomy, dental formula, salivary amylase, gastric HCl & pepsin, bile salts (emulsification), pancreatic enzymes (trypsin, lipase, amylase), small intestine villi absorption; Essential vitamins (A, B-complex, C, D, E, K), minerals (Fe, I, Ca) & deficiency diseases (Kwashiorkor, Marasmus, Scurvy, Rickets).. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "bio-respiratory-circulatory",
+      "title": "Human Respiratory System, Gas Exchange, Heart, Blood Groups & ECG",
+      "subject": "biology",
+      "core_words": 2006,
+      "total_words": 29555,
+      "syllabus_desc": "Sub-topics: Mechanism of breathing, lung volumes & capacities (tidal volume, vital capacity), O2-haemoglobin dissociation curve, Bohr effect; Human heart 4 chambers, double circulation, SA/AV nodes, cardiac cycle, ECG waves (P, QRS, T), blood pressure, ABO & Rh blood grouping, erythroblastosis fetalis, clotting cascade.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "bio-excretory-locomotion",
+      "title": "Human Excretory System (Nephron, Dialysis) & Musculoskeletal Locomotion",
+      "subject": "biology",
+      "core_words": 2014,
+      "total_words": 9048,
+      "syllabus_desc": "Sub-topics: Ammonotelism, Ureotelism, Uricotelism; Kidney & Nephron structure, Glomerular filtration, selective reabsorption, Henle loop, ADH & RAAS regulation, hemodialysis; Human axial & appendicular skeleton (206 bones), types of joints (synovial, ball-and-socket, hinge), sarcomere sliding filament theory.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "bio-human-reproduction",
+      "title": "Human Reproduction, Gametogenesis, Embryology & Reproductive Health",
+      "subject": "biology",
+      "core_words": 1960,
+      "total_words": 5474,
+      "syllabus_desc": "Sub-topics: Male & female reproductive anatomy, spermatogenesis vs oogenesis, menstrual cycle phases & hormones (FSH, LH, Estrogen, Progesterone), fertilization, implantation, placenta functions, parturition & lactation, contraception methods, IVF/ART & STIs.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "bio-genetics-biotech-evolution",
+      "title": "Mendelian Genetics, DNA/RNA Replication, Evolution & Biotechnology (CRISPR, GM Crops)",
+      "subject": "biology",
+      "core_words": 1866,
+      "total_words": 21549,
+      "syllabus_desc": "Sub-topics: Mendel laws of inheritance, incomplete dominance, codominance, sex-linked disorders (haemophilia, colour blindness), Down/Turner/Klinefelter syndromes; DNA double helix, replication, transcription, genetic code, translation; Darwin natural selection, Hardy-Weinberg; rDNA technology, PCR, Bt cotton, Golden rice, CRISPR-Cas9.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "econ-micro-demand-supply",
+      "title": "Microeconomics: Utility, Law of Demand & Supply, Elasticity & Indifference Curves",
+      "subject": "economics",
+      "core_words": 2190,
+      "total_words": 4873,
+      "syllabus_desc": "Sub-topics: Micro vs Macro, Opportunity cost, Marginal Utility, Law of Diminishing Marginal Utility, Law of Demand & Exceptions (Giffen, Veblen goods), Price/Income/Cross Elasticity of Demand, Substitutes vs Complements, Indifference curves & Budget line, Consumer Surplus.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "econ-market-structures",
+      "title": "Market Structures (Perfect Competition, Monopoly, Oligopoly) & Production Costs",
+      "subject": "economics",
+      "core_words": 2031,
+      "total_words": 4304,
+      "syllabus_desc": "Sub-topics: Fixed, Variable, Marginal & Average Costs; Law of Variable Proportions; Perfect Competition, Monopoly (price discrimination), Monopolistic Competition, Oligopoly (kinked demand curve, cartels) & Monopsony; Lorenz curve & Gini coefficient.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "econ-taxation-gst",
+      "title": "Direct & Indirect Taxation, GST Council, Finance Commission Devolution & Laffer Curve",
+      "subject": "economics",
+      "core_words": 2103,
+      "total_words": 3882,
+      "syllabus_desc": "Sub-topics: Progressive, Regressive & Proportional taxes, Direct vs Indirect taxes, Pigouvian tax, Tobin tax, Angel tax, Windfall tax, Laffer curve, GST architecture (CGST, SGST, IGST, Art 279A GST Council), 15th & 16th Finance Commission horizontal & vertical devolution criteria.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "econ-agriculture-food-security",
+      "title": "Indian Agriculture: MSP, CACP, PDS, FCI, Buffer Stocks & Land Reforms",
+      "subject": "economics",
+      "core_words": 1976,
+      "total_words": 5957,
+      "syllabus_desc": "Sub-topics: CACP MSP formula (A2, A2+FL, C2), 22+1 mandated crops, Fair & Remunerative Price (FRP) for sugarcane, FCI & Open-ended procurement, NFSA 2013, Targeted PDS, e-NAM, PM-KISAN, PMFBY, KCC, Land reforms & Cooperative farming.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "polity-union-territory-states",
+      "title": "Union & Its Territory (Art 1–4), Reorganization of States & New States",
+      "subject": "polity",
+      "core_words": 2176,
+      "total_words": 6346,
+      "syllabus_desc": "Sub-topics: India that is Bharat (Union of States, Art 1), Art 2 vs Art 3 powers of Parliament, Art 4 simple majority rule, Berubari Union Case (1960) & 100th Amendment, Dhar Commission, JVP Committee, Fazl Ali Commission, States Reorganisation Act 1956, chronology of states formed after 1956.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "polity-writs-exceptions",
+      "title": "Constitutional Remedies, Five Writs, Martial Law (Art 34) & Basic Structure Doctrine",
+      "subject": "polity",
+      "core_words": 1867,
+      "total_words": 4295,
+      "syllabus_desc": "Sub-topics: Art 32 vs Art 226 writ jurisdiction, deep comparison of Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto; Art 33 (Armed Forces restrictions), Art 34 (Martial Law vs National Emergency), Art 35, Evolution of Basic Structure (Shankari Prasad to Kesavananda Bharati).. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "polity-parliament-procedure",
+      "title": "Parliamentary Procedure: Motions, Bills, Budget Stages, Guillotine & Committees",
+      "subject": "polity",
+      "core_words": 2061,
+      "total_words": 2841,
+      "syllabus_desc": "Sub-topics: Summoning, Adjournment, Prorogation, Dissolution & effect on pending bills; Question Hour (Starred, Unstarred, Short Notice), Zero Hour, Motions (Privilege, Calling Attention, Adjournment, No-Confidence, Censure, Cut Motions), Ordinary vs Money vs Financial Bills (Art 110, 117), Joint Sitting (Art 108), Funds (Consolidated, Contingency, Public Account), PAC/Estimates/COPU.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "polity-high-courts-tribunals",
+      "title": "High Courts, Subordinate Courts, Tribunals (Art 323A/323B), Lok Adalats & NALSA",
+      "subject": "polity",
+      "core_words": 2177,
+      "total_words": 3471,
+      "syllabus_desc": "Sub-topics: High Court judges appointment, transfer, removal & territorial jurisdiction (shared HCs); District Judges appointment (Art 233), 42nd Amendment Tribunals (CAT under Art 323A vs 323B), NALSA (Art 39A) & Legal Services Authorities Act 1987, Lok Adalats (final/no appeal), Gram Nyayalayas & Family Courts.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    },
+    {
+      "id": "polity-non-constitutional-bodies",
+      "title": "Non-Constitutional & Statutory Bodies: NITI Aayog, NHRC, CVC, CBI, Lokpal & CIC",
+      "subject": "polity",
+      "core_words": 2084,
+      "total_words": 7131,
+      "syllabus_desc": "Sub-topics: NITI Aayog (Cooperative Federalism), NHRC & SHRC (2019 Amendment), Central Information Commission (RTI Act 2005), Central Vigilance Commission (Santhanam Committee), CBI (DPSE Act 1946), Lokpal & Lokayuktas Act 2013, NIA, NDMA — selection committees, tenure & removal comparisons.. Standard: Class 11th & 12th NCERT / UPSC Defence Standard. Exams: CDS, NDA, AFCAT, CAPF."
+    }
+  ]
+}

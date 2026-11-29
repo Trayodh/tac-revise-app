@@ -11,7 +11,7 @@ The [[Indian National Congress]] (INC) was founded in 1885 by **A.O. Hume** (a r
 *   **First Session:** Held in Bombay (1885), presided over by **Womesh Chandra Bonnerjee**.
 *   **Safety Valve Theory:** A theory suggesting that Hume formed the INC to provide a safe, peaceful outlet for Indian grievances to prevent another violent uprising like 1857.
 
-![Important Sessions of the Indian National Congress](/assets/diagrams/history_5_modern_india_highest_priority_freedom_movement_inc_sessions_map.png)
+![Important Sessions of the Indian National Congress](/assets/diagrams/freedom_movement_inc_sessions_map.png)
 
 ## 2. The Moderate Phase (1885 – 1905)
 *   **Leaders:** Dadabhai Naoroji, Surendranath Banerjee, Pherozeshah Mehta, Gopal [[Krishna]] Gokhale.
@@ -30,7 +30,7 @@ The [[Indian National Congress]] (INC) was founded in 1885 by **A.O. Hume** (a r
 ## 4. The Gandhian Era (1915 – 1947)
 Mohandas Karamchand Gandhi returned to India from South Africa in 1915, bringing with him his powerful weapon of **Satyagraha** (Truth-[[force]]/Non-violent [[resistance]]).
 
-![The Gandhian Era Timeline](/assets/diagrams/history_5_modern_india_highest_priority_freedom_movement_gandhian_era_timeline.png)
+![The Gandhian Era Timeline](/assets/diagrams/freedom_movement_gandhian_era_timeline.png)
 
 ### Early Local Satyagrahas
 1.  **Champaran Satyagraha (1917):** First Civil Disobedience in India. Fought against the exploitative Tinkathia system imposed on indigo planters in Bihar.

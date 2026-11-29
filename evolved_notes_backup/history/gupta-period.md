@@ -9,7 +9,7 @@
 ## 1. Introduction and Rise of the Guptas
 Following the disintegration of the Kushan and Satavahana empires, the Gupta dynasty emerged in Magadha and reunified a large part of Northern India. Though their empire was not as vast as the Mauryas, the [[Gupta period]] is widely considered the **"Golden Age" of ancient India** due to unprecedented advancements in art, [[literature]], science, [[metallurgy]], and mathematics.
 
-![The Gupta Empire: The Golden Age of India](/assets/diagrams/history_3_ancient_india_gupta_period_gupta_empire_infographic.png)
+![The Gupta Empire: The Golden Age of India](/assets/diagrams/gupta_period_gupta_empire_infographic.png)
 
 ### Key Rulers
 1.  **Sri Gupta & Ghatotkacha:** The early, relatively obscure founders of the dynasty. They used the simple title *Maharaja*.

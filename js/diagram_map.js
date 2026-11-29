@@ -6,20 +6,20 @@ window.DIAGRAM_MAP = {
       "title": "cell-structure"
     },
     {
-      "src": "assets/diagrams/Biology/cell_biology_genetics/biology_cell_biology_genetics_cell_structure_cell_division_dna_and_rna.png",
-      "title": "biology_cell_biology_genetics_cell_structure_cell_division_dna_and_rna"
+      "src": "assets/diagrams/Biology/cell_biology_genetics/cell_structure_cell_division_dna_and_rna.png",
+      "title": "cell_structure_cell_division_dna_and_rna"
     },
     {
-      "src": "assets/diagrams/Biology/cell_biology_genetics/biology_cell_biology_genetics_cell_structure_cell_division_mitosis_meiosis_comparison.png",
-      "title": "biology_cell_biology_genetics_cell_structure_cell_division_mitosis_meiosis_comparison"
+      "src": "assets/diagrams/Biology/cell_biology_genetics/cell_structure_cell_division_mitosis_meiosis_comparison.png",
+      "title": "cell_structure_cell_division_mitosis_meiosis_comparison"
     },
     {
-      "src": "assets/diagrams/Biology/cell_biology_genetics/biology_cell_biology_genetics_cell_structure_cell_division_plant_animal_cell.png",
-      "title": "biology_cell_biology_genetics_cell_structure_cell_division_plant_animal_cell"
+      "src": "assets/diagrams/Biology/cell_biology_genetics/cell_structure_cell_division_plant_animal_cell.png",
+      "title": "cell_structure_cell_division_plant_animal_cell"
     },
     {
-      "src": "assets/diagrams/Biology/cell_biology_genetics/biology_cell_biology_genetics_cell_structure_cell_division_prokaryotic_eukaryotic_cells.png",
-      "title": "biology_cell_biology_genetics_cell_structure_cell_division_prokaryotic_eukaryotic_cells"
+      "src": "assets/diagrams/Biology/cell_biology_genetics/cell_structure_cell_division_prokaryotic_eukaryotic_cells.png",
+      "title": "cell_structure_cell_division_prokaryotic_eukaryotic_cells"
     }
   ],
   "biology-ecology-basics": [
@@ -28,20 +28,20 @@ window.DIAGRAM_MAP = {
       "title": "biology-ecology-basics"
     },
     {
-      "src": "assets/diagrams/Biology/ecology_ecosystems/biology_ecology_ecosystems_ecology_basics_pyramids_ecological_food_pyramid.png",
-      "title": "biology_ecology_ecosystems_ecology_basics_pyramids_ecological_food_pyramid"
+      "src": "assets/diagrams/Biology/ecology_ecosystems/ecology_basics_pyramids_ecological_food_pyramid.png",
+      "title": "ecology_basics_pyramids_ecological_food_pyramid"
     },
     {
-      "src": "assets/diagrams/Biology/ecology_ecosystems/biology_ecology_ecosystems_ecology_basics_pyramids_food_chain_ecosystem.png",
-      "title": "biology_ecology_ecosystems_ecology_basics_pyramids_food_chain_ecosystem"
+      "src": "assets/diagrams/Biology/ecology_ecosystems/ecology_basics_pyramids_food_chain_ecosystem.png",
+      "title": "ecology_basics_pyramids_food_chain_ecosystem"
     },
     {
-      "src": "assets/diagrams/Biology/ecology_ecosystems/biology_ecology_ecosystems_ecology_basics_pyramids_food_web_ecosystem.png",
-      "title": "biology_ecology_ecosystems_ecology_basics_pyramids_food_web_ecosystem"
+      "src": "assets/diagrams/Biology/ecology_ecosystems/ecology_basics_pyramids_food_web_ecosystem.png",
+      "title": "ecology_basics_pyramids_food_web_ecosystem"
     },
     {
-      "src": "assets/diagrams/Biology/ecology_ecosystems/biology_ecology_ecosystems_ecology_basics_pyramids_nitrogen_cycle.png",
-      "title": "biology_ecology_ecosystems_ecology_basics_pyramids_nitrogen_cycle"
+      "src": "assets/diagrams/Biology/ecology_ecosystems/ecology_basics_pyramids_nitrogen_cycle.png",
+      "title": "ecology_basics_pyramids_nitrogen_cycle"
     }
   ],
   "human-systems": [
@@ -50,20 +50,20 @@ window.DIAGRAM_MAP = {
       "title": "human-systems"
     },
     {
-      "src": "assets/diagrams/Biology/human_physiology/biology_human_physiology_vital_human_systems_organs_central_nervous_system_neuron.png",
-      "title": "biology_human_physiology_vital_human_systems_organs_central_nervous_system_neuron"
+      "src": "assets/diagrams/Biology/human_physiology/vital_human_systems_organs_central_nervous_system_neuron.png",
+      "title": "vital_human_systems_organs_central_nervous_system_neuron"
     },
     {
-      "src": "assets/diagrams/Biology/human_physiology/biology_human_physiology_vital_human_systems_organs_endocrine_system_glands.png",
-      "title": "biology_human_physiology_vital_human_systems_organs_endocrine_system_glands"
+      "src": "assets/diagrams/Biology/human_physiology/vital_human_systems_organs_endocrine_system_glands.png",
+      "title": "vital_human_systems_organs_endocrine_system_glands"
     },
     {
-      "src": "assets/diagrams/Biology/human_physiology/biology_human_physiology_vital_human_systems_organs_human_blood_circulation.png",
-      "title": "biology_human_physiology_vital_human_systems_organs_human_blood_circulation"
+      "src": "assets/diagrams/Biology/human_physiology/vital_human_systems_organs_human_blood_circulation.png",
+      "title": "vital_human_systems_organs_human_blood_circulation"
     },
     {
-      "src": "assets/diagrams/Biology/human_physiology/biology_human_physiology_vital_human_systems_organs_human_digestive_system.png",
-      "title": "biology_human_physiology_vital_human_systems_organs_human_digestive_system"
+      "src": "assets/diagrams/Biology/human_physiology/vital_human_systems_organs_human_digestive_system.png",
+      "title": "vital_human_systems_organs_human_digestive_system"
     }
   ],
   "plant-kingdom": [
@@ -72,16 +72,16 @@ window.DIAGRAM_MAP = {
       "title": "xylem & phlom"
     },
     {
-      "src": "assets/diagrams/Biology/plant_animal_kingdoms/biology_plant_animal_kingdoms_plant_kingdom_classification_plant_root_types.png",
-      "title": "biology_plant_animal_kingdoms_plant_kingdom_classification_plant_root_types"
+      "src": "assets/diagrams/Biology/plant_animal_kingdoms/plant_kingdom_classification_plant_root_types.png",
+      "title": "plant_kingdom_classification_plant_root_types"
     },
     {
-      "src": "assets/diagrams/Biology/plant_animal_kingdoms/biology_plant_animal_kingdoms_plant_kingdom_classification_stem_modifications.png",
-      "title": "biology_plant_animal_kingdoms_plant_kingdom_classification_stem_modifications"
+      "src": "assets/diagrams/Biology/plant_animal_kingdoms/plant_kingdom_classification_stem_modifications.png",
+      "title": "plant_kingdom_classification_stem_modifications"
     },
     {
-      "src": "assets/diagrams/Biology/plant_animal_kingdoms/biology_plant_animal_kingdoms_plant_kingdom_classification_xylem_phloem_transport.png",
-      "title": "biology_plant_animal_kingdoms_plant_kingdom_classification_xylem_phloem_transport"
+      "src": "assets/diagrams/Biology/plant_animal_kingdoms/plant_kingdom_classification_xylem_phloem_transport.png",
+      "title": "plant_kingdom_classification_xylem_phloem_transport"
     }
   ],
   "plant-reproduction": [
@@ -90,16 +90,16 @@ window.DIAGRAM_MAP = {
       "title": "plant-reproduction"
     },
     {
-      "src": "assets/diagrams/Biology/plant_physiology_reproduction/biology_plant_physiology_reproduction_plant_reproduction_hormones_leaf_anatomy_structure.png",
-      "title": "biology_plant_physiology_reproduction_plant_reproduction_hormones_leaf_anatomy_structure"
+      "src": "assets/diagrams/Biology/plant_physiology_reproduction/plant_reproduction_hormones_leaf_anatomy_structure.png",
+      "title": "plant_reproduction_hormones_leaf_anatomy_structure"
     },
     {
-      "src": "assets/diagrams/Biology/plant_physiology_reproduction/biology_plant_physiology_reproduction_plant_reproduction_hormones_parts_of_flower.png",
-      "title": "biology_plant_physiology_reproduction_plant_reproduction_hormones_parts_of_flower"
+      "src": "assets/diagrams/Biology/plant_physiology_reproduction/plant_reproduction_hormones_parts_of_flower.png",
+      "title": "plant_reproduction_hormones_parts_of_flower"
     },
     {
-      "src": "assets/diagrams/Biology/plant_physiology_reproduction/biology_plant_physiology_reproduction_plant_reproduction_hormones_seed_germination_growth.png",
-      "title": "biology_plant_physiology_reproduction_plant_reproduction_hormones_seed_germination_growth"
+      "src": "assets/diagrams/Biology/plant_physiology_reproduction/plant_reproduction_hormones_seed_germination_growth.png",
+      "title": "plant_reproduction_hormones_seed_germination_growth"
     }
   ],
   "acids-bases": [
@@ -108,8 +108,8 @@ window.DIAGRAM_MAP = {
       "title": "acids-bases"
     },
     {
-      "src": "assets/diagrams/Chemistry/acids_bases_salts/chemistry_acids_bases_salts_acids_bases_ph_indicators_ph_scale_substances.png",
-      "title": "chemistry_acids_bases_salts_acids_bases_ph_indicators_ph_scale_substances"
+      "src": "assets/diagrams/Chemistry/acids_bases_salts/acids_bases_ph_indicators_ph_scale_substances.png",
+      "title": "acids_bases_ph_indicators_ph_scale_substances"
     }
   ],
   "chemistry-numericals": [
@@ -120,8 +120,8 @@ window.DIAGRAM_MAP = {
   ],
   "carbon-compounds": [
     {
-      "src": "assets/diagrams/Chemistry/carbon_compounds_numericals/chemistry_carbon_compounds_numericals_mole_concept_concentration_terms_mole_concept_formulas.png",
-      "title": "chemistry_carbon_compounds_numericals_mole_concept_concentration_terms_mole_concept_formulas"
+      "src": "assets/diagrams/Chemistry/carbon_compounds_numericals/mole_concept_concentration_terms_mole_concept_formulas.png",
+      "title": "mole_concept_concentration_terms_mole_concept_formulas"
     }
   ],
   "syl-numerical": [
@@ -130,20 +130,20 @@ window.DIAGRAM_MAP = {
       "title": "syl-numerical"
     },
     {
-      "src": "assets/diagrams/Chemistry/chemical_bonding/chemistry_chemical_bonding_chemical_bonding_periodic_table_electronic_configuration_valency.png",
-      "title": "chemistry_chemical_bonding_chemical_bonding_periodic_table_electronic_configuration_valency"
+      "src": "assets/diagrams/Chemistry/chemical_bonding/chemical_bonding_periodic_table_electronic_configuration_valency.png",
+      "title": "chemical_bonding_periodic_table_electronic_configuration_valency"
     },
     {
-      "src": "assets/diagrams/Chemistry/chemical_bonding/chemistry_chemical_bonding_chemical_bonding_periodic_table_periodic_table.png",
-      "title": "chemistry_chemical_bonding_chemical_bonding_periodic_table_periodic_table"
+      "src": "assets/diagrams/Chemistry/chemical_bonding/chemical_bonding_periodic_table_periodic_table.png",
+      "title": "chemical_bonding_periodic_table_periodic_table"
     },
     {
-      "src": "assets/diagrams/Chemistry/chemical_bonding/chemistry_chemical_bonding_chemical_bonding_periodic_table_periodic_table_trends.png",
-      "title": "chemistry_chemical_bonding_chemical_bonding_periodic_table_periodic_table_trends"
+      "src": "assets/diagrams/Chemistry/chemical_bonding/chemical_bonding_periodic_table_periodic_table_trends.png",
+      "title": "chemical_bonding_periodic_table_periodic_table_trends"
     },
     {
-      "src": "assets/diagrams/Chemistry/chemical_bonding/chemistry_chemical_bonding_chemical_bonding_periodic_table_types_of_bonds.png",
-      "title": "chemistry_chemical_bonding_chemical_bonding_periodic_table_types_of_bonds"
+      "src": "assets/diagrams/Chemistry/chemical_bonding/chemical_bonding_periodic_table_types_of_bonds.png",
+      "title": "chemical_bonding_periodic_table_types_of_bonds"
     }
   ],
   "chemistry-everyday-fertilisers": [
@@ -158,16 +158,16 @@ window.DIAGRAM_MAP = {
       "title": "environmental-chemistry"
     },
     {
-      "src": "assets/diagrams/Chemistry/everyday_environmental_chemistry/chemistry_everyday_environmental_chemistry_environmental_chemistry_pollution_greenhouse_effect_comparison.png",
-      "title": "chemistry_everyday_environmental_chemistry_environmental_chemistry_pollution_greenhouse_effect_comparison"
+      "src": "assets/diagrams/Chemistry/everyday_environmental_chemistry/environmental_chemistry_pollution_greenhouse_effect_comparison.png",
+      "title": "environmental_chemistry_pollution_greenhouse_effect_comparison"
     },
     {
-      "src": "assets/diagrams/Chemistry/everyday_environmental_chemistry/chemistry_everyday_environmental_chemistry_everyday_chemistry_fertilisers_fuels_contact_process_sulphuric_acid.png",
-      "title": "chemistry_everyday_environmental_chemistry_everyday_chemistry_fertilisers_fuels_contact_process_sulphuric_acid"
+      "src": "assets/diagrams/Chemistry/everyday_environmental_chemistry/everyday_chemistry_fertilisers_fuels_contact_process_sulphuric_acid.png",
+      "title": "everyday_chemistry_fertilisers_fuels_contact_process_sulphuric_acid"
     },
     {
-      "src": "assets/diagrams/Chemistry/everyday_environmental_chemistry/chemistry_everyday_environmental_chemistry_everyday_chemistry_fertilisers_fuels_haber_process_ammonia.png",
-      "title": "chemistry_everyday_environmental_chemistry_everyday_chemistry_fertilisers_fuels_haber_process_ammonia"
+      "src": "assets/diagrams/Chemistry/everyday_environmental_chemistry/everyday_chemistry_fertilisers_fuels_haber_process_ammonia.png",
+      "title": "everyday_chemistry_fertilisers_fuels_haber_process_ammonia"
     }
   ],
   "reactivity-series": [
@@ -196,28 +196,28 @@ window.DIAGRAM_MAP = {
       "title": "syl-geog"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_indian_geography_rivers_passes_soils_indian_monsoon_mechanism.png",
-      "title": "geography_indian_geography_indian_geography_rivers_passes_soils_indian_monsoon_mechanism"
+      "src": "assets/diagrams/geography/indian_geography/indian_geography_rivers_passes_soils_indian_monsoon_mechanism.png",
+      "title": "indian_geography_rivers_passes_soils_indian_monsoon_mechanism"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_indian_geography_rivers_passes_soils_indian_mountain_passes.png",
-      "title": "geography_indian_geography_indian_geography_rivers_passes_soils_indian_mountain_passes"
+      "src": "assets/diagrams/geography/indian_geography/indian_geography_rivers_passes_soils_indian_mountain_passes.png",
+      "title": "indian_geography_rivers_passes_soils_indian_mountain_passes"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_indian_geography_rivers_passes_soils_indian_rainfall_map.png",
-      "title": "geography_indian_geography_indian_geography_rivers_passes_soils_indian_rainfall_map"
+      "src": "assets/diagrams/geography/indian_geography/indian_geography_rivers_passes_soils_indian_rainfall_map.png",
+      "title": "indian_geography_rivers_passes_soils_indian_rainfall_map"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_indian_geography_rivers_passes_soils_indian_soil_types.png",
-      "title": "geography_indian_geography_indian_geography_rivers_passes_soils_indian_soil_types"
+      "src": "assets/diagrams/geography/indian_geography/indian_geography_rivers_passes_soils_indian_soil_types.png",
+      "title": "indian_geography_rivers_passes_soils_indian_soil_types"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_indian_geography_rivers_passes_soils_india_physical_map.png",
-      "title": "geography_indian_geography_indian_geography_rivers_passes_soils_india_physical_map"
+      "src": "assets/diagrams/geography/indian_geography/indian_geography_rivers_passes_soils_india_physical_map.png",
+      "title": "indian_geography_rivers_passes_soils_india_physical_map"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_indian_geography_rivers_passes_soils_rivers_of_india.png",
-      "title": "geography_indian_geography_indian_geography_rivers_passes_soils_rivers_of_india"
+      "src": "assets/diagrams/geography/indian_geography/indian_geography_rivers_passes_soils_rivers_of_india.png",
+      "title": "indian_geography_rivers_passes_soils_rivers_of_india"
     }
   ],
   "india-forests-wetlands": [
@@ -230,12 +230,12 @@ window.DIAGRAM_MAP = {
       "title": "india-forests-wetlands"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_forests_trees_wetlands_of_india_ramsar_sites_india.png",
-      "title": "geography_indian_geography_forests_trees_wetlands_of_india_ramsar_sites_india"
+      "src": "assets/diagrams/geography/indian_geography/forests_trees_wetlands_of_india_ramsar_sites_india.png",
+      "title": "forests_trees_wetlands_of_india_ramsar_sites_india"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_forests_trees_wetlands_of_india_ramsar_sites_india_map.png",
-      "title": "geography_indian_geography_forests_trees_wetlands_of_india_ramsar_sites_india_map"
+      "src": "assets/diagrams/geography/indian_geography/forests_trees_wetlands_of_india_ramsar_sites_india_map.png",
+      "title": "forests_trees_wetlands_of_india_ramsar_sites_india_map"
     }
   ],
   "data-interpretation": [
@@ -248,8 +248,8 @@ window.DIAGRAM_MAP = {
       "title": "data-interpretation"
     },
     {
-      "src": "assets/diagrams/mathematics/statistics_probability/mathematics_statistics_probability_data_interpretation_tables_bar_pie_charts_statistical_data_visualizations.png",
-      "title": "mathematics_statistics_probability_data_interpretation_tables_bar_pie_charts_statistical_data_visualizations"
+      "src": "assets/diagrams/mathematics/statistics_probability/data_interpretation_tables_bar_pie_charts_statistical_data_visualizations.png",
+      "title": "data_interpretation_tables_bar_pie_charts_statistical_data_visualizations"
     }
   ],
   "climatology-clouds": [
@@ -262,16 +262,16 @@ window.DIAGRAM_MAP = {
       "title": "climatology-clouds"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_climatology_climatic_zones_clouds_climate_of_india.png",
-      "title": "geography_physical_world_geography_climatology_climatic_zones_clouds_climate_of_india"
+      "src": "assets/diagrams/geography/physical_world_geography/climatology_climatic_zones_clouds_climate_of_india.png",
+      "title": "climatology_climatic_zones_clouds_climate_of_india"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_climatology_climatic_zones_clouds_water_cycle_diagram.png",
-      "title": "geography_physical_world_geography_climatology_climatic_zones_clouds_water_cycle_diagram"
+      "src": "assets/diagrams/geography/physical_world_geography/climatology_climatic_zones_clouds_water_cycle_diagram.png",
+      "title": "climatology_climatic_zones_clouds_water_cycle_diagram"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_climatology_climatic_zones_clouds_world_climatic_zones.png",
-      "title": "geography_physical_world_geography_climatology_climatic_zones_clouds_world_climatic_zones"
+      "src": "assets/diagrams/geography/physical_world_geography/climatology_climatic_zones_clouds_world_climatic_zones.png",
+      "title": "climatology_climatic_zones_clouds_world_climatic_zones"
     }
   ],
   "india-national-parks": [
@@ -280,24 +280,24 @@ window.DIAGRAM_MAP = {
       "title": "india-national-parks"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_national_parks_of_india_map_guide_indian_biosphere_reserves.png",
-      "title": "geography_indian_geography_national_parks_of_india_map_guide_indian_biosphere_reserves"
+      "src": "assets/diagrams/geography/indian_geography/national_parks_of_india_map_guide_indian_biosphere_reserves.png",
+      "title": "national_parks_of_india_map_guide_indian_biosphere_reserves"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_national_parks_of_india_map_guide_national_parks_india_map.png",
-      "title": "geography_indian_geography_national_parks_of_india_map_guide_national_parks_india_map"
+      "src": "assets/diagrams/geography/indian_geography/national_parks_of_india_map_guide_national_parks_india_map.png",
+      "title": "national_parks_of_india_map_guide_national_parks_india_map"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_national_parks_of_india_map_guide_tiger_reserves_india.png",
-      "title": "geography_indian_geography_national_parks_of_india_map_guide_tiger_reserves_india"
+      "src": "assets/diagrams/geography/indian_geography/national_parks_of_india_map_guide_tiger_reserves_india.png",
+      "title": "national_parks_of_india_map_guide_tiger_reserves_india"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_national_parks_of_india_map_guide_tiger_reserves_map.png",
-      "title": "geography_indian_geography_national_parks_of_india_map_guide_tiger_reserves_map"
+      "src": "assets/diagrams/geography/indian_geography/national_parks_of_india_map_guide_tiger_reserves_map.png",
+      "title": "national_parks_of_india_map_guide_tiger_reserves_map"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_national_parks_of_india_map_guide_wildlife_sanctuaries_india.png",
-      "title": "geography_indian_geography_national_parks_of_india_map_guide_wildlife_sanctuaries_india"
+      "src": "assets/diagrams/geography/indian_geography/national_parks_of_india_map_guide_wildlife_sanctuaries_india.png",
+      "title": "national_parks_of_india_map_guide_wildlife_sanctuaries_india"
     }
   ],
   "india-resources-farming": [
@@ -306,12 +306,12 @@ window.DIAGRAM_MAP = {
       "title": "india-resources-farming"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_mineral_resources_types_of_farming_indian_crops_map.png",
-      "title": "geography_indian_geography_mineral_resources_types_of_farming_indian_crops_map"
+      "src": "assets/diagrams/geography/indian_geography/mineral_resources_types_of_farming_indian_crops_map.png",
+      "title": "mineral_resources_types_of_farming_indian_crops_map"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_mineral_resources_types_of_farming_indian_mineral_resources.png",
-      "title": "geography_indian_geography_mineral_resources_types_of_farming_indian_mineral_resources"
+      "src": "assets/diagrams/geography/indian_geography/mineral_resources_types_of_farming_indian_mineral_resources.png",
+      "title": "mineral_resources_types_of_farming_indian_mineral_resources"
     }
   ],
   "india-transport-routes": [
@@ -320,12 +320,12 @@ window.DIAGRAM_MAP = {
       "title": "india-transport-routes"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_transport_routes_highways_waterways_indian_airports_map.png",
-      "title": "geography_indian_geography_transport_routes_highways_waterways_indian_airports_map"
+      "src": "assets/diagrams/geography/indian_geography/transport_routes_highways_waterways_indian_airports_map.png",
+      "title": "transport_routes_highways_waterways_indian_airports_map"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_transport_routes_highways_waterways_indian_ports_map.png",
-      "title": "geography_indian_geography_transport_routes_highways_waterways_indian_ports_map"
+      "src": "assets/diagrams/geography/indian_geography/transport_routes_highways_waterways_indian_ports_map.png",
+      "title": "transport_routes_highways_waterways_indian_ports_map"
     }
   ],
   "mapping-borders-capitals": [
@@ -334,20 +334,20 @@ window.DIAGRAM_MAP = {
       "title": "mapping-borders-capitals"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_borders_capitals_mapping_indian_mountains_map.png",
-      "title": "geography_indian_geography_borders_capitals_mapping_indian_mountains_map"
+      "src": "assets/diagrams/geography/indian_geography/borders_capitals_mapping_indian_mountains_map.png",
+      "title": "borders_capitals_mapping_indian_mountains_map"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_borders_capitals_mapping_indian_plateaus_map.png",
-      "title": "geography_indian_geography_borders_capitals_mapping_indian_plateaus_map"
+      "src": "assets/diagrams/geography/indian_geography/borders_capitals_mapping_indian_plateaus_map.png",
+      "title": "borders_capitals_mapping_indian_plateaus_map"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_borders_capitals_mapping_india_political_map.png",
-      "title": "geography_indian_geography_borders_capitals_mapping_india_political_map"
+      "src": "assets/diagrams/geography/indian_geography/borders_capitals_mapping_india_political_map.png",
+      "title": "borders_capitals_mapping_india_political_map"
     },
     {
-      "src": "assets/diagrams/geography/indian_geography/geography_indian_geography_borders_capitals_mapping_world_continents_oceans.png",
-      "title": "geography_indian_geography_borders_capitals_mapping_world_continents_oceans"
+      "src": "assets/diagrams/geography/indian_geography/borders_capitals_mapping_world_continents_oceans.png",
+      "title": "borders_capitals_mapping_world_continents_oceans"
     }
   ],
   "geog-geopolitics": [
@@ -362,36 +362,36 @@ window.DIAGRAM_MAP = {
       "title": "earth-atmosphere"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_earth_structure_atmosphere_anticyclone_pressure_system.png",
-      "title": "geography_physical_world_geography_earth_structure_atmosphere_anticyclone_pressure_system"
+      "src": "assets/diagrams/geography/physical_world_geography/earth_structure_atmosphere_anticyclone_pressure_system.png",
+      "title": "earth_structure_atmosphere_anticyclone_pressure_system"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_earth_structure_atmosphere_atmospheric_layers_diagram.png",
-      "title": "geography_physical_world_geography_earth_structure_atmosphere_atmospheric_layers_diagram"
+      "src": "assets/diagrams/geography/physical_world_geography/earth_structure_atmosphere_atmospheric_layers_diagram.png",
+      "title": "earth_structure_atmosphere_atmospheric_layers_diagram"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_earth_structure_atmosphere_cyclone_structure_formation.png",
-      "title": "geography_physical_world_geography_earth_structure_atmosphere_cyclone_structure_formation"
+      "src": "assets/diagrams/geography/physical_world_geography/earth_structure_atmosphere_cyclone_structure_formation.png",
+      "title": "earth_structure_atmosphere_cyclone_structure_formation"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_earth_structure_atmosphere_internal_structure_earth.png",
-      "title": "geography_physical_world_geography_earth_structure_atmosphere_internal_structure_earth"
+      "src": "assets/diagrams/geography/physical_world_geography/earth_structure_atmosphere_internal_structure_earth.png",
+      "title": "earth_structure_atmosphere_internal_structure_earth"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_earth_structure_atmosphere_jet_streams_diagram.png",
-      "title": "geography_physical_world_geography_earth_structure_atmosphere_jet_streams_diagram"
+      "src": "assets/diagrams/geography/physical_world_geography/earth_structure_atmosphere_jet_streams_diagram.png",
+      "title": "earth_structure_atmosphere_jet_streams_diagram"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_earth_structure_atmosphere_ozone_layer_depletion.png",
-      "title": "geography_physical_world_geography_earth_structure_atmosphere_ozone_layer_depletion"
+      "src": "assets/diagrams/geography/physical_world_geography/earth_structure_atmosphere_ozone_layer_depletion.png",
+      "title": "earth_structure_atmosphere_ozone_layer_depletion"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_earth_structure_atmosphere_planetary_winds_circulation.png",
-      "title": "geography_physical_world_geography_earth_structure_atmosphere_planetary_winds_circulation"
+      "src": "assets/diagrams/geography/physical_world_geography/earth_structure_atmosphere_planetary_winds_circulation.png",
+      "title": "earth_structure_atmosphere_planetary_winds_circulation"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_earth_structure_atmosphere_pressure_belts_earth.png",
-      "title": "geography_physical_world_geography_earth_structure_atmosphere_pressure_belts_earth"
+      "src": "assets/diagrams/geography/physical_world_geography/earth_structure_atmosphere_pressure_belts_earth.png",
+      "title": "earth_structure_atmosphere_pressure_belts_earth"
     }
   ],
   "geomorphology-rocks": [
@@ -400,36 +400,36 @@ window.DIAGRAM_MAP = {
       "title": "geomorphology-rocks"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_earthquake_anatomy_seismic_waves.png",
-      "title": "geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_earthquake_anatomy_seismic_waves"
+      "src": "assets/diagrams/geography/physical_world_geography/geomorphology_rocks_plate_tectonics_volcanism_earthquake_anatomy_seismic_waves.png",
+      "title": "geomorphology_rocks_plate_tectonics_volcanism_earthquake_anatomy_seismic_waves"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_plate_tectonics_infographic.png",
-      "title": "geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_plate_tectonics_infographic"
+      "src": "assets/diagrams/geography/physical_world_geography/geomorphology_rocks_plate_tectonics_volcanism_plate_tectonics_infographic.png",
+      "title": "geomorphology_rocks_plate_tectonics_volcanism_plate_tectonics_infographic"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_rock_cycle.png",
-      "title": "geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_rock_cycle"
+      "src": "assets/diagrams/geography/physical_world_geography/geomorphology_rocks_plate_tectonics_volcanism_rock_cycle.png",
+      "title": "geomorphology_rocks_plate_tectonics_volcanism_rock_cycle"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_rock_cycle_process.png",
-      "title": "geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_rock_cycle_process"
+      "src": "assets/diagrams/geography/physical_world_geography/geomorphology_rocks_plate_tectonics_volcanism_rock_cycle_process.png",
+      "title": "geomorphology_rocks_plate_tectonics_volcanism_rock_cycle_process"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_volcano_anatomy.png",
-      "title": "geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_volcano_anatomy"
+      "src": "assets/diagrams/geography/physical_world_geography/geomorphology_rocks_plate_tectonics_volcanism_volcano_anatomy.png",
+      "title": "geomorphology_rocks_plate_tectonics_volcanism_volcano_anatomy"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_weathering_of_rocks.png",
-      "title": "geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_weathering_of_rocks"
+      "src": "assets/diagrams/geography/physical_world_geography/geomorphology_rocks_plate_tectonics_volcanism_weathering_of_rocks.png",
+      "title": "geomorphology_rocks_plate_tectonics_volcanism_weathering_of_rocks"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_world_earthquake_belts.png",
-      "title": "geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_world_earthquake_belts"
+      "src": "assets/diagrams/geography/physical_world_geography/geomorphology_rocks_plate_tectonics_volcanism_world_earthquake_belts.png",
+      "title": "geomorphology_rocks_plate_tectonics_volcanism_world_earthquake_belts"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_world_volcano_belts.png",
-      "title": "geography_physical_world_geography_geomorphology_rocks_plate_tectonics_volcanism_world_volcano_belts"
+      "src": "assets/diagrams/geography/physical_world_geography/geomorphology_rocks_plate_tectonics_volcanism_world_volcano_belts.png",
+      "title": "geomorphology_rocks_plate_tectonics_volcanism_world_volcano_belts"
     }
   ],
   "universe-solar-system": [
@@ -438,32 +438,32 @@ window.DIAGRAM_MAP = {
       "title": "universe-solar-system"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_the_universe_solar_system_earths_rotation_mechanics.png",
-      "title": "geography_physical_world_geography_the_universe_solar_system_earths_rotation_mechanics"
+      "src": "assets/diagrams/geography/physical_world_geography/the_universe_solar_system_earths_rotation_mechanics.png",
+      "title": "the_universe_solar_system_earths_rotation_mechanics"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_the_universe_solar_system_earth_rotation_seasons.png",
-      "title": "geography_physical_world_geography_the_universe_solar_system_earth_rotation_seasons"
+      "src": "assets/diagrams/geography/physical_world_geography/the_universe_solar_system_earth_rotation_seasons.png",
+      "title": "the_universe_solar_system_earth_rotation_seasons"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_the_universe_solar_system_geographic_lines_latitude.png",
-      "title": "geography_physical_world_geography_the_universe_solar_system_geographic_lines_latitude"
+      "src": "assets/diagrams/geography/physical_world_geography/the_universe_solar_system_geographic_lines_latitude.png",
+      "title": "the_universe_solar_system_geographic_lines_latitude"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_the_universe_solar_system_international_date_line.png",
-      "title": "geography_physical_world_geography_the_universe_solar_system_international_date_line"
+      "src": "assets/diagrams/geography/physical_world_geography/the_universe_solar_system_international_date_line.png",
+      "title": "the_universe_solar_system_international_date_line"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_the_universe_solar_system_longitudes_prime_meridian_globe.png",
-      "title": "geography_physical_world_geography_the_universe_solar_system_longitudes_prime_meridian_globe"
+      "src": "assets/diagrams/geography/physical_world_geography/the_universe_solar_system_longitudes_prime_meridian_globe.png",
+      "title": "the_universe_solar_system_longitudes_prime_meridian_globe"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_the_universe_solar_system_spring_neap_tides.png",
-      "title": "geography_physical_world_geography_the_universe_solar_system_spring_neap_tides"
+      "src": "assets/diagrams/geography/physical_world_geography/the_universe_solar_system_spring_neap_tides.png",
+      "title": "the_universe_solar_system_spring_neap_tides"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_the_universe_solar_system_world_time_zones.png",
-      "title": "geography_physical_world_geography_the_universe_solar_system_world_time_zones"
+      "src": "assets/diagrams/geography/physical_world_geography/the_universe_solar_system_world_time_zones.png",
+      "title": "the_universe_solar_system_world_time_zones"
     }
   ],
   "world-geography-mountains": [
@@ -472,28 +472,28 @@ window.DIAGRAM_MAP = {
       "title": "world-geography-mountains"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_world_geography_mountains_forests_rivers_coastal_landforms.png",
-      "title": "geography_physical_world_geography_world_geography_mountains_forests_rivers_coastal_landforms"
+      "src": "assets/diagrams/geography/physical_world_geography/world_geography_mountains_forests_rivers_coastal_landforms.png",
+      "title": "world_geography_mountains_forests_rivers_coastal_landforms"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_world_geography_mountains_forests_rivers_fold_mountains_structure.png",
-      "title": "geography_physical_world_geography_world_geography_mountains_forests_rivers_fold_mountains_structure"
+      "src": "assets/diagrams/geography/physical_world_geography/world_geography_mountains_forests_rivers_fold_mountains_structure.png",
+      "title": "world_geography_mountains_forests_rivers_fold_mountains_structure"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_world_geography_mountains_forests_rivers_glacier_landforms.png",
-      "title": "geography_physical_world_geography_world_geography_mountains_forests_rivers_glacier_landforms"
+      "src": "assets/diagrams/geography/physical_world_geography/world_geography_mountains_forests_rivers_glacier_landforms.png",
+      "title": "world_geography_mountains_forests_rivers_glacier_landforms"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_world_geography_mountains_forests_rivers_river_landforms_course.png",
-      "title": "geography_physical_world_geography_world_geography_mountains_forests_rivers_river_landforms_course"
+      "src": "assets/diagrams/geography/physical_world_geography/world_geography_mountains_forests_rivers_river_landforms_course.png",
+      "title": "world_geography_mountains_forests_rivers_river_landforms_course"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_world_geography_mountains_forests_rivers_world_mountains_map.png",
-      "title": "geography_physical_world_geography_world_geography_mountains_forests_rivers_world_mountains_map"
+      "src": "assets/diagrams/geography/physical_world_geography/world_geography_mountains_forests_rivers_world_mountains_map.png",
+      "title": "world_geography_mountains_forests_rivers_world_mountains_map"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_world_geography_mountains_forests_rivers_world_rivers_map.png",
-      "title": "geography_physical_world_geography_world_geography_mountains_forests_rivers_world_rivers_map"
+      "src": "assets/diagrams/geography/physical_world_geography/world_geography_mountains_forests_rivers_world_rivers_map.png",
+      "title": "world_geography_mountains_forests_rivers_world_rivers_map"
     }
   ],
   "world-geography-straits-deserts": [
@@ -502,36 +502,36 @@ window.DIAGRAM_MAP = {
       "title": "world-geography-straits-deserts"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_straits_canals_deserts_seas_desert_landforms.png",
-      "title": "geography_physical_world_geography_straits_canals_deserts_seas_desert_landforms"
+      "src": "assets/diagrams/geography/physical_world_geography/straits_canals_deserts_seas_desert_landforms.png",
+      "title": "straits_canals_deserts_seas_desert_landforms"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_straits_canals_deserts_seas_indian_deserts_map.png",
-      "title": "geography_physical_world_geography_straits_canals_deserts_seas_indian_deserts_map"
+      "src": "assets/diagrams/geography/physical_world_geography/straits_canals_deserts_seas_indian_deserts_map.png",
+      "title": "straits_canals_deserts_seas_indian_deserts_map"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_straits_canals_deserts_seas_ocean_currents_world.png",
-      "title": "geography_physical_world_geography_straits_canals_deserts_seas_ocean_currents_world"
+      "src": "assets/diagrams/geography/physical_world_geography/straits_canals_deserts_seas_ocean_currents_world.png",
+      "title": "straits_canals_deserts_seas_ocean_currents_world"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_straits_canals_deserts_seas_seafloor_topography_features.png",
-      "title": "geography_physical_world_geography_straits_canals_deserts_seas_seafloor_topography_features"
+      "src": "assets/diagrams/geography/physical_world_geography/straits_canals_deserts_seas_seafloor_topography_features.png",
+      "title": "straits_canals_deserts_seas_seafloor_topography_features"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_straits_canals_deserts_seas_world_canals_map.png",
-      "title": "geography_physical_world_geography_straits_canals_deserts_seas_world_canals_map"
+      "src": "assets/diagrams/geography/physical_world_geography/straits_canals_deserts_seas_world_canals_map.png",
+      "title": "straits_canals_deserts_seas_world_canals_map"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_straits_canals_deserts_seas_world_deserts_map.png",
-      "title": "geography_physical_world_geography_straits_canals_deserts_seas_world_deserts_map"
+      "src": "assets/diagrams/geography/physical_world_geography/straits_canals_deserts_seas_world_deserts_map.png",
+      "title": "straits_canals_deserts_seas_world_deserts_map"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_straits_canals_deserts_seas_world_ocean_currents.png",
-      "title": "geography_physical_world_geography_straits_canals_deserts_seas_world_ocean_currents"
+      "src": "assets/diagrams/geography/physical_world_geography/straits_canals_deserts_seas_world_ocean_currents.png",
+      "title": "straits_canals_deserts_seas_world_ocean_currents"
     },
     {
-      "src": "assets/diagrams/geography/physical_world_geography/geography_physical_world_geography_straits_canals_deserts_seas_world_straits_map.png",
-      "title": "geography_physical_world_geography_straits_canals_deserts_seas_world_straits_map"
+      "src": "assets/diagrams/geography/physical_world_geography/straits_canals_deserts_seas_world_straits_map.png",
+      "title": "straits_canals_deserts_seas_world_straits_map"
     }
   ],
   "buddhism-jainism": [
@@ -540,8 +540,8 @@ window.DIAGRAM_MAP = {
       "title": "buddhism-jainism"
     },
     {
-      "src": "assets/diagrams/History/3_ancient_india/history_3_ancient_india_buddhism_jainism_buddhism_teachings_origins.png",
-      "title": "history_3_ancient_india_buddhism_jainism_buddhism_teachings_origins"
+      "src": "assets/diagrams/History/3_ancient_india/buddhism_jainism_buddhism_teachings_origins.png",
+      "title": "buddhism_jainism_buddhism_teachings_origins"
     }
   ],
   "gupta-period": [
@@ -550,8 +550,8 @@ window.DIAGRAM_MAP = {
       "title": "gupta-period"
     },
     {
-      "src": "assets/diagrams/History/3_ancient_india/history_3_ancient_india_gupta_period_gupta_empire_infographic.png",
-      "title": "history_3_ancient_india_gupta_period_gupta_empire_infographic"
+      "src": "assets/diagrams/History/3_ancient_india/gupta_period_gupta_empire_infographic.png",
+      "title": "gupta_period_gupta_empire_infographic"
     }
   ],
   "indus-valley-civilization": [
@@ -560,8 +560,8 @@ window.DIAGRAM_MAP = {
       "title": "indus-valley-civilization"
     },
     {
-      "src": "assets/diagrams/History/3_ancient_india/history_3_ancient_india_indus_valley_civilization_indus_valley_city_plan.png",
-      "title": "history_3_ancient_india_indus_valley_civilization_indus_valley_city_plan"
+      "src": "assets/diagrams/History/3_ancient_india/indus_valley_civilization_indus_valley_city_plan.png",
+      "title": "indus_valley_civilization_indus_valley_city_plan"
     }
   ],
   "mauryan-period": [
@@ -570,12 +570,12 @@ window.DIAGRAM_MAP = {
       "title": "mauryan-period"
     },
     {
-      "src": "assets/diagrams/History/3_ancient_india/history_3_ancient_india_mauryan_period_ashokan_pillar_edicts.png",
-      "title": "history_3_ancient_india_mauryan_period_ashokan_pillar_edicts"
+      "src": "assets/diagrams/History/3_ancient_india/mauryan_period_ashokan_pillar_edicts.png",
+      "title": "mauryan_period_ashokan_pillar_edicts"
     },
     {
-      "src": "assets/diagrams/History/3_ancient_india/history_3_ancient_india_mauryan_period_mauryan_empire_infographic.png",
-      "title": "history_3_ancient_india_mauryan_period_mauryan_empire_infographic"
+      "src": "assets/diagrams/History/3_ancient_india/mauryan_period_mauryan_empire_infographic.png",
+      "title": "mauryan_period_mauryan_empire_infographic"
     }
   ],
   "vedic-age": [
@@ -584,8 +584,8 @@ window.DIAGRAM_MAP = {
       "title": "vedic-age"
     },
     {
-      "src": "assets/diagrams/History/3_ancient_india/history_3_ancient_india_vedic_age_vedic_social_hierarchy.png",
-      "title": "history_3_ancient_india_vedic_age_vedic_social_hierarchy"
+      "src": "assets/diagrams/History/3_ancient_india/vedic_age_vedic_social_hierarchy.png",
+      "title": "vedic_age_vedic_social_hierarchy"
     }
   ],
   "delhi-sultanate": [
@@ -594,8 +594,8 @@ window.DIAGRAM_MAP = {
       "title": "delhi-sultanate"
     },
     {
-      "src": "assets/diagrams/History/4_medieval_india/history_4_medieval_india_delhi_sultanate_delhi_sultanate_timeline.png",
-      "title": "history_4_medieval_india_delhi_sultanate_delhi_sultanate_timeline"
+      "src": "assets/diagrams/History/4_medieval_india/delhi_sultanate_delhi_sultanate_timeline.png",
+      "title": "delhi_sultanate_delhi_sultanate_timeline"
     }
   ],
   "early-medieval-india": [
@@ -604,8 +604,8 @@ window.DIAGRAM_MAP = {
       "title": "early-medieval-india"
     },
     {
-      "src": "assets/diagrams/History/4_medieval_india/history_4_medieval_india_early_medieval_india_battle_formations.png",
-      "title": "history_4_medieval_india_early_medieval_india_battle_formations"
+      "src": "assets/diagrams/History/4_medieval_india/early_medieval_india_battle_formations.png",
+      "title": "early_medieval_india_battle_formations"
     }
   ],
   "marathas": [
@@ -614,8 +614,8 @@ window.DIAGRAM_MAP = {
       "title": "marathas"
     },
     {
-      "src": "assets/diagrams/History/4_medieval_india/history_4_medieval_india_marathas_maratha_empire_infographic.png",
-      "title": "history_4_medieval_india_marathas_maratha_empire_infographic"
+      "src": "assets/diagrams/History/4_medieval_india/marathas_maratha_empire_infographic.png",
+      "title": "marathas_maratha_empire_infographic"
     }
   ],
   "mughal-empire": [
@@ -624,12 +624,12 @@ window.DIAGRAM_MAP = {
       "title": "mughal-empire"
     },
     {
-      "src": "assets/diagrams/History/4_medieval_india/history_4_medieval_india_mughal_empire_mansabdari_system_mughal.png",
-      "title": "history_4_medieval_india_mughal_empire_mansabdari_system_mughal"
+      "src": "assets/diagrams/History/4_medieval_india/mughal_empire_mansabdari_system_mughal.png",
+      "title": "mughal_empire_mansabdari_system_mughal"
     },
     {
-      "src": "assets/diagrams/History/4_medieval_india/history_4_medieval_india_mughal_empire_mughal_administration_chart.png",
-      "title": "history_4_medieval_india_mughal_empire_mughal_administration_chart"
+      "src": "assets/diagrams/History/4_medieval_india/mughal_empire_mughal_administration_chart.png",
+      "title": "mughal_empire_mughal_administration_chart"
     }
   ],
   "freedom-movement": [
@@ -638,12 +638,12 @@ window.DIAGRAM_MAP = {
       "title": "freedom-movement"
     },
     {
-      "src": "assets/diagrams/History/5_modern_india_highest_priority/history_5_modern_india_highest_priority_freedom_movement_gandhian_era_timeline.png",
-      "title": "history_5_modern_india_highest_priority_freedom_movement_gandhian_era_timeline"
+      "src": "assets/diagrams/History/5_modern_india_highest_priority/freedom_movement_gandhian_era_timeline.png",
+      "title": "freedom_movement_gandhian_era_timeline"
     },
     {
-      "src": "assets/diagrams/History/5_modern_india_highest_priority/history_5_modern_india_highest_priority_freedom_movement_inc_sessions_map.png",
-      "title": "history_5_modern_india_highest_priority_freedom_movement_inc_sessions_map"
+      "src": "assets/diagrams/History/5_modern_india_highest_priority/freedom_movement_inc_sessions_map.png",
+      "title": "freedom_movement_inc_sessions_map"
     }
   ],
   "governor-generals-viceroys": [
@@ -652,8 +652,8 @@ window.DIAGRAM_MAP = {
       "title": "governor-generals-viceroys"
     },
     {
-      "src": "assets/diagrams/History/5_modern_india_highest_priority/history_5_modern_india_highest_priority_governor_generals_viceroys_governor_generals_viceroys_timeline.png",
-      "title": "history_5_modern_india_highest_priority_governor_generals_viceroys_governor_generals_viceroys_timeline"
+      "src": "assets/diagrams/History/5_modern_india_highest_priority/governor_generals_viceroys_governor_generals_viceroys_timeline.png",
+      "title": "governor_generals_viceroys_governor_generals_viceroys_timeline"
     }
   ],
   "revolt-1857": [
@@ -662,8 +662,8 @@ window.DIAGRAM_MAP = {
       "title": "revolt-1857"
     },
     {
-      "src": "assets/diagrams/History/5_modern_india_highest_priority/history_5_modern_india_highest_priority_revolt_of_1857_revolt_1857_centres.png",
-      "title": "history_5_modern_india_highest_priority_revolt_of_1857_revolt_1857_centres"
+      "src": "assets/diagrams/History/5_modern_india_highest_priority/revolt_of_1857_revolt_1857_centres.png",
+      "title": "revolt_of_1857_revolt_1857_centres"
     }
   ],
   "international-institutions": [
@@ -672,12 +672,12 @@ window.DIAGRAM_MAP = {
       "title": "international-institutions"
     },
     {
-      "src": "assets/diagrams/History/6_world_history/history_6_world_history_international_institutions_league_of_nations_infographic.png",
-      "title": "history_6_world_history_international_institutions_league_of_nations_infographic"
+      "src": "assets/diagrams/History/6_world_history/international_institutions_league_of_nations_infographic.png",
+      "title": "international_institutions_league_of_nations_infographic"
     },
     {
-      "src": "assets/diagrams/History/6_world_history/history_6_world_history_international_institutions_united_nations_system.png",
-      "title": "history_6_world_history_international_institutions_united_nations_system"
+      "src": "assets/diagrams/History/6_world_history/international_institutions_united_nations_system.png",
+      "title": "international_institutions_united_nations_system"
     }
   ],
   "revolutions": [
@@ -686,16 +686,16 @@ window.DIAGRAM_MAP = {
       "title": "revolutions"
     },
     {
-      "src": "assets/diagrams/History/6_world_history/history_6_world_history_revolutions_french_revolution_causes.png",
-      "title": "history_6_world_history_revolutions_french_revolution_causes"
+      "src": "assets/diagrams/History/6_world_history/revolutions_french_revolution_causes.png",
+      "title": "revolutions_french_revolution_causes"
     },
     {
-      "src": "assets/diagrams/History/6_world_history/history_6_world_history_revolutions_industrial_revolution_inventions.png",
-      "title": "history_6_world_history_revolutions_industrial_revolution_inventions"
+      "src": "assets/diagrams/History/6_world_history/revolutions_industrial_revolution_inventions.png",
+      "title": "revolutions_industrial_revolution_inventions"
     },
     {
-      "src": "assets/diagrams/History/6_world_history/history_6_world_history_revolutions_russian_revolution_timeline.png",
-      "title": "history_6_world_history_revolutions_russian_revolution_timeline"
+      "src": "assets/diagrams/History/6_world_history/revolutions_russian_revolution_timeline.png",
+      "title": "revolutions_russian_revolution_timeline"
     }
   ],
   "world-war-i": [
@@ -704,12 +704,12 @@ window.DIAGRAM_MAP = {
       "title": "world-war-i"
     },
     {
-      "src": "assets/diagrams/History/6_world_history/history_6_world_history_world_war_ii_world_war_ii_powers.png",
-      "title": "history_6_world_history_world_war_ii_world_war_ii_powers"
+      "src": "assets/diagrams/History/6_world_history/world_war_ii_world_war_ii_powers.png",
+      "title": "world_war_ii_world_war_ii_powers"
     },
     {
-      "src": "assets/diagrams/History/6_world_history/history_6_world_history_world_war_i_world_war_1_alliances.png",
-      "title": "history_6_world_history_world_war_i_world_war_1_alliances"
+      "src": "assets/diagrams/History/6_world_history/world_war_i_world_war_1_alliances.png",
+      "title": "world_war_i_world_war_1_alliances"
     }
   ],
   "world-war-ii": [
@@ -744,8 +744,8 @@ window.DIAGRAM_MAP = {
   ],
   "time-distance": [
     {
-      "src": "assets/diagrams/mathematics/arithmetic/mathematics_arithmetic_time_speed_distance_work_clock_angle_movement.png",
-      "title": "mathematics_arithmetic_time_speed_distance_work_clock_angle_movement"
+      "src": "assets/diagrams/mathematics/arithmetic/time_speed_distance_work_clock_angle_movement.png",
+      "title": "time_speed_distance_work_clock_angle_movement"
     },
     {
       "src": "assets/diagrams/mathematics/work_and_time/calculating_additional_men_needed_for_work_completion.png",
@@ -772,20 +772,20 @@ window.DIAGRAM_MAP = {
       "title": "straight-lines"
     },
     {
-      "src": "assets/diagrams/mathematics/coordinate_geometry_2d_3d/mathematics_coordinate_geometry_2d_3d_straight_lines_coordinate_geometry_formulas.png",
-      "title": "mathematics_coordinate_geometry_2d_3d_straight_lines_coordinate_geometry_formulas"
+      "src": "assets/diagrams/mathematics/coordinate_geometry_2d_3d/straight_lines_coordinate_geometry_formulas.png",
+      "title": "straight_lines_coordinate_geometry_formulas"
     },
     {
-      "src": "assets/diagrams/mathematics/coordinate_geometry_2d_3d/mathematics_coordinate_geometry_2d_3d_straight_lines_coordinate_system_quadrants.png",
-      "title": "mathematics_coordinate_geometry_2d_3d_straight_lines_coordinate_system_quadrants"
+      "src": "assets/diagrams/mathematics/coordinate_geometry_2d_3d/straight_lines_coordinate_system_quadrants.png",
+      "title": "straight_lines_coordinate_system_quadrants"
     },
     {
-      "src": "assets/diagrams/mathematics/coordinate_geometry_2d_3d/mathematics_coordinate_geometry_2d_3d_straight_lines_distance_formula_coordinate_geometry.png",
-      "title": "mathematics_coordinate_geometry_2d_3d_straight_lines_distance_formula_coordinate_geometry"
+      "src": "assets/diagrams/mathematics/coordinate_geometry_2d_3d/straight_lines_distance_formula_coordinate_geometry.png",
+      "title": "straight_lines_distance_formula_coordinate_geometry"
     },
     {
-      "src": "assets/diagrams/mathematics/coordinate_geometry_2d_3d/mathematics_coordinate_geometry_2d_3d_straight_lines_midpoint_formula_coordinate_geometry.png",
-      "title": "mathematics_coordinate_geometry_2d_3d_straight_lines_midpoint_formula_coordinate_geometry"
+      "src": "assets/diagrams/mathematics/coordinate_geometry_2d_3d/straight_lines_midpoint_formula_coordinate_geometry.png",
+      "title": "straight_lines_midpoint_formula_coordinate_geometry"
     }
   ],
   "circles-polygons": [
@@ -794,20 +794,20 @@ window.DIAGRAM_MAP = {
       "title": "circles-polygons"
     },
     {
-      "src": "assets/diagrams/mathematics/geometry/mathematics_geometry_circles_polygons_angle_arc_measures_circles.png",
-      "title": "mathematics_geometry_circles_polygons_angle_arc_measures_circles"
+      "src": "assets/diagrams/mathematics/geometry/circles_polygons_angle_arc_measures_circles.png",
+      "title": "circles_polygons_angle_arc_measures_circles"
     },
     {
-      "src": "assets/diagrams/mathematics/geometry/mathematics_geometry_circles_polygons_circle_properties_anatomy.png",
-      "title": "mathematics_geometry_circles_polygons_circle_properties_anatomy"
+      "src": "assets/diagrams/mathematics/geometry/circles_polygons_circle_properties_anatomy.png",
+      "title": "circles_polygons_circle_properties_anatomy"
     },
     {
-      "src": "assets/diagrams/mathematics/geometry/mathematics_geometry_circles_polygons_cyclic_quadrilateral_properties.png",
-      "title": "mathematics_geometry_circles_polygons_cyclic_quadrilateral_properties"
+      "src": "assets/diagrams/mathematics/geometry/circles_polygons_cyclic_quadrilateral_properties.png",
+      "title": "circles_polygons_cyclic_quadrilateral_properties"
     },
     {
-      "src": "assets/diagrams/mathematics/geometry/mathematics_geometry_circles_polygons_regular_polygons_shapes.png",
-      "title": "mathematics_geometry_circles_polygons_regular_polygons_shapes"
+      "src": "assets/diagrams/mathematics/geometry/circles_polygons_regular_polygons_shapes.png",
+      "title": "circles_polygons_regular_polygons_shapes"
     }
   ],
   "lines-angles-triangles": [
@@ -816,38 +816,38 @@ window.DIAGRAM_MAP = {
       "title": "lines-angles-triangles"
     },
     {
-      "src": "assets/diagrams/mathematics/geometry/mathematics_geometry_lines_angles_triangles_congruence_of_triangles.png",
-      "title": "mathematics_geometry_lines_angles_triangles_congruence_of_triangles"
+      "src": "assets/diagrams/mathematics/geometry/lines_angles_triangles_congruence_of_triangles.png",
+      "title": "lines_angles_triangles_congruence_of_triangles"
     },
     {
-      "src": "assets/diagrams/mathematics/geometry/mathematics_geometry_lines_angles_triangles_pythagoras_theorem_triangle.png",
-      "title": "mathematics_geometry_lines_angles_triangles_pythagoras_theorem_triangle"
+      "src": "assets/diagrams/mathematics/geometry/lines_angles_triangles_pythagoras_theorem_triangle.png",
+      "title": "lines_angles_triangles_pythagoras_theorem_triangle"
     },
     {
-      "src": "assets/diagrams/mathematics/geometry/mathematics_geometry_lines_angles_triangles_similar_triangles_geometry.jpeg",
-      "title": "mathematics_geometry_lines_angles_triangles_similar_triangles_geometry"
+      "src": "assets/diagrams/mathematics/geometry/lines_angles_triangles_similar_triangles_geometry.jpeg",
+      "title": "lines_angles_triangles_similar_triangles_geometry"
     },
     {
-      "src": "assets/diagrams/mathematics/geometry/mathematics_geometry_lines_angles_triangles_types_of_triangles.png",
-      "title": "mathematics_geometry_lines_angles_triangles_types_of_triangles"
+      "src": "assets/diagrams/mathematics/geometry/lines_angles_triangles_types_of_triangles.png",
+      "title": "lines_angles_triangles_types_of_triangles"
     }
   ],
   "surface-area-volume": [
     {
-      "src": "assets/diagrams/mathematics/mensuration/mathematics_mensuration_3d_solids_surface_area_volume_cone_and_frustum.png",
-      "title": "mathematics_mensuration_3d_solids_surface_area_volume_cone_and_frustum"
+      "src": "assets/diagrams/mathematics/mensuration/3d_solids_surface_area_volume_cone_and_frustum.png",
+      "title": "3d_solids_surface_area_volume_cone_and_frustum"
     },
     {
-      "src": "assets/diagrams/mathematics/mensuration/mathematics_mensuration_3d_solids_surface_area_volume_cube_surface_area_volume.png",
-      "title": "mathematics_mensuration_3d_solids_surface_area_volume_cube_surface_area_volume"
+      "src": "assets/diagrams/mathematics/mensuration/3d_solids_surface_area_volume_cube_surface_area_volume.png",
+      "title": "3d_solids_surface_area_volume_cube_surface_area_volume"
     },
     {
-      "src": "assets/diagrams/mathematics/mensuration/mathematics_mensuration_3d_solids_surface_area_volume_cuboid_surface_area_volume.png",
-      "title": "mathematics_mensuration_3d_solids_surface_area_volume_cuboid_surface_area_volume"
+      "src": "assets/diagrams/mathematics/mensuration/3d_solids_surface_area_volume_cuboid_surface_area_volume.png",
+      "title": "3d_solids_surface_area_volume_cuboid_surface_area_volume"
     },
     {
-      "src": "assets/diagrams/mathematics/mensuration/mathematics_mensuration_3d_solids_surface_area_volume_cylinder_surface_area_volume.png",
-      "title": "mathematics_mensuration_3d_solids_surface_area_volume_cylinder_surface_area_volume"
+      "src": "assets/diagrams/mathematics/mensuration/3d_solids_surface_area_volume_cylinder_surface_area_volume.png",
+      "title": "3d_solids_surface_area_volume_cylinder_surface_area_volume"
     },
     {
       "src": "assets/diagrams/mathematics/mensuration/surface-area-volume.png",
@@ -866,12 +866,12 @@ window.DIAGRAM_MAP = {
       "title": "syl-probability"
     },
     {
-      "src": "assets/diagrams/mathematics/probability_statistics/mathematics_probability_statistics_probability_theory_bayes_theorem_probability_tree_diagram.png",
-      "title": "mathematics_probability_statistics_probability_theory_bayes_theorem_probability_tree_diagram"
+      "src": "assets/diagrams/mathematics/probability_statistics/probability_theory_bayes_theorem_probability_tree_diagram.png",
+      "title": "probability_theory_bayes_theorem_probability_tree_diagram"
     },
     {
-      "src": "assets/diagrams/mathematics/probability_statistics/mathematics_probability_statistics_probability_theory_bayes_theorem_venn_diagram_set_operations.png",
-      "title": "mathematics_probability_statistics_probability_theory_bayes_theorem_venn_diagram_set_operations"
+      "src": "assets/diagrams/mathematics/probability_statistics/probability_theory_bayes_theorem_venn_diagram_set_operations.png",
+      "title": "probability_theory_bayes_theorem_venn_diagram_set_operations"
     }
   ],
   "complex-numbers": [
@@ -888,20 +888,20 @@ window.DIAGRAM_MAP = {
   ],
   "trig-identities": [
     {
-      "src": "assets/diagrams/mathematics/trigonometry/mathematics_trigonometry_trigonometric_identities_values_angle_of_depression.png",
-      "title": "mathematics_trigonometry_trigonometric_identities_values_angle_of_depression"
+      "src": "assets/diagrams/mathematics/trigonometry/trigonometric_identities_values_angle_of_depression.png",
+      "title": "trigonometric_identities_values_angle_of_depression"
     },
     {
-      "src": "assets/diagrams/mathematics/trigonometry/mathematics_trigonometry_trigonometric_identities_values_angle_of_elevation.png",
-      "title": "mathematics_trigonometry_trigonometric_identities_values_angle_of_elevation"
+      "src": "assets/diagrams/mathematics/trigonometry/trigonometric_identities_values_angle_of_elevation.png",
+      "title": "trigonometric_identities_values_angle_of_elevation"
     },
     {
-      "src": "assets/diagrams/mathematics/trigonometry/mathematics_trigonometry_trigonometric_identities_values_pi_unit_circle.png",
-      "title": "mathematics_trigonometry_trigonometric_identities_values_pi_unit_circle"
+      "src": "assets/diagrams/mathematics/trigonometry/trigonometric_identities_values_pi_unit_circle.png",
+      "title": "trigonometric_identities_values_pi_unit_circle"
     },
     {
-      "src": "assets/diagrams/mathematics/trigonometry/mathematics_trigonometry_trigonometric_identities_values_trig_ratios_table.png",
-      "title": "mathematics_trigonometry_trigonometric_identities_values_trig_ratios_table"
+      "src": "assets/diagrams/mathematics/trigonometry/trigonometric_identities_values_trig_ratios_table.png",
+      "title": "trigonometric_identities_values_trig_ratios_table"
     },
     {
       "src": "assets/diagrams/mathematics/trigonometry/trig-identities.png",
@@ -914,20 +914,20 @@ window.DIAGRAM_MAP = {
       "title": "physics-electricity-magnetism"
     },
     {
-      "src": "assets/diagrams/physics/electricity_magnetism/physics_electricity_magnetism_electricity_circuits_magnetism_dc_electric_motor.png",
-      "title": "physics_electricity_magnetism_electricity_circuits_magnetism_dc_electric_motor"
+      "src": "assets/diagrams/physics/electricity_magnetism/electricity_circuits_magnetism_dc_electric_motor.png",
+      "title": "electricity_circuits_magnetism_dc_electric_motor"
     },
     {
-      "src": "assets/diagrams/physics/electricity_magnetism/physics_electricity_magnetism_electricity_circuits_magnetism_electrical_distribution_system.png",
-      "title": "physics_electricity_magnetism_electricity_circuits_magnetism_electrical_distribution_system"
+      "src": "assets/diagrams/physics/electricity_magnetism/electricity_circuits_magnetism_electrical_distribution_system.png",
+      "title": "electricity_circuits_magnetism_electrical_distribution_system"
     },
     {
-      "src": "assets/diagrams/physics/electricity_magnetism/physics_electricity_magnetism_electricity_circuits_magnetism_series_parallel_circuits.png",
-      "title": "physics_electricity_magnetism_electricity_circuits_magnetism_series_parallel_circuits"
+      "src": "assets/diagrams/physics/electricity_magnetism/electricity_circuits_magnetism_series_parallel_circuits.png",
+      "title": "electricity_circuits_magnetism_series_parallel_circuits"
     },
     {
-      "src": "assets/diagrams/physics/electricity_magnetism/physics_electricity_magnetism_electricity_circuits_magnetism_transformer_circuit_diagram.png",
-      "title": "physics_electricity_magnetism_electricity_circuits_magnetism_transformer_circuit_diagram"
+      "src": "assets/diagrams/physics/electricity_magnetism/electricity_circuits_magnetism_transformer_circuit_diagram.png",
+      "title": "electricity_circuits_magnetism_transformer_circuit_diagram"
     }
   ],
   "syl-exercises": [
@@ -936,20 +936,20 @@ window.DIAGRAM_MAP = {
       "title": "syl-exercises"
     },
     {
-      "src": "assets/diagrams/physics/energy_gravitation/physics_energy_gravitation_work_power_energy_gravitation_classes_of_levers.png",
-      "title": "physics_energy_gravitation_work_power_energy_gravitation_classes_of_levers"
+      "src": "assets/diagrams/physics/energy_gravitation/work_power_energy_gravitation_classes_of_levers.png",
+      "title": "work_power_energy_gravitation_classes_of_levers"
     },
     {
-      "src": "assets/diagrams/physics/energy_gravitation/physics_energy_gravitation_work_power_energy_gravitation_pulley_system.png",
-      "title": "physics_energy_gravitation_work_power_energy_gravitation_pulley_system"
+      "src": "assets/diagrams/physics/energy_gravitation/work_power_energy_gravitation_pulley_system.png",
+      "title": "work_power_energy_gravitation_pulley_system"
     },
     {
-      "src": "assets/diagrams/physics/energy_gravitation/physics_energy_gravitation_work_power_energy_gravitation_types_of_pulleys.png",
-      "title": "physics_energy_gravitation_work_power_energy_gravitation_types_of_pulleys"
+      "src": "assets/diagrams/physics/energy_gravitation/work_power_energy_gravitation_types_of_pulleys.png",
+      "title": "work_power_energy_gravitation_types_of_pulleys"
     },
     {
-      "src": "assets/diagrams/physics/energy_gravitation/physics_energy_gravitation_work_power_energy_gravitation_wheel_and_axle.png",
-      "title": "physics_energy_gravitation_work_power_energy_gravitation_wheel_and_axle"
+      "src": "assets/diagrams/physics/energy_gravitation/work_power_energy_gravitation_wheel_and_axle.png",
+      "title": "work_power_energy_gravitation_wheel_and_axle"
     }
   ],
   "physics-heat": [
@@ -958,12 +958,12 @@ window.DIAGRAM_MAP = {
       "title": "physics-heat"
     },
     {
-      "src": "assets/diagrams/physics/heat_thermodynamics/physics_heat_thermodynamics_thermodynamics_heat_transfer_methods_of_heat_transfer.png",
-      "title": "physics_heat_thermodynamics_thermodynamics_heat_transfer_methods_of_heat_transfer"
+      "src": "assets/diagrams/physics/heat_thermodynamics/thermodynamics_heat_transfer_methods_of_heat_transfer.png",
+      "title": "thermodynamics_heat_transfer_methods_of_heat_transfer"
     },
     {
-      "src": "assets/diagrams/physics/heat_thermodynamics/physics_heat_thermodynamics_thermodynamics_heat_transfer_thermal_expansion_kinetic.png",
-      "title": "physics_heat_thermodynamics_thermodynamics_heat_transfer_thermal_expansion_kinetic"
+      "src": "assets/diagrams/physics/heat_thermodynamics/thermodynamics_heat_transfer_thermal_expansion_kinetic.png",
+      "title": "thermodynamics_heat_transfer_thermal_expansion_kinetic"
     }
   ],
   "newtons-laws": [
@@ -972,20 +972,20 @@ window.DIAGRAM_MAP = {
       "title": "newtons-laws"
     },
     {
-      "src": "assets/diagrams/physics/mechanics_motion/physics_mechanics_motion_newton_s_laws_of_motion_free_body_diagram.png",
-      "title": "physics_mechanics_motion_newton_s_laws_of_motion_free_body_diagram"
+      "src": "assets/diagrams/physics/mechanics_motion/newton_s_laws_of_motion_free_body_diagram.png",
+      "title": "newton_s_laws_of_motion_free_body_diagram"
     },
     {
-      "src": "assets/diagrams/physics/mechanics_motion/physics_mechanics_motion_newton_s_laws_of_motion_inclined_plane_forces.png",
-      "title": "physics_mechanics_motion_newton_s_laws_of_motion_inclined_plane_forces"
+      "src": "assets/diagrams/physics/mechanics_motion/newton_s_laws_of_motion_inclined_plane_forces.png",
+      "title": "newton_s_laws_of_motion_inclined_plane_forces"
     },
     {
-      "src": "assets/diagrams/physics/mechanics_motion/physics_mechanics_motion_newton_s_laws_of_motion_parallelogram_law_forces.png",
-      "title": "physics_mechanics_motion_newton_s_laws_of_motion_parallelogram_law_forces"
+      "src": "assets/diagrams/physics/mechanics_motion/newton_s_laws_of_motion_parallelogram_law_forces.png",
+      "title": "newton_s_laws_of_motion_parallelogram_law_forces"
     },
     {
-      "src": "assets/diagrams/physics/mechanics_motion/physics_mechanics_motion_newton_s_laws_of_motion_projectile_motion_diagram.png",
-      "title": "physics_mechanics_motion_newton_s_laws_of_motion_projectile_motion_diagram"
+      "src": "assets/diagrams/physics/mechanics_motion/newton_s_laws_of_motion_projectile_motion_diagram.png",
+      "title": "newton_s_laws_of_motion_projectile_motion_diagram"
     }
   ],
   "physics-nuclear-basics": [
@@ -994,20 +994,20 @@ window.DIAGRAM_MAP = {
       "title": "physics-nuclear-basics"
     },
     {
-      "src": "assets/diagrams/physics/modern_physics_units/physics_modern_physics_units_nuclear_physics_radioactivity_bohrs_atomic_model.png",
-      "title": "physics_modern_physics_units_nuclear_physics_radioactivity_bohrs_atomic_model"
+      "src": "assets/diagrams/physics/modern_physics_units/nuclear_physics_radioactivity_bohrs_atomic_model.png",
+      "title": "nuclear_physics_radioactivity_bohrs_atomic_model"
     },
     {
-      "src": "assets/diagrams/physics/modern_physics_units/physics_modern_physics_units_nuclear_physics_radioactivity_evolution_of_atomic_models.png",
-      "title": "physics_modern_physics_units_nuclear_physics_radioactivity_evolution_of_atomic_models"
+      "src": "assets/diagrams/physics/modern_physics_units/nuclear_physics_radioactivity_evolution_of_atomic_models.png",
+      "title": "nuclear_physics_radioactivity_evolution_of_atomic_models"
     },
     {
-      "src": "assets/diagrams/physics/modern_physics_units/physics_modern_physics_units_nuclear_physics_radioactivity_fission_and_fusion.png",
-      "title": "physics_modern_physics_units_nuclear_physics_radioactivity_fission_and_fusion"
+      "src": "assets/diagrams/physics/modern_physics_units/nuclear_physics_radioactivity_fission_and_fusion.png",
+      "title": "nuclear_physics_radioactivity_fission_and_fusion"
     },
     {
-      "src": "assets/diagrams/physics/modern_physics_units/physics_modern_physics_units_nuclear_physics_radioactivity_structure_of_atom.png",
-      "title": "physics_modern_physics_units_nuclear_physics_radioactivity_structure_of_atom"
+      "src": "assets/diagrams/physics/modern_physics_units/nuclear_physics_radioactivity_structure_of_atom.png",
+      "title": "nuclear_physics_radioactivity_structure_of_atom"
     }
   ],
   "physics-units-everyday": [
@@ -1022,20 +1022,20 @@ window.DIAGRAM_MAP = {
       "title": "reflection-refraction"
     },
     {
-      "src": "assets/diagrams/physics/optics_light/physics_optics_light_reflection_refraction_lenses_concave_mirror_object_inside_focus.png",
-      "title": "physics_optics_light_reflection_refraction_lenses_concave_mirror_object_inside_focus"
+      "src": "assets/diagrams/physics/optics_light/reflection_refraction_lenses_concave_mirror_object_inside_focus.png",
+      "title": "reflection_refraction_lenses_concave_mirror_object_inside_focus"
     },
     {
-      "src": "assets/diagrams/physics/optics_light/physics_optics_light_reflection_refraction_lenses_convex_concave_lenses.png",
-      "title": "physics_optics_light_reflection_refraction_lenses_convex_concave_lenses"
+      "src": "assets/diagrams/physics/optics_light/reflection_refraction_lenses_convex_concave_lenses.png",
+      "title": "reflection_refraction_lenses_convex_concave_lenses"
     },
     {
-      "src": "assets/diagrams/physics/optics_light/physics_optics_light_reflection_refraction_lenses_convex_mirror_ray_diagram.png",
-      "title": "physics_optics_light_reflection_refraction_lenses_convex_mirror_ray_diagram"
+      "src": "assets/diagrams/physics/optics_light/reflection_refraction_lenses_convex_mirror_ray_diagram.png",
+      "title": "reflection_refraction_lenses_convex_mirror_ray_diagram"
     },
     {
-      "src": "assets/diagrams/physics/optics_light/physics_optics_light_reflection_refraction_lenses_hypermetropia_eye_correction.png",
-      "title": "physics_optics_light_reflection_refraction_lenses_hypermetropia_eye_correction"
+      "src": "assets/diagrams/physics/optics_light/reflection_refraction_lenses_hypermetropia_eye_correction.png",
+      "title": "reflection_refraction_lenses_hypermetropia_eye_correction"
     }
   ],
   "physics-em-waves": [
@@ -1050,20 +1050,20 @@ window.DIAGRAM_MAP = {
       "title": "constitutional-bodies"
     },
     {
-      "src": "assets/diagrams/polity/advanced_polity_structures_bodies/polity_advanced_polity_structures_bodies_constitutional_non_constitutional_bodies_comptroller_auditor_general_cag.png",
-      "title": "polity_advanced_polity_structures_bodies_constitutional_non_constitutional_bodies_comptroller_auditor_general_cag"
+      "src": "assets/diagrams/polity/advanced_polity_structures_bodies/constitutional_non_constitutional_bodies_comptroller_auditor_general_cag.png",
+      "title": "constitutional_non_constitutional_bodies_comptroller_auditor_general_cag"
     },
     {
-      "src": "assets/diagrams/polity/advanced_polity_structures_bodies/polity_advanced_polity_structures_bodies_constitutional_non_constitutional_bodies_constitutional_bodies_articles.png",
-      "title": "polity_advanced_polity_structures_bodies_constitutional_non_constitutional_bodies_constitutional_bodies_articles"
+      "src": "assets/diagrams/polity/advanced_polity_structures_bodies/constitutional_non_constitutional_bodies_constitutional_bodies_articles.png",
+      "title": "constitutional_non_constitutional_bodies_constitutional_bodies_articles"
     },
     {
-      "src": "assets/diagrams/polity/advanced_polity_structures_bodies/polity_advanced_polity_structures_bodies_constitutional_non_constitutional_bodies_finance_commission.png",
-      "title": "polity_advanced_polity_structures_bodies_constitutional_non_constitutional_bodies_finance_commission"
+      "src": "assets/diagrams/polity/advanced_polity_structures_bodies/constitutional_non_constitutional_bodies_finance_commission.png",
+      "title": "constitutional_non_constitutional_bodies_finance_commission"
     },
     {
-      "src": "assets/diagrams/polity/advanced_polity_structures_bodies/polity_advanced_polity_structures_bodies_constitutional_non_constitutional_bodies_upsc_structure_composition.png",
-      "title": "polity_advanced_polity_structures_bodies_constitutional_non_constitutional_bodies_upsc_structure_composition"
+      "src": "assets/diagrams/polity/advanced_polity_structures_bodies/constitutional_non_constitutional_bodies_upsc_structure_composition.png",
+      "title": "constitutional_non_constitutional_bodies_upsc_structure_composition"
     }
   ],
   "positions-tenures": [
@@ -1074,8 +1074,8 @@ window.DIAGRAM_MAP = {
   ],
   "president": [
     {
-      "src": "assets/diagrams/polity/advanced_polity_structures_bodies/polity_advanced_polity_structures_bodies_elections_appointments_terms_of_office_vice_president_election.png",
-      "title": "polity_advanced_polity_structures_bodies_elections_appointments_terms_of_office_vice_president_election"
+      "src": "assets/diagrams/polity/advanced_polity_structures_bodies/elections_appointments_terms_of_office_vice_president_election.png",
+      "title": "elections_appointments_terms_of_office_vice_president_election"
     }
   ],
   "dpsp": [
@@ -1084,8 +1084,8 @@ window.DIAGRAM_MAP = {
       "title": "dpsp"
     },
     {
-      "src": "assets/diagrams/polity/constitutional_framework/polity_constitutional_framework_dpsp_fundamental_duties_art_36_51a_fundamental_duties_article_51a.png",
-      "title": "polity_constitutional_framework_dpsp_fundamental_duties_art_36_51a_fundamental_duties_article_51a"
+      "src": "assets/diagrams/polity/constitutional_framework/dpsp_fundamental_duties_art_36_51a_fundamental_duties_article_51a.png",
+      "title": "dpsp_fundamental_duties_art_36_51a_fundamental_duties_article_51a"
     }
   ],
   "fundamental-rights": [
@@ -1094,8 +1094,8 @@ window.DIAGRAM_MAP = {
       "title": "fundamental-rights"
     },
     {
-      "src": "assets/diagrams/polity/constitutional_framework/polity_constitutional_framework_fundamental_rights_art_12_35_constitution_fundamental_rights.png",
-      "title": "polity_constitutional_framework_fundamental_rights_art_12_35_constitution_fundamental_rights"
+      "src": "assets/diagrams/polity/constitutional_framework/fundamental_rights_art_12_35_constitution_fundamental_rights.png",
+      "title": "fundamental_rights_art_12_35_constitution_fundamental_rights"
     }
   ],
   "preamble": [
@@ -1104,8 +1104,8 @@ window.DIAGRAM_MAP = {
       "title": "preamble"
     },
     {
-      "src": "assets/diagrams/polity/constitutional_framework/polity_constitutional_framework_preamble_sources_preamble_constitution_india.png",
-      "title": "polity_constitutional_framework_preamble_sources_preamble_constitution_india"
+      "src": "assets/diagrams/polity/constitutional_framework/preamble_sources_preamble_constitution_india.png",
+      "title": "preamble_sources_preamble_constitution_india"
     }
   ],
   "important-articles": [
@@ -1128,8 +1128,8 @@ window.DIAGRAM_MAP = {
   ],
   "polity-federal-structure": [
     {
-      "src": "assets/diagrams/polity/federal_structure_election_law/polity_federal_structure_election_law_representation_of_people_act_election_commission_types_of_elections.png",
-      "title": "polity_federal_structure_election_law_representation_of_people_act_election_commission_types_of_elections"
+      "src": "assets/diagrams/polity/federal_structure_election_law/representation_of_people_act_election_commission_types_of_elections.png",
+      "title": "representation_of_people_act_election_commission_types_of_elections"
     },
     {
       "src": "assets/diagrams/polity/rajya_sabha_composition/rajya_sabha_seats_by_state.png",
@@ -1150,12 +1150,12 @@ window.DIAGRAM_MAP = {
       "title": "parliament"
     },
     {
-      "src": "assets/diagrams/polity/union_government/polity_union_government_parliament_of_india_art_79_122_legislative_process_india.png",
-      "title": "polity_union_government_parliament_of_india_art_79_122_legislative_process_india"
+      "src": "assets/diagrams/polity/union_government/parliament_of_india_art_79_122_legislative_process_india.png",
+      "title": "parliament_of_india_art_79_122_legislative_process_india"
     },
     {
-      "src": "assets/diagrams/polity/union_government/polity_union_government_parliament_of_india_art_79_122_structure_indian_parliament.png",
-      "title": "polity_union_government_parliament_of_india_art_79_122_structure_indian_parliament"
+      "src": "assets/diagrams/polity/union_government/parliament_of_india_art_79_122_structure_indian_parliament.png",
+      "title": "parliament_of_india_art_79_122_structure_indian_parliament"
     }
   ],
   "judiciary": [
@@ -1168,8 +1168,8 @@ window.DIAGRAM_MAP = {
       "title": "judiciary"
     },
     {
-      "src": "assets/diagrams/polity/union_government/polity_union_government_integrated_judiciary_sc_hc_hierarchy_of_courts.png",
-      "title": "polity_union_government_integrated_judiciary_sc_hc_hierarchy_of_courts"
+      "src": "assets/diagrams/polity/union_government/integrated_judiciary_sc_hc_hierarchy_of_courts.png",
+      "title": "integrated_judiciary_sc_hc_hierarchy_of_courts"
     }
   ],
   "goverment-executives": [
@@ -1178,12 +1178,12 @@ window.DIAGRAM_MAP = {
       "title": "goverment-executives"
     },
     {
-      "src": "assets/diagrams/polity/union_government/polity_union_government_executives_pm_cm_governor_governor_powers_qualifications.png",
-      "title": "polity_union_government_executives_pm_cm_governor_governor_powers_qualifications"
+      "src": "assets/diagrams/polity/union_government/executives_pm_cm_governor_governor_powers_qualifications.png",
+      "title": "executives_pm_cm_governor_governor_powers_qualifications"
     },
     {
-      "src": "assets/diagrams/polity/union_government/polity_union_government_executives_pm_cm_governor_structure_union_executive.png",
-      "title": "polity_union_government_executives_pm_cm_governor_structure_union_executive"
+      "src": "assets/diagrams/polity/union_government/executives_pm_cm_governor_structure_union_executive.png",
+      "title": "executives_pm_cm_governor_structure_union_executive"
     }
   ],
   "panchayati-raj": [
@@ -1192,8 +1192,8 @@ window.DIAGRAM_MAP = {
       "title": "panchayati-raj"
     },
     {
-      "src": "assets/diagrams/polity/union_government/polity_union_government_local_self_govt_panchayati_raj_panchayati_raj_municipal_corps.png",
-      "title": "polity_union_government_local_self_govt_panchayati_raj_panchayati_raj_municipal_corps"
+      "src": "assets/diagrams/polity/union_government/local_self_govt_panchayati_raj_panchayati_raj_municipal_corps.png",
+      "title": "local_self_govt_panchayati_raj_panchayati_raj_municipal_corps"
     }
   ]
 };
