@@ -3,13 +3,43 @@
 // =============================================================================
 window.CA_META = {
   "examCycle": "CDS 1/NDA 1 2027 & AFCAT 1 2027",
-  "lastRefreshed": "November 12, 2026",
+  "lastRefreshed": "November 29, 2026",
   "coverageFrom": "August 2026",
   "coverageTo": "April 2027",
   "cycleNote": "CDS/NDA Cycle: Sep 2026 — Apr 2027 | AFCAT Cycle: Aug 2026 — Jan 2027"
 };
 
 window.CA_VISITS_DATA = [
+  {
+    "visit": "PM Narendra Modi's State Visit to Manila, Philippines (ASEAN–India & East Asia Summits)",
+    "period": "November 16–17, 2026",
+    "purpose": "Participated in the ASEAN–India Summit and East Asia Summit in Manila, Philippines, reaffirming ASEAN centrality in India's Act East Policy and Indo-Pacific Oceans Initiative (IPOI).",
+    "deals": "Advanced maritime domain awareness, digital public infrastructure (UPI) integration, AITIGA FTA review, and defence-industrial partnership with ASEAN (Philippines is also the first export buyer of India's BrahMos missile)."
+  },
+  {
+    "visit": "Nepal Prime Minister Balendra Shah's State Visit to India",
+    "period": "November 22–23, 2026",
+    "purpose": "High-level bilateral summit in New Delhi under India's 'Neighbourhood First' policy to expand energy, transit, and cross-border connectivity.",
+    "deals": "Focused on cross-border hydropower transmission, digital financial connectivity, integrated check posts along the 1,751 km open border, and joint flood/river management."
+  },
+  {
+    "visit": "UNFCCC COP31 Climate Summit in Antalya, Türkiye & CCPI 2027 Release",
+    "period": "November 9–22, 2026",
+    "purpose": "UN climate negotiations in Antalya, Türkiye, which ended without an overarching cover consensus due to fossil-fuel phase-out and climate finance disputes.",
+    "deals": "India championed Big Cat Conservation (IBCA) as a nature-based climate mitigation tool and demanded a country-specific Just Transition Mechanism; CCPI 2027 ranked India 28th globally."
+  },
+  {
+    "visit": "Exercise Sea Vigil-26 (Pan-India), 12th Exercise MITRA SHAKTI (Sri Lanka) & 6th HARIMAU SHAKTI (Malaysia)",
+    "period": "November 11–30, 2026",
+    "purpose": "Large-scale coastal defence validation across India's coastline/EEZ (Nov 11–19) alongside bilateral Army/Air counter-terror drills in Maduru Oya (Nov 13–26) and Ipoh (Nov 19–30).",
+    "deals": "Sea Vigil-26 tested multi-agency post-26/11 coastal readiness ahead of TROPEX; Mitra Shakti deployed Rajputana Rifles & IAF; Harimau Shakti integrated UAS, Counter-UAS, and Manned-Unmanned Teaming (MUM-T)."
+  },
+  {
+    "visit": "MoD ₹53,866.50 Cr Next-Generation Corvettes & ₹1,976.40 Cr Barak Upgrade; INA Ezhimala & 151st NDA POPs",
+    "period": "November 18–29, 2026",
+    "purpose": "Major naval acquisition push (8 NGCs with GRSE & GSL; IAI Barak upgrade on Nov 18; Draft DAP 2026) and Presidential/RM reviews at INA Ezhimala (Nov 28), NDA Khadakwasla & DIAT Pune (Nov 29).",
+    "deals": "GRSE (5 NGCs) and GSL (3 NGCs) anchor indigenous shipbuilding; Draft DAP 2026 raises Buy (Indian-IDDM) indigenous content to 60%; President Murmu reviewed 427 INA trainees (69 women, 18 foreign)."
+  },
   {
     "visit": "DRDO Maiden Flight-Test of Long Range Land Attack Cruise Missile (LRLACM) & Tri-Service Exercises 'POORVI PRAHAR' and 'ANTARIKSHA ABHYAS 2026'",
     "period": "November 2026",
@@ -158,6 +188,46 @@ window.CA_VISITS_DATA = [
 
 window.CA_AWARDS_DATA = [
   {
+    "awardName": "Golden Peacock Award — 57th IFFI Goa 2026",
+    "categoryOfWork": "International Cinema (Best Film)",
+    "workName": "Portuguese-French drama film 'Aquí', directed by Tiago Guedes and produced by Paulo Branco (57th IFFI theme: 'Stories Without Borders'; Spain Country of Honour; Russia Partner Country)",
+    "recipient": "Tiago Guedes ('Aquí')",
+    "recipientCountry": "Portugal / France",
+    "givingCountry": "India (Ministry of I&B / NFDC, Goa — Nov 20–28, 2026)"
+  },
+  {
+    "awardName": "Indira Gandhi Prize for Peace, Disarmament and Development",
+    "categoryOfWork": "Peace, Humanitarianism & Women's Rights",
+    "workName": "Lifelong humanitarian service, conflict resolution, and advocacy for women's and children's rights globally",
+    "recipient": "Graça Machel",
+    "recipientCountry": "Mozambique",
+    "givingCountry": "India (Indira Gandhi Memorial Trust)"
+  },
+  {
+    "awardName": "75th Miss Universe 2026",
+    "categoryOfWork": "International Pageant",
+    "workName": "Crowned at the 75th Miss Universe finale in San Juan; made history as the first married woman and mother to win the crown",
+    "recipient": "Jennifer Barreto",
+    "recipientCountry": "Puerto Rico",
+    "givingCountry": "Miss Universe Organization (San Juan, Puerto Rico)"
+  },
+  {
+    "awardName": "National Gopal Ratna Awards 2026",
+    "categoryOfWork": "Animal Husbandry, Dairying & Indigenous Breeds",
+    "workName": "Conferred on National Milk Day (Nov 26) in Patna for excellence in indigenous cattle/buffalo farming, dairy cooperatives/FPOs, and Artificial Insemination",
+    "recipient": "Top Dairy Farmers, Cooperatives & AITs (incl. NER/Himalayan category)",
+    "recipientCountry": "India",
+    "givingCountry": "India (Dept. of Animal Husbandry & Dairying, Patna)"
+  },
+  {
+    "awardName": "Prince William Conservation Award 2026 & Las Vegas Indie Best Film",
+    "categoryOfWork": "Wildlife Conservation / Independent Cinema",
+    "workName": "Wildlife & nature preservation excellence (Dr. Colleen Begg) and Assamese feature 'Adishakti' winning Best Film at Las Vegas Indie Awards",
+    "recipient": "Dr. Colleen Begg / Team 'Adishakti' (Assam)",
+    "recipientCountry": "International / India",
+    "givingCountry": "Global / USA"
+  },
+  {
     "awardName": "Nobel Prize in Physiology or Medicine 2026",
     "categoryOfWork": "Physiology / Genetics",
     "workName": "Discovery of microRNA and its role in post-transcriptional gene regulation",
@@ -304,6 +374,12 @@ window.CA_AWARDS_DATA = [
 ];
 
 window.CA_FTA_DATA = [
+  {
+    "deal": "India–New Zealand Free Trade Agreement (FTA)",
+    "status": "In Force (Oct 20, 2026) & NZ Parliament Cleared (Nov 2026)",
+    "scope": "Eliminates/reduces tariffs across bilateral goods trade, establishes streamlined customs rules of origin, and rolled out expanded post-study work rights for Indian graduates on November 16, 2026.",
+    "significance": "Major Indo-Pacific trade and skilled-mobility breakthrough strengthening economic and legal/arbitration ties ('Trade with Trust')."
+  },
   {
     "deal": "India–Germany Strategic & Economic Package (7th IGC)",
     "status": "Signed October 25, 2026 (New Delhi)",
@@ -690,10 +766,73 @@ window.CA_DATES_DATA = [
     "name": "Public Service Broadcasting Day (Jan Prasaran Diwas) & World Pneumonia Day",
     "theme": "Voice of the Nation & Every Breath Counts (SAANS)",
     "significance": "Commemorates Mahatma Gandhi's only live visit and broadcast from All India Radio (New Delhi) on 12 November 1947 to Partition refugees at Kurukshetra; also birth anniversary of 'Birdman of India' Dr. Salim Ali."
+  },
+  {
+    "date": "Nov 14",
+    "name": "Children's Day (Bal Diwas) & World Diabetes Day",
+    "theme": "Diabetes and Well-Being",
+    "significance": "Marks the birth anniversary of India's 1st Prime Minister Pandit Jawaharlal Nehru (author of 'Discovery of India') and Sir Frederick Banting (co-discoverer of insulin)."
+  },
+  {
+    "date": "Nov 15",
+    "name": "Janjatiya Gaurav Divas & Jharkhand Foundation Day (28th State)",
+    "theme": "151st Birth Anniversary of Dharti Aaba Bhagwan Birsa Munda",
+    "significance": "Honours tribal freedom fighter Birsa Munda (leader of the 1899–1900 Ulgulan / Munda Rebellion leading to the Chotanagpur Tenancy Act, 1908) and the formation of Jharkhand on 15 Nov 2000; Janjatiya Gaurav Pakhwada (Nov 1–15) advanced PM-JANMAN and DAJGUA."
+  },
+  {
+    "date": "Nov 16",
+    "name": "National Press Day & International Day for Tolerance",
+    "theme": "Journalism: Populist or Responsible (PCI 2026)",
+    "significance": "Commemorates the Press Council of India (PCI) commencing work on 16 Nov 1966; PCI released the updated 2026 Norms of Journalistic Conduct addressing AI and deepfakes."
+  },
+  {
+    "date": "Nov 19",
+    "name": "World Toilet Day & Rani Lakshmibai Birth Anniversary",
+    "theme": "Safe toilets. Equal futures. (UN) | Swachh Shauchalay – Garimamay Bhavishya (India SSGB)",
+    "significance": "Ministry of Jal Shakti launched the nationwide SSGB campaign (Nov 19–Dec 10, 2026) under Swachh Bharat Mission (Grameen) to audit and upgrade community/school sanitation."
+  },
+  {
+    "date": "Nov 21",
+    "name": "World Television Day & World Fisheries Day",
+    "theme": "Sustainable Fisheries & Public Media",
+    "significance": "Proclaimed by UNGA (1996) and highlights India's Blue Revolution / Pradhan Mantri Matsya Sampada Yojana (PMMSY)."
+  },
+  {
+    "date": "Nov 26",
+    "name": "77th Constitution Day (Samvidhan Diwas) & National Milk Day",
+    "theme": "The Constitution @77: Dr. B.R. Ambedkar's Constitutional Vision and the Future of Indian Democracy",
+    "significance": "Marks adoption of India's Constitution on 26 Nov 1949 (Article 394; notified as Samvidhan Diwas in 2015) with Preamble readings in 23 languages; also marks birth anniversary of Dr. Verghese Kurien ('Father of White Revolution' / Operation Flood) with National Gopal Ratna Awards in Patna."
+  },
+  {
+    "date": "Nov 29",
+    "name": "100th Fit India Sundays on Cycle & Bhupen Hazarika Centenary Closing",
+    "theme": "Nasha Mukt Yuva for Viksit Bharat",
+    "significance": "Nationwide 100th Fit India Sundays on Cycle milestone alongside closing ceremony of Bharat Ratna Dr. Bhupen Hazarika's birth centenary celebrations in New Delhi."
   }
 ];
 
 window.CA_SPORTS_DATA = [
+  {
+    "event": "FIDE World Chess Championship 2026 (Gukesh vs. Sindarov)",
+    "winner": "Defending World Champion D. Gukesh (India) vs Challenger Javokhir Sindarov (Uzbekistan) — Locked Level After First 4 Classical Games (Heading to Game 5 on Nov 29)",
+    "country": "India vs Uzbekistan",
+    "placeHeld": "Geneva, Switzerland",
+    "period": "November–December 2026"
+  },
+  {
+    "event": "Syed Modi India International 2026 (BWF World Tour Super 300)",
+    "winner": "MS: Arnaud Merklé (France); WS: Supanida Katethong (Thailand, def. India's Tanvi Sharma); WD: Meida/Nastine (Indonesia, def. Treesa Jolly & Gayatri Gopichand)",
+    "country": "International (Hosted by India)",
+    "placeHeld": "Lucknow, Uttar Pradesh, India",
+    "period": "November 24–29, 2026"
+  },
+  {
+    "event": "100th Edition of Fit India Sundays on Cycle & Khelo India Youth Games 2026",
+    "winner": "100th Fit India Cycle Milestone ('Nasha Mukt Yuva for Viksit Bharat'); Telangana Confirmed Host for KIYG 2026 (adding Softball & Sailing)",
+    "country": "India",
+    "placeHeld": "Nationwide / Telangana",
+    "period": "November 29, 2026"
+  },
   {
     "event": "IBSF World Billiards Championship 2026",
     "winner": "Pankaj Advani (Clinched his 28th Career World Title & 7th Consecutive IBSF Billiards Crown; defeated England's Robert Hall 4–2)",

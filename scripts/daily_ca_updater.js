@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const { GoogleGenAI } = require('@google/genai');
+const stringSimilarity = require('string-similarity');
 require('dotenv').config({ path: path.join(__dirname, '..', '.env') });
 
 const GEMINI_API_KEY = (process.env.GEMINI_API_KEY || '').trim();
@@ -259,9 +260,9 @@ Only include information that can be supported by reliable, publicly available s
 Do not invent, speculate, or rely on rumors, leaks, or unverified social media posts.
 
 STRICT RULES:
-1. Generate JSON ONLY for the HIGH-EXAM-VALUE news from <NEW_RAW_FEEDS>. Ignore low-value/routine news.
+1. Generate JSON ONLY for genuinely NEW, HIGH-EXAM-VALUE events from <NEW_RAW_FEEDS> that are NOT already covered in <EXISTING_HEADLINES>. Ignore low-value/routine news and ignore historical anniversary retrospectives (e.g., 2016 demonetization anniversaries) unless a major new policy event occurred.
 2. For each selected new event, generate a new JSON object adhering EXACTLY to this strictly defined schema:
-   - "id": A unique ID (e.g., "jul-26-1")
+   - "id": A unique month-prefixed ID (e.g., "nov-2026-auto-1")
    - "topic": Category badge string (e.g., "Defence & Security")
    - "text": Executive Summary / Headline string.
    - "publicationDate": The date of the event (YYYY-MM-DD).
@@ -285,7 +286,16 @@ STRICT RULES:
       - "explanation": string
 3. Return ONLY a JSON array containing these NEW objects. Do not wrap in \`\`\`json.`;
 
+  const existingHeadlinesList = existingEntries
+    .map(e => (e.text || '').replace(/\*\*/g, '').trim())
+    .filter(Boolean)
+    .slice(0, 120);
+
   const prompt = `
+<EXISTING_HEADLINES>
+${JSON.stringify(existingHeadlinesList, null, 2)}
+</EXISTING_HEADLINES>
+
 <NEW_RAW_FEEDS>
 ${JSON.stringify(rawItems, null, 2)}
 </NEW_RAW_FEEDS>
@@ -295,13 +305,29 @@ ${JSON.stringify(rawItems, null, 2)}
   
   try {
     const rawNewEntries = await generateCurrentAffairsEntries(SYSTEM_PROMPT, prompt);
-    const seenHeadlines = new Set(existingEntries.map(e => (e.text || '').toLowerCase().trim()).filter(Boolean));
-    const newEntries = rawNewEntries.filter(item => {
-      const t = (item && item.text ? String(item.text) : '').toLowerCase().trim();
-      if (!t || seenHeadlines.has(t)) return false;
-      seenHeadlines.add(t);
-      return true;
-    });
+    const seenHeadlines = existingHeadlinesList.map(h => h.toLowerCase());
+    const monthPrefix = currentMonth.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+    const existingIds = new Set(existingEntries.map(e => e.id).filter(Boolean));
+    const batchTs = Date.now();
+    let seq = 1;
+
+    const newEntries = [];
+    for (const item of rawNewEntries) {
+      const t = (item && item.text ? String(item.text) : '').replace(/\*\*/g, '').toLowerCase().trim();
+      if (!t) continue;
+      if (/scrap rs\s*500\s*and\s*rs\s*1,000/i.test(t)) continue;
+      const isDuplicate = seenHeadlines.some(
+        existing => existing === t || stringSimilarity.compareTwoStrings(existing, t) >= 0.55
+      );
+      if (isDuplicate) continue;
+      seenHeadlines.push(t);
+      let uniqueId = `${monthPrefix}-auto-${batchTs}-${seq++}`;
+      while (existingIds.has(uniqueId)) {
+        uniqueId = `${monthPrefix}-auto-${batchTs}-${seq++}`;
+      }
+      existingIds.add(uniqueId);
+      newEntries.push({ ...item, id: uniqueId });
+    }
     
     console.log(`Successfully extracted ${newEntries.length} unique new items (${rawNewEntries.length} generated).`);
     
@@ -318,9 +344,11 @@ ${JSON.stringify(rawItems, null, 2)}
 
       const newFileContent = header + "window.CURRENT_AFFAIRS_DB = " + JSON.stringify(db, null, 2) + ";\n";
       fs.writeFileSync(dbPath, newFileContent, 'utf8');
-      const publicDbPath = path.join(__dirname, '..', 'public', 'current_affairs_db.js');
-      if (fs.existsSync(path.dirname(publicDbPath))) {
-        fs.writeFileSync(publicDbPath, newFileContent, 'utf8');
+      for (const dir of ['public', 'www']) {
+        const targetDbPath = path.join(__dirname, '..', dir, 'current_affairs_db.js');
+        if (fs.existsSync(path.dirname(targetDbPath))) {
+          fs.writeFileSync(targetDbPath, newFileContent, 'utf8');
+        }
       }
       console.log("Database updated successfully.");
     } else {

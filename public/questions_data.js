@@ -139701,7 +139701,7 @@ const CBT_EXAMS_DATABASE = [
     "exam": "CDS",
     "subject": "Current Affairs",
     "title": "CDS High-Yield Current Affairs (Nov 2026 & Strategic Sitrep)",
-    "duration": 30,
+    "duration": 45,
     "rules": {
       "correctMarks": 0.83,
       "incorrectMarks": -0.27
@@ -140098,6 +140098,201 @@ const CBT_EXAMS_DATABASE = [
         "exam": "CDS"
       },
       {
+        "question": "The 5th edition of the pan-India coastal defence exercise 'Sea Vigil-26' (November 11–19, 2026), conducted across India's coastline and EEZ in two phases (CDSRE and Sea Phase), was coordinated by which force as a precursor to TROPEX?",
+        "options": [
+          "Indian Coast Guard",
+          "Indian Navy",
+          "Border Security Force (Water Wing)",
+          "CISF Maritime Command"
+        ],
+        "correct": 1,
+        "explanation": "Exercise Sea Vigil-26 (5th edition) was coordinated by the Indian Navy alongside the Indian Coast Guard, Coastal Police, Customs, and Port Authorities ahead of TROPEX.",
+        "topicId": "bilateral-exercises",
+        "exam": "CDS"
+      },
+      {
+        "question": "The 12th edition of the India–Sri Lanka joint military exercise 'MITRA SHAKTI 2026' (November 13–26, 2026), featuring an Indian contingent led by the Rajputana Rifles alongside IAF personnel, was held at:",
+        "options": [
+          "Belagavi, Karnataka",
+          "Aundh, Pune",
+          "Army Training School, Maduru Oya, Sri Lanka",
+          "Trincomalee Naval Base, Sri Lanka"
+        ],
+        "correct": 2,
+        "explanation": "The 12th edition of Exercise MITRA SHAKTI 2026 was held from November 13 to 26, 2026 at the Army Training School in Maduru Oya, Sri Lanka.",
+        "topicId": "bilateral-exercises",
+        "exam": "CDS"
+      },
+      {
+        "question": "Exercise 'HARIMAU SHAKTI 2026' (6th edition, November 19–30, 2026), focusing on jungle counter-terrorism, Manned-Unmanned Teaming (MUM-T), and Counter-UAS operations, was conducted at Ipoh between India and which country?",
+        "options": [
+          "Indonesia",
+          "Malaysia",
+          "Vietnam",
+          "Singapore"
+        ],
+        "correct": 1,
+        "explanation": "Harimau Shakti is the bilateral Army exercise between India and Malaysia ('Harimau' means Tiger in Malay); its 6th edition was conducted at Ipoh, Malaysia.",
+        "topicId": "bilateral-exercises",
+        "exam": "CDS"
+      },
+      {
+        "question": "In November 2026, the Ministry of Defence signed contracts worth ₹53,866.50 crore for eight indigenous Next-Generation Corvettes (NGCs) for the Indian Navy. Which two shipyards were awarded these contracts?",
+        "options": [
+          "Mazagon Dock Shipbuilders (5) and Cochin Shipyard (3)",
+          "Garden Reach Shipbuilders & Engineers, GRSE (5) and Goa Shipyard Limited, GSL (3)",
+          "Hindustan Shipyard Limited (5) and L&T Kattupalli (3)",
+          "GRSE (4) and Mazagon Dock Shipbuilders (4)"
+        ],
+        "correct": 1,
+        "explanation": "GRSE Kolkata was contracted to build 5 Next-Generation Corvettes and Goa Shipyard Limited (GSL) 3 NGCs under the ₹53,866.50 crore project, alongside a ₹1,976.40 crore Barak upgrade contract with IAI on November 18, 2026.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "On November 28, 2026, President Droupadi Murmu reviewed the Autumn Term Passing Out Parade (427 trainees, including 69 women) at the Indian Naval Academy (INA). Where is INA located?",
+        "options": [
+          "Kochi, Kerala",
+          "Ezhimala, Kannur (Kerala)",
+          "Chilka, Odisha",
+          "Visakhapatnam, Andhra Pradesh"
+        ],
+        "correct": 1,
+        "explanation": "The Indian Naval Academy (INA) is located at Ezhimala in Kannur district, Kerala. On Nov 29, 2026, Raksha Mantri Rajnath Singh also reviewed the 151st Course POP at NDA Khadakwasla and addressed DIAT Pune's 15th Convocation.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "Where was the 31st UN Climate Change Conference (UNFCCC COP31) held from November 9 to 22, 2026, on whose sidelines India also ranked 28th in the Climate Change Performance Index (CCPI) 2027?",
+        "options": [
+          "Baku, Azerbaijan",
+          "Belém, Brazil",
+          "Antalya, Türkiye",
+          "Sharm el-Sheikh, Egypt"
+        ],
+        "correct": 2,
+        "explanation": "UNFCCC COP31 was hosted in Antalya, Türkiye (Nov 9–22, 2026), ending without an overarching cover consensus while India championed Big Cat Conservation and ranked 28th in CCPI 2027.",
+        "topicId": "ca-summits",
+        "exam": "CDS"
+      },
+      {
+        "question": "In November 2026, Prime Minister Narendra Modi undertook a state visit to Manila (Philippines) for the ASEAN–India and East Asia Summits, and subsequently hosted which neighbouring country's Prime Minister, Balendra Shah, in India?",
+        "options": [
+          "Bhutan",
+          "Sri Lanka",
+          "Nepal",
+          "Maldives"
+        ],
+        "correct": 2,
+        "explanation": "PM Modi visited Manila on Nov 16–17, 2026 and hosted Nepal's Prime Minister Balendra Shah on a state visit to India on Nov 22–23, 2026.",
+        "topicId": "ca-relations",
+        "exam": "CDS"
+      },
+      {
+        "question": "Which bilateral Free Trade Agreement (FTA) of India entered into force on October 20, 2026 and activated expanded post-study work rights for Indian graduates on November 16, 2026 following parliamentary clearance?",
+        "options": [
+          "India–United Kingdom FTA",
+          "India–New Zealand FTA",
+          "India–Oman CEPA",
+          "India–Canada FTA"
+        ],
+        "correct": 1,
+        "explanation": "The India–New Zealand FTA entered into force on October 20, 2026, received New Zealand Parliamentary clearance in mid-November, and activated expanded post-study work rights on November 16, 2026.",
+        "topicId": "ca-relations",
+        "exam": "CDS"
+      },
+      {
+        "question": "During India's 77th Constitution Day (Samvidhan Diwas) celebrations on November 26, 2026, who was serving as the 53rd Chief Justice of India?",
+        "options": [
+          "Justice Sanjiv Khanna",
+          "Justice B.R. Gavai",
+          "Justice Surya Kant",
+          "Justice Vikram Nath"
+        ],
+        "correct": 2,
+        "explanation": "Justice Surya Kant served as the 53rd Chief Justice of India during the 77th Constitution Day celebrations on November 26, 2026 (theme: 'The Constitution @77: Dr. B.R. Ambedkar's Constitutional Vision and the Future of Indian Democracy').",
+        "topicId": "polity-fr",
+        "exam": "CDS"
+      },
+      {
+        "question": "On November 26, 2026 (National Milk Day commemorating Dr. Verghese Kurien), the Department of Animal Husbandry and Dairying conferred the National Gopal Ratna Awards 2026 in which city?",
+        "options": [
+          "Anand, Gujarat",
+          "Patna, Bihar",
+          "Karnal, Haryana",
+          "Lucknow, Uttar Pradesh"
+        ],
+        "correct": 1,
+        "explanation": "The National Milk Day 2026 main event and National Gopal Ratna Awards 2026 ceremony were hosted in Patna, Bihar, highlighting India's world-leading 247.87 million tonnes of milk production.",
+        "topicId": "ca-awards",
+        "exam": "CDS"
+      },
+      {
+        "question": "Which campaign was launched by the Ministry of Jal Shakti on World Toilet Day (November 19, 2026) under the UN theme 'Safe toilets. Equal futures.'?",
+        "options": [
+          "Swachh Sagar, Surakshit Sagar",
+          "Swachh Shauchalay – Garimamay Bhavishya (SSGB)",
+          "Jal Jeevan – Swachh Gram Abhiyan",
+          "Har Ghar Shauchalay Mission"
+        ],
+        "correct": 1,
+        "explanation": "On World Toilet Day (Nov 19, 2026), DDWS (Ministry of Jal Shakti) launched the 'Swachh Shauchalay – Garimamay Bhavishya' (SSGB) campaign running through Human Rights Day (Dec 10, 2026).",
+        "topicId": "ca-schemes",
+        "exam": "CDS"
+      },
+      {
+        "question": "At the 57th International Film Festival of India (IFFI) held in Goa from November 20 to 28, 2026 under the theme 'Stories Without Borders', which film won the Golden Peacock Award for Best Film?",
+        "options": [
+          "Ramayana",
+          "Adishakti",
+          "Aquí (directed by Tiago Guedes)",
+          "All We Imagine as Light"
+        ],
+        "correct": 2,
+        "explanation": "The Portuguese-French drama 'Aquí', directed by Tiago Guedes, won the Golden Peacock Award for Best Film at the 57th IFFI Goa (Spain was Country of Honour; Russia was Partner Country).",
+        "topicId": "ca-awards",
+        "exam": "CDS"
+      },
+      {
+        "question": "Who was selected for the Indira Gandhi Prize for Peace, Disarmament and Development in November 2026, and who won the 75th Miss Universe 2026 crown?",
+        "options": [
+          "Graça Machel (Indira Gandhi Prize); Jennifer Barreto of Puerto Rico (Miss Universe 2026)",
+          "Michelle Bachelet (Indira Gandhi Prize); Victoria Kjær Theilvig (Miss Universe 2026)",
+          "Nihon Hidankyo (Indira Gandhi Prize); Sheynnis Palacios (Miss Universe 2026)",
+          "Ellen Johnson Sirleaf (Indira Gandhi Prize); Jennifer Barreto (Miss Universe 2026)"
+        ],
+        "correct": 0,
+        "explanation": "Mozambican humanitarian and women's rights leader Graça Machel was selected for the Indira Gandhi Prize for Peace, Disarmament and Development, while Jennifer Barreto of Puerto Rico won the 75th Miss Universe 2026 title.",
+        "topicId": "ca-awards",
+        "exam": "CDS"
+      },
+      {
+        "question": "Who is defending Indian World Champion D. Gukesh facing in the 2026 FIDE World Chess Championship match in Geneva, Switzerland, and which state was confirmed as host for the Khelo India Youth Games (KIYG) 2026?",
+        "options": [
+          "Arjun Erigaisi; Maharashtra",
+          "Javokhir Sindarov (Uzbekistan); Telangana",
+          "Ding Liren; Tamil Nadu",
+          "R. Praggnanandhaa; Karnataka"
+        ],
+        "correct": 1,
+        "explanation": "D. Gukesh is defending his FIDE World Chess Championship crown against Uzbekistan's Javokhir Sindarov in Geneva, while Telangana was finalized as the host for Khelo India Youth Games (KIYG) 2026.",
+        "topicId": "ca-sports",
+        "exam": "CDS"
+      },
+      {
+        "question": "Who was appointed Chief Economist of the Asian Development Bank (ADB) in November 2026, while Dr. Sharan Kumar Limbale was elected President of the 100th Marathi Sahitya Sammelan?",
+        "options": [
+          "Karthik Muralidharan",
+          "Sanjay Malhotra",
+          "Arvind Panagariya",
+          "Bibek Debroy"
+        ],
+        "correct": 0,
+        "explanation": "Indian-origin economist Karthik Muralidharan was appointed Chief Economist of the Asian Development Bank (ADB, HQ: Manila) in November 2026.",
+        "topicId": "ca-awards",
+        "exam": "CDS"
+      },
+      {
         "question": "In October 2026, India and China reached a landmark disengagement and patrolling agreement regarding which two friction points along the Line of Actual Control (LAC) in Eastern Ladakh?",
         "options": [
           "Galwan Valley and Pangong Tso",
@@ -140234,7 +140429,7 @@ const CBT_EXAMS_DATABASE = [
     "exam": "NDA",
     "subject": "Current Affairs",
     "title": "NDA High-Yield Current Affairs (Nov 2026 & Strategic Sitrep)",
-    "duration": 30,
+    "duration": 45,
     "rules": {
       "correctMarks": 4,
       "incorrectMarks": -1.33
@@ -140631,6 +140826,201 @@ const CBT_EXAMS_DATABASE = [
         "exam": "NDA"
       },
       {
+        "question": "The 5th edition of the pan-India coastal defence exercise 'Sea Vigil-26' (November 11–19, 2026), conducted across India's coastline and EEZ in two phases (CDSRE and Sea Phase), was coordinated by which force as a precursor to TROPEX?",
+        "options": [
+          "Indian Coast Guard",
+          "Indian Navy",
+          "Border Security Force (Water Wing)",
+          "CISF Maritime Command"
+        ],
+        "correct": 1,
+        "explanation": "Exercise Sea Vigil-26 (5th edition) was coordinated by the Indian Navy alongside the Indian Coast Guard, Coastal Police, Customs, and Port Authorities ahead of TROPEX.",
+        "topicId": "bilateral-exercises",
+        "exam": "NDA"
+      },
+      {
+        "question": "The 12th edition of the India–Sri Lanka joint military exercise 'MITRA SHAKTI 2026' (November 13–26, 2026), featuring an Indian contingent led by the Rajputana Rifles alongside IAF personnel, was held at:",
+        "options": [
+          "Belagavi, Karnataka",
+          "Aundh, Pune",
+          "Army Training School, Maduru Oya, Sri Lanka",
+          "Trincomalee Naval Base, Sri Lanka"
+        ],
+        "correct": 2,
+        "explanation": "The 12th edition of Exercise MITRA SHAKTI 2026 was held from November 13 to 26, 2026 at the Army Training School in Maduru Oya, Sri Lanka.",
+        "topicId": "bilateral-exercises",
+        "exam": "NDA"
+      },
+      {
+        "question": "Exercise 'HARIMAU SHAKTI 2026' (6th edition, November 19–30, 2026), focusing on jungle counter-terrorism, Manned-Unmanned Teaming (MUM-T), and Counter-UAS operations, was conducted at Ipoh between India and which country?",
+        "options": [
+          "Indonesia",
+          "Malaysia",
+          "Vietnam",
+          "Singapore"
+        ],
+        "correct": 1,
+        "explanation": "Harimau Shakti is the bilateral Army exercise between India and Malaysia ('Harimau' means Tiger in Malay); its 6th edition was conducted at Ipoh, Malaysia.",
+        "topicId": "bilateral-exercises",
+        "exam": "NDA"
+      },
+      {
+        "question": "In November 2026, the Ministry of Defence signed contracts worth ₹53,866.50 crore for eight indigenous Next-Generation Corvettes (NGCs) for the Indian Navy. Which two shipyards were awarded these contracts?",
+        "options": [
+          "Mazagon Dock Shipbuilders (5) and Cochin Shipyard (3)",
+          "Garden Reach Shipbuilders & Engineers, GRSE (5) and Goa Shipyard Limited, GSL (3)",
+          "Hindustan Shipyard Limited (5) and L&T Kattupalli (3)",
+          "GRSE (4) and Mazagon Dock Shipbuilders (4)"
+        ],
+        "correct": 1,
+        "explanation": "GRSE Kolkata was contracted to build 5 Next-Generation Corvettes and Goa Shipyard Limited (GSL) 3 NGCs under the ₹53,866.50 crore project, alongside a ₹1,976.40 crore Barak upgrade contract with IAI on November 18, 2026.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "On November 28, 2026, President Droupadi Murmu reviewed the Autumn Term Passing Out Parade (427 trainees, including 69 women) at the Indian Naval Academy (INA). Where is INA located?",
+        "options": [
+          "Kochi, Kerala",
+          "Ezhimala, Kannur (Kerala)",
+          "Chilka, Odisha",
+          "Visakhapatnam, Andhra Pradesh"
+        ],
+        "correct": 1,
+        "explanation": "The Indian Naval Academy (INA) is located at Ezhimala in Kannur district, Kerala. On Nov 29, 2026, Raksha Mantri Rajnath Singh also reviewed the 151st Course POP at NDA Khadakwasla and addressed DIAT Pune's 15th Convocation.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "Where was the 31st UN Climate Change Conference (UNFCCC COP31) held from November 9 to 22, 2026, on whose sidelines India also ranked 28th in the Climate Change Performance Index (CCPI) 2027?",
+        "options": [
+          "Baku, Azerbaijan",
+          "Belém, Brazil",
+          "Antalya, Türkiye",
+          "Sharm el-Sheikh, Egypt"
+        ],
+        "correct": 2,
+        "explanation": "UNFCCC COP31 was hosted in Antalya, Türkiye (Nov 9–22, 2026), ending without an overarching cover consensus while India championed Big Cat Conservation and ranked 28th in CCPI 2027.",
+        "topicId": "ca-summits",
+        "exam": "NDA"
+      },
+      {
+        "question": "In November 2026, Prime Minister Narendra Modi undertook a state visit to Manila (Philippines) for the ASEAN–India and East Asia Summits, and subsequently hosted which neighbouring country's Prime Minister, Balendra Shah, in India?",
+        "options": [
+          "Bhutan",
+          "Sri Lanka",
+          "Nepal",
+          "Maldives"
+        ],
+        "correct": 2,
+        "explanation": "PM Modi visited Manila on Nov 16–17, 2026 and hosted Nepal's Prime Minister Balendra Shah on a state visit to India on Nov 22–23, 2026.",
+        "topicId": "ca-relations",
+        "exam": "NDA"
+      },
+      {
+        "question": "Which bilateral Free Trade Agreement (FTA) of India entered into force on October 20, 2026 and activated expanded post-study work rights for Indian graduates on November 16, 2026 following parliamentary clearance?",
+        "options": [
+          "India–United Kingdom FTA",
+          "India–New Zealand FTA",
+          "India–Oman CEPA",
+          "India–Canada FTA"
+        ],
+        "correct": 1,
+        "explanation": "The India–New Zealand FTA entered into force on October 20, 2026, received New Zealand Parliamentary clearance in mid-November, and activated expanded post-study work rights on November 16, 2026.",
+        "topicId": "ca-relations",
+        "exam": "NDA"
+      },
+      {
+        "question": "During India's 77th Constitution Day (Samvidhan Diwas) celebrations on November 26, 2026, who was serving as the 53rd Chief Justice of India?",
+        "options": [
+          "Justice Sanjiv Khanna",
+          "Justice B.R. Gavai",
+          "Justice Surya Kant",
+          "Justice Vikram Nath"
+        ],
+        "correct": 2,
+        "explanation": "Justice Surya Kant served as the 53rd Chief Justice of India during the 77th Constitution Day celebrations on November 26, 2026 (theme: 'The Constitution @77: Dr. B.R. Ambedkar's Constitutional Vision and the Future of Indian Democracy').",
+        "topicId": "polity-fr",
+        "exam": "NDA"
+      },
+      {
+        "question": "On November 26, 2026 (National Milk Day commemorating Dr. Verghese Kurien), the Department of Animal Husbandry and Dairying conferred the National Gopal Ratna Awards 2026 in which city?",
+        "options": [
+          "Anand, Gujarat",
+          "Patna, Bihar",
+          "Karnal, Haryana",
+          "Lucknow, Uttar Pradesh"
+        ],
+        "correct": 1,
+        "explanation": "The National Milk Day 2026 main event and National Gopal Ratna Awards 2026 ceremony were hosted in Patna, Bihar, highlighting India's world-leading 247.87 million tonnes of milk production.",
+        "topicId": "ca-awards",
+        "exam": "NDA"
+      },
+      {
+        "question": "Which campaign was launched by the Ministry of Jal Shakti on World Toilet Day (November 19, 2026) under the UN theme 'Safe toilets. Equal futures.'?",
+        "options": [
+          "Swachh Sagar, Surakshit Sagar",
+          "Swachh Shauchalay – Garimamay Bhavishya (SSGB)",
+          "Jal Jeevan – Swachh Gram Abhiyan",
+          "Har Ghar Shauchalay Mission"
+        ],
+        "correct": 1,
+        "explanation": "On World Toilet Day (Nov 19, 2026), DDWS (Ministry of Jal Shakti) launched the 'Swachh Shauchalay – Garimamay Bhavishya' (SSGB) campaign running through Human Rights Day (Dec 10, 2026).",
+        "topicId": "ca-schemes",
+        "exam": "NDA"
+      },
+      {
+        "question": "At the 57th International Film Festival of India (IFFI) held in Goa from November 20 to 28, 2026 under the theme 'Stories Without Borders', which film won the Golden Peacock Award for Best Film?",
+        "options": [
+          "Ramayana",
+          "Adishakti",
+          "Aquí (directed by Tiago Guedes)",
+          "All We Imagine as Light"
+        ],
+        "correct": 2,
+        "explanation": "The Portuguese-French drama 'Aquí', directed by Tiago Guedes, won the Golden Peacock Award for Best Film at the 57th IFFI Goa (Spain was Country of Honour; Russia was Partner Country).",
+        "topicId": "ca-awards",
+        "exam": "NDA"
+      },
+      {
+        "question": "Who was selected for the Indira Gandhi Prize for Peace, Disarmament and Development in November 2026, and who won the 75th Miss Universe 2026 crown?",
+        "options": [
+          "Graça Machel (Indira Gandhi Prize); Jennifer Barreto of Puerto Rico (Miss Universe 2026)",
+          "Michelle Bachelet (Indira Gandhi Prize); Victoria Kjær Theilvig (Miss Universe 2026)",
+          "Nihon Hidankyo (Indira Gandhi Prize); Sheynnis Palacios (Miss Universe 2026)",
+          "Ellen Johnson Sirleaf (Indira Gandhi Prize); Jennifer Barreto (Miss Universe 2026)"
+        ],
+        "correct": 0,
+        "explanation": "Mozambican humanitarian and women's rights leader Graça Machel was selected for the Indira Gandhi Prize for Peace, Disarmament and Development, while Jennifer Barreto of Puerto Rico won the 75th Miss Universe 2026 title.",
+        "topicId": "ca-awards",
+        "exam": "NDA"
+      },
+      {
+        "question": "Who is defending Indian World Champion D. Gukesh facing in the 2026 FIDE World Chess Championship match in Geneva, Switzerland, and which state was confirmed as host for the Khelo India Youth Games (KIYG) 2026?",
+        "options": [
+          "Arjun Erigaisi; Maharashtra",
+          "Javokhir Sindarov (Uzbekistan); Telangana",
+          "Ding Liren; Tamil Nadu",
+          "R. Praggnanandhaa; Karnataka"
+        ],
+        "correct": 1,
+        "explanation": "D. Gukesh is defending his FIDE World Chess Championship crown against Uzbekistan's Javokhir Sindarov in Geneva, while Telangana was finalized as the host for Khelo India Youth Games (KIYG) 2026.",
+        "topicId": "ca-sports",
+        "exam": "NDA"
+      },
+      {
+        "question": "Who was appointed Chief Economist of the Asian Development Bank (ADB) in November 2026, while Dr. Sharan Kumar Limbale was elected President of the 100th Marathi Sahitya Sammelan?",
+        "options": [
+          "Karthik Muralidharan",
+          "Sanjay Malhotra",
+          "Arvind Panagariya",
+          "Bibek Debroy"
+        ],
+        "correct": 0,
+        "explanation": "Indian-origin economist Karthik Muralidharan was appointed Chief Economist of the Asian Development Bank (ADB, HQ: Manila) in November 2026.",
+        "topicId": "ca-awards",
+        "exam": "NDA"
+      },
+      {
         "question": "In October 2026, India and China reached a landmark disengagement and patrolling agreement regarding which two friction points along the Line of Actual Control (LAC) in Eastern Ladakh?",
         "options": [
           "Galwan Valley and Pangong Tso",
@@ -140767,7 +141157,7 @@ const CBT_EXAMS_DATABASE = [
     "exam": "AFCAT",
     "subject": "Current Affairs",
     "title": "AFCAT High-Yield Current Affairs (Nov 2026 & Strategic Sitrep)",
-    "duration": 30,
+    "duration": 45,
     "rules": {
       "correctMarks": 3,
       "incorrectMarks": -1
@@ -141160,6 +141550,201 @@ const CBT_EXAMS_DATABASE = [
         ],
         "correct": 1,
         "explanation": "November 12 marks Mahatma Gandhi's only visit to Broadcasting House, All India Radio (New Delhi) on 12 November 1947 to address displaced refugees stationed at Kurukshetra camp in Haryana.",
+        "topicId": "ca-awards",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "The 5th edition of the pan-India coastal defence exercise 'Sea Vigil-26' (November 11–19, 2026), conducted across India's coastline and EEZ in two phases (CDSRE and Sea Phase), was coordinated by which force as a precursor to TROPEX?",
+        "options": [
+          "Indian Coast Guard",
+          "Indian Navy",
+          "Border Security Force (Water Wing)",
+          "CISF Maritime Command"
+        ],
+        "correct": 1,
+        "explanation": "Exercise Sea Vigil-26 (5th edition) was coordinated by the Indian Navy alongside the Indian Coast Guard, Coastal Police, Customs, and Port Authorities ahead of TROPEX.",
+        "topicId": "bilateral-exercises",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "The 12th edition of the India–Sri Lanka joint military exercise 'MITRA SHAKTI 2026' (November 13–26, 2026), featuring an Indian contingent led by the Rajputana Rifles alongside IAF personnel, was held at:",
+        "options": [
+          "Belagavi, Karnataka",
+          "Aundh, Pune",
+          "Army Training School, Maduru Oya, Sri Lanka",
+          "Trincomalee Naval Base, Sri Lanka"
+        ],
+        "correct": 2,
+        "explanation": "The 12th edition of Exercise MITRA SHAKTI 2026 was held from November 13 to 26, 2026 at the Army Training School in Maduru Oya, Sri Lanka.",
+        "topicId": "bilateral-exercises",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Exercise 'HARIMAU SHAKTI 2026' (6th edition, November 19–30, 2026), focusing on jungle counter-terrorism, Manned-Unmanned Teaming (MUM-T), and Counter-UAS operations, was conducted at Ipoh between India and which country?",
+        "options": [
+          "Indonesia",
+          "Malaysia",
+          "Vietnam",
+          "Singapore"
+        ],
+        "correct": 1,
+        "explanation": "Harimau Shakti is the bilateral Army exercise between India and Malaysia ('Harimau' means Tiger in Malay); its 6th edition was conducted at Ipoh, Malaysia.",
+        "topicId": "bilateral-exercises",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "In November 2026, the Ministry of Defence signed contracts worth ₹53,866.50 crore for eight indigenous Next-Generation Corvettes (NGCs) for the Indian Navy. Which two shipyards were awarded these contracts?",
+        "options": [
+          "Mazagon Dock Shipbuilders (5) and Cochin Shipyard (3)",
+          "Garden Reach Shipbuilders & Engineers, GRSE (5) and Goa Shipyard Limited, GSL (3)",
+          "Hindustan Shipyard Limited (5) and L&T Kattupalli (3)",
+          "GRSE (4) and Mazagon Dock Shipbuilders (4)"
+        ],
+        "correct": 1,
+        "explanation": "GRSE Kolkata was contracted to build 5 Next-Generation Corvettes and Goa Shipyard Limited (GSL) 3 NGCs under the ₹53,866.50 crore project, alongside a ₹1,976.40 crore Barak upgrade contract with IAI on November 18, 2026.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "On November 28, 2026, President Droupadi Murmu reviewed the Autumn Term Passing Out Parade (427 trainees, including 69 women) at the Indian Naval Academy (INA). Where is INA located?",
+        "options": [
+          "Kochi, Kerala",
+          "Ezhimala, Kannur (Kerala)",
+          "Chilka, Odisha",
+          "Visakhapatnam, Andhra Pradesh"
+        ],
+        "correct": 1,
+        "explanation": "The Indian Naval Academy (INA) is located at Ezhimala in Kannur district, Kerala. On Nov 29, 2026, Raksha Mantri Rajnath Singh also reviewed the 151st Course POP at NDA Khadakwasla and addressed DIAT Pune's 15th Convocation.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Where was the 31st UN Climate Change Conference (UNFCCC COP31) held from November 9 to 22, 2026, on whose sidelines India also ranked 28th in the Climate Change Performance Index (CCPI) 2027?",
+        "options": [
+          "Baku, Azerbaijan",
+          "Belém, Brazil",
+          "Antalya, Türkiye",
+          "Sharm el-Sheikh, Egypt"
+        ],
+        "correct": 2,
+        "explanation": "UNFCCC COP31 was hosted in Antalya, Türkiye (Nov 9–22, 2026), ending without an overarching cover consensus while India championed Big Cat Conservation and ranked 28th in CCPI 2027.",
+        "topicId": "ca-summits",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "In November 2026, Prime Minister Narendra Modi undertook a state visit to Manila (Philippines) for the ASEAN–India and East Asia Summits, and subsequently hosted which neighbouring country's Prime Minister, Balendra Shah, in India?",
+        "options": [
+          "Bhutan",
+          "Sri Lanka",
+          "Nepal",
+          "Maldives"
+        ],
+        "correct": 2,
+        "explanation": "PM Modi visited Manila on Nov 16–17, 2026 and hosted Nepal's Prime Minister Balendra Shah on a state visit to India on Nov 22–23, 2026.",
+        "topicId": "ca-relations",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which bilateral Free Trade Agreement (FTA) of India entered into force on October 20, 2026 and activated expanded post-study work rights for Indian graduates on November 16, 2026 following parliamentary clearance?",
+        "options": [
+          "India–United Kingdom FTA",
+          "India–New Zealand FTA",
+          "India–Oman CEPA",
+          "India–Canada FTA"
+        ],
+        "correct": 1,
+        "explanation": "The India–New Zealand FTA entered into force on October 20, 2026, received New Zealand Parliamentary clearance in mid-November, and activated expanded post-study work rights on November 16, 2026.",
+        "topicId": "ca-relations",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "During India's 77th Constitution Day (Samvidhan Diwas) celebrations on November 26, 2026, who was serving as the 53rd Chief Justice of India?",
+        "options": [
+          "Justice Sanjiv Khanna",
+          "Justice B.R. Gavai",
+          "Justice Surya Kant",
+          "Justice Vikram Nath"
+        ],
+        "correct": 2,
+        "explanation": "Justice Surya Kant served as the 53rd Chief Justice of India during the 77th Constitution Day celebrations on November 26, 2026 (theme: 'The Constitution @77: Dr. B.R. Ambedkar's Constitutional Vision and the Future of Indian Democracy').",
+        "topicId": "polity-fr",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "On November 26, 2026 (National Milk Day commemorating Dr. Verghese Kurien), the Department of Animal Husbandry and Dairying conferred the National Gopal Ratna Awards 2026 in which city?",
+        "options": [
+          "Anand, Gujarat",
+          "Patna, Bihar",
+          "Karnal, Haryana",
+          "Lucknow, Uttar Pradesh"
+        ],
+        "correct": 1,
+        "explanation": "The National Milk Day 2026 main event and National Gopal Ratna Awards 2026 ceremony were hosted in Patna, Bihar, highlighting India's world-leading 247.87 million tonnes of milk production.",
+        "topicId": "ca-awards",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which campaign was launched by the Ministry of Jal Shakti on World Toilet Day (November 19, 2026) under the UN theme 'Safe toilets. Equal futures.'?",
+        "options": [
+          "Swachh Sagar, Surakshit Sagar",
+          "Swachh Shauchalay – Garimamay Bhavishya (SSGB)",
+          "Jal Jeevan – Swachh Gram Abhiyan",
+          "Har Ghar Shauchalay Mission"
+        ],
+        "correct": 1,
+        "explanation": "On World Toilet Day (Nov 19, 2026), DDWS (Ministry of Jal Shakti) launched the 'Swachh Shauchalay – Garimamay Bhavishya' (SSGB) campaign running through Human Rights Day (Dec 10, 2026).",
+        "topicId": "ca-schemes",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "At the 57th International Film Festival of India (IFFI) held in Goa from November 20 to 28, 2026 under the theme 'Stories Without Borders', which film won the Golden Peacock Award for Best Film?",
+        "options": [
+          "Ramayana",
+          "Adishakti",
+          "Aquí (directed by Tiago Guedes)",
+          "All We Imagine as Light"
+        ],
+        "correct": 2,
+        "explanation": "The Portuguese-French drama 'Aquí', directed by Tiago Guedes, won the Golden Peacock Award for Best Film at the 57th IFFI Goa (Spain was Country of Honour; Russia was Partner Country).",
+        "topicId": "ca-awards",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Who was selected for the Indira Gandhi Prize for Peace, Disarmament and Development in November 2026, and who won the 75th Miss Universe 2026 crown?",
+        "options": [
+          "Graça Machel (Indira Gandhi Prize); Jennifer Barreto of Puerto Rico (Miss Universe 2026)",
+          "Michelle Bachelet (Indira Gandhi Prize); Victoria Kjær Theilvig (Miss Universe 2026)",
+          "Nihon Hidankyo (Indira Gandhi Prize); Sheynnis Palacios (Miss Universe 2026)",
+          "Ellen Johnson Sirleaf (Indira Gandhi Prize); Jennifer Barreto (Miss Universe 2026)"
+        ],
+        "correct": 0,
+        "explanation": "Mozambican humanitarian and women's rights leader Graça Machel was selected for the Indira Gandhi Prize for Peace, Disarmament and Development, while Jennifer Barreto of Puerto Rico won the 75th Miss Universe 2026 title.",
+        "topicId": "ca-awards",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Who is defending Indian World Champion D. Gukesh facing in the 2026 FIDE World Chess Championship match in Geneva, Switzerland, and which state was confirmed as host for the Khelo India Youth Games (KIYG) 2026?",
+        "options": [
+          "Arjun Erigaisi; Maharashtra",
+          "Javokhir Sindarov (Uzbekistan); Telangana",
+          "Ding Liren; Tamil Nadu",
+          "R. Praggnanandhaa; Karnataka"
+        ],
+        "correct": 1,
+        "explanation": "D. Gukesh is defending his FIDE World Chess Championship crown against Uzbekistan's Javokhir Sindarov in Geneva, while Telangana was finalized as the host for Khelo India Youth Games (KIYG) 2026.",
+        "topicId": "ca-sports",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Who was appointed Chief Economist of the Asian Development Bank (ADB) in November 2026, while Dr. Sharan Kumar Limbale was elected President of the 100th Marathi Sahitya Sammelan?",
+        "options": [
+          "Karthik Muralidharan",
+          "Sanjay Malhotra",
+          "Arvind Panagariya",
+          "Bibek Debroy"
+        ],
+        "correct": 0,
+        "explanation": "Indian-origin economist Karthik Muralidharan was appointed Chief Economist of the Asian Development Bank (ADB, HQ: Manila) in November 2026.",
         "topicId": "ca-awards",
         "exam": "AFCAT"
       },

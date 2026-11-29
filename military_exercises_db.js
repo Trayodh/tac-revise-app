@@ -1198,6 +1198,146 @@ let MILITARY_EXERCISES_LIVE = {
           "Universal Vertical Launch Module (UVLM) & Mobile Articulated Launcher"
         ]
       }
+    },
+    {
+      "tier": 1,
+      "year": 2026,
+      "date": "November 11–19, 2026",
+      "exercise_name": "Sea Vigil-26",
+      "edition": "5th Edition",
+      "type": "Pan-India Coastal Defence Exercise",
+      "participant_nations": [
+        "India"
+      ],
+      "exercise_domain": [
+        "Navy",
+        "Coast Guard",
+        "Maritime Security"
+      ],
+      "location": "Entire Indian Coastline, Island Territories & Exclusive Economic Zone (EEZ)",
+      "strategic_significance": "Biennial multi-agency coastal security validation coordinated by the Indian Navy in two phases: Coastal Defence and Security Readiness Evaluation (CDSRE, Nov 11–17) and Sea Phase (Nov 18–19), serving as a precursor to TROPEX.",
+      "exam_importance": "Top-tier CDS/NDA/AFCAT/CAPF question: 5th edition of Sea Vigil (initiated 2019 post-26/11) preceding TROPEX.",
+      "units_and_hardware": {
+        "India": [
+          "Indian Navy & Indian Coast Guard",
+          "State Marine Police, Customs, CISF, Port Authorities",
+          "IMAC / NC3I Coastal Surveillance Network"
+        ]
+      }
+    },
+    {
+      "tier": 1,
+      "year": 2026,
+      "date": "November 13–26, 2026",
+      "exercise_name": "Mitra Shakti 2026",
+      "edition": "12th Edition",
+      "type": "Bilateral Joint Military Exercise",
+      "participant_nations": [
+        "India",
+        "Sri Lanka"
+      ],
+      "exercise_domain": [
+        "Army",
+        "Air"
+      ],
+      "location": "Army Training School, Maduru Oya, Sri Lanka",
+      "strategic_significance": "170-member Indian Armed Forces contingent (led by a Rajputana Rifles battalion alongside IAF personnel) rehearsed semi-urban counter-terrorism, urban patrolling, and convoy protection under Chapter VII of the UN Mandate.",
+      "exam_importance": "High-yield CDS/NDA bilateral exercise: Mitra Shakti (India–Sri Lanka Army) vs SLINEX (India–Sri Lanka Navy).",
+      "units_and_hardware": {
+        "India": [
+          "Indian Army (Rajputana Rifles Battalion)",
+          "Indian Air Force Contingent"
+        ],
+        "Sri Lanka": [
+          "Sri Lanka Army & Sri Lanka Air Force"
+        ]
+      }
+    },
+    {
+      "tier": 1,
+      "year": 2026,
+      "date": "November 19–30, 2026",
+      "exercise_name": "Harimau Shakti 2026",
+      "edition": "6th Edition",
+      "type": "Bilateral Army Exercise",
+      "participant_nations": [
+        "India",
+        "Malaysia"
+      ],
+      "exercise_domain": [
+        "Army",
+        "UAS & Counter-UAS"
+      ],
+      "location": "Ipoh, Perak, Malaysia",
+      "strategic_significance": "120 personnel each from the Indian Army and Royal Malaysian Army practising jungle and semi-urban sub-conventional operations under UN Chapter VII, with special focus on Unmanned Aerial Systems (UAS), Counter-UAS (C-UAS), Manned-Unmanned Teaming (MUM-T), and Counter-IED.",
+      "exam_importance": "Guaranteed match-the-following question: Harimau Shakti = India–Malaysia Army; Udara Shakti = India–Malaysia Air Force.",
+      "units_and_hardware": {
+        "India": [
+          "Indian Army Contingent (120 personnel)",
+          "UAS, C-UAS & MUM-T Tactical Units"
+        ],
+        "Malaysia": [
+          "Royal Malaysian Army (120 personnel)"
+        ]
+      }
+    },
+    {
+      "tier": 1,
+      "year": 2026,
+      "date": "November 2026",
+      "exercise_name": "Exercise Rahat Mitra 2026",
+      "edition": "Inaugural (1st Edition)",
+      "type": "Bilateral Tri-Services HADR Exercise",
+      "participant_nations": [
+        "India",
+        "Myanmar"
+      ],
+      "exercise_domain": [
+        "Army",
+        "Navy",
+        "Air",
+        "HADR"
+      ],
+      "location": "Chennai, Tamil Nadu, India",
+      "strategic_significance": "Inaugural India–Myanmar bilateral Tri-Services Humanitarian Assistance and Disaster Relief (HADR) exercise across land, sea, and air domains to strengthen disaster-response interoperability in the Bay of Bengal.",
+      "exam_importance": "New exercise alert for CDS/NDA/AFCAT: 1st India-Myanmar Tri-Services HADR exercise 'Rahat Mitra' in Chennai.",
+      "units_and_hardware": {
+        "India": [
+          "Indian Army, Indian Navy & Indian Air Force HADR Units"
+        ],
+        "Myanmar": [
+          "Myanmar Armed Forces HADR Delegation"
+        ]
+      }
+    },
+    {
+      "tier": 1,
+      "year": 2026,
+      "date": "November 2026",
+      "exercise_name": "8 Next-Generation Corvettes (NGC) & Barak Missile Upgrade",
+      "edition": "MoD Naval Procurement Contracts",
+      "type": "Procurement",
+      "participant_nations": [
+        "India",
+        "Israel"
+      ],
+      "exercise_domain": [
+        "Navy",
+        "Missile"
+      ],
+      "location": "GRSE Kolkata, GSL Goa & Indian Navy Fleet",
+      "strategic_significance": "MoD signed ₹53,866.50 crore contracts with GRSE (5 NGCs) and GSL (3 NGCs) for 8 indigenous Next-Generation Corvettes, plus a ₹1,976.40 crore contract with Israel Aerospace Industries (IAI, Nov 18) for Barak Point Defence Missile System upgrades.",
+      "exam_importance": "High-yield Defence Acquisitions question: 8 NGCs (5 GRSE + 3 GSL) and Barak upgrade with IAI.",
+      "units_and_hardware": {
+        "India": [
+          "Garden Reach Shipbuilders & Engineers (GRSE, Kolkata — 5 NGCs)",
+          "Goa Shipyard Limited (GSL — 3 NGCs)",
+          "Indian Navy"
+        ],
+        "Israel": [
+          "Israel Aerospace Industries (IAI — Barak Upgrade)"
+        ]
+      }
     }
   ]
 };
