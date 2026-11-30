@@ -10278,6 +10278,465 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "November 2026": [
     {
+      "id": "november-2026-auto-1796014275202-1",
+      "topic": "Economy & Finance",
+      "text": "India's Q2 GDP (July-September 2026) grows by 7.7-7.8%, prompting discussions on potential RBI rate hikes amidst inflation concerns.",
+      "publicationDate": "2026-11-30",
+      "originalSource": "CNBC TV18, News18, India Today, Business Standard, NewsBytes",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "India's Q2 FY2026-27 GDP growth estimated at 7.7-7.8%.",
+        "Strong economic expansion noted despite global headwinds.",
+        "RBI's potential monetary policy response, including interest rate hikes, to manage inflation.",
+        "Impact on stock market and overall economic sentiment.",
+        "Significance of GDP data for policy formulation."
+      ],
+      "quickSummary": "India's economy demonstrated robust growth in the second quarter of fiscal year 2026-27, with GDP expanding by an estimated 7.7-7.8%. This strong performance has led to speculation about the Reserve Bank of India's (RBI) future monetary policy, with economists suggesting potential interest rate hikes to curb inflationary pressures. The data underscores India's economic resilience and its position as a fast-growing major economy.",
+      "detailedAnalysis": "The release of India's Q2 (July-September) GDP figures for FY2026-27, showing a growth rate of 7.7-7.8%, indicates a strong economic rebound and sustained momentum. This growth is primarily driven by robust domestic demand, government capital expenditure, and a resilient services sector. However, the accompanying discussions highlight persistent inflationary concerns, which could compel the Reserve Bank of India (RBI) to consider further monetary tightening measures, such as repo rate hikes. A strong GDP print, while positive for economic sentiment, often necessitates a cautious approach from the central bank to prevent overheating and maintain price stability. The market will closely watch the upcoming RBI policy review for cues on future interest rate trajectories.",
+      "backgroundContext": "India's economy has been navigating a complex global landscape marked by geopolitical tensions, supply chain disruptions, and fluctuating commodity prices. The RBI has maintained a neutral stance on monetary policy, balancing growth support with inflation control. Previous quarters have also shown healthy growth, positioning India as one of the fastest-growing large economies. The Q2 data provides a crucial mid-year assessment of the economic health and trajectory.",
+      "strategicImportance": "High GDP growth is crucial for national development, job creation, and improving living standards. The RBI's monetary policy decisions directly influence investment, consumption, and inflation, impacting all sectors of the economy. Sustained growth enhances India's global economic standing and its ability to attract foreign investment. Managing inflation is vital for macroeconomic stability and protecting purchasing power.",
+      "staticGkConnection": "Gross Domestic Product (GDP), Monetary Policy Committee (MPC), Repo Rate, Inflation, Fiscal Year, Reserve Bank of India (RBI), National Income Accounting.",
+      "stakeholders": [
+        "Ministry of Finance",
+        "Reserve Bank of India (RBI)",
+        "NITI Aayog",
+        "Economists",
+        "Businesses (MSMEs, large corporations)",
+        "Investors",
+        "General Public"
+      ],
+      "relatedTopics": [
+        "Economic Indicators",
+        "Inflation Targeting",
+        "Monetary Policy",
+        "Fiscal Policy",
+        "Indian Economy",
+        "Financial Markets"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 90,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What was India's estimated GDP growth for Q2 FY2026-27?",
+          "Why might the RBI consider rate hikes despite strong GDP growth?"
+        ],
+        "interviewQuestions": [
+          "Discuss the current state of India's economy, highlighting key drivers of growth and challenges like inflation.",
+          "How do RBI's monetary policy decisions impact economic growth and stability?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's economic growth trajectory: Opportunities and challenges for achieving a $5 trillion economy."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "What was India's estimated GDP growth rate for the second quarter (July-September) of fiscal year 2026-27?",
+          "options": [
+            "6.5%",
+            "7.2%",
+            "7.8%",
+            "8.5%"
+          ],
+          "correct": 2,
+          "explanation": "Reports indicate India's Q2 FY2026-27 GDP growth was pegged at 7.7-7.8%."
+        },
+        {
+          "question": "A strong GDP growth rate, coupled with inflationary concerns, typically prompts the Reserve Bank of India (RBI) to consider which of the following monetary policy actions?",
+          "options": [
+            "Reducing the repo rate",
+            "Increasing the repo rate",
+            "Maintaining a dovish stance",
+            "Implementing quantitative easing"
+          ],
+          "correct": 1,
+          "explanation": "To curb inflationary pressures in a high-growth environment, the RBI often considers increasing the repo rate, making borrowing more expensive and reducing money supply."
+        },
+        {
+          "question": "Which of the following bodies is primarily responsible for formulating and implementing monetary policy in India?",
+          "options": [
+            "Ministry of Finance",
+            "NITI Aayog",
+            "Reserve Bank of India (RBI)",
+            "Securities and Exchange Board of India (SEBI)"
+          ],
+          "correct": 2,
+          "explanation": "The Reserve Bank of India (RBI) is the central bank of India and is responsible for formulating and implementing monetary policy."
+        }
+      ]
+    },
+    {
+      "id": "november-2026-auto-1796014275202-2",
+      "topic": "International Relations & Environment",
+      "text": "India and Denmark adopt a comprehensive five-year action plan to deepen bilateral ties, with a significant focus on their Green Strategic Partnership.",
+      "publicationDate": "2026-11-29",
+      "originalSource": "DW.com",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Adoption of a five-year action plan (2027-2031) between India and Denmark.",
+        "Emphasis on strengthening the Green Strategic Partnership.",
+        "Cooperation areas include renewable energy, water management, circular economy, and sustainable urban development.",
+        "Bilateral commitment to climate action and sustainable development goals.",
+        "Enhancement of overall diplomatic and economic relations."
+      ],
+      "quickSummary": "India and Denmark have formalized their commitment to enhanced bilateral cooperation by adopting a five-year action plan. This plan, effective from 2027 to 2031, is designed to significantly boost their strategic partnership, particularly focusing on the 'Green Strategic Partnership'. Key areas of collaboration include renewable energy, water resource management, circular economy principles, and sustainable urban solutions, reflecting a shared vision for climate action and sustainable development.",
+      "detailedAnalysis": "The adoption of a five-year action plan between India and Denmark signifies a structured approach to deepening their bilateral engagement. The core of this plan lies in the 'Green Strategic Partnership', which aims to leverage Danish expertise in green technologies and sustainable solutions to support India's ambitious climate and environmental goals. This includes collaboration on offshore wind energy, smart water solutions, waste-to-energy projects, and promoting circular economy models. The action plan will facilitate technology transfer, joint research and development, and policy dialogues, fostering a robust framework for sustainable growth and addressing global climate challenges.",
+      "backgroundContext": "India and Denmark established their Green Strategic Partnership in 2020, aiming to create a framework for cooperation in green and sustainable solutions. This partnership is a key component of India's broader strategy to achieve its climate targets and transition to a low-carbon economy. Denmark is a global leader in renewable energy and environmental technologies, making it a valuable partner for India.",
+      "strategicImportance": "This partnership is strategically important for India's energy security, environmental sustainability, and technological advancement. It supports India's commitments under the Paris Agreement and its goal of achieving net-zero emissions. For Denmark, it provides an opportunity to expand its green technology market and contribute to global climate action. The collaboration also strengthens India's diplomatic ties with European nations.",
+      "staticGkConnection": "Green Strategic Partnership, Renewable Energy, Sustainable Development Goals (SDGs), Paris Agreement, Bilateral Relations, Circular Economy.",
+      "stakeholders": [
+        "Ministry of External Affairs (India)",
+        "Ministry of Environment, Forest and Climate Change (India)",
+        "Ministry of New and Renewable Energy (India)",
+        "Danish Ministry of Foreign Affairs",
+        "Private Sector (both countries)",
+        "Research Institutions"
+      ],
+      "relatedTopics": [
+        "Climate Change",
+        "Energy Transition",
+        "Water Security",
+        "International Cooperation",
+        "Diplomacy"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary focus of the India-Denmark five-year action plan?",
+          "When was the Green Strategic Partnership between India and Denmark established?"
+        ],
+        "interviewQuestions": [
+          "Discuss the significance of India's 'Green Strategic Partnership' with countries like Denmark in achieving its climate goals.",
+          "What are the key areas of cooperation under this partnership?"
+        ],
+        "ssbDiscussionTopics": [
+          "The role of international partnerships in India's transition to a green economy."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "India and Denmark recently adopted a five-year action plan with a strong focus on which key area?",
+          "options": [
+            "Defence cooperation",
+            "Space exploration",
+            "Green Strategic Partnership",
+            "Cultural exchange programs"
+          ],
+          "correct": 2,
+          "explanation": "The five-year action plan between India and Denmark emphasizes elevating their Green Strategic Partnership."
+        },
+        {
+          "question": "The Green Strategic Partnership between India and Denmark was established in which year?",
+          "options": [
+            "2018",
+            "2019",
+            "2020",
+            "2021"
+          ],
+          "correct": 2,
+          "explanation": "The Green Strategic Partnership between India and Denmark was established in 2020."
+        },
+        {
+          "question": "Which of the following is NOT typically a focus area under a 'Green Strategic Partnership'?",
+          "options": [
+            "Renewable energy",
+            "Water management",
+            "Circular economy",
+            "Conventional arms trade"
+          ],
+          "correct": 3,
+          "explanation": "Conventional arms trade is not a typical focus area of a 'Green Strategic Partnership', which primarily deals with environmental and sustainable solutions."
+        }
+      ]
+    },
+    {
+      "id": "november-2026-auto-1796014275202-3",
+      "topic": "Science & Technology / Economy & Finance",
+      "text": "India's first banking humanoid robot makes its debut in Chennai, signaling a new era of AI integration in the financial sector.",
+      "publicationDate": "2026-11-25",
+      "originalSource": "Elets BFSI",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Launch of India's first banking humanoid robot.",
+        "Debut in Chennai, indicating technological advancement in the financial sector.",
+        "Integration of Artificial Intelligence (AI) and robotics in banking services.",
+        "Potential for enhanced customer experience and operational efficiency.",
+        "Impact on future of banking and employment in the sector."
+      ],
+      "quickSummary": "Chennai has witnessed the debut of India's first banking humanoid robot, marking a significant milestone in the integration of artificial intelligence and robotics within the country's financial sector. This development aims to revolutionize customer service and operational efficiency in banks, offering a glimpse into the future of automated banking. The humanoid is expected to assist with routine inquiries, transactions, and provide personalized services, enhancing the overall banking experience.",
+      "detailedAnalysis": "The introduction of India's first banking humanoid in Chennai represents a leap forward in the adoption of advanced technologies in the financial services industry. These humanoids, powered by sophisticated AI algorithms, are designed to interact with customers, answer queries, guide them through banking processes, and potentially even perform basic transactions. The benefits include 24/7 availability, reduced waiting times, and consistent service delivery. However, challenges such as data security, ethical considerations, and the impact on human employment in the banking sector will need to be carefully addressed as this technology scales. This move aligns with the broader trend of digital transformation in Indian banking.",
+      "backgroundContext": "India has been rapidly adopting digital technologies in its financial sector, from UPI to digital banking platforms. The government's 'Digital India' initiative and the RBI's focus on financial inclusion through technology have paved the way for such innovations. Globally, humanoid robots are being explored in various service industries, and their entry into banking signifies a maturing technological landscape in India.",
+      "strategicImportance": "This development is strategically important for India's position as a technology-driven economy. It showcases indigenous innovation capabilities and the potential for AI to transform critical sectors. For the banking industry, it offers a competitive edge, improved customer satisfaction, and cost efficiencies. It also raises important policy questions regarding automation, skill development, and the future of work.",
+      "staticGkConnection": "Artificial Intelligence (AI), Robotics, Financial Technology (FinTech), Digital India, Banking Sector Reforms, Customer Service Automation.",
+      "stakeholders": [
+        "Reserve Bank of India (RBI)",
+        "Commercial Banks",
+        "FinTech Companies",
+        "AI Developers",
+        "Customers",
+        "Bank Employees",
+        "Ministry of Electronics and Information Technology"
+      ],
+      "relatedTopics": [
+        "Digital Banking",
+        "Automation",
+        "Machine Learning",
+        "Human-Robot Interaction",
+        "Financial Inclusion"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 80,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Where did India's first banking humanoid make its debut?",
+          "What are the potential benefits of using humanoids in banking?"
+        ],
+        "interviewQuestions": [
+          "Discuss the implications of AI and robotics on the Indian financial sector, considering both opportunities and challenges.",
+          "How can India balance technological advancement with employment concerns in banking?"
+        ],
+        "ssbDiscussionTopics": [
+          "The future of work in an AI-driven economy: Are we prepared for widespread automation?"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "India's first banking humanoid robot was recently launched in which city?",
+          "options": [
+            "Mumbai",
+            "Bengaluru",
+            "Chennai",
+            "Hyderabad"
+          ],
+          "correct": 2,
+          "explanation": "India's first banking humanoid robot made its debut in Chennai."
+        },
+        {
+          "question": "The introduction of banking humanoids primarily leverages which advanced technology?",
+          "options": [
+            "Biotechnology",
+            "Nanotechnology",
+            "Artificial Intelligence (AI)",
+            "Quantum Computing"
+          ],
+          "correct": 2,
+          "explanation": "Banking humanoids are powered by Artificial Intelligence (AI) and robotics."
+        },
+        {
+          "question": "Which of the following is a potential benefit of integrating humanoids in banking services?",
+          "options": [
+            "Increased human employment",
+            "Reduced operational efficiency",
+            "24/7 customer service availability",
+            "Decreased data security"
+          ],
+          "correct": 2,
+          "explanation": "Humanoids can provide 24/7 customer service, enhancing availability and efficiency."
+        }
+      ]
+    },
+    {
+      "id": "november-2026-auto-1796014275202-4",
+      "topic": "Environment & Ecology / Disaster Management",
+      "text": "A new report reveals India experienced extreme climate events on 92% of days in 2026, highlighting escalating climate vulnerability.",
+      "publicationDate": "2026-11-30",
+      "originalSource": "India Today",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Report indicating extreme climate events on 92% of days in India during 2026.",
+        "Highlights increasing climate vulnerability and frequency of extreme weather.",
+        "Implications for agriculture, infrastructure, public health, and economy.",
+        "Urgency for enhanced climate adaptation and mitigation strategies.",
+        "Connection to global climate change trends and COP discussions."
+      ],
+      "quickSummary": "A recent report has unveiled a stark reality for India in 2026, indicating that the country was affected by extreme climate events on an alarming 92% of its days. This finding underscores India's escalating vulnerability to climate change, manifesting as heatwaves, heavy rainfall, droughts, and cyclones. The report emphasizes the urgent need for robust climate adaptation and mitigation strategies to protect lives, livelihoods, and critical infrastructure from these increasingly frequent and intense weather phenomena.",
+      "detailedAnalysis": "The revelation that India experienced extreme climate events on 92% of days in 2026 is a critical indicator of the accelerating impact of climate change. This includes a wide spectrum of phenomena such as prolonged heatwaves, unseasonal heavy rainfall leading to floods, extended dry spells causing droughts, and intensified cyclonic activity. The consequences are far-reaching, affecting agricultural productivity, water security, public health (e.g., heat-related illnesses, vector-borne diseases), and economic stability. The report serves as a wake-up call for policymakers to fast-track the implementation of climate resilience measures, invest in early warning systems, and integrate climate considerations into all developmental planning. It also reinforces India's stance in international climate negotiations for greater climate finance and technology transfer.",
+      "backgroundContext": "India is highly susceptible to climate change due to its diverse geography, large population, and reliance on climate-sensitive sectors like agriculture. The frequency and intensity of extreme weather events have been on the rise globally, and India has consistently been ranked among the most affected countries. This report provides concrete data for the year 2026, reinforcing previous observations and projections.",
+      "strategicImportance": "This data has profound strategic importance for national security, economic planning, and disaster management. It necessitates a re-evaluation of infrastructure development, agricultural practices, and public health systems. Addressing climate vulnerability is crucial for sustainable development and protecting the most marginalized communities. It also strengthens India's advocacy for climate justice and common but differentiated responsibilities in global forums.",
+      "staticGkConnection": "Climate Change, Extreme Weather Events, Disaster Management, National Disaster Management Authority (NDMA), Paris Agreement, Climate Adaptation, Climate Mitigation, Indian Monsoon.",
+      "stakeholders": [
+        "Ministry of Environment, Forest and Climate Change",
+        "India Meteorological Department (IMD)",
+        "National Disaster Management Authority (NDMA)",
+        "Ministry of Agriculture",
+        "State Governments",
+        "Farmers",
+        "Coastal Communities",
+        "Urban Planners"
+      ],
+      "relatedTopics": [
+        "Global Warming",
+        "Environmental Policy",
+        "Sustainable Development",
+        "Public Health",
+        "Food Security",
+        "Water Scarcity"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 95,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What percentage of days in 2026 did India experience extreme climate events, according to a recent report?",
+          "Name two sectors significantly impacted by extreme climate events in India."
+        ],
+        "interviewQuestions": [
+          "Discuss the socio-economic implications of increasing extreme climate events in India.",
+          "What measures can India take to enhance its climate resilience?"
+        ],
+        "ssbDiscussionTopics": [
+          "Climate Change as a National Security Threat: India's Preparedness and Response."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "According to a recent report, India experienced extreme climate events on what percentage of days in 2026?",
+          "options": [
+            "50%",
+            "75%",
+            "92%",
+            "100%"
+          ],
+          "correct": 2,
+          "explanation": "A new report revealed India was hit by extreme climate on 92% of days in 2026."
+        },
+        {
+          "question": "Which of the following is NOT typically considered an extreme climate event?",
+          "options": [
+            "Heatwaves",
+            "Heavy rainfall",
+            "Mild winter temperatures",
+            "Cyclones"
+          ],
+          "correct": 2,
+          "explanation": "Mild winter temperatures are not typically classified as an extreme climate event, unlike heatwaves, heavy rainfall, or cyclones."
+        },
+        {
+          "question": "The increasing frequency of extreme climate events in India primarily highlights the country's escalating:",
+          "options": [
+            "Economic growth",
+            "Technological advancement",
+            "Climate vulnerability",
+            "Cultural diversity"
+          ],
+          "correct": 2,
+          "explanation": "The increasing frequency of extreme climate events highlights India's escalating climate vulnerability."
+        }
+      ]
+    },
+    {
+      "id": "november-2026-auto-1796014275202-5",
+      "topic": "Economy & Governance",
+      "text": "Prime Minister Narendra Modi pitches for shifting India's fiscal year at a NITI Aayog meeting, reigniting debate on calendar alignment.",
+      "publicationDate": "2026-11-17",
+      "originalSource": "Elets BFSI",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "PM Modi's proposal to shift India's fiscal year.",
+        "Discussion held at a NITI Aayog meeting.",
+        "Potential alignment with the calendar year (January-December).",
+        "Implications for budgeting, economic data collection, and monsoon cycle.",
+        "Reignites a long-standing debate on fiscal year reform."
+      ],
+      "quickSummary": "Prime Minister Narendra Modi has once again advocated for a change in India's fiscal year, proposing the shift at a recent NITI Aayog meeting. This move aims to align the financial year with the calendar year (January-December), a change that has been debated for decades. Proponents argue it would better synchronize with the monsoon cycle, agricultural patterns, and global financial practices, potentially leading to more accurate budgeting and economic forecasting.",
+      "detailedAnalysis": "PM Modi's renewed push to change India's fiscal year from the current April-March cycle to a January-December cycle at the NITI Aayog meeting brings a significant economic and administrative reform back into focus. The primary arguments for this shift include better alignment with the agricultural crop cycle, as the monsoon season (June-September) significantly impacts India's agrarian economy, allowing for more accurate budget projections. It would also synchronize India's financial reporting with major global economies, simplifying international comparisons and investment decisions. However, the transition would involve massive administrative and legislative changes, including amendments to tax laws, company acts, and budgeting processes, requiring careful planning and execution to avoid disruption.",
+      "backgroundContext": "The idea of changing India's fiscal year has been discussed for decades. Various committees, including the Shankar Acharya Committee (2016), have examined this issue. The current April-March fiscal year was adopted in 1867 to align with the British government's financial year. Many countries, including the US, Canada, and Japan, use a different fiscal year, while a large number follow the calendar year.",
+      "strategicImportance": "A shift in the fiscal year has profound strategic implications for India's economic governance. It could lead to more realistic budgeting, especially for the agriculture sector, and improve the accuracy of economic data. Better alignment with global practices could enhance India's ease of doing business and attract foreign investment. However, the transition management itself is a strategic challenge requiring careful coordination across all government departments and the private sector.",
+      "staticGkConnection": "Fiscal Year, NITI Aayog, Budget, Economic Survey, Monsoon, Agricultural Cycle, Tax Laws, Administrative Reforms.",
+      "stakeholders": [
+        "Prime Minister's Office (PMO)",
+        "NITI Aayog",
+        "Ministry of Finance",
+        "Reserve Bank of India (RBI)",
+        "Ministry of Agriculture",
+        "State Governments",
+        "Businesses",
+        "Taxpayers",
+        "Economists"
+      ],
+      "relatedTopics": [
+        "Economic Reforms",
+        "Public Finance",
+        "Governance",
+        "Agricultural Economy",
+        "International Economic Relations"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 92,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What change did PM Modi propose regarding India's fiscal year?",
+          "What is one major argument in favor of shifting the fiscal year to January-December?"
+        ],
+        "interviewQuestions": [
+          "Discuss the pros and cons of shifting India's fiscal year from April-March to January-December.",
+          "What administrative challenges would such a transition entail?"
+        ],
+        "ssbDiscussionTopics": [
+          "Reforming India's economic calendar: A necessary step for growth or an administrative nightmare?"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Prime Minister Narendra Modi recently proposed shifting India's fiscal year at a meeting of which organization?",
+          "options": [
+            "Reserve Bank of India (RBI)",
+            "Ministry of Finance",
+            "NITI Aayog",
+            "Parliamentary Standing Committee"
+          ],
+          "correct": 2,
+          "explanation": "PM Modi pitched for shifting India's fiscal year at a NITI Aayog meeting."
+        },
+        {
+          "question": "The current fiscal year in India runs from:",
+          "options": [
+            "January 1 to December 31",
+            "April 1 to March 31",
+            "July 1 to June 30",
+            "October 1 to September 30"
+          ],
+          "correct": 1,
+          "explanation": "The current fiscal year in India runs from April 1 to March 31."
+        },
+        {
+          "question": "A key argument for aligning India's fiscal year with the calendar year is better synchronization with which of the following?",
+          "options": [
+            "Industrial production cycles",
+            "Monsoon and agricultural patterns",
+            "Global stock market trends",
+            "Educational academic sessions"
+          ],
+          "correct": 1,
+          "explanation": "A major argument for the shift is better alignment with the monsoon cycle and agricultural patterns, which significantly impact India's economy."
+        }
+      ]
+    },
+    {
       "id": "november-2026-auto-1795981238392-1",
       "topic": "Defence & Security",
       "text": "Inaugural India–Myanmar Bilateral Tri-Services HADR Exercise ‘Rahat Mitra’ Concludes at Chennai.",
