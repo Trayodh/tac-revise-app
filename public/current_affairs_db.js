@@ -29763,6 +29763,84 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796248529648-1",
+      "topic": "Defence & Security",
+      "text": "Defence Acquisition Council (DAC) clears major defence acquisition proposals worth Rs 1.10 lakh crore to boost indigenous military capabilities and modernization.",
+      "publicationDate": "2026-12-02",
+      "originalSource": "DD News / PIB",
+      "relatedOfficialDocuments": "DAC Clearance Notification December 2026",
+      "upscHighlights": [
+        "DAC cleared capital acquisition proposals worth Rs 1.10 lakh crore under 'Buy (Indian-IDDM)' and 'Buy (Indian)' categories.",
+        "Focus remains heavily on indigenous design, development, and manufacturing (IDDM) to fulfill the vision of Aatmanirbharta.",
+        "Enhances the combat readiness of the Indian Army, Navy, and Air Force through induction of state-of-the-art platforms.",
+        "Aligns with long-term strategic preparedness against evolving multi-domain security challenges along India's borders."
+      ],
+      "quickSummary": "The Defence Acquisition Council (DAC), chaired by the Defence Minister, has cleared capital acquisition proposals worth Rs 1.10 lakh crore. This major push aims to strengthen the operational capabilities of the Indian Armed Forces through indigenous procurement, reinforcing the policy of defense self-reliance (Aatmanirbharta).",
+      "detailedAnalysis": "The clearance of Rs 1.10 lakh crore worth of defence acquisition proposals by the DAC marks a critical milestone in India's military modernization journey. In an era defined by rapid technological disruptions and hybrid warfare, these acquisitions prioritize domestic manufacturing under the 'Make in India' framework, specifically targeting 'Buy (Indian-IDDM)' categories. By channeling funds into indigenous platforms, sensors, and weapon systems, the Ministry of Defence seeks to insulate India's supply chains from external geopolitical shocks while building a robust domestic defence industrial ecosystem involving PSUs, MSMEs, and private sector startups.",
+      "backgroundContext": "The Defence Acquisition Council is the apex decision-making body in the Ministry of Defence for deciding on new policies and capital acquisitions for the three services and the Indian Coast Guard. Regular high-value clearances are part of India's ongoing transition from a major arms importer to a net defence exporter.",
+      "strategicImportance": "Reduces strategic vulnerability arising from external dependency on military hardware, strengthens deterrence along contested borders, and cements India's defense manufacturing base as a pillar of national power.",
+      "staticGkConnection": "The Defence Acquisition Council (DAC) is headed by the Raksha Mantri (Defence Minister). It was formed after the Group of Ministers recommendations on 'Reforming the National Security System' in 2001, following the Kargil War.",
+      "stakeholders": [
+        "Ministry of Defence",
+        "Defence Acquisition Council (DAC)",
+        "Indian Army",
+        "Indian Navy",
+        "Indian Air Force",
+        "Domestic Defence Industry (DRDO, DPSUs, Private Sector)"
+      ],
+      "relatedTopics": [
+        "Defence Procurement Procedure (DPP)",
+        "Aatmanirbhar Bharat in Defence",
+        "Capital Acquisitions",
+        "Make in India"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 92,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary objective of the Defence Acquisition Council (DAC) clearances under the IDDM category?",
+          "Name the apex body responsible for approving capital acquisitions for the Indian Armed Forces."
+        ],
+        "interviewQuestions": [
+          "How does indigenous defence manufacturing contribute to India's strategic autonomy?",
+          "What are the major challenges faced by domestic private players in India's defence manufacturing sector?"
+        ],
+        "ssbDiscussionTopics": [
+          "Aatmanirbharta in Defence: Myth vs Reality",
+          "Balancing import of critical military technology with indigenous R&D"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which body is the apex decision-making authority in the Ministry of Defence for clearing capital acquisitions for the Armed Forces?",
+          "options": [
+            "Defence Research and Development Organisation (DRDO)",
+            "Defence Acquisition Council (DAC)",
+            "Integrated Defence Staff (IDS)",
+            "Department of Military Affairs (DMA)"
+          ],
+          "correct": 1,
+          "explanation": "The Defence Acquisition Council (DAC) is the highest decision-making body in the Ministry of Defence regarding capital acquisition policy and approvals for the Indian Armed Forces."
+        },
+        {
+          "question": "In the context of Indian defence procurement, what does the acronym IDDM stand for?",
+          "options": [
+            "Indigenously Developed, Designed and Manufactured",
+            "Internationally Distributed Defence Mechanism",
+            "Industrial Development and Defence Modernization",
+            "Integrated Digital Defence Management"
+          ],
+          "correct": 0,
+          "explanation": "IDDM stands for Indigenously Designed, Developed and Manufactured, which forms the topmost priority category under India's Defence Acquisition Procedure (DAP)."
+        }
+      ]
+    },
+    {
       "id": "december-2026-auto-1796204296327-1",
       "topic": "Defence & Security",
       "text": "Raksha Mantri and Chief Minister of Uttar Pradesh jointly inaugurate the ‘Nausena Shaurya Vatika’ in Lucknow, celebrating naval heritage and inspiring youth.",
