@@ -29760,5 +29760,223 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#7c3aed",
       "subtopic": "International Relations, Economy"
     }
+  ],
+  "December 2026": [
+    {
+      "id": "december-2026-auto-1796204296327-1",
+      "topic": "Defence & Security",
+      "text": "Raksha Mantri and Chief Minister of Uttar Pradesh jointly inaugurate the ‘Nausena Shaurya Vatika’ in Lucknow, celebrating naval heritage and inspiring youth.",
+      "publicationDate": "2026-12-01",
+      "originalSource": "PIB",
+      "relatedOfficialDocuments": "MoD Press Release - Nausena Shaurya Vatika Inauguration",
+      "upscHighlights": [
+        "Inaugurated in Lucknow, Uttar Pradesh by top dignitaries.",
+        "Aims to showcase maritime heritage and naval valor to the hinterland.",
+        "Reinforces civil-military synergy and awareness about the Indian Navy.",
+        "Part of ongoing outreach programs to inspire youth toward defence careers."
+      ],
+      "quickSummary": "The Raksha Mantri and Uttar Pradesh Chief Minister inaugurated the 'Nausena Shaurya Vatika' in Lucknow on December 1, 2026. The installation is designed to highlight the glorious history, valor, and technological evolution of the Indian Navy, promoting maritime consciousness within India's heartland.",
+      "detailedAnalysis": "The establishment of 'Nausena Shaurya Vatika' in Lucknow represents a strategic shift towards increasing defence awareness and maritime consciousness away from India's coastal regions. Historically, India's naval history has been predominantly appreciated in coastal states. By bringing naval heritage monuments into major inland urban centers like Lucknow, the Ministry of Defence aims to foster deeper national integration, inspire youth to join the armed forces, and pay homage to naval personnel's sacrifices.",
+      "backgroundContext": "The Indian Navy has been actively pursuing outreach initiatives under its 'Outreach to Hinterland' campaign to ensure that young citizens across all states understand the critical role of maritime security in national economic growth and sovereignty.",
+      "strategicImportance": "Builds psychological and cultural connect with maritime security across non-coastal states, essential for a nation with extensive peninsular interests and a growing blue-water navy.",
+      "staticGkConnection": "Indian Navy Commands: Western Naval Command (Mumbai), Eastern Naval Command (Visakhapatnam), Southern Naval Command (Kochi). Current Chief of Naval Staff.",
+      "stakeholders": [
+        "Ministry of Defence",
+        "Government of Uttar Pradesh",
+        "Indian Navy"
+      ],
+      "relatedTopics": [
+        "Nausena Shaurya Vatika",
+        "Indian Navy Maritime Heritage",
+        "Defence Outreach Programs"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Where was the 'Nausena Shaurya Vatika' recently inaugurated?",
+          "What is the primary objective of establishing defence vatikas in inland cities?"
+        ],
+        "interviewQuestions": [
+          "Why is it important to propagate maritime consciousness in non-coastal states of India?"
+        ],
+        "ssbDiscussionTopics": [
+          "Civil-military integration and instilling national security consciousness among the youth."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The 'Nausena Shaurya Vatika' was recently inaugurated in which of the following cities?",
+          "options": [
+            "New Delhi",
+            "Lucknow",
+            "Visakhapatnam",
+            "Kochi"
+          ],
+          "correct": 1,
+          "explanation": "The Nausena Shaurya Vatika was inaugurated by the Raksha Mantri and the Chief Minister of Uttar Pradesh in Lucknow."
+        },
+        {
+          "question": "What is the primary purpose of setting up naval galleries and vatikas in inland cities like Lucknow?",
+          "options": [
+            "To establish new naval shipyards",
+            "To promote maritime consciousness and inspire youth towards naval careers in non-coastal areas",
+            "To station reserve naval troops for land security",
+            "To conduct joint army-navy amphibious exercises inland"
+          ],
+          "correct": 1,
+          "explanation": "Inland installations like Nausena Shaurya Vatika aim to build maritime consciousness and inspire youth in non-coastal regions regarding India's naval history and defence."
+        }
+      ]
+    },
+    {
+      "id": "december-2026-auto-1796204296327-2",
+      "topic": "Science & Technology",
+      "text": "ISRO successfully completes the Integrated Air Drop Test (IADT-02) as a vital milestone for the indigenous Gaganyaan Human Spaceflight Mission.",
+      "publicationDate": "2026-11-30",
+      "originalSource": "ISRO / PIB",
+      "relatedOfficialDocuments": "Gaganyaan Programme Mission Updates",
+      "upscHighlights": [
+        "Successfully completed Integrated Air Drop Test (IADT-02).",
+        "Tests parachute deployment system and deceleration mechanics for crew module recovery.",
+        "Crucial validation step for the upcoming Gaganyaan human spaceflight mission.",
+        "Demonstrates indigenous capability in complex crew safety systems."
+      ],
+      "quickSummary": "ISRO achieved a significant milestone for the Gaganyaan human spaceflight mission with the successful execution of the Integrated Air Drop Test (IADT-02). The test rigorously evaluated the performance of parachute-based deceleration systems designed to safely land the crew module back on Earth.",
+      "detailedAnalysis": "The Integrated Air Drop Test is an essential sequence in validating the Crew Module Recovery System (CMRS). For a human-rated space mission like Gaganyaan, ensuring the absolute reliability of parachutes and pyrotechnic release systems under varying atmospheric conditions is paramount. IADT-02 tested extreme scenarios of deployment, verifying structural integrity and aerodynamic stability during descent.",
+      "backgroundContext": "Gaganyaan is India's maiden human spaceflight mission aiming to send a crew to low Earth orbit and safely return them. Testing recovery systems via drop tests from helicopters or transport aircraft is a standard pre-requisite before uncrewed and crewed orbital flights.",
+      "strategicImportance": "Validates critical human-rated safety architecture, demonstrating India's technological maturity in autonomous crew recovery and crewed space flight capabilities.",
+      "staticGkConnection": "ISRO Chairman: S. Somanath (or current leadership). Headquarters: Bengaluru. Gaganyaan Launch Vehicle: LVM3 (GSLV Mk III).",
+      "stakeholders": [
+        "ISRO",
+        "Department of Space",
+        "Indian Air Force"
+      ],
+      "relatedTopics": [
+        "Gaganyaan Mission",
+        "Integrated Air Drop Test (IADT)",
+        "Crew Module Recovery System"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 90,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary objective of ISRO's IADT test series under the Gaganyaan mission?",
+          "Which launch vehicle is designated for India's Gaganyaan human spaceflight mission?"
+        ],
+        "interviewQuestions": [
+          "Discuss the technological challenges involved in developing indigenous human-rated space flight systems for India."
+        ],
+        "ssbDiscussionTopics": [
+          "India's emergence as a premier space power and the strategic implications of crewed space programs."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "In the context of ISRO's Gaganyaan mission, what does IADT stand for?",
+          "options": [
+            "International Atmospheric Descent Test",
+            "Integrated Air Drop Test",
+            "Ignition and Aerodynamic Deceleration Technology",
+            "Inertial Autonomous Descent Trajectory"
+          ],
+          "correct": 1,
+          "explanation": "IADT stands for Integrated Air Drop Test, which evaluates parachute deployment and crew module recovery systems."
+        },
+        {
+          "question": "Which launch vehicle is configured to carry India's Gaganyaan human spaceflight mission?",
+          "options": [
+            "PSLV-C50",
+            "SSLV-D2",
+            "LVM3 (GSLV Mk III)",
+            "Rlv-TD"
+          ],
+          "correct": 2,
+          "explanation": "LVM3 (Launch Vehicle Mark 3) has been human-rated and designated as the launch vehicle for the Gaganyaan mission."
+        }
+      ]
+    },
+    {
+      "id": "december-2026-auto-1796204296327-3",
+      "topic": "Economy & Banking",
+      "text": "India's Q2 GDP growth surges to 7.9%, surpassing RBI forecasts, driven robustly by manufacturing, construction, and export sectors.",
+      "publicationDate": "2026-11-30",
+      "originalSource": "Ministry of Statistics and Programme Implementation (MoSPI)",
+      "relatedOfficialDocuments": "Quarterly National Accounts Q2 FY2026-27",
+      "upscHighlights": [
+        "India's Q2 GDP growth recorded at a robust 7.9%.",
+        "Outpaced Reserve Bank of India (RBI) forecasts and market expectations.",
+        "Growth primarily spearheaded by manufacturing, construction, and resilient exports.",
+        "Ignites debates on potential monetary policy tightening and repo rate adjustments."
+      ],
+      "quickSummary": "India's economy registered a stellar growth rate of 7.9% in the July-September quarter (Q2), outperforming RBI projections. The momentum was largely sustained by strong performance across manufacturing lines, construction activity, and expanding merchandise exports, positioning India as one of the fastest-growing major economies amidst global uncertainties.",
+      "detailedAnalysis": "The Q2 GDP print of 7.9% underlines strong domestic economic fundamentals. Manufacturing and construction sectors showed double-digit or near double-digit resilience, pointing towards high capital expenditure multiplier effects from public infrastructure spending. However, this high growth combined with sticky inflation expectations has sparked intense discourse regarding whether the Monetary Policy Committee (MPC) will opt for rate hikes to preempt inflationary overheating.",
+      "backgroundContext": "Quarterly GDP estimates are released by the National Statistical Office (NSO), MoSPI. Managing growth-inflation trade-offs remains a central pillar of India's macroeconomic management in a volatile global trade environment.",
+      "strategicImportance": "Economic resilience acts as the bedrock for national security funding, indigenous defence manufacturing investments, and geopolitical leverage.",
+      "staticGkConnection": "Components of GDP (Expenditure vs Output method), functions of RBI MPC, CPI vs WPI inflation metrics.",
+      "stakeholders": [
+        "Ministry of Finance",
+        "Reserve Bank of India",
+        "National Statistical Office (NSO)"
+      ],
+      "relatedTopics": [
+        "India GDP Growth Q2",
+        "RBI Monetary Policy",
+        "Macroeconomic Indicators"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which organization computes and releases quarterly GDP data in India?",
+          "What key sectors drove India's robust GDP growth in Q2 of FY 2026-27?"
+        ],
+        "interviewQuestions": [
+          "How does high GDP growth complicate the central bank's task of managing inflation?"
+        ],
+        "ssbDiscussionTopics": [
+          "Balancing high economic growth with equitable income distribution and inflation control."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which government body is responsible for releasing the National Accounts and quarterly GDP statistics in India?",
+          "options": [
+            "NITI Aayog",
+            "Reserve Bank of India",
+            "National Statistical Office (NSO), Ministry of Statistics and Programme Implementation",
+            "Ministry of Commerce and Industry"
+          ],
+          "correct": 2,
+          "explanation": "The National Statistical Office (NSO) under the Ministry of Statistics and Programme Implementation compiles and releases GDP estimates."
+        },
+        {
+          "question": "Which key sectors were cited as primary drivers for India's GDP growth exceeding forecasts in Q2?",
+          "options": [
+            "Agriculture and allied services exclusively",
+            "Manufacturing, construction, and exports",
+            "Information Technology and hospitality only",
+            "Mining and quarrying alone"
+          ],
+          "correct": 1,
+          "explanation": "Manufacturing, construction, and exports were the primary growth engines driving the Q2 GDP surge."
+        }
+      ]
+    }
   ]
 };
