@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const { GoogleGenAI } = require('@google/genai');
 const stringSimilarity = require('string-similarity');
+const { CA_PRIMARY_FIELDS, normalizeCaItem } = require('../ca_topic_taxonomy');
 require('dotenv').config({ path: path.join(__dirname, '..', '.env') });
 
 const GEMINI_API_KEY = (process.env.GEMINI_API_KEY || '').trim();
@@ -263,7 +264,8 @@ STRICT RULES:
 1. Generate JSON ONLY for genuinely NEW, HIGH-EXAM-VALUE events from <NEW_RAW_FEEDS> that are NOT already covered in <EXISTING_HEADLINES>. Ignore low-value/routine news and ignore historical anniversary retrospectives (e.g., 2016 demonetization anniversaries) unless a major new policy event occurred.
 2. For each selected new event, generate a new JSON object adhering EXACTLY to this strictly defined schema:
    - "id": A unique month-prefixed ID (e.g., "nov-2026-auto-1")
-   - "topic": Category badge string (e.g., "Defence & Security")
+   - "topic": MUST be EXACTLY ONE of these 12 primary fields: ${CA_PRIMARY_FIELDS.map(f => `"${f.name}"`).join(', ')}. Do NOT invent custom or comma-separated topic strings.
+   - "subtopic": Optional concise specific sub-tag (e.g., "Bilateral Military Exercises", "RBI Monetary Policy", "ISRO Space Mission").
    - "text": Executive Summary / Headline string.
    - "publicationDate": The date of the event (YYYY-MM-DD).
    - "originalSource": The official source (e.g., "PIB", "MoD").
@@ -326,7 +328,7 @@ ${JSON.stringify(rawItems, null, 2)}
         uniqueId = `${monthPrefix}-auto-${batchTs}-${seq++}`;
       }
       existingIds.add(uniqueId);
-      newEntries.push({ ...item, id: uniqueId });
+      newEntries.push(normalizeCaItem({ ...item, id: uniqueId }));
     }
     
     console.log(`Successfully extracted ${newEntries.length} unique new items (${rawNewEntries.length} generated).`);

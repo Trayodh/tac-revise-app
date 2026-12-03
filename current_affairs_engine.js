@@ -4,6 +4,7 @@ const path = require('path');
 
 require('dotenv').config();
 const { generateAIContent } = require('./ai_provider_proxy');
+const { CA_PRIMARY_FIELDS, normalizeCaItem } = require('./ca_topic_taxonomy');
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 
 // Trusted sources from the prompt mapped to standard Google News/PIB domains.
@@ -192,8 +193,9 @@ Omit any entry with a confidence score below 95% from the final array.
 Your output MUST be a strict JSON Array of objects. Each object must follow this exact schema to integrate with the frontend UI:
 {
   "id": "ca_live_<date>_<unique_id>",
-  "topic": "<Category>",
-  "topicColor": "<Hex Color based on category>",
+  "topic": "<MUST be EXACTLY ONE of: ${CA_PRIMARY_FIELDS.map(f => f.name).join(' | ')}>",
+  "subtopic": "<Optional concise specific sub-tag>",
+  "topicColor": "<Hex Color based on primary field>",
   "summary": "<Title - Clear exam-oriented title>",
   "text": "<3-6 paragraphs covering What happened, Why is it important, Background context. Use HTML <strong> and <mark style='background:rgba(255,210,0,0.25);padding:1px 4px;border-radius:3px;'> for key facts.>",
   "quickSummary": "<30-50 words quick summary>",
@@ -244,7 +246,9 @@ Follow all system instructions. Output the completely updated, merged, and verif
     }
 
     // Filter out anything that was accidentally marked as pending_verification but still returned
-    const filteredDbArray = newDbArray.filter(item => item.verificationStatus !== "pending_verification" && !item.verificationStatus?.toLowerCase().includes("pending"));
+    const filteredDbArray = newDbArray
+      .filter(item => item.verificationStatus !== "pending_verification" && !item.verificationStatus?.toLowerCase().includes("pending"))
+      .map(normalizeCaItem);
 
     console.log(`[ENGINE] Gemini returned ${filteredDbArray.length} fully verified entries (omitted pending items).`);
 

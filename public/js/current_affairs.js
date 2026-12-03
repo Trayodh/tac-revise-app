@@ -47,6 +47,108 @@ function getExamCycleBounds() {
 window.getExamCycleBounds = getExamCycleBounds;
 
 let activeCaMonth = ""; // Will be auto-selected based on active cycle
+let activeCaPrimaryField = "ALL";
+
+const CA_PRIMARY_FIELDS = [
+  { name: 'Defence & Security',      color: '#dc2626' },
+  { name: 'International Relations', color: '#7c3aed' },
+  { name: 'Polity & Governance',     color: '#4f46e5' },
+  { name: 'Economy & Finance',       color: '#0891b2' },
+  { name: 'Science & Technology',    color: '#d97706' },
+  { name: 'Environment & Ecology',   color: '#059669' },
+  { name: 'Social Issues & Schemes', color: '#db2777' },
+  { name: 'History, Art & Culture',  color: '#92400e' },
+  { name: 'Geography & Disasters',   color: '#0369a1' },
+  { name: 'Awards & Appointments',   color: '#6d28d9' },
+  { name: 'Sports',                  color: '#0d9488' },
+  { name: 'Important Days & Themes', color: '#ec4899' }
+];
+
+const CA_PRIMARY_FIELD_MAP = Object.fromEntries(CA_PRIMARY_FIELDS.map(f => [f.name, f]));
+
+function resolveCaPrimaryTopic(item) {
+  const rawTopic = (item && item.topic ? String(item.topic) : 'Polity & Governance')
+    .replace(/^[🔴🟠🟢\s]*(MUST KNOW|IMPORTANT|GOOD TO KNOW)\s*\|\s*/i, '')
+    .trim();
+  const text = (item && (item.text || item.summary) ? String(item.text || item.summary) : '').toLowerCase();
+
+  let primary = rawTopic;
+  if (!CA_PRIMARY_FIELD_MAP[primary]) {
+    const t = rawTopic.toLowerCase();
+    if (t.startsWith('important days') || t.startsWith('international day') || t.startsWith('national education day') || t.includes('important days')) {
+      primary = 'Important Days & Themes';
+    } else if (t.includes('disaster') && (text.includes('cyclone') || text.includes('imd') || text.includes('flood') || text.includes('earthquake') || text.includes('landfall'))) {
+      primary = 'Geography & Disasters';
+    } else if (/^(defence|military|armed forces|naval|coastal defence|bilateral military|bilateral maritime|bilateral diving|trilateral naval|tri-service|air force|missile|weapons|weapon |border |aerospace & defence|indian coast guard|joint exercises|survey vessel|international maritime festival|nuclear triad|national security|internal security|submarine)/i.test(t) ||
+      /military exercise|ins |asw |f414|su-30|scramjet|mine counter-measure|offshore patrol|air cushion vehicle|joint commanders|squadron leader|operation him setu|mount everest|airshow|defence exhibition|strategic seminar/i.test(t) ||
+      (t.includes('humanitarian aid') && text.includes('navy'))) {
+      primary = 'Defence & Security';
+    } else if (/^(international relations|diplomacy|foreign policy|world politics|world administration|bilateral visits|bilateral defence diplomacy|geopolitics|international summits|international peace|international security|international gk|india.?china lac)/i.test(t)) {
+      primary = 'International Relations';
+    } else if (/^(indian polity|polity|law & governance|governance|constitutional|important sc verdict|national legislation|national policy|national affairs|indian administration|civic governance|budget session)/i.test(t)) {
+      primary = 'Polity & Governance';
+    } else if (/^(economy|economic|digital economy|agriculture, economy|infrastructure & transport)/i.test(t)) {
+      primary = 'Economy & Finance';
+    } else if (/^(science|space|cybersecurity|scientific cooperation)/i.test(t)) {
+      primary = 'Science & Technology';
+    } else if (/^(environment|agriculture & environment)/i.test(t)) {
+      primary = 'Environment & Ecology';
+    } else if (/^(sports|international sports|domestic sports)/i.test(t)) {
+      primary = 'Sports';
+    } else if (/^(awards|literature awards|award$|appointments)/i.test(t) || /un peacekeeping|dag hammarskjöld/i.test(t)) {
+      primary = 'Awards & Appointments';
+    } else if (/^(history|art|personalities|national commemoration|national infrastructure & commemoration|national infrastructure & culture)/i.test(t)) {
+      primary = 'History, Art & Culture';
+    } else if (/^(geography|humanitarian aid)/i.test(t)) {
+      primary = 'Geography & Disasters';
+    } else if (/^(social|government scheme|important scheme|education|health|tribal welfare)/i.test(t)) {
+      primary = 'Social Issues & Schemes';
+    } else if (/defen[cs]e|military|army|navy|naval|air force|missile|drdo|border|security|exercise/i.test(t)) {
+      primary = 'Defence & Security';
+    } else if (/international|diploma|foreign|bilateral|summit|geopolitic|quad|brics|asean/i.test(t)) {
+      primary = 'International Relations';
+    } else if (/polity|govern|constitution|judiciar|supreme court|parliament|law|legislation/i.test(t)) {
+      primary = 'Polity & Governance';
+    } else if (/econom|financ|rbi|gdp|budget|trade|fta|inflation|bank|tax|gst|market/i.test(t)) {
+      primary = 'Economy & Finance';
+    } else if (/science|tech|space|isro|cyber|digital|nuclear/i.test(t)) {
+      primary = 'Science & Technology';
+    } else if (/environ|ecolog|climat|wildlif|biodivers|solar|renewable|cop\d/i.test(t)) {
+      primary = 'Environment & Ecology';
+    } else if (/scheme|social|welfare|education|health|tribal|women|poverty|skill/i.test(t)) {
+      primary = 'Social Issues & Schemes';
+    } else if (/histor|cultur|heritage|monument|festival|museum/i.test(t)) {
+      primary = 'History, Art & Culture';
+    } else if (/geograph|disaster|cyclone|flood|earthquake|river|monsoon/i.test(t)) {
+      primary = 'Geography & Disasters';
+    } else if (/award|honour|prize|medal|padma|nobel|appoint/i.test(t)) {
+      primary = 'Awards & Appointments';
+    } else if (/sport|olympic|cricket|hockey|chess|athletic|commonwealth|fifa/i.test(t)) {
+      primary = 'Sports';
+    } else {
+      primary = 'Polity & Governance';
+    }
+  }
+
+  const subtopic = (item && item.subtopic)
+    ? String(item.subtopic).trim()
+    : (rawTopic && rawTopic.toLowerCase() !== primary.toLowerCase() ? rawTopic : '');
+
+  return {
+    primary,
+    subtopic: subtopic && subtopic.toLowerCase() !== primary.toLowerCase() ? subtopic : '',
+    color: (CA_PRIMARY_FIELD_MAP[primary] && CA_PRIMARY_FIELD_MAP[primary].color) || '#64748b'
+  };
+}
+
+window.setCaPrimaryField = function(field) {
+  if (!field || field === 'ALL') {
+    activeCaPrimaryField = 'ALL';
+  } else {
+    activeCaPrimaryField = activeCaPrimaryField === field ? 'ALL' : field;
+  }
+  renderCurrentMonthAffairs();
+};
 
 
 let isFetchingDailyNews = false;
@@ -101,6 +203,7 @@ function fetchDailyCurrentAffairs() {
         }
         
         activeCaMonth = monthStr;
+        activeCaPrimaryField = "ALL";
       }
       isFetchingDailyNews = false;
       hasFetchedDailyNews = true;
@@ -165,8 +268,9 @@ function renderCurrentAffairsHub() {
     activeCaCycle = activeCaCycle === 'AFCAT' ? 'NDA_CDS' : 'AFCAT';
     localStorage.setItem('activeCaCycle', activeCaCycle);
     
-    // reset active month to force re-evaluation of best month in new cycle
+    // reset active month and field filter to force re-evaluation in new cycle
     activeCaMonth = ""; 
+    activeCaPrimaryField = "ALL";
     renderCurrentAffairsHub();
   });
   cycleCard.onmouseover = () => cycleCard.style.background = 'rgba(34,197,94,0.15)';
@@ -183,6 +287,7 @@ function renderCurrentAffairsHub() {
       item.innerText = month;
       item.addEventListener("click", () => {
         activeCaMonth = month;
+        activeCaPrimaryField = "ALL";
         renderCurrentAffairsHub();
       });
       monthsList.appendChild(item);
@@ -193,7 +298,7 @@ function renderCurrentAffairsHub() {
 
 function isArticleForCycle(article, cycleConfig, monthStr) {
   const text = ((article.text || '') + ' ' + (article.summary || '') + ' ' + (article.details ? JSON.stringify(article.details) : '')).toLowerCase();
-  const topic = (article.topic || '').toLowerCase();
+  const topic = ((article.topic || '') + ' ' + (article.subtopic || '')).toLowerCase();
   const isAFCAT = cycleConfig === 'AFCAT';
   const isNDACDS = cycleConfig === 'NDA_CDS';
 
@@ -252,56 +357,79 @@ function renderCurrentMonthAffairs() {
   const SVG_TARGET  = `<svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>`;
   const SVG_QUIZ    = `<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>`;
 
-  // Topic distribution summary
-  const topicCounts = {};
-  data.forEach(item => { const t = item.topic || 'General'; topicCounts[t] = (topicCounts[t] || 0) + 1; });
+  function getTopicColor(topicStr, itemTopicColor) {
+    if (topicStr && CA_PRIMARY_FIELD_MAP[topicStr]) return CA_PRIMARY_FIELD_MAP[topicStr].color;
+    if (topicStr) return resolveCaPrimaryTopic({ topic: topicStr }).color;
+    if (itemTopicColor && /^#[0-9A-Fa-f]{3,6}$/.test(itemTopicColor)) return itemTopicColor;
+    return '#64748b';
+  }
+
+  const enrichedData = data.map(item => {
+    const resolved = resolveCaPrimaryTopic(item);
+    return {
+      item,
+      primaryField: resolved.primary,
+      subtopic: resolved.subtopic,
+      fieldColor: resolved.color
+    };
+  });
+
+  const fieldGroupsMap = new Map();
+  CA_PRIMARY_FIELDS.forEach(f => fieldGroupsMap.set(f.name, []));
+  enrichedData.forEach(entry => {
+    if (!fieldGroupsMap.has(entry.primaryField)) {
+      fieldGroupsMap.set(entry.primaryField, []);
+    }
+    fieldGroupsMap.get(entry.primaryField).push(entry);
+  });
+
+  const activeFieldGroups = [...fieldGroupsMap.entries()].filter(([, list]) => list.length > 0);
+  if (activeCaPrimaryField !== 'ALL' && !(fieldGroupsMap.get(activeCaPrimaryField) || []).length) {
+    activeCaPrimaryField = 'ALL';
+  }
+
+  const visibleGroups = activeCaPrimaryField === 'ALL'
+    ? activeFieldGroups
+    : activeFieldGroups.filter(([fieldName]) => fieldName === activeCaPrimaryField);
+
+  const visibleEntries = visibleGroups.flatMap(([, list]) => list);
 
   let html = `
     <div style="margin-bottom:20px;">
       <h2 style="margin:0 0 4px; font-size:1.2rem; font-weight:700; letter-spacing:0.3px;">Current Affairs — ${activeCaMonth}</h2>
-      <p style="margin:0 0 12px; font-size:0.82rem; color:var(--text-muted); font-family:var(--font-mono); letter-spacing:0.5px;">PIB + NEWS · AI-ENRICHED · ${data.length} ITEMS · CYCLE: ${getExamCycleBounds().cycleLabel}</p>
+      <p style="margin:0 0 12px; font-size:0.82rem; color:var(--text-muted); font-family:var(--font-mono); letter-spacing:0.5px;">PIB + NEWS · AI-ENRICHED · ${data.length} ITEMS · ${activeFieldGroups.length} PRIMARY FIELDS · CYCLE: ${getExamCycleBounds().cycleLabel}</p>
       <p style="margin:0 0 12px; font-size:0.75rem; color:var(--info); font-style:italic; opacity: 0.9;">Update Schedule: Refreshes daily with new intelligence briefs.</p>
-      <div style="display:flex; gap:5px; flex-wrap:wrap;">
-        ${Object.entries(topicCounts).map(([t,c]) => {
-          const safeTopic = (t || 'General').toUpperCase().replace(/[^a-zA-Z0-9]/g, '-').toLowerCase();
-          const col = getTopicColor(t);
-          return `<span onclick="document.getElementById('topic-${safeTopic}')?.scrollIntoView({behavior: 'smooth', block: 'start'})" onmouseover="this.style.background='${col}33'" onmouseout="this.style.background='${col}15'" style="cursor:pointer; font-family:var(--font-mono); font-size:0.65rem; font-weight:600; padding:2px 7px; border-radius:3px; background:${col}15; border:1px solid ${col}50; color:${col}; letter-spacing:0.4px; white-space:nowrap; text-transform:uppercase; transition:background 0.2s;">${t}&thinsp;·&thinsp;${c}</span>`;
+      <div style="display:flex; gap:6px; flex-wrap:wrap;">
+        <button type="button" onclick="setCaPrimaryField('ALL')" style="cursor:pointer; font-family:var(--font-mono); font-size:0.68rem; font-weight:700; padding:4px 9px; border-radius:4px; background:${activeCaPrimaryField === 'ALL' ? 'rgba(34,197,94,0.22)' : 'rgba(255,255,255,0.05)'}; border:1px solid ${activeCaPrimaryField === 'ALL' ? 'var(--accent)' : 'var(--border)'}; color:${activeCaPrimaryField === 'ALL' ? 'var(--accent)' : 'var(--text-secondary)'}; letter-spacing:0.4px; white-space:nowrap; text-transform:uppercase; transition:all 0.2s;">ALL FIELDS&thinsp;·&thinsp;${data.length}</button>
+        ${activeFieldGroups.map(([fieldName, list]) => {
+          const col = getTopicColor(fieldName);
+          const isSelected = activeCaPrimaryField === fieldName;
+          const safeArg = fieldName.replace(/'/g, "\\'");
+          return `<button type="button" onclick="setCaPrimaryField('${safeArg}')" onmouseover="this.style.background='${col}33'" onmouseout="this.style.background='${isSelected ? col + '33' : col + '15'}'" style="cursor:pointer; font-family:var(--font-mono); font-size:0.68rem; font-weight:700; padding:4px 9px; border-radius:4px; background:${isSelected ? col + '33' : col + '15'}; border:1px solid ${isSelected ? col : col + '55'}; color:${col}; letter-spacing:0.4px; white-space:nowrap; text-transform:uppercase; transition:all 0.2s; ${isSelected ? 'box-shadow:0 0 0 1px ' + col + '55;' : ''}">${fieldName}&thinsp;·&thinsp;${list.length}</button>`;
         }).join('')}
       </div>
     </div>
     <div style="height:1px; background:var(--border); margin-bottom:22px;"></div>
   `;
 
-  function getTopicColor(topicStr, itemTopicColor) {
-    if (itemTopicColor && /^#[0-9A-Fa-f]{3,6}$/.test(itemTopicColor)) return itemTopicColor;
-    if (!topicStr) return '#64748b';
-    const t = topicStr.toLowerCase();
-    if (t.includes('polity') || t.includes('govern')) return '#4f46e5';
-    if (t.includes('econom') || t.includes('financ')) return '#0891b2';
-    if (t.includes('defence') || t.includes('securit') || t.includes('military')) return '#dc2626';
-    if (t.includes('appointment')) return '#b45309';
-    if (t.includes('international') || t.includes('relation') || t.includes('foreign')) return '#7c3aed';
-    if (t.includes('environ') || t.includes('ecolog') || t.includes('climat')) return '#059669';
-    if (t.includes('science') || t.includes('technolog') || t.includes('space')) return '#d97706';
-    if (t.includes('social') || t.includes('welfare')) return '#db2777';
-    if (t.includes('history') || t.includes('cultur') || t.includes('heritage')) return '#92400e';
-    if (t.includes('geograph') || t.includes('disaster')) return '#0369a1';
-    if (t.includes('sport')) return '#0d9488';   // teal for Sports
-    if (t.includes('award')) return '#6d28d9';
-    return '#64748b';
-  }
+  visibleGroups.forEach(([fieldName, groupEntries]) => {
+    const fieldColor = getTopicColor(fieldName);
+    const safeTopic = fieldName.toUpperCase().replace(/[^a-zA-Z0-9]/g, '-').toLowerCase();
 
-  let topicSeen = new Set();
-  data.forEach(item => {
-    const topicColor = getTopicColor(item.topic, item.topicColor);
-    const topicLabel = (item.topic || 'General').toUpperCase();
-    const safeTopic = topicLabel.replace(/[^a-zA-Z0-9]/g, '-').toLowerCase();
-    
-    let idAttr = '';
-    if (!topicSeen.has(safeTopic)) {
-      topicSeen.add(safeTopic);
-      idAttr = ` id="topic-${safeTopic}"`;
-    }
+    html += `
+      <div id="topic-${safeTopic}" style="display:flex; align-items:center; justify-content:space-between; gap:10px; margin:24px 0 12px; padding:8px 12px; background:${fieldColor}14; border-left:4px solid ${fieldColor}; border-radius:0 6px 6px 0;">
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+          <span style="font-family:var(--font-mono); font-size:0.78rem; font-weight:800; letter-spacing:0.8px; color:${fieldColor}; text-transform:uppercase;">${fieldName}</span>
+          <span style="font-family:var(--font-mono); font-size:0.66rem; font-weight:700; padding:1px 7px; border-radius:999px; background:${fieldColor}24; color:${fieldColor};">${groupEntries.length} ${groupEntries.length === 1 ? 'BRIEF' : 'BRIEFS'}</span>
+        </div>
+        ${activeCaPrimaryField !== 'ALL' ? `<button type="button" onclick="setCaPrimaryField('ALL')" style="background:transparent; border:1px solid var(--border); color:var(--text-secondary); font-family:var(--font-mono); font-size:0.64rem; padding:2px 8px; border-radius:4px; cursor:pointer; text-transform:uppercase;">Show All Fields</button>` : ''}
+      </div>
+    `;
+
+    groupEntries.forEach(({ item, primaryField, subtopic, fieldColor: itemFieldColor }) => {
+      const topicColor = itemFieldColor || getTopicColor(primaryField, item.topicColor);
+      const topicLabel = primaryField.toUpperCase();
+      const idAttr = '';
     
     const mainText   = item.text || item.summary || '';
 
@@ -385,6 +513,7 @@ function renderCurrentMonthAffairs() {
         <div style="position:absolute; top:0; right:0; width:100px; height:100px; background:radial-gradient(circle at top right, rgba(${hexToRgb(topicColor)},0.06), transparent 70%); pointer-events:none;"></div>
         <div style="display:flex; align-items:center; gap:8px; margin-bottom:10px; flex-wrap:wrap;">
           <span style="font-family:var(--font-mono); font-size:0.65rem; font-weight:700; letter-spacing:0.8px; padding:3px 8px; border-radius:3px; background:${topicColor}1a; border:1px solid ${topicColor}44; color:${topicColor}; text-transform:uppercase; white-space:nowrap;">${topicLabel}</span>
+          ${subtopic ? `<span style="font-family:var(--font-mono); font-size:0.62rem; font-weight:600; letter-spacing:0.4px; padding:2px 7px; border-radius:3px; background:rgba(255,255,255,0.05); border:1px solid var(--border); color:var(--text-secondary); white-space:nowrap;">${subtopic}</span>` : ''}
         </div>
         <div style="font-size:0.92rem; line-height:1.65; color:var(--text-primary); font-family:var(--font-main);">${parseWikiLinks(mainText)}</div>
         ${item.upscHighlights && item.upscHighlights.length > 0 ? `
@@ -462,16 +591,15 @@ function renderCurrentMonthAffairs() {
         ${legacyDetails}
       </div>
     `;
+    });
   });
 
   // MCQ section
   // Support both legacy `item.mcq` (object) and new advanced schema `item.mcqs` (array)
   const itemsWithMcq = [];
-  data.forEach(item => {
-    if (item.mcqs && Array.isArray(item.mcqs) && item.mcqs.length > 0) {
-      itemsWithMcq.push(item);
-    } else if (item.mcq && item.mcq.question) {
-      itemsWithMcq.push(item);
+  visibleEntries.forEach(({ item, primaryField, subtopic, fieldColor }) => {
+    if ((item.mcqs && Array.isArray(item.mcqs) && item.mcqs.length > 0) || (item.mcq && item.mcq.question)) {
+      itemsWithMcq.push({ item, primaryField, subtopic, fieldColor });
     }
   });
 
@@ -482,12 +610,12 @@ function renderCurrentMonthAffairs() {
           <span style="color:var(--accent);">${SVG_QUIZ}</span>
           <h3 style="margin:0; font-size:1rem; font-weight:700; letter-spacing:0.3px;">UPSC Prelims Mock</h3>
         </div>
-        <p style="color:var(--text-muted); font-size:0.82rem; margin:0 0 20px; font-family:var(--font-mono); letter-spacing:0.4px; text-transform:uppercase;">Current Affairs MCQs — Analytical, not recall-based</p>
+        <p style="color:var(--text-muted); font-size:0.82rem; margin:0 0 20px; font-family:var(--font-mono); letter-spacing:0.4px; text-transform:uppercase;">Current Affairs MCQs${activeCaPrimaryField !== 'ALL' ? ` · ${activeCaPrimaryField}` : ''} — Analytical, not recall-based</p>
         <div class="panel">
     `;
 
-    itemsWithMcq.forEach((item, index) => {
-      const topicColor = getTopicColor(item.topic, item.topicColor);
+    itemsWithMcq.forEach(({ item, primaryField, subtopic, fieldColor }, index) => {
+      const topicColor = fieldColor || getTopicColor(primaryField, item.topicColor);
       
       // Normalize to an array of questions to unify rendering
       const questionsToRender = [];
@@ -501,8 +629,9 @@ function renderCurrentMonthAffairs() {
         const uniqueId = `${item.id}-q${qIdx}`;
         html += `
           <div style="margin-bottom:26px; padding-bottom:22px; ${(index === itemsWithMcq.length - 1 && qIdx === questionsToRender.length - 1) ? '' : 'border-bottom:1px solid var(--border);'}" id="ca-mcq-${uniqueId}">
-            <div style="display:flex; align-items:center; gap:6px; margin-bottom:10px;">
-              <span style="font-family:var(--font-mono); font-size:0.62rem; font-weight:700; letter-spacing:0.6px; padding:2px 6px; border-radius:3px; background:${topicColor}1a; color:${topicColor}; text-transform:uppercase;">${item.topic || 'General'}</span>
+            <div style="display:flex; align-items:center; gap:6px; margin-bottom:10px; flex-wrap:wrap;">
+              <span style="font-family:var(--font-mono); font-size:0.62rem; font-weight:700; letter-spacing:0.6px; padding:2px 6px; border-radius:3px; background:${topicColor}1a; color:${topicColor}; text-transform:uppercase;">${primaryField}</span>
+              ${subtopic ? `<span style="font-family:var(--font-mono); font-size:0.6rem; font-weight:600; padding:1px 5px; border-radius:3px; background:rgba(255,255,255,0.05); color:var(--text-secondary);">${subtopic}</span>` : ''}
               <span style="font-family:var(--font-mono); font-size:0.65rem; color:var(--text-muted);">Q${index + 1}.${qIdx + 1}</span>
             </div>
             <p style="font-weight:600; font-size:0.94rem; margin:0 0 14px; line-height:1.55; color:var(--text-primary);">${qObj.question}</p>
