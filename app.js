@@ -9759,11 +9759,19 @@ function initCountdownTimer() {
       topBanner = document.createElement('div');
       topBanner.id = 'afcat-top-banner';
       topBanner.style.cssText = 'position: fixed; top: 0; left: 0; width: 100%; min-height: 44px; background: linear-gradient(90deg, #0c4a6e 0%, #0284c7 50%, #0c4a6e 100%); color: #ffffff; display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; padding: 8px 16px; box-sizing: border-box; z-index: 10001; border-bottom: 2px solid #38bdf8; box-shadow: 0 4px 15px rgba(2, 132, 199, 0.45); font-family: var(--font-header, Inter, system-ui, sans-serif); font-weight: 700; text-align: center;';
-      topBanner.innerHTML = '<span style="background: #ef4444; color: #fff; font-size: 0.72rem; font-family: var(--font-mono, monospace); padding: 3px 8px; border-radius: 4px; letter-spacing: 1px; text-transform: uppercase; box-shadow: 0 0 8px rgba(239, 68, 68, 0.7);">DEFCON 2 ALERT</span><span style="font-size: 0.95rem; text-shadow: 1px 1px 2px rgba(0,0,0,0.5);">🔵 <strong>AFCAT 1 2027 Notification is OUT!</strong> Students are advised to fill out their application form immediately.</span><a href="https://afcat.cdac.in/AFCAT/" target="_blank" rel="noopener noreferrer" style="background: #fbbf24; color: #0f172a; padding: 4px 12px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; text-decoration: none; letter-spacing: 0.5px; white-space: nowrap;">FILL FORM NOW &rarr;</a>';
+      topBanner.innerHTML = '<span style="background: #ef4444; color: #fff; font-size: 0.72rem; font-family: var(--font-mono, monospace); padding: 3px 8px; border-radius: 4px; letter-spacing: 1px; text-transform: uppercase; box-shadow: 0 0 8px rgba(239, 68, 68, 0.7);">DEFCON 2 ALERT</span><span style="font-size: 0.95rem; text-shadow: 1px 1px 2px rgba(0,0,0,0.5);">⚪🟢 <strong>NDA 1 &amp; CDS 1 2027 Notification is OUT!</strong> &nbsp;|&nbsp; 🔵 <strong>AFCAT 1 2027</strong> Form Active</span><a href="https://upsconline.nic.in/" target="_blank" rel="noopener noreferrer" style="background: #fbbf24; color: #0f172a; padding: 4px 12px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; text-decoration: none; letter-spacing: 0.5px; white-space: nowrap;">APPLY NDA / CDS &rarr;</a><a href="https://afcat.cdac.in/AFCAT/" target="_blank" rel="noopener noreferrer" style="background: rgba(255,255,255,0.16); color: #ffffff; border: 1px solid rgba(255,255,255,0.45); padding: 4px 10px; border-radius: 4px; font-size: 0.75rem; font-weight: 700; text-decoration: none; letter-spacing: 0.4px; white-space: nowrap;">AFCAT FORM &rarr;</a>';
       document.body.insertBefore(topBanner, document.body.firstChild);
     }
     if (topBanner) {
       topBanner.style.display = 'flex';
+      const bannerH = topBanner.offsetHeight;
+      if (bannerH > 0) {
+        const padPx = `${bannerH + 2}px`;
+        const appCont = document.querySelector('.app-container');
+        if (appCont) appCont.style.setProperty('padding-top', padPx, 'important');
+        const landingCont = document.getElementById('landing-page-container');
+        if (landingCont) landingCont.style.setProperty('padding-top', padPx, 'important');
+      }
     }
     const staleInnerBanner = document.getElementById('afcat-notification-banner');
     if (staleInnerBanner) {
@@ -9809,11 +9817,11 @@ function initCountdownTimer() {
 
     const targetExam = exams[targetKey] || exams.afcat;
 
-    // AFCAT 1 2027 is at DEFCON 2 (APPLICATION PHASE); NDA and CDS follow their own cycle at DEFCON 3
-    const isAfcat = targetKey === "afcat";
-    const defconText = isAfcat ? "DEFCON 2" : "DEFCON 3";
-    const defconSubtitle = isAfcat ? "APPLICATION PHASE" : "HIGH READINESS";
-    const defconClass = isAfcat ? "metric-card defcon-state-2" : "metric-card defcon-state-3";
+    // AFCAT 1 2027, NDA 1 2027, and CDS 1 2027 notifications are out — all active exams at DEFCON 2 (APPLICATION PHASE)
+    const isDefcon2 = targetKey === "afcat" || targetKey === "nda" || targetKey === "cds";
+    const defconText = isDefcon2 ? "DEFCON 2" : "DEFCON 3";
+    const defconSubtitle = isDefcon2 ? "APPLICATION PHASE" : "HIGH READINESS";
+    const defconClass = isDefcon2 ? "metric-card defcon-state-2" : "metric-card defcon-state-3";
 
     display.innerText = defconText;
 
@@ -18054,9 +18062,9 @@ function initDefconWidget() {
     const selector = document.getElementById("countdown-exam-selector");
     const val = selector ? selector.value : "afcat";
     if (val === "nda") {
-      setDefconState(3, "NDA 1 2027", "HIGH READINESS");
+      setDefconState(2, "NDA 1 2027", "APPLICATION PHASE");
     } else if (val === "cds") {
-      setDefconState(3, "CDS 1 2027", "HIGH READINESS");
+      setDefconState(2, "CDS 1 2027", "APPLICATION PHASE");
     } else {
       setDefconState(2, "AFCAT 1 2027", "APPLICATION PHASE");
     }

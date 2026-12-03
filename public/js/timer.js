@@ -273,10 +273,10 @@ function initCountdownTimer() {
     }
 
     const targetExam = exams[targetKey] || exams.afcat;
-    const isAfcat = targetKey === "afcat";
-    const defconText = isAfcat ? "DEFCON 2" : "DEFCON 3";
-    const defconSubtitle = isAfcat ? "APPLICATION PHASE" : "HIGH READINESS";
-    const defconClass = isAfcat ? "metric-card defcon-state-2" : "metric-card defcon-state-3";
+    const isDefcon2 = targetKey === "afcat" || targetKey === "nda" || targetKey === "cds";
+    const defconText = isDefcon2 ? "DEFCON 2" : "DEFCON 3";
+    const defconSubtitle = isDefcon2 ? "APPLICATION PHASE" : "HIGH READINESS";
+    const defconClass = isDefcon2 ? "metric-card defcon-state-2" : "metric-card defcon-state-3";
 
     display.innerText = defconText;
     display.style.color = "var(--danger)";
@@ -290,7 +290,17 @@ function initCountdownTimer() {
     }
 
     const topBanner = document.getElementById('afcat-top-banner');
-    if (topBanner) topBanner.style.display = 'flex';
+    if (topBanner) {
+      topBanner.style.display = 'flex';
+      const bannerH = topBanner.offsetHeight;
+      if (bannerH > 0) {
+        const padPx = `${bannerH + 2}px`;
+        const appCont = document.querySelector('.app-container');
+        if (appCont) appCont.style.setProperty('padding-top', padPx, 'important');
+        const landingCont = document.getElementById('landing-page-container');
+        if (landingCont) landingCont.style.setProperty('padding-top', padPx, 'important');
+      }
+    }
     const staleInnerBanner = document.getElementById('afcat-notification-banner');
     if (staleInnerBanner) staleInnerBanner.remove();
   }
