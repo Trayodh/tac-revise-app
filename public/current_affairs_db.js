@@ -29763,6 +29763,180 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796306434672-1",
+      "topic": "Defence & Security",
+      "text": "Andaman and Nicobar Command (ANC) executes comprehensive multi-domain joint warfighting exercises during 'Ex Dweep Shakti 2026', showcasing integrated tri-service operational readiness.",
+      "publicationDate": "2026-12-02",
+      "originalSource": "Andaman Sheekha",
+      "relatedOfficialDocuments": "Ex Dweep Shakti 2026 Operational Directive",
+      "upscHighlights": [
+        "Conducted by India's only joint-command theater institution, the Andaman and Nicobar Command (ANC).",
+        "Focused on multi-domain warfare integrating Army, Navy, Air Force, and amphibious forces.",
+        "Highlighted operational synergy, island defense, and Indo-Pacific power projection capabilities.",
+        "Tested advanced network-centric warfare capabilities and joint logistics synchronization."
+      ],
+      "quickSummary": "The Andaman and Nicobar Command (ANC) successfully spearheaded 'Ex Dweep Shakti 2026', a major multi-domain joint military exercise. The exercise tested the tactical integration and combat readiness of the Indian Army, Navy, and Air Force operating within India's strategically vital island territories, underlining enhanced jointness and theaterization goals.",
+      "detailedAnalysis": "Exercises like 'Ex Dweep Shakti 2026' are critical testbeds for India's ongoing military reforms toward theaterization and joint command structures. As the Andaman and Nicobar Command serves as India's premier integrated theater command, drills conducted here evaluate how seamlessly air, naval, and land assets can coordinate under a unified commander. The exercise emphasized amphibious landings, rapid troop insertions, electronic warfare, and maritime domain awareness across the crucial choke points of the Malacca Strait.",
+      "backgroundContext": "The Andaman and Nicobar Command was established in 2001 as India's first and currently only tri-service theater command. It acts as a vital strategic outpost safeguarding India's eastern maritime approaches and protecting critical sea lines of communication (SLOCs).",
+      "strategicImportance": "Securing the Indo-Pacific theater requires absolute dominance and rapid response capabilities around India's island territories. Ex Dweep Shakti validates India's capacity to project power, deter adversarial expansion, and secure critical trade corridors in the eastern Indian Ocean.",
+      "staticGkConnection": "The Andaman and Nicobar Command is headquartered at Port Blair. It is commanded by a Three-Star General (Commander-in-Chief Andaman and Nicobar Command - CINCAN) rotating among the three services.",
+      "stakeholders": [
+        "Andaman and Nicobar Command (ANC)",
+        "Indian Army",
+        "Indian Navy",
+        "Indian Air Force",
+        "Ministry of Defence"
+      ],
+      "relatedTopics": [
+        "Theaterisation of Armed Forces",
+        "Amphibious Warfare",
+        "Indo-Pacific Security",
+        "Ex Dweep Shakti 2026"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary significance of the Andaman and Nicobar Command in India's defence architecture?",
+          "Name the multi-domain joint warfighting exercise recently conducted by the Andaman and Nicobar Command."
+        ],
+        "interviewQuestions": [
+          "How do joint military exercises like Ex Dweep Shakti contribute to the transition toward integrated theater commands in India?",
+          "What are the strategic vulnerabilities and advantages of the Andaman and Nicobar Islands for India's maritime security?"
+        ],
+        "ssbDiscussionTopics": [
+          "Theaterisation of the Indian Armed Forces: Challenges and Imperatives.",
+          "Geopolitical significance of the Andaman and Nicobar Islands in countering regional naval hegemony in the Indo-Pacific."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which of the following military exercises was recently conducted by the Andaman and Nicobar Command focusing on multi-domain joint warfighting?",
+          "options": [
+            "Ex Dweep Shakti 2026",
+            "Ex Malabar",
+            "Ex Garuda Shakti",
+            "Ex Amphex"
+          ],
+          "correct": 0,
+          "explanation": "Ex Dweep Shakti 2026 is the multi-domain joint warfighting exercise led by the Andaman and Nicobar Command to test tri-service integration and island defense readiness."
+        },
+        {
+          "question": "When was the Andaman and Nicobar Command (ANC) established as India's first unified tri-service command?",
+          "options": [
+            "1999",
+            "2001",
+            "2005",
+            "2014"
+          ],
+          "correct": 1,
+          "explanation": "The Andaman and Nicobar Command (ANC) was established in October 2001 as India's first integrated theater command."
+        },
+        {
+          "question": "The Commander-in-Chief of the Andaman and Nicobar Command (CINCAN) reports directly to which of the following authorities?",
+          "options": [
+            "Chief of Army Staff",
+            "Chief of Naval Staff",
+            "Chief of Defence Staff (CDS) and Chiefs of Staff Committee",
+            "Home Minister"
+          ],
+          "correct": 2,
+          "explanation": "As a unified tri-service command, the CINCAN reports through the Chiefs of Staff Committee (COSC) led by the Chief of Defence Staff (CDS)."
+        }
+      ]
+    },
+    {
+      "id": "december-2026-auto-1796306434672-2",
+      "topic": "Science & Technology",
+      "text": "ISRO announces plans for 'Mission Antariksh', an advanced underwater space station simulator on Earth to prepare Indian astronauts for long-duration human spaceflight missions.",
+      "publicationDate": "2026-12-03",
+      "originalSource": "India Today / NKTV",
+      "relatedOfficialDocuments": "Gaganyaan Programme Technical Briefs",
+      "upscHighlights": [
+        "Introduction of 'Mission Antariksh' as an immersive underwater simulation facility for ISRO astronauts (Gaganyatris).",
+        "Aims to replicate microgravity, physiological isolation, and extreme environmental challenges of long-duration space stations.",
+        "Complements ISRO's ongoing Gaganyaan human spaceflight milestones and future orbital station ambitions.",
+        "Focuses on psychological endurance, extravehicular activity (EVA) training, and life support system testing under pressure."
+      ],
+      "quickSummary": "ISRO has unveiled details regarding 'Mission Antariksh', an innovative underwater space station simulator designed to train Indian astronauts for long-duration space missions. By mimicking the isolation, microgravity physics, and high-stress environments of space, the facility will serve as a critical crucible for preparing astronauts for complex extravehicular activities and space station operations.",
+      "detailedAnalysis": "As India looks beyond initial crewed orbital flights under the Gaganyaan program toward establishing a sustained human presence in space (such as the Bharatiya Antariksha Station by 2035), analog training environments have become indispensable. Underwater habitats provide an effective terrestrial proxy for weightlessness and spatial disorientation. Mission Antariksh allows astronauts to practice complex assembly, maintenance, and scientific operations in a neutralized buoyancy environment while testing advanced life-support and telemetry gear under extreme physiological duress.",
+      "backgroundContext": "Space agencies worldwide, including NASA (via NEEMO missions) and ESA, routinely utilize underwater laboratories and extreme environments as space analogs. ISRO's formalization of Mission Antariksh marks a significant qualitative leap in India's human spaceflight infrastructure.",
+      "strategicImportance": "Mastering human spaceflight and analog training strengthens India's technological sovereignty, elevates its status as an emerging space superpower, and sets the foundation for independent long-term planetary exploration and orbital infrastructure management.",
+      "staticGkConnection": "ISRO's Human Spaceflight Centre (HSFC) is located in Bengaluru, Karnataka. The premier launch facility for Indian missions is the Satish Dhawan Space Centre (SDSC) in Sriharikota, Andhra Pradesh.",
+      "stakeholders": [
+        "Indian Space Research Organisation (ISRO)",
+        "Human Spaceflight Centre (HSFC)",
+        "Department of Space, Government of India"
+      ],
+      "relatedTopics": [
+        "Gaganyaan Mission",
+        "Bharatiya Antariksha Station",
+        "Space Analog Training",
+        "Human Spaceflight"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is 'Mission Antariksh' announced by ISRO?",
+          "Why are underwater simulation habitats used in astronaut training programs?"
+        ],
+        "interviewQuestions": [
+          "How does terrestrial analog training, such as underwater simulation, prepare astronauts for the psychological and physiological challenges of space?",
+          "What are the long-term human spaceflight goals of ISRO following the Gaganyaan mission?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's Space Odyssey: From satellite launching to human spaceflight and space stations.",
+          "The strategic importance of technological self-reliance in cutting-edge space exploration."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "What is the primary objective of ISRO's newly announced 'Mission Antariksh'?",
+          "options": [
+            "To establish an underwater space station simulator on Earth for astronaut training",
+            "To map deep-sea mineral resources in the Indian Ocean",
+            "To test nuclear submarines for naval warfare",
+            "To launch an underwater satellite communication network"
+          ],
+          "correct": 0,
+          "explanation": "Mission Antariksh is ISRO's initiative to build an underwater space station simulator on Earth to prepare Indian astronauts for long-duration space missions and extravehicular tasks."
+        },
+        {
+          "question": "Where is ISRO's Human Spaceflight Centre (HSFC), responsible for executing human spaceflight programs, located?",
+          "options": [
+            "Sriharikota, Andhra Pradesh",
+            "Bengaluru, Karnataka",
+            "Thiruvananthapuram, Kerala",
+            "Ahmedabad, Gujarat"
+          ],
+          "correct": 1,
+          "explanation": "The Human Spaceflight Centre (HSFC), the lead center for India's human spaceflight program, is located in Bengaluru."
+        },
+        {
+          "question": "Why do space agencies utilize neutral buoyancy underwater facilities for astronaut training?",
+          "options": [
+            "To simulate radiation shielding in deep space",
+            "To replicate the sensation of weightlessness and microgravity for spacewalk practice",
+            "To test rocket fuel combustion underwater",
+            "To study deep-sea marine biology under high pressure"
+          ],
+          "correct": 1,
+          "explanation": "Neutral buoyancy underwater pools allow astronauts to experience conditions closely resembling the microgravity of space, making them ideal for practicing spacewalks and equipment handling."
+        }
+      ]
+    },
+    {
       "id": "december-2026-auto-1796248529648-1",
       "topic": "Defence & Security",
       "text": "Defence Acquisition Council (DAC) clears major defence acquisition proposals worth Rs 1.10 lakh crore to boost indigenous military capabilities and modernization.",
