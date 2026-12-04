@@ -29763,6 +29763,163 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796414383806-1",
+      "topic": "Defence & Security",
+      "subtopic": "Defence Exhibitions & International Cooperation",
+      "text": "Defence Minister invites senior military leadership from friendly foreign nations and global defence industry representatives to Aero India 2027, emphasizing co-development, co-production, and robust partnerships.",
+      "publicationDate": "2026-12-04",
+      "originalSource": "PIB / MoD",
+      "relatedOfficialDocuments": "Aero India 2027 Charter",
+      "upscHighlights": [
+        "Raksha Mantri formally extended invitations for Aero India 2027 to international delegations.",
+        "Highlighted India's shift from a major arms importer to an emerging net defence exporter.",
+        "Stressed the significance of co-development and co-production (Make in India) for global peace and security.",
+        "Aero India serves as Asia's premier aerospace and defence exhibition held biennially at Air Force Station, Yelahanka, Bengaluru."
+      ],
+      "quickSummary": "The Defence Minister of India has invited senior military leaders and global defence manufacturers to participate in Aero India 2027. During the outreach, India emphasized its growing defence-industrial ecosystem, urging friendly nations to engage in co-development and co-production initiatives to ensure global peace and technological self-reliance.",
+      "detailedAnalysis": "Aero India is a premier aerospace exhibition and air show held biennially in Bengaluru, India, managed by the Defence Exhibition Organisation, Ministry of Defence. The upcoming edition highlights India's ambitious defence export targets (aiming for ₹50,000 crore by 2028-29) and robust indigenization policies under DAP (Defence Acquisition Procedure). By inviting foreign original equipment manufacturers (OEMs) for joint co-development and co-production, India reinforces its commitment to technology transfer and strengthening bilateral strategic ties across the Indo-Pacific and beyond.",
+      "backgroundContext": "Aero India has grown exponentially over its previous editions, transitioning from a localized trade show into a major global arena for aerospace giants, startups, and military delegations to witness indigenous platforms like LCA Tejas, Prachand LCH, and Advanced Medium Combat Aircraft (AMCA) designs.",
+      "strategicImportance": "Promotes 'Make in India, Make for the World', counters regional security challenges through collective defence partnerships, and cements India's position as a reliable security provider in the Indian Ocean Region and Global South.",
+      "staticGkConnection": "Aero India is traditionally hosted at Air Force Station Yelahanka, Bengaluru, Karnataka. The Department of Defence Production functions under the Ministry of Defence, Government of India.",
+      "stakeholders": [
+        "Ministry of Defence",
+        "Department of Defence Production",
+        "Indian Air Force",
+        "HAL, BEL, BDL, and Private Defence Industries",
+        "Friendly Foreign Countries"
+      ],
+      "relatedTopics": [
+        "Aero India 2027",
+        "Defence Exports",
+        "Make in India",
+        "Defence Acquisition Procedure (DAP)"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary objective of Aero India 2027 as highlighted by the Ministry of Defence?",
+          "Name the nodal agency responsible for organizing Aero India exhibitions."
+        ],
+        "interviewQuestions": [
+          "How do mega defence exhibitions like Aero India help India transform from a defence consumer into a defence exporter?",
+          "What role do co-development and co-production play in India's current foreign and security policy?"
+        ],
+        "ssbDiscussionTopics": [
+          "Atmanirbhar Bharat in Defence: Achievements, bottlenecks, and the path forward.",
+          "India's defense export potential and strategic diplomacy in the Indo-Pacific."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Aero India, Asia's premier aerospace and defence exhibition, is traditionally held biennially at which of the following locations?",
+          "options": [
+            "Air Force Station Palam, New Delhi",
+            "Air Force Station Yelahanka, Bengaluru",
+            "Naval Air Station Hansa, Goa",
+            "Air Force Station Hindan, Ghaziabad"
+          ],
+          "correct": 1,
+          "explanation": "Aero India is traditionally hosted at Air Force Station Yelahanka in Bengaluru, Karnataka."
+        },
+        {
+          "question": "Consider the following statements regarding India's defence manufacturing policy:\n1. The policy strongly encourages co-development and co-production with international partners.\n2. India currently aims to reduce domestic military expenditure by entirely halting indigenous research.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct as India actively promotes co-development and co-production with global allies under Atmanirbhar Bharat. Statement 2 is incorrect because India is expanding, not halting, indigenous research and development (DRDO, iDEX, etc.)."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "december-2026-auto-1796414383806-2",
+      "topic": "International Relations",
+      "subtopic": "Bilateral Security & Foreign Policy",
+      "text": "India and South Korea hold their 6th Foreign Policy and Security Dialogue in Seoul, deepening bilateral strategic, defence-industrial, and technological cooperation.",
+      "publicationDate": "2026-12-02",
+      "originalSource": "Ministry of External Affairs (MEA)",
+      "relatedOfficialDocuments": "India-South Korea Joint Strategic Vision",
+      "upscHighlights": [
+        "The 6th Foreign Policy and Security Dialogue took place in Seoul.",
+        "Comprehensive review of bilateral Special Strategic Partnership.",
+        "Focused on critical and emerging technologies, defence manufacturing collaboration, and maritime security in the Indo-Pacific.",
+        "Discussed regional security issues including stability on the Korean Peninsula and freedom of navigation."
+      ],
+      "quickSummary": "India and South Korea convened their 6th Foreign Policy and Security Dialogue in Seoul, evaluating the full spectrum of their bilateral ties. The talks emphasized expanding defence manufacturing partnerships, joint R&D in critical technologies, and securing maritime supply chains across the Indo-Pacific region.",
+      "detailedAnalysis": "India and South Korea share a robust 'Special Strategic Partnership', formalized in 2015. South Korea's advanced defense technology base (such as K9 Thunder self-propelled howitzers already inducted by the Indian Army) offers immense synergy with India's 'Make in India' and defence export goals. The dialogue underscores shared values of democracy, open markets, and a rules-based international order, countering unilateral coercive actions in the Indo-Pacific.",
+      "backgroundContext": "Diplomatic ties between India and the Republic of Korea date back centuries, but modern strategic alignment gained momentum through India's 'Act East Policy' and South Korea's 'New Southern Policy', focusing on trade, culture, and defence cooperation.",
+      "strategicImportance": "Enhances India's strategic footprint in East Asia, diversifies defence procurement and technology sharing, and strengthens minilateral security architectures in the Indo-Pacific.",
+      "staticGkConnection": "Capital of South Korea: Seoul; Currency: South Korean Won; Current President: Yoon Suk Yeol (or incumbent).",
+      "stakeholders": [
+        "Ministry of External Affairs (India)",
+        "Ministry of Foreign Affairs (South Korea)",
+        "Ministry of Defence (Both nations)",
+        "National Security Councils"
+      ],
+      "relatedTopics": [
+        "Act East Policy",
+        "Indo-Pacific Strategy",
+        "India-South Korea Relations",
+        "Defence Industrial Cooperation"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "In which year was the India-South Korea bilateral relationship elevated to a 'Special Strategic Partnership'?",
+          "Name the notable artillery system jointly or cooperatively inducted by the Indian Army originating from South Korea."
+        ],
+        "interviewQuestions": [
+          "How can India leverage South Korea's technological prowess to boost domestic defense manufacturing under Atmanirbhar Bharat?",
+          "What are the geopolitical challenges in the Indo-Pacific that align India and South Korea's strategic interests?"
+        ],
+        "ssbDiscussionTopics": [
+          "Indo-Pacific Security Architecture: India's partnerships with middle powers like South Korea.",
+          "Technology denial regimes and technological alliances for emerging economies."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The 6th Foreign Policy and Security Dialogue between India and South Korea was held in which of the following cities?",
+          "options": [
+            "New Delhi",
+            "Busan",
+            "Seoul",
+            "Incheon"
+          ],
+          "correct": 2,
+          "explanation": "The 6th Foreign Policy and Security Dialogue was held in Seoul, South Korea."
+        },
+        {
+          "question": "Which of the following military systems, currently in service with the Indian Army, was developed in collaboration with or procured from South Korea?",
+          "options": [
+            "K9 Vajra-T Self-Propelled Howitzer",
+            "P-8I Poseidon Maritime Patrol Aircraft",
+            "Apache AH-64E Attack Helicopter",
+            "Exocet Anti-Ship Missile"
+          ],
+          "correct": 0,
+          "explanation": "The K9 Vajra-T is a 155mm/52-calibre tracked self-propelled howitzer built in India by Larsen & Toubro with technology transfer from South Korea's Hanwha Defense."
+        }
+      ],
+      "topicColor": "#7c3aed"
+    },
+    {
       "id": "december-2026-auto-1796385135920-1",
       "topic": "Science & Technology",
       "subtopic": "Space Navigation & ISRO",
