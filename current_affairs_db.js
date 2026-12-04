@@ -29763,6 +29763,186 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796385135920-1",
+      "topic": "Science & Technology",
+      "subtopic": "Space Navigation & ISRO",
+      "text": "ISRO's indigenous navigation system 'NavIC' achieves full operational status following the successful deployment and integration of the NVS-03 navigation satellite, bolstering India's independent satellite navigation capabilities.",
+      "publicationDate": "2026-12-04",
+      "originalSource": "PIB",
+      "relatedOfficialDocuments": "NVS-03 Operationalization Gazette Notification",
+      "upscHighlights": [
+        "NavIC (Navigation with Indian Constellation) relies on a constellation of operational satellites providing regional satellite navigation.",
+        "The NVS-03 satellite introduces L1 frequency signals for civilian user base compatibility alongside L5 and S bands.",
+        "Offers positional accuracy better than 20 meters over the Indian mainland and surrounding 1,500 km region.",
+        "Reduces strategic dependency on foreign GPS systems for critical military and commercial navigation applications."
+      ],
+      "quickSummary": "ISRO's regional navigation satellite system, NavIC, has become fully operational following the activation of the NVS-03 satellite. The upgraded system features advanced rubidium atomic clocks and introduces civil-friendly L1 frequencies, ensuring supreme navigational sovereignty and precision for both defense and commercial sectors.",
+      "detailedAnalysis": "The full operationalization of NavIC via the NVS-03 satellite marks a major leap in India's technological autonomy. Unlike global systems like GPS or GLONASS, NavIC is specifically tailored for the Indian subcontinent and adjacent oceanic regions, ensuring dedicated coverage during geopolitical crises or conflicts where foreign signals might be degraded or denied. The inclusion of the L1 frequency band makes NavIC compatible with standard consumer mobile chipsets and civilian handheld devices, expanding its utility from purely strategic military guidance to mass-market navigation, fleet management, and disaster response.",
+      "backgroundContext": "NavIC, formerly known as the Indian Regional Navigation Satellite System (IRNSS), was conceived to provide independent, reliable positioning and timing services. The system utilizes a combination of geostationary (GEO) and inclined geosynchronous orbit (IGSO) satellites. Challenges with atomic clocks in older generation satellites prompted ISRO to develop and deploy advanced indigenous rubidium atomic clocks aboard newer satellites like NVS-03.",
+      "strategicImportance": "NavIC ensures unhindered access to precise positioning and timing data for the Indian Armed Forces, securing guidance systems for missiles, drones, and naval assets. It eliminates vulnerability to external signal manipulation or denial by foreign operators during active military engagements.",
+      "staticGkConnection": "NavIC covers an area extending up to 1,500 km beyond India's borders (Primary Service Area). It uses dual frequencies (L5 and S-band, expanding to L1). ISRO headquarters is located in Bengaluru, Karnataka, and current missions are spearheaded under Department of Space frameworks.",
+      "stakeholders": [
+        "ISRO",
+        "Department of Space",
+        "Ministry of Defence",
+        "Indian Armed Forces"
+      ],
+      "relatedTopics": [
+        "Gaganyaan Mission",
+        "Satellite Navigation Systems",
+        "GPS and GLONASS",
+        "IRNSS"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 90,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary service area of India's navigation system NavIC?",
+          "How does the inclusion of the L1 frequency benefit civilian users of NavIC?",
+          "Name the satellite whose operationalization recently restored full momentum to the NavIC constellation."
+        ],
+        "interviewQuestions": [
+          "Why is strategic autonomy in satellite navigation critical for a rising regional power like India?",
+          "How does NavIC differ in architecture and coverage from global systems like GPS?"
+        ],
+        "ssbDiscussionTopics": [
+          "Technological Self-Reliance: Analyzing India's journey from foreign dependency to indigenous space supremacy.",
+          "Dual-use space assets and their implications for national security and modern warfare."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Consider the following statements regarding NavIC (Navigation with Indian Constellation):\n1. It is a global satellite navigation system providing uninterrupted coverage worldwide.\n2. The NVS-03 satellite helps introduce the civilian-friendly L1 frequency signal.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 1,
+          "explanation": "NavIC is a regional navigation satellite system (not global), covering India and a region extending 1,500 km around it. Statement 2 is correct as newer generation satellites like NVS-03 introduce L1 band signals for improved civilian compatibility."
+        },
+        {
+          "question": "Which organization develops and operates the NavIC satellite constellation?",
+          "options": [
+            "DRDO",
+            "ISRO",
+            "HAL",
+            "BEL"
+          ],
+          "correct": 1,
+          "explanation": "ISRO (Indian Space Research Organisation) builds, launches, and operates the NavIC constellation under the Department of Space."
+        },
+        {
+          "question": "What is the approximate primary coverage radius of NavIC beyond India's borders?",
+          "options": [
+            "500 km",
+            "1,000 km",
+            "1,500 km",
+            "5,000 km"
+          ],
+          "correct": 2,
+          "explanation": "NavIC's primary service area covers India and a region extending approximately 1,500 km beyond its borders."
+        }
+      ],
+      "topicColor": "#d97706"
+    },
+    {
+      "id": "december-2026-auto-1796385135920-2",
+      "topic": "Economy & Finance",
+      "subtopic": "Monetary Policy & GDP",
+      "text": "The Reserve Bank of India (RBI) revises India's FY27 GDP growth forecast upward to 7.5% while adjusting the repo rate by 50 basis points to 6.0% amid robust macroeconomic consumption and investment momentum.",
+      "publicationDate": "2026-12-04",
+      "originalSource": "RBI Monetary Policy Committee / Financial Express",
+      "relatedOfficialDocuments": "RBI Monetary Policy Statement December 2026",
+      "upscHighlights": [
+        "RBI raised India's real GDP growth projection for fiscal year 2026-27 to 7.5%.",
+        "Repo rate hiked by 50 basis points to 6.0% to anchor core inflation and balance robust economic expansion.",
+        "Driven by strong domestic consumption, manufacturing resilience, and capital investments.",
+        "Demonstrates high macroeconomic resilience despite global trade headwinds and supply chain volatility."
+      ],
+      "quickSummary": "Reflecting stronger-than-expected economic output, the Reserve Bank of India raised its FY27 GDP growth forecast to 7.5%. Simultaneously, the Monetary Policy Committee (MPC) hiked the repo rate by 50 basis points to 6.0% to manage inflationary pressures arising from sustained domestic demand and rapid credit expansion.",
+      "detailedAnalysis": "The upward revision of India's growth forecast underlines sustained economic momentum, backed by robust private consumption and public capital expenditure. However, the accompanying 50 bps repo rate hike signals the central bank's proactive stance against potential inflationary pressures fueled by high growth velocity. Balancing growth with price stability remains the primary mandate of the MPC, ensuring that credit growth does not outpace systemic liquidity safeguards.",
+      "backgroundContext": "The Monetary Policy Committee (MPC) is a statutory body established under the Reserve Bank of India Act, 1934, tasked with fixing the benchmark interest rate to contain inflation within the targeted tolerance band (4% +/- 2%).",
+      "strategicImportance": "Macroeconomic stability and steady high-digit GDP growth are foundational to India's rise as a major global economic power, directly expanding fiscal space for domestic infrastructure and defense modernization.",
+      "staticGkConnection": "The RBI Governor is appointed by the Central Government. The repo rate is the rate at which the central bank lends money to commercial banks against government securities.",
+      "stakeholders": [
+        "Reserve Bank of India (RBI)",
+        "Ministry of Finance",
+        "Scheduled Commercial Banks",
+        "Corporate Sector"
+      ],
+      "relatedTopics": [
+        "Inflation Targeting",
+        "Monetary Policy Committee",
+        "Fiscal Deficit",
+        "GDP Growth in India"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the revised real GDP growth forecast for FY27 set by the RBI?",
+          "What is the primary statutory mandate of the Monetary Policy Committee (MPC)?",
+          "Define repo rate in the context of central banking operations."
+        ],
+        "interviewQuestions": [
+          "How does a central bank balance economic growth acceleration with inflation control?",
+          "What factors drive India's current economic resilience amidst global financial tightening?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's path to becoming a USD 5 trillion economy: Challenges and catalysts.",
+          "Balancing welfare spending with capital expenditure for sustainable growth."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "What is the revised real GDP growth forecast for FY27 announced by the Reserve Bank of India in December 2026?",
+          "options": [
+            "6.8%",
+            "7.1%",
+            "7.5%",
+            "7.9%"
+          ],
+          "correct": 2,
+          "explanation": "The RBI revised India's GDP growth forecast upwards to 7.5% for the financial year 2026-27."
+        },
+        {
+          "question": "The Monetary Policy Committee (MPC) is statutory under which legislative act?",
+          "options": [
+            "Banking Regulation Act, 1949",
+            "Reserve Bank of India Act, 1934",
+            "Companies Act, 2013",
+            "SEBI Act, 1992"
+          ],
+          "correct": 1,
+          "explanation": "The MPC was constituted under Section 45ZB of the Reserve Bank of India Act, 1934."
+        },
+        {
+          "question": "What is the primary purpose of increasing the repo rate by a central bank?",
+          "options": [
+            "To stimulate private borrowing and increase money supply",
+            "To reduce liquidity and contain inflationary pressures",
+            "To depreciate the domestic currency against foreign reserves",
+            "To directly finance government budget deficits"
+          ],
+          "correct": 1,
+          "explanation": "An increase in the repo rate makes borrowing costlier for commercial banks, curbing excessive credit growth and anchoring inflation."
+        }
+      ],
+      "topicColor": "#0891b2"
+    },
+    {
       "id": "december-2026-auto-1796347356263-1",
       "topic": "Defence & Security",
       "subtopic": "Bilateral Military Exercises",
