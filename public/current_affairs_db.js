@@ -29763,6 +29763,306 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796347356263-1",
+      "topic": "Defence & Security",
+      "subtopic": "Bilateral Military Exercises",
+      "text": "The 5th meeting of the India-Tanzania Joint Defence Cooperation Committee (JDCC) was successfully held in Jaipur, boosting bilateral defense-industrial and strategic cooperation.",
+      "publicationDate": "2026-12-03",
+      "originalSource": "PIB",
+      "relatedOfficialDocuments": "India-Tanzania JDCC Minutes of Meeting",
+      "upscHighlights": [
+        "5th meeting of India-Tanzania JDCC concluded in Jaipur, Rajasthan.",
+        "Focuses on maritime security, defence industry collaboration, training, and capacity building.",
+        "Reinforces India's strategic outreach in the Western Indian Ocean and East Africa.",
+        "Aligns with India's SAGAR (Security and Growth for All in the Region) doctrine."
+      ],
+      "quickSummary": "The 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting concluded in Jaipur on December 3, 2026. The discussions emphasized expanding military-to-military engagement, joint training initiatives, and defence industrial cooperation under the framework of bilateral strategic partnerships in East Africa.",
+      "detailedAnalysis": "Tanzania represents a critical partner for India in East Africa due to its strategic location along major maritime trade routes in the Western Indian Ocean. The JDCC meeting serves as the apex institutional forum for reviewing and deepening bilateral defence ties. Key takeaways included enhanced maritime domain awareness (MDA) cooperation, joint counter-terrorism training exercises, and exploring procurement options for Indian-manufactured defence equipment, supporting India's push for defence exports.",
+      "backgroundContext": "India and Tanzania share historically warm diplomatic and defence relations. Defence cooperation has expanded steadily over the past decade, characterized by port calls by Indian Naval ships, training slots for Tanzanian military personnel in premier Indian institutions, and joint hydrographic surveys.",
+      "strategicImportance": "This partnership is vital for countering extra-regional maritime influence in the Western Indian Ocean, ensuring sea lines of communication (SLOCs) remain secure, and consolidating India's role as a preferred security partner in the Global South.",
+      "staticGkConnection": "Capital of Tanzania: Dodoma / Dar es Salaam; Currency: Tanzanian Shilling; Key Maritime Chokepoint: Mozambique Channel.",
+      "stakeholders": [
+        "Ministry of Defence, India",
+        "Ministry of Defence and National Service, Tanzania",
+        "Indian Armed Forces"
+      ],
+      "relatedTopics": [
+        "India-Africa Relations",
+        "SAGAR Doctrine",
+        "Maritime Security",
+        "Defence Exports"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Where was the 5th India-Tanzania Joint Defence Cooperation Committee meeting held?",
+          "What is the primary strategic objective of India's defence engagements with East African nations like Tanzania?"
+        ],
+        "interviewQuestions": [
+          "How do bilateral defence committees with African nations contribute to India's larger Indo-Pacific and Western Indian Ocean strategy?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's growing defence partnership with African nations as a pillar of South-South cooperation."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The 5th meeting of the India-Tanzania Joint Defence Cooperation Committee (JDCC) was held in which Indian city?",
+          "options": [
+            "Visakhapatnam",
+            "Jaipur",
+            "Kochi",
+            "New Delhi"
+          ],
+          "correct": 1,
+          "explanation": "The 5th meeting of the India-Tanzania JDCC was held in Jaipur, focusing on enhancing defence-industrial cooperation and maritime security."
+        },
+        {
+          "question": "Which doctrine guides India's maritime security and cooperative engagements in the Indian Ocean Region including East Africa?",
+          "options": [
+            "Act East Policy",
+            "Monroe Doctrine",
+            "SAGAR (Security and Growth for All in the Region)",
+            "Gujral Doctrine"
+          ],
+          "correct": 2,
+          "explanation": "SAGAR (Security and Growth for All in the Region) is India's overarching framework for maritime cooperation in the Indian Ocean Region."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "december-2026-auto-1796347356263-2",
+      "topic": "Defence & Security",
+      "subtopic": "Military Appointments",
+      "text": "Lieutenant General Suresh Bhambhu formally takes command of the Indian Army's strategically vital Konark Corps (X Corps) as its 29th General Officer Commanding (GOC).",
+      "publicationDate": "2026-12-01",
+      "originalSource": "PIB / Army HQ",
+      "relatedOfficialDocuments": "Army HQ Appointment Notification",
+      "upscHighlights": [
+        "Lt Gen Suresh Bhambhu assumes command of the Konark Corps (X Corps) based in Jodhpur.",
+        "Succeeds Lt Gen AVS Rathee.",
+        "Konark Corps is responsible for operational readiness and security along India's western desert frontier.",
+        "Highlights key leadership rotations within the Indian Army's field formations."
+      ],
+      "quickSummary": "Lieutenant General Suresh Bhambhu assumed charge as the 29th General Officer Commanding (GOC) of the Indian Army's Konark Corps (X Corps) in Jodhpur on December 1, 2026. He succeeded Lt Gen AVS Rathee. The Konark Corps plays a critical role in guarding India's western international border across the Thar Desert terrain.",
+      "detailedAnalysis": "Command appointments in frontline corps formations like the X Corps (Konark Corps) are critical for maintaining high operational preparedness, mechanised warfare capabilities, and multi-domain readiness along the western border. Lt Gen Bhambhu brings extensive tactical and operational experience to the command, overseeing desert warfare strategies and inter-service coordination in the sector.",
+      "backgroundContext": "The Konark Corps (X Corps) was raised to defend the western desert sectors of Rajasthan and Gujarat. It specializes in desert strike operations, armoured warfare, and rapid mobilization under harsh climatic conditions.",
+      "strategicImportance": "Ensuring robust operational leadership along the western frontier acts as a vital deterrence against hostile border movements and maintains high combat readiness in desert terrain.",
+      "staticGkConnection": "Headquarters of X Corps (Konark Corps): Jodhpur, Rajasthan; Major Commands of Indian Army: Northern, Southern, Eastern, Western, Central, South-Western, and Army Training Command (ARTRAC).",
+      "stakeholders": [
+        "Indian Army",
+        "Southern Command",
+        "Ministry of Defence"
+      ],
+      "relatedTopics": [
+        "Indian Army Corps Formations",
+        "Desert Warfare",
+        "Military Leadership"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 75,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which formation is known as the Konark Corps and where is its headquarters located?",
+          "Who succeeded Lt Gen AVS Rathee as the GOC of the Konark Corps?"
+        ],
+        "interviewQuestions": [
+          "What are the unique operational challenges faced by military formations operating in desert terrain?"
+        ],
+        "ssbDiscussionTopics": [
+          "The evolution of mechanised and armored warfare tactics in India's western sector."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Lieutenant General Suresh Bhambhu recently took command of which operational corps of the Indian Army?",
+          "options": [
+            "Chinar Corps",
+            "Konark Corps",
+            "Vajra Corps",
+            "Brahmastra Corps"
+          ],
+          "correct": 1,
+          "explanation": "Lt Gen Suresh Bhambhu took command as the 29th GOC of the Konark Corps (X Corps) based in Jodhpur."
+        },
+        {
+          "question": "Where is the headquarters of the Indian Army's X Corps (Konark Corps) located?",
+          "options": [
+            "Jaipur",
+            "Jodhpur",
+            "Bikaner",
+            "Ahmedabad"
+          ],
+          "correct": 1,
+          "explanation": "The Konark Corps headquarters is located in Jodhpur, Rajasthan."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "december-2026-auto-1796347356263-3",
+      "topic": "Science & Technology",
+      "subtopic": "Space Exploration & ISRO",
+      "text": "NASA officially invites the Indian Space Research Organisation (ISRO) to join its ambitious international Moon Base program, marking a major milestone in bilateral space cooperation.",
+      "publicationDate": "2026-12-03",
+      "originalSource": "PIB / NASA",
+      "relatedOfficialDocuments": "NASA-ISRO Space Cooperation Framework",
+      "upscHighlights": [
+        "NASA invites ISRO to participate in its international Moon Base programme.",
+        "Follows milestone achievements including the Artemis Accords partnership.",
+        "Enhances collaborative deep space exploration, lunar resource utilization, and human spaceflight research.",
+        "Solidifies India's position as a premier space-faring nation with advanced indigenous capabilities."
+      ],
+      "quickSummary": "In a major international development, NASA has invited ISRO to join its ambitious Moon Base programme. This invitation underscores India's growing technological prowess in lunar exploration, highlighted by the historic success of Chandrayaan-3 and ongoing preparations for future lunar missions, paving the way for joint deep-space endeavours.",
+      "detailedAnalysis": "The invitation to join the Moon Base initiative reflects global recognition of ISRO's cost-effective, highly reliable space engineering capabilities. Collaborating on a permanent lunar base involves complex engineering challenges, including sustainable power systems, in-situ resource utilization (ISRU), life support systems, and long-duration habitation modules. This partnership will synergize NASA's advanced funding and heavy-lift capabilities with ISRO's precision engineering and deep-space navigation expertise.",
+      "backgroundContext": "India signed the Artemis Accords in 2023, establishing a foundational framework for civil space exploration cooperation with the United States. Subsequent joint efforts include the NISAR satellite mission and bilateral agreements on human spaceflight.",
+      "strategicImportance": "Participation in international lunar habitation initiatives ensures India has a seat at the table in shaping future space governance, celestial resource laws, and strategic technological standards for deep space.",
+      "staticGkConnection": "NASA Administrator: Appointed by US President; ISRO Chairman: Dr. Jagannath Nayak; Artemis Program Goal: Return humans to the Moon and establish sustainable infrastructure.",
+      "stakeholders": [
+        "ISRO",
+        "NASA",
+        "Department of Space, Government of India"
+      ],
+      "relatedTopics": [
+        "Chandrayaan Missions",
+        "Artemis Accords",
+        "Lunar Exploration",
+        "Space Diplomacy"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which international space agency recently invited ISRO to join its Moon Base programme?",
+          "Name the foundational framework agreement signed between India and the US for civil space cooperation."
+        ],
+        "interviewQuestions": [
+          "How does international collaboration in deep space exploration benefit India's domestic space program and geopolitical standing?"
+        ],
+        "ssbDiscussionTopics": [
+          "The commercialization of space and the geopolitics of lunar exploration."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which space agency has invited ISRO to join its international Moon Base programme?",
+          "options": [
+            "ESA (European Space Agency)",
+            "JAXA (Japan)",
+            "NASA (United States)",
+            "Roscosmos (Russia)"
+          ],
+          "correct": 2,
+          "explanation": "NASA has invited ISRO to join its Moon Base programme, building upon previous collaborative frameworks like the Artemis Accords."
+        },
+        {
+          "question": "India signed which major international civil space exploration framework agreement with the United States in 2023?",
+          "options": [
+            "Outer Space Treaty",
+            "Artemis Accords",
+            "Moon Treaty",
+            "Washington Space Pact"
+          ],
+          "correct": 1,
+          "explanation": "India signed the Artemis Accords during the state visit in 2023, laying the groundwork for cooperative lunar and deep-space missions."
+        }
+      ],
+      "topicColor": "#d97706"
+    },
+    {
+      "id": "december-2026-auto-1796347356263-4",
+      "topic": "Polity & Governance",
+      "subtopic": "Parliamentary Legislation & Delimitation",
+      "text": "Parliament concludes its special sitting after passing landmark legislation concerning electoral map redrawing, legislature expansion, and advancing women's representation.",
+      "publicationDate": "2026-12-03",
+      "originalSource": "PIB / Parliament Secretariat",
+      "relatedOfficialDocuments": "Delimitation and Electoral Overhaul Bills 2026",
+      "upscHighlights": [
+        "Special Parliament sitting concludes successfully following the passage of key structural and electoral bills.",
+        "Encompasses provisions for expanding legislative bodies and ensuring greater representation for women.",
+        "Receives widespread scrutiny and debate regarding federal representation and electoral geography.",
+        "Landmark step towards structural political reform in line with national growth parameters."
+      ],
+      "quickSummary": "A special sitting of Parliament concluded on December 3, 2026, following the passage of crucial legislation aimed at redrawing India's electoral map, expanding legislative bodies, and implementing enhanced representation frameworks. The session marked a transformative legislative milestone, anchoring provisions for women's empowerment and institutional modernization.",
+      "detailedAnalysis": "The legislative overhaul addresses structural imbalances in legislative constituency sizes resulting from decades of population growth. By expanding seats and updating the electoral map, the government seeks to ensure equitable democratic representation. However, the legislation has sparked rigorous debate among political analysts and opposition parties concerning regional representation balance between northern and southern states, making it a critical topic for polity and governance syllabi.",
+      "backgroundContext": "Article 82 of the Constitution provides for the readjustment of constituency boundaries after each census. Constitutional freezes previously delayed delimitation until after the first census post-2026 to prevent penalizing states that successfully implemented family planning.",
+      "strategicImportance": "Modernizing legislative structures is vital for robust democratic governance, ensuring that representative democracy scales effectively with India's expanding population and administrative needs.",
+      "staticGkConnection": "Article 81 (Composition of the House of the People), Article 82 (Readjustment after each census), Delimitation Commission of India.",
+      "stakeholders": [
+        "Parliament of India",
+        "Election Commission of India",
+        "Ministry of Law and Justice",
+        "State Governments"
+      ],
+      "relatedTopics": [
+        "Delimitation Commission",
+        "Women's Reservation Bill",
+        "Federal Structure",
+        "Electoral Reforms"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 90,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which Article of the Indian Constitution provides for the readjustment of constituencies after each census?",
+          "What are the primary objectives of the recent electoral overhaul and delimitation legislation passed in Parliament?"
+        ],
+        "interviewQuestions": [
+          "What are the federal implications of redrawing India's electoral map, particularly regarding inter-state population disparities?"
+        ],
+        "ssbDiscussionTopics": [
+          "Balancing population-weighted representation with federal equity in Indian democracy."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which Article of the Indian Constitution deals with the readjustment of parliamentary and assembly constituencies after each census?",
+          "options": [
+            "Article 80",
+            "Article 81",
+            "Article 82",
+            "Article 356"
+          ],
+          "correct": 2,
+          "explanation": "Article 82 of the Constitution provides for the readjustment of seat allocations and constituency boundaries after every census."
+        },
+        {
+          "question": "The Delimitation Commission in India is appointed by whom?",
+          "options": [
+            "The Prime Minister of India",
+            "The President of India",
+            "The Chief Election Commissioner",
+            "The Speaker of Lok Sabha"
+          ],
+          "correct": 1,
+          "explanation": "The Delimitation Commission is appointed by the President of India and works in collaboration with the Election Commission of India."
+        }
+      ],
+      "topicColor": "#4f46e5"
+    },
+    {
       "id": "december-2026-auto-1796306434672-1",
       "topic": "Defence & Security",
       "text": "Andaman and Nicobar Command (ANC) executes comprehensive multi-domain joint warfighting exercises during 'Ex Dweep Shakti 2026', showcasing integrated tri-service operational readiness.",
