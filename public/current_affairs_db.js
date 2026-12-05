@@ -29763,6 +29763,82 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796446629030-1",
+      "topic": "Defence & Security",
+      "subtopic": "Bilateral Military Diplomacy",
+      "text": "Indian Army Chief and Royal Bhutan Army Chief of Operations (COO) hold high-level bilateral discussions in New Delhi, focusing on further deepening long-standing defence cooperation, strategic coordination, and regional security along the Himalayan borders.",
+      "publicationDate": "2026-12-04",
+      "originalSource": "Ministry of Defence / PIB",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Reviewed ongoing bilateral defence cooperation and institutionalized military-to-military engagements between India and Bhutan.",
+        "Emphasized mutual security interests, border management, and high-altitude warfare training collaborations.",
+        "Reiterated India's commitment to capacity building and modernization support for the Royal Bhutan Army (RBA).",
+        "Highlighted the unique, multi-faceted and trust-based diplomatic-security partnership anchored in the India-Bhutan Friendship Treaty."
+      ],
+      "quickSummary": "The Indian Army Chief and the Chief of Operations of the Royal Bhutan Army met in New Delhi to discuss deepening bilateral military ties, enhancing border security, and expanding cooperative defence training initiatives. The talks underscored the enduring, special strategic partnership between India and Bhutan.",
+      "detailedAnalysis": "The meeting between the leadership of the Indian Army and the Royal Bhutan Army highlights the bedrock of India's 'Neighbourhood First' policy and security calculus in the Eastern Himalayas. Bhutan occupies a critical geographical buffer zone for India's national security, particularly concerning the Siliguri Corridor (Chicken's Neck). The discussions involved bolstering interoperability, joint intelligence sharing, infrastructure resilience, and high-altitude training programs. By ensuring sustained military dialogue, India aims to address evolving regional security challenges and counter external pressures along disputed Himalayan boundaries.",
+      "backgroundContext": "India and Bhutan share a historically unique and robust security relationship underpinned by the 2007 India-Bhutan Friendship Treaty. The Indian Military Training Team (IMTRAT) has been stationed in Bhutan for decades to train officers and personnel of the Royal Bhutan Army.",
+      "strategicImportance": "Geopolitically, Bhutan's security is inextricably linked to India's territorial integrity. Strengthening military cooperation counters strategic encroachment by adversaries in the Himalayan sector and secures critical choke points near northeastern India.",
+      "staticGkConnection": "India-Bhutan Friendship Treaty (2007), Operation All Clear (2003), IMTRAT (Indian Military Training Team) stationed in Haa, Bhutan.",
+      "stakeholders": [
+        "Indian Army",
+        "Royal Bhutan Army",
+        "Ministry of Defence, India",
+        "Ministry of Foreign Affairs"
+      ],
+      "relatedTopics": [
+        "Himalayan Security",
+        "Siliguri Corridor",
+        "Neighbourhood First Policy",
+        "Bilateral Defence Cooperation"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the significance of the India-Bhutan military partnership for India's national security?",
+          "What role does IMTRAT play in bilateral defence ties?"
+        ],
+        "interviewQuestions": [
+          "How does India balance its strategic security interests with the sovereignty of smaller neighbours like Bhutan?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's 'Neighbourhood First' policy and its implications for regional stability in South Asia."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which military training team of the Indian Army is permanently stationed in Bhutan to assist in training Royal Bhutan Army personnel?",
+          "options": [
+            "IMTRAT (Indian Military Training Team)",
+            "FAST (Force Assistance Security Team)",
+            "BHUDAF (Bhutan-India Defence Advisory Force)",
+            "Himalayan Security Mission (HSM)"
+          ],
+          "correct": 0,
+          "explanation": "IMTRAT (Indian Military Training Team) is a training mission of the Indian Army stationed in western Bhutan, responsible for training personnel of the Royal Bhutan Army."
+        },
+        {
+          "question": "The India-Bhutan Friendship Treaty, which guides modern bilateral relations including strategic cooperation, was signed or revised in which year?",
+          "options": [
+            "1949",
+            "1971",
+            "2007",
+            "2015"
+          ],
+          "correct": 2,
+          "explanation": "The original 1949 Treaty of Friendship was substantially updated and signed as the revised India-Bhutan Friendship Treaty in 2007, updating provisions on mutual cooperation and national sovereignty."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
       "id": "december-2026-auto-1796414383806-1",
       "topic": "Defence & Security",
       "subtopic": "Defence Exhibitions & International Cooperation",
