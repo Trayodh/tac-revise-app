@@ -29763,6 +29763,84 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796499498280-1",
+      "topic": "Defence & Security",
+      "subtopic": "Judicial Rulings & Armed Forces",
+      "text": "Delhi High Court rules that women cannot be denied vacant armed forces seats specifically reserved for male candidates, strengthening gender inclusivity in military recruitment.",
+      "publicationDate": "2026-12-04",
+      "originalSource": "SSBCrack / Delhi High Court",
+      "relatedOfficialDocuments": "Armed Forces Service Rules",
+      "upscHighlights": [
+        "Delhi High Court delivered a landmark verdict on gender representation in the military.",
+        "Ruled that vacant seats reserved for men in armed forces training/entries cannot be denied to women.",
+        "Aligns with progressive Supreme Court and High Court rulings expanding Permanent Commission and NDA entry for women.",
+        "Directly impacts NDA, CDS, and AFCAT aspirant demographics and policy frameworks."
+      ],
+      "quickSummary": "In a major boost to gender mainstreaming within India's military establishments, the Delhi High Court has ruled that women candidates cannot be barred from filling vacant seats in the armed forces that were originally reserved for men. This judicial pronouncement addresses structural bottlenecks in military recruitment, ensuring optimal capacity utilization and expanding career avenues for female defense aspirants.",
+      "detailedAnalysis": "The ruling by the Delhi High Court represents a critical milestone in the ongoing transformation of India's defense forces toward gender neutrality. Over recent years, landmark judgments by the Supreme Court—such as enabling women's entry into the National Defence Academy (NDA) and granting Permanent Commission (PC) to women officers across all 10 combat support arms—have dismantled historical barriers. The latest ruling addresses a practical discrepancy where unfilled quotas designated for male candidates previously remained vacant despite qualified female candidates being available. By mandating that these vacancies be accessible to women, the judiciary has reinforced the doctrine of meritocracy and optimal resource utilization within military training academies.",
+      "backgroundContext": "Historically, military recruitment in India maintained strict gender-based compartmentalization, with specific entry quotas allocated exclusively for male or female candidates. While women's induction began through short-service commission streams in medical and legal branches, successive policy shifts and judicial interventions have opened combat arms, artillery, armored corps, and tri-service academies to women.",
+      "strategicImportance": "Expanding the talent pool by integrating more women into operational roles enhances human resource resilience and diversity within the military. As modern warfare demands multi-domain proficiency, cognitive agility, and technological expertise, gender parity is a strategic imperative for optimizing India's demographic dividend in defense.",
+      "staticGkConnection": "Key historical milestones for women in the Indian Armed Forces include Puneet Arora (first woman Lieutenant General), Mitali Madhumita (first woman Sena Medal gallantry awardee), and the opening of the National Defence Academy (NDA) to female cadets following the 2021 Supreme Court interim order.",
+      "stakeholders": [
+        "Ministry of Defence",
+        "Indian Army, Navy, and Air Force",
+        "Delhi High Court",
+        "UPSC NDA/CDS Aspirants"
+      ],
+      "relatedTopics": [
+        "Permanent Commission for Women",
+        "NDA Entry Scheme",
+        "Gender Equality in Armed Forces",
+        "Military Law"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What was the core ruling of the Delhi High Court regarding vacant armed forces seats?",
+          "How does this ruling impact gender inclusivity in the Indian military?"
+        ],
+        "interviewQuestions": [
+          "Do you think opening all military entry streams to women strengthens national security?",
+          "What operational and infrastructural challenges do you foresee with complete gender integration in combat units?"
+        ],
+        "ssbDiscussionTopics": [
+          "Gender Neutrality vs. Combat Effectiveness in the Armed Forces",
+          "The Evolution of Women in Uniform: Challenges and Milestones"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Recently, which court ruled that women cannot be denied vacant armed forces seats reserved for men?",
+          "options": [
+            "Supreme Court of India",
+            "Delhi High Court",
+            "Bombay High Court",
+            "Kerala High Court"
+          ],
+          "correct": 1,
+          "explanation": "The Delhi High Court ruled that women candidates cannot be denied vacant seats in the armed forces that were initially reserved for men, promoting optimal seat utilization and gender inclusivity."
+        },
+        {
+          "question": "Which of the following historical milestones marked the entry of women cadets into tri-service institutional training at the entry level?",
+          "options": [
+            "Opening of the National Defence Academy (NDA) to women following judicial intervention",
+            "Establishment of the Women's Auxiliary Corps in 1942",
+            "Induction of women into the Corps of Engineers in 1992",
+            "Granting of Permanent Commission to Legal Branch officers"
+          ],
+          "correct": 0,
+          "explanation": "The historic opening of the National Defence Academy (NDA) to female cadets following Supreme Court directions marked a major watershed in entry-level tri-service gender integration."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
       "id": "december-2026-auto-1796458559105-1",
       "topic": "Defence & Security",
       "subtopic": "Naval Operations & Military Heritage",
