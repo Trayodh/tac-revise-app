@@ -29763,6 +29763,84 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796458559105-1",
+      "topic": "Defence & Security",
+      "subtopic": "Naval Operations & Military Heritage",
+      "text": "The Indian Navy marked Navy Day 2026 with the observance of Operation Trident Legacy, holding wreath-laying ceremonies at the National War Memorial led by the CDS and service chiefs, and reaffirming its commitment to maritime security.",
+      "publicationDate": "2026-12-04",
+      "originalSource": "PIB / Ministry of Defence",
+      "relatedOfficialDocuments": "Navy Day 2026 Commemorative Directives",
+      "upscHighlights": [
+        "Observed nationwide to commemorate Operation Trident (1971 Indo-Pak War).",
+        "CDS and Tri-service chiefs paid solemn tribute to fallen war heroes at the National War Memorial in New Delhi.",
+        "Highlighted the Indian Navy's transition into a self-reliant (Aatmanirbhar) blue-water combat force.",
+        "Emphasized maritime domain awareness and operational readiness across the Indo-Pacific."
+      ],
+      "quickSummary": "The Indian Navy celebrated Navy Day 2026 by honoring the legendary success of Operation Trident during the 1971 Indo-Pak War. The Chief of Defence Staff and the three Service Chiefs laid wreaths at the National War Memorial, highlighting jointness, martial valor, and India's rapid strides in indigenous naval shipbuilding and maritime security.",
+      "detailedAnalysis": "Navy Day serves as both a commemoration of historical naval triumphs and a demonstration of contemporary combat readiness. Operation Trident—the audacious missile boat attack on Karachi harbour on December 4, 1971—remains a watershed moment in naval warfare history, showcasing tactical surprise and electronic warfare superiority. In 2026, the commemorations underscored the Navy's strategic evolution toward theaterization, indigenous aircraft carrier operations (INS Vikrant), and cutting-edge underwater warfare capabilities, reinforcing India's role as the preferred security partner in the Indian Ocean Region.",
+      "backgroundContext": "Navy Day is celebrated annually on December 4 to mark the launch of Operation Trident in 1971, which crippled Pakistan Navy's maritime infrastructure and resulted in zero Indian casualties.",
+      "strategicImportance": "Reinforces deterrence in the Indo-Pacific theatre and highlights India's unwavering commitment to protecting critical sea lanes of communication (SLOCs).",
+      "staticGkConnection": "Operation Trident (1971), National War Memorial (New Delhi), Indian Navy Motto: 'Sam No Varunah', First Chief of Naval Staff (R.D. Katari).",
+      "stakeholders": [
+        "Indian Navy",
+        "Ministry of Defence",
+        "Chief of Defence Staff",
+        "Tri-Services"
+      ],
+      "relatedTopics": [
+        "1971 Indo-Pak War",
+        "Indo-Pacific Maritime Security",
+        "Aatmanirbhar Bharat in Defence",
+        "Naval Jointness"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Why is December 4 celebrated as Navy Day in India?",
+          "What was the strategic significance of Operation Trident during the 1971 War?"
+        ],
+        "interviewQuestions": [
+          "How has the role of the Indian Navy evolved from a coastal defense force to a blue-water navy?",
+          "What lessons from Operation Trident remain relevant for modern multi-domain naval warfare?"
+        ],
+        "ssbDiscussionTopics": [
+          "Naval modernization and the push for indigenous aircraft carriers.",
+          "India's net security provider role in the Indian Ocean Region."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Operation Trident, commemorated during Navy Day, was executed during which conflict?",
+          "options": [
+            "1962 Indo-China War",
+            "1965 Indo-Pak War",
+            "1971 Indo-Pak War",
+            "Kargil War (1999)"
+          ],
+          "correct": 2,
+          "explanation": "Operation Trident was a devastating missile boat attack launched by the Indian Navy on the Pakistani port city of Karachi during the 1971 Indo-Pak War."
+        },
+        {
+          "question": "What is the official motto of the Indian Navy?",
+          "options": [
+            "Service Before Self",
+            "Sam No Varunah (May the Lord of Water be auspicious unto us)",
+            "Veer Bhogya Vasundhara",
+            "Nabhah Sprsham Deepam"
+          ],
+          "correct": 1,
+          "explanation": "The motto of the Indian Navy is 'Sam No Varunah', taken from the Vedic hymns, invoking Varuna, the god of water."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
       "id": "december-2026-auto-1796446629030-1",
       "topic": "Defence & Security",
       "subtopic": "Bilateral Military Diplomacy",
