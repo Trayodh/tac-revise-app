@@ -29763,6 +29763,184 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796544051440-1",
+      "topic": "Awards & Appointments",
+      "subtopic": "Key Institutional Appointments",
+      "text": "Ashok Kumar Lahiri is appointed as the Vice Chairperson of NITI Aayog, receiving best wishes from the Prime Minister for steering national developmental goals.",
+      "publicationDate": "2026-12-06",
+      "originalSource": "PIB / News On AIR",
+      "relatedOfficialDocuments": "Cabinet Appointments Committee Notification",
+      "upscHighlights": [
+        "Ashok Kumar Lahiri formally takes charge as the Vice Chairperson of NITI Aayog.",
+        "NITI Aayog functions as the apex public policy think tank of the Government of India providing strategic input.",
+        "The appointment underscores the emphasis on expert economic guidance for cooperative federalism and developmental strategy.",
+        "Highlights key leadership transitions across premier national institutions."
+      ],
+      "quickSummary": "Eminent economist and policymaker Ashok Kumar Lahiri has been appointed as the Vice Chairperson of NITI Aayog. Prime Minister extended best wishes for his tenure, highlighting the think tank's crucial role in fostering cooperative federalism, driving structural reforms, and formulating long-term national development strategies.",
+      "detailedAnalysis": "The appointment of Ashok Kumar Lahiri brings extensive macroeconomic and fiscal expertise to NITI Aayog. As India navigates complex growth trajectories, green transitions, and technological transformations, the Vice Chairperson role is vital in coordinating policy frameworks between the Union and State governments. NITI Aayog serves as the quintessential knowledge and innovation hub, superseding the erstwhile Planning Commission to emphasize bottom-up planning and competitive federalism.",
+      "backgroundContext": "NITI Aayog (National Institution for Transforming India) was established on January 1, 2015, as an extra-constitutional, non-statutory body. The Prime Minister serves as its Chairperson, while the Vice Chairperson is appointed by the Union Government.",
+      "strategicImportance": "Effective leadership at NITI Aayog is crucial for aligning regional developmental goals with national economic targets, ensuring robust policy implementation across states.",
+      "staticGkConnection": "Structure and composition of NITI Aayog, Governing Council, Regional Councils, and its distinction from the former Planning Commission.",
+      "stakeholders": [
+        "NITI Aayog",
+        "Cabinet Appointments Committee",
+        "State Governments",
+        "Ministry of Finance"
+      ],
+      "relatedTopics": [
+        "NITI Aayog",
+        "Cooperative Federalism",
+        "Economic Policy",
+        "Institutional Appointments"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Low",
+        "CDS": "Medium",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 75,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Who is the Chairperson of NITI Aayog by virtue of office?",
+          "What is the primary mandate of NITI Aayog in India's governance structure?"
+        ],
+        "interviewQuestions": [
+          "How does NITI Aayog differ structurally and functionally from the erstwhile Planning Commission?",
+          "What role do think tanks play in shaping sub-national and national development?"
+        ],
+        "ssbDiscussionTopics": [
+          "Cooperative vs. Competitive Federalism in India's Development Journey",
+          "The Evolving Role of NITI Aayog in Policy Formulation"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Who serves as the Chairperson of NITI Aayog?",
+          "options": [
+            "The President of India",
+            "The Prime Minister of India",
+            "The Finance Minister",
+            "The Vice Chairperson of NITI Aayog"
+          ],
+          "correct": 1,
+          "explanation": "The Prime Minister of India serves as the Chairperson of NITI Aayog by virtue of office."
+        },
+        {
+          "question": "NITI Aayog is best described as which of the following?",
+          "options": [
+            "A statutory body established under an Act of Parliament",
+            "A constitutional body under Article 280",
+            "An extra-constitutional, non-statutory executive think tank",
+            "A judicial body under the Supreme Court"
+          ],
+          "correct": 2,
+          "explanation": "NITI Aayog was formed via a Union Cabinet resolution on January 1, 2015. It is neither a constitutional nor a statutory body; it functions as the apex executive policy think tank."
+        },
+        {
+          "question": "Which of the following councils is a part of NITI Aayog structure comprising all Chief Ministers and Lieutenant Governors?",
+          "options": [
+            "National Development Council",
+            "Inter-State Council",
+            "Governing Council",
+            "Zonal Council"
+          ],
+          "correct": 2,
+          "explanation": "The Governing Council of NITI Aayog comprises all Chief Ministers of States and Lieutenant Governors of Union Territories, embodying cooperative federalism."
+        }
+      ],
+      "topicColor": "#6d28d9"
+    },
+    {
+      "id": "december-2026-auto-1796544051440-2",
+      "topic": "Awards & Appointments",
+      "subtopic": "Scientific Leadership Appointments",
+      "text": "Jagannath Nayak takes charge as the new DRDO Chief, outlining critical priorities for indigenous defence R&D, missile technology modernization, and private sector collaboration.",
+      "publicationDate": "2026-12-02",
+      "originalSource": "MoD / Education Times",
+      "relatedOfficialDocuments": "Appointments Committee of the Cabinet (ACC) Notification",
+      "upscHighlights": [
+        "Jagannath Nayak assumes leadership of the Defence Research and Development Organisation (DRDO).",
+        "Focuses heavily on accelerated indigenous defence technology development and reducing import dependence.",
+        "Emphasizes strengthening collaboration with Indian industry, MSMEs, and academia.",
+        "Critical appointment for steering India's defence self-reliance (Atmanirbhar Bharat) agenda."
+      ],
+      "quickSummary": "Eminent scientist Jagannath Nayak has assumed charge as the Chief of the Defence Research and Development Organisation (DRDO). Tasked with driving India's defence R&D ecosystem, his leadership emphasizes accelerating missile programs, advanced electronic warfare systems, artificial intelligence in combat, and deepening co-development partnerships with domestic private industries.",
+      "detailedAnalysis": "The appointment of Jagannath Nayak comes at a crucial juncture for India's defence modernization. With DRDO facing increasing expectations to deliver cutting-edge indigenous systems—such as advanced radars, directed energy weapons, hypersonics, and next-generation propulsion—the new leadership is expected to streamline project execution timelines, bridge the gap between laboratory prototypes and mass manufacturing, and foster robust public-private partnership models.",
+      "backgroundContext": "DRDO is the premier agency under the Department of Defence Research and Development in the Ministry of Defence, charged with military R&D since its inception in 1958.",
+      "strategicImportance": "Technological self-reliance in defence R&D is the cornerstone of national strategic autonomy, insulating India from foreign supply chain vulnerabilities during geopolitical crises.",
+      "staticGkConnection": "Establishment of DRDO in 1958, motto ('Balasya Moolam Vigyanam' - The source of strength is in science), and its network of laboratories across India.",
+      "stakeholders": [
+        "DRDO",
+        "Ministry of Defence",
+        "Indian Armed Forces",
+        "Domestic Defence Industry & MSMEs"
+      ],
+      "relatedTopics": [
+        "DRDO",
+        "Defence R&D",
+        "Atmanirbhar Bharat",
+        "Indigenous Defence Production"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 80,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the official motto of DRDO?",
+          "Under which Union Ministry does the Defence Research and Development Organisation operate?"
+        ],
+        "interviewQuestions": [
+          "What are the major structural challenges in bridging the gap between DRDO prototypes and induction into the Armed Forces?",
+          "How has private sector participation transformed India's defence manufacturing landscape?"
+        ],
+        "ssbDiscussionTopics": [
+          "Achieving Indigenisation in Defence Technology: Progress and Roadblocks",
+          "The Role of R&D in Shaping Future Warfare"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "When was the Defence Research and Development Organisation (DRDO) established?",
+          "options": [
+            "1947",
+            "1950",
+            "1958",
+            "1971"
+          ],
+          "correct": 2,
+          "explanation": "DRDO was formed in 1958 by the amalgamation of the Technical Development Establishment and the Directorate of Technical Development and Production with the Defence Science Organisation."
+        },
+        {
+          "question": "What is the Sanskrit motto of DRDO?",
+          "options": [
+            "Satyameva Jayate",
+            "Balasya Moolam Vigyanam",
+            "Vande Mataram",
+            "Sham No Varunah"
+          ],
+          "correct": 1,
+          "explanation": "The motto of DRDO is 'Balasya Moolam Vigyanam', which translates from Sanskrit as 'The source of strength is in science'."
+        },
+        {
+          "question": "DRDO operates as the R&D wing of which of the following ministries?",
+          "options": [
+            "Ministry of Science and Technology",
+            "Ministry of Defence",
+            "Ministry of Commerce and Industry",
+            "Ministry of Electronics and Information Technology"
+          ],
+          "correct": 1,
+          "explanation": "DRDO operates under the Department of Defence Research and Development within the Ministry of Defence, Government of India."
+        }
+      ],
+      "topicColor": "#6d28d9"
+    },
+    {
       "id": "december-2026-auto-1796531759179-1",
       "topic": "Science & Technology",
       "subtopic": "Space Technology & Private Sector",
