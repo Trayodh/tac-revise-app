@@ -29763,6 +29763,95 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796531759179-1",
+      "topic": "Science & Technology",
+      "subtopic": "Space Technology & Private Sector",
+      "text": "Skyroot Aerospace prepares to launch its first private orbital mission 'Vikram-1', hailed by leadership as a historic frontier for India's space privatization journey.",
+      "publicationDate": "2026-12-04",
+      "originalSource": "PIB / DD News",
+      "relatedOfficialDocuments": "IN-SPACe Authorization Framework",
+      "upscHighlights": [
+        "Skyroot Aerospace's Vikram-1 represents India's entry into private orbital launch capabilities.",
+        "Facilitated by space sector reforms and regulatory clearances through IN-SPACe (Indian National Space Promotion and Authorization Centre).",
+        "Demonstrates the growing shift towards commercial space operations and public-private partnerships in India's space ecosystem.",
+        "Positions India competitively in the fast-growing global small satellite launch market."
+      ],
+      "quickSummary": "Skyroot Aerospace is gearing up to launch its first orbital rocket, Vikram-1, marking a monumental milestone in India's space privatization trajectory. Enabled by sweeping reforms through IN-SPACe, this mission underscores the expanding role of private startups in building indigenous launch vehicle technologies and cementing India's footprint in the global commercial space economy.",
+      "detailedAnalysis": "The upcoming launch of Vikram-1 by Skyroot Aerospace signifies the maturation of India's commercial space sector. Following the successful suborbital flight of Vikram-S, this orbital mission tests advanced carbon-composite solid propulsion stages, avionics, and navigation systems entirely designed and built by a private entity. It reflects the success of the Indian government's policy of opening the space sector to private enterprises, reducing the burden on ISRO while fostering a vibrant innovation-driven space-tech ecosystem.",
+      "backgroundContext": "IN-SPACe was established as an autonomous single-window nodal agency under the Department of Space to promote, authorize, and supervise private space activities in India following policy reforms initiated in 2020.",
+      "strategicImportance": "Commercial space capabilities are dual-use assets critical for strategic communication, earth observation, and assured access to space, reducing dependency on foreign launch providers and boosting national security resilience.",
+      "staticGkConnection": "IN-SPACe, ISRO, Department of Space, PSLV/GSLV launch vehicles, and private space startups in India (like Skyroot and Agnikul).",
+      "stakeholders": [
+        "Skyroot Aerospace",
+        "IN-SPACe",
+        "ISRO / Department of Space",
+        "Private Space Sector Startups"
+      ],
+      "relatedTopics": [
+        "Space Privatization in India",
+        "Vikram Launch Vehicles",
+        "Commercial Satellite Launch Market",
+        "Space Sector Reforms"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the significance of Skyroot's Vikram-1 mission for India's space sector?",
+          "Which nodal agency regulates and authorizes private space activities in India?"
+        ],
+        "interviewQuestions": [
+          "How do private space startups complement ISRO's strategic mission objectives?",
+          "What are the security implications of commercializing space launch capabilities?"
+        ],
+        "ssbDiscussionTopics": [
+          "Privatization of Space Sector: Opportunities and Regulatory Challenges",
+          "India's Potential to Become a Global Hub for Commercial Small Satellite Launches"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which private aerospace company is preparing to launch India's first private orbital mission 'Vikram-1'?",
+          "options": [
+            "Agnikul Cosmos",
+            "Skyroot Aerospace",
+            "Bellatrix Aerospace",
+            "Pixxel"
+          ],
+          "correct": 1,
+          "explanation": "Skyroot Aerospace developed the Vikram-1 orbital rocket as a milestone for private space exploration in India."
+        },
+        {
+          "question": "What is the primary mandate of IN-SPACe in India's space ecosystem?",
+          "options": [
+            "To execute interplanetary deep space missions exclusively",
+            "To act as a single-window nodal agency for promoting and authorizing private space activities",
+            "To manufacture cryogenic engines for ISRO",
+            "To oversee military satellite communications"
+          ],
+          "correct": 1,
+          "explanation": "IN-SPACe (Indian National Space Promotion and Authorization Centre) acts as an autonomous agency to facilitate private sector participation in space activities."
+        },
+        {
+          "question": "Which department of the Government of India oversees ISRO and IN-SPACe?",
+          "options": [
+            "Ministry of Science and Technology",
+            "Ministry of Defence",
+            "Department of Space",
+            "Ministry of Commerce and Industry"
+          ],
+          "correct": 2,
+          "explanation": "Both ISRO and IN-SPACe function directly under the Department of Space, Government of India."
+        }
+      ],
+      "topicColor": "#d97706"
+    },
+    {
       "id": "december-2026-auto-1796499498280-1",
       "topic": "Defence & Security",
       "subtopic": "Judicial Rulings & Armed Forces",
