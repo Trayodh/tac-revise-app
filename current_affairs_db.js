@@ -29763,6 +29763,144 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796633288736-1",
+      "topic": "Defence & Security",
+      "subtopic": "Military Heritage & Leadership",
+      "text": "Lt Gen MS Sodhi (Retd), the oldest living legend of the Indian Army's Corps of Signals, marked his centenarian milestone, celebrating a lifetime of pioneering contributions to military telecommunications.",
+      "publicationDate": "2026-11-30",
+      "originalSource": "The Times of India",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Lt Gen MS Sodhi (Retd) turns 100, representing the living history of the Indian Army's Corps of Signals.",
+        "The Corps of Signals is the tactical and strategic communications backbone of the Indian Armed Forces.",
+        "Highlights the evolution of military telecommunications from early post-independence wire and radio systems to modern cyber-warfare networks.",
+        "Serves as an inspiration for young officer cadets and technical corps personnel across defence institutions."
+      ],
+      "quickSummary": "Lieutenant General MS Sodhi (Retd), the oldest surviving veteran of the Indian Army's Corps of Signals, celebrated his 100th birthday. His distinguished career spans the formative decades of India's military signal infrastructure, underlining the critical role of secure communications in national defence.",
+      "detailedAnalysis": "The centennial milestone of Lt Gen MS Sodhi (Retd) brings to light the rich institutional heritage of the Indian Army's Corps of Signals. Established alongside modern independent military structures, the Corps of Signals has evolved from basic field telephony and wireless sets into an advanced network-centric warfare enabler handling satellite communications, electronic warfare, and cyber defense. Recognizing veterans of such standing connects contemporary military officers with foundational ethos, discipline, and technological adaptation required in modern multi-domain battlefields.",
+      "backgroundContext": "The Corps of Signals was officially established on February 15, 1911, and has been vital in maintaining unbroken command and control channels through every major conflict involving independent India, including the 1947-48, 1965, and 1971 wars.",
+      "strategicImportance": "Secure, jam-proof, and resilient communications are the bedrock of joint warfighting and theaterization. Honoring veteran pioneers reinforces institutional memory and morale within technical branches of the armed forces.",
+      "staticGkConnection": "The motto of the Corps of Signals is 'Teevra Chetah' (Swift and Secure). The corps celebrates its Raising Day annually on February 15.",
+      "stakeholders": [
+        "Indian Army",
+        "Corps of Signals",
+        "Ministry of Defence"
+      ],
+      "relatedTopics": [
+        "Corps of Signals",
+        "Military Communications",
+        "Armed Forces Veterans"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "Medium",
+        "AFCAT": "Low",
+        "CAPF": "Low"
+      },
+      "examImportanceScore": 45,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the motto of the Indian Army's Corps of Signals?",
+          "When is the Corps of Signals Raising Day observed?"
+        ],
+        "interviewQuestions": [
+          "Why is military communication considered the nervous system of an army in modern warfare?"
+        ],
+        "ssbDiscussionTopics": [
+          "The evolution of military communications from tactical radio to quantum cryptography and cyber warfare."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "What is the official motto of the Indian Army's Corps of Signals?",
+          "options": [
+            "Service Before Self",
+            "Teevra Chetah (Swift and Secure)",
+            "Yudhaya Kritanischaya",
+            "Valour and Wisdom"
+          ],
+          "correct": 1,
+          "explanation": "The motto of the Indian Army's Corps of Signals is 'Teevra Chetah', translating to 'Swift and Secure'."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "december-2026-auto-1796633288736-2",
+      "topic": "Sports",
+      "subtopic": "National Sports Administration",
+      "text": "Gagan Narang has been elected as the President of the Indian Olympic Association (IOA), while former Indian hockey captain RP Singh takes charge as the new Hockey India chief with a clear vision for the LA 2028 Olympics.",
+      "publicationDate": "2026-12-05",
+      "originalSource": "WION / PTI",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Olympic medalist Gagan Narang assumes leadership of the Indian Olympic Association (IOA).",
+        "RP Singh takes charge as Hockey India President, announcing a Rs 1 crore fund for national championships.",
+        "Immediate strategic focus targets peak performance and podium finishes at the Los Angeles 2028 Olympic Games.",
+        "Emphasizes grassroots talent identification, transparent sports administration, and robust institutional support for athletes."
+      ],
+      "quickSummary": "In major leadership shifts across Indian sports bodies, Olympic medalist shooter Gagan Narang has been elected President of the Indian Olympic Association (IOA). Concurrently, RP Singh has taken over as the President of Hockey India, setting rigorous targets and financial commitments for the upcoming LA 2028 Olympic cycle.",
+      "detailedAnalysis": "The transition of elite athletes into administrative leadership roles marks a progressive shift in Indian sports governance. Gagan Narang's election to the IOA brings firsthand athletic experience of international competition standards, sports science integration, and athlete welfare to national policy formulation. Similarly, Hockey India's aggressive funding push—pledging Rs 1 crore annually for national championships under RP Singh—underscores a systematic strategy to widen the talent pool and maintain India's competitive edge on the global stage ahead of the LA 2028 Olympics.",
+      "backgroundContext": "The Indian Olympic Association (IOA), established in 1927, is responsible for selecting athletes to represent India at the Olympic Games, Commonwealth Games, and Asian Games, and managing the Indian teams at these events.",
+      "strategicImportance": "Effective sports administration directly impacts India's soft power and global standing in international sporting arenas, aligning with national aspirations of emerging as a sporting powerhouse.",
+      "staticGkConnection": "The Indian Olympic Association was founded in 1927 with Sir Dorabji Tata as its founding President and Dr. J. Noehren as secretary.",
+      "stakeholders": [
+        "Indian Olympic Association (IOA)",
+        "Hockey India",
+        "Ministry of Youth Affairs and Sports",
+        "Sports Authority of India (SAI)"
+      ],
+      "relatedTopics": [
+        "LA 2028 Olympics",
+        "Sports Administration in India",
+        "National Sports Federations"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "Medium",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 65,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Who was recently elected as the President of the Indian Olympic Association (IOA)?",
+          "When was the Indian Olympic Association founded?"
+        ],
+        "interviewQuestions": [
+          "How does administrative leadership by former elite athletes benefit sports development in India?"
+        ],
+        "ssbDiscussionTopics": [
+          "Transforming India from a sports-loving nation to a sporting powerhouse: Challenges and reforms."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Who was elected as the President of the Indian Olympic Association (IOA)?",
+          "options": [
+            "Abhinav Bindra",
+            "Gagan Narang",
+            "RP Singh",
+            "Vijender Singh"
+          ],
+          "correct": 1,
+          "explanation": "Olympic medalist Gagan Narang was elected as the President of the Indian Olympic Association (IOA)."
+        },
+        {
+          "question": "In which year was the Indian Olympic Association (IOA) established?",
+          "options": [
+            "1920",
+            "1927",
+            "1932",
+            "1947"
+          ],
+          "correct": 1,
+          "explanation": "The Indian Olympic Association was established in 1927, with Sir Dorabji Tata playing a foundational role."
+        }
+      ],
+      "topicColor": "#0d9488"
+    },
+    {
       "id": "december-2026-auto-1796544051440-1",
       "topic": "Awards & Appointments",
       "subtopic": "Key Institutional Appointments",
