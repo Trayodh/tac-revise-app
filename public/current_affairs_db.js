@@ -29763,6 +29763,82 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796769795864-1",
+      "topic": "Defence & Security",
+      "subtopic": "Military Leadership & Infrastructure",
+      "text": "Chief of Defence Staff (CDS) General NS Raja Subramani is allocated the first-ever designated official residence for the CDS in Lutyens' Delhi, marking a major institutional step in consolidating the apex military command structure.",
+      "publicationDate": "2026-12-08",
+      "originalSource": "SSBCrack / MoD",
+      "relatedOfficialDocuments": "Cabinet Committee on Security (CCS) Directives on Jointness and Integration",
+      "upscHighlights": [
+        "First designated official residence allocated for the Chief of Defence Staff (CDS) in Lutyens' Delhi.",
+        "Symbolizes the institutional permanence and apex status of the Department of Military Affairs (DMA).",
+        "Reinforces the ongoing military reforms toward higher jointness, integration, and theaterization of the Armed Forces.",
+        "Complements strategic moves like the commemoration of Operation Trident Legacy and joint warfighting exercises."
+      ],
+      "quickSummary": "Chief of Defence Staff General NS Raja Subramani has been assigned the first dedicated official residence in Lutyens' Delhi. This milestone institutionalizes the office of the CDS, which was established in 2019 to provide single-point military advice to the government and drive tri-service synergy, theaterization, and joint operational planning.",
+      "detailedAnalysis": "The allocation of a permanent official residence to the Chief of Defence Staff (CDS) represents more than just a bureaucratic amenity; it underscores the institutional maturation of India's supreme military command. Since the creation of the post in December 2019 following the demise of India's first CDS, General Bipin Rawat, the office has steadily integrated the apex planning structures of the Indian Army, Navy, and Air Force. As the Permanent Chairman of the Chiefs of Staff Committee and Secretary of the Department of Military Affairs (DMA), the CDS requires a centralized, secure nodal hub close to the seat of national power. This development enhances inter-service coordination, streamline procurement through joint capability development, and solidifies the framework for upcoming theater commands.",
+      "backgroundContext": "The post of Chief of Defence Staff was created to bridge communication gaps between the political leadership and the three service chiefs, optimizing defence resource utilization and enforcing joint operational doctrines.",
+      "strategicImportance": "A permanent, high-security official residence for the CDS symbolizes institutional stability at the apex of India's national security architecture, vital for swift decision-making during multi-domain crises.",
+      "staticGkConnection": "The Department of Military Affairs (DMA) functions under the Ministry of Defence and is headed by the CDS. The first CDS of India was General Bipin Rawat.",
+      "stakeholders": [
+        "Ministry of Defence",
+        "Department of Military Affairs",
+        "Chief of Defence Staff",
+        "Indian Armed Forces"
+      ],
+      "relatedTopics": [
+        "Theaterization of Armed Forces",
+        "Department of Military Affairs",
+        "National Security Architecture",
+        "Chief of Defence Staff"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary mandate of the Chief of Defence Staff (CDS)?",
+          "Under which ministry does the Department of Military Affairs (DMA) operate?"
+        ],
+        "interviewQuestions": [
+          "How does the establishment of a dedicated residence and secretariat for the CDS help in achieving jointness among the armed forces?"
+        ],
+        "ssbDiscussionTopics": [
+          "Theaterization of the Indian Armed Forces: Challenges and Way Forward."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The Chief of Defence Staff (CDS) also functions as the Secretary of which of the following government departments?",
+          "options": [
+            "Department of Defence Production",
+            "Department of Military Affairs",
+            "Department of Defence Research and Development",
+            "Department of Ex-Servicemen Welfare"
+          ],
+          "correct": 1,
+          "explanation": "The CDS concurrently serves as the Secretary to the Government of India in the Department of Military Affairs (DMA), which falls under the Ministry of Defence."
+        },
+        {
+          "question": "Consider the following statements regarding the Chief of Defence Staff (CDS):\n1. The CDS acts as the permanent Chairman of the Chiefs of Staff Committee.\n2. The post was created upon the recommendation of the Lt Gen Shekatkar Committee.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. The CDS is the permanent Chairman of the COSC and the creation of the post stems from structural defense reforms recommended by committees including the Shekatkar Committee."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
       "id": "december-2026-auto-1796728201150-1",
       "topic": "Defence & Security",
       "subtopic": "Women in Armed Forces",
