@@ -29763,6 +29763,233 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796728201150-1",
+      "topic": "Defence & Security",
+      "subtopic": "Women in Armed Forces",
+      "text": "Wing Commander Khushboo Gupta makes history as the first woman officer in the Indian Air Force to command a frontline operational helicopter unit.",
+      "publicationDate": "2026-12-08",
+      "originalSource": "SP's Aviation / India Sentinels",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Wing Commander Khushboo Gupta assumes command of a frontline operational helicopter unit of the IAF.",
+        "Marks a monumental stride in breaking the glass ceiling for women in combat support and command roles.",
+        "Reinforces the IAF's commitment to progressive gender mainstreaming and equal leadership opportunities.",
+        "Highlights the expanding charter of duties assigned to women officers across all three branches of the Armed Forces."
+      ],
+      "quickSummary": "Wing Commander Khushboo Gupta has been appointed as the first woman officer to command a frontline operational helicopter unit in the Indian Air Force. This landmark milestone underscores the Indian military's evolving policy toward total gender inclusivity and leadership empowerment for women officers.",
+      "detailedAnalysis": "The appointment of Wing Commander Khushboo Gupta represents a paradigm shift in the operational command structure of the Indian Air Force. Traditionally, command assignments of frontline units were restricted to male officers. However, successive policy overhauls, statutory rulings, and progressive leadership directives have opened up command berths for women. Helicopter units play a critical tactical role in Siachen, high-altitude rescue missions, disaster relief, and tactical troop insertion. Placing a woman officer at the helm of such a critical frontline formation demonstrates complete institutional trust in their tactical and leadership competence, setting a powerful precedent for future generations of women aspirants joining through NDA and CDS entries.",
+      "backgroundContext": "Over the past few years, the Ministry of Defence and service headquarters have systematically expanded avenues for women, including granting Permanent Commission (PC), opening combat streams in select domains, and facilitating entry into National Defence Academy (NDA).",
+      "strategicImportance": "Demonstrates the modernization and progressive social ethos of the Indian Armed Forces, enhancing operational human resource utilization while projecting a modern, inclusive military posture globally.",
+      "staticGkConnection": "The Indian Air Force (IAF) was officially established on October 8, 1932. The Chief of the Air Staff (CAS) is Air Chief Marshal Amar Preet Singh.",
+      "stakeholders": [
+        "Indian Air Force",
+        "Ministry of Defence",
+        "Wing Commander Khushboo Gupta"
+      ],
+      "relatedTopics": [
+        "Gender Equality in Armed Forces",
+        "IAF Helicopter Units",
+        "Permanent Commission for Women"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Name the first woman officer to command a frontline operational helicopter unit in the IAF.",
+          "What significance does the appointment of women to operational command posts hold for the Indian military?"
+        ],
+        "interviewQuestions": [
+          "How do you view the progressive induction and assignment of command roles to women officers in the armed forces?",
+          "What operational challenges do frontline helicopter units face in high-altitude sectors like the Himalayas?"
+        ],
+        "ssbDiscussionTopics": [
+          "Gender-neutral military roles and the path toward full combat integration in the Indian Armed Forces."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Who became the first woman officer in the Indian Air Force to command a frontline operational helicopter unit?",
+          "options": [
+            "Squadron Leader Minty Agarwal",
+            "Wing Commander Khushboo Gupta",
+            "Captain Abhilasha Barak",
+            "Flight Lieutenant Bhawana Kanth"
+          ],
+          "correct": 1,
+          "explanation": "Wing Commander Khushboo Gupta made history by becoming the first woman officer to command a frontline operational helicopter unit in the Indian Air Force."
+        },
+        {
+          "question": "Consider the following statements regarding women in the Indian Armed Forces: \n1. Permanent Commission has been extended to women officers across multiple streams. \n2. Women are now eligible to enter the National Defence Academy (NDA). \nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. Women officers are eligible for Permanent Commission, and women candidates are now successfully trained and commissioned through the National Defence Academy (NDA)."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "december-2026-auto-1796728201150-2",
+      "topic": "Economy & Finance",
+      "subtopic": "Monetary Policy & Inflation",
+      "text": "Reserve Bank of India delivers a sharper-than-expected 50 basis points repo rate hike to 6.0%, signalling an aggressive stance against rising inflation risks.",
+      "publicationDate": "2026-12-04",
+      "originalSource": "RBI / Bloomberg / Wall Street Journal",
+      "relatedOfficialDocuments": "RBI Monetary Policy Statement December 2026",
+      "upscHighlights": [
+        "RBI Monetary Policy Committee (MPC) raises the repo rate by 50 basis points to 6.0%.",
+        "Action reflects heightened vigilance against stubborn inflation pressures despite robust GDP growth figures.",
+        "Revises growth forecasts while prioritizing macroeconomic price stability and anchoring inflation expectations.",
+        "Economists project potential trajectory adjustments toward a 6.5% repo rate ceiling if external commodity shocks persist."
+      ],
+      "quickSummary": "The Reserve Bank of India's Monetary Policy Committee announced a aggressive 50 basis points hike in the repo rate, bringing it to 6.0%. This jumbo rate hike highlights the central bank's firm resolve to rein in inflationary pressures fueled by domestic demand momentum and external geopolitical headwinds, even as India's GDP growth remains robust.",
+      "detailedAnalysis": "The decision by the RBI's MPC to implement a half-point rate hike underscores a delicate balancing act between sustaining post-pandemic economic momentum and curbing creeping inflationary spikes. While recent quarterly GDP prints have outperformed expectations (surpassing 7.5%-7.9%), persistent supply chain volatility, commodity price fluctuations, and risks from weather aberrations necessitate a proactive monetary tightening cycle. Raising the repo rate increases the cost of borrowing for commercial banks, subsequently filtering down to retail and corporate loans, cooling domestic aggregate demand, and ensuring price stability as mandated under the RBI Act, 1934.",
+      "backgroundContext": "Under the amended RBI Act of 1934, the primary mandate of the MPC is to maintain price stability while keeping in mind the objective of growth, targeting a Consumer Price Index (CPI) inflation rate of 4% with a tolerance band of +/- 2%.",
+      "strategicImportance": "Maintains foreign investor confidence by displaying central bank autonomy and strict adherence to inflation targeting, safeguarding the rupee's external stability against global monetary tightening.",
+      "staticGkConnection": "The Monetary Policy Committee (MPC) consists of 6 members (3 from RBI and 3 external members appointed by the Central Government). The Governor of the RBI serves as the ex-officio Chairperson.",
+      "stakeholders": [
+        "Reserve Bank of India",
+        "Monetary Policy Committee",
+        "Commercial Banks",
+        "Retail and Corporate Borrowers"
+      ],
+      "relatedTopics": [
+        "Repo Rate & Reverse Repo Rate",
+        "Consumer Price Index (CPI) Inflation",
+        "RBI Monetary Policy Framework"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary statutory mandate of the RBI's Monetary Policy Committee (MPC)?",
+          "How does a hike in the repo rate impact money supply and inflation in the economy?"
+        ],
+        "interviewQuestions": [
+          "How does the RBI balance economic growth objectives with aggressive rate hikes during inflationary cycles?",
+          "What are the primary tools available to the RBI under its quantitative credit control measures?"
+        ],
+        "ssbDiscussionTopics": [
+          "Balancing growth versus inflation in emerging market economies like India."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Under the RBI Act, 1934, what is the targeted inflation rate (measured by CPI) that the Monetary Policy Committee is mandated to maintain?",
+          "options": [
+            "2% with a band of +/- 1%",
+            "4% with a band of +/- 2%",
+            "5% with a band of +/- 1.5%",
+            "3% with a band of +/- 2%"
+          ],
+          "correct": 1,
+          "explanation": "The inflation target under the RBI framework is set at 4% Consumer Price Index (CPI) inflation with a band of +/- 2%."
+        },
+        {
+          "question": "An increase in the Repo Rate by the Reserve Bank of India typically leads to which of the following?",
+          "options": [
+            "Increase in commercial bank lending rates and cooling of credit demand",
+            "Decrease in lending rates and surge in speculative borrowing",
+            "Immediate depreciation of foreign exchange reserves",
+            "Expansionary impact on money supply in the rural economy"
+          ],
+          "correct": 0,
+          "explanation": "An increase in the repo rate makes borrowing more expensive for commercial banks, which translates to higher lending rates for consumers and businesses, thereby cooling credit demand and inflationary pressures."
+        }
+      ],
+      "topicColor": "#0891b2"
+    },
+    {
+      "id": "december-2026-auto-1796728201150-3",
+      "topic": "Environment & Ecology",
+      "subtopic": "Marine Biodiversity & Conservation",
+      "text": "Zoological Survey of India (ZSI) scientists discover a new coral species in the Lakshadweep archipelago, marking a major milestone in Indian marine biodiversity research.",
+      "publicationDate": "2026-12-08",
+      "originalSource": "PIB / Zoological Survey of India",
+      "relatedOfficialDocuments": "ZSI Marine Exploration Reports 2026",
+      "upscHighlights": [
+        "Zoological Survey of India (ZSI) discovers a unique new coral species in Lakshadweep waters.",
+        "Highlights the rich, fragile, and largely underexplored marine ecosystems of India's coral atolls.",
+        "Reinforces the critical necessity of marine protected areas (MPAs) and climate resilience frameworks.",
+        "Significantly adds to India's taxonomic inventory of marine fauna under the Ministry of Environment, Forest and Climate Change."
+      ],
+      "quickSummary": "Scientists from the Zoological Survey of India (ZSI) have discovered a brand-new coral species in the pristine waters of Lakshadweep. This significant taxonomic find sheds light on the rich marine biodiversity of India's coral reefs, underlining the ecological significance of the Lakshadweep atolls and reinforcing conservation priorities against climate change-induced coral bleaching.",
+      "detailedAnalysis": "Coral reefs are often referred to as the 'rainforests of the sea' due to their unmatched biodiversity and crucial role in supporting marine life, protecting coastlines from storm surges, and sustaining local fisheries. The discovery of a new coral species in the Lakshadweep archipelago underscores the vitality of sustained taxonomic exploration in India's island ecosystems. However, these fragile ecosystems face acute threats from ocean warming, marine heatwaves, acidification, and anthropogenic pressures. This discovery provides crucial baseline data for researchers and policymakers aiming to formulate targeted conservation strategies under national and international biodiversity frameworks.",
+      "backgroundContext": "The Zoological Survey of India (ZSI), founded in 1916 under the Ministry of Environment, Forest and Climate Change (MoEFCC), is the premier apex organization in taxonomic research and animal taxonomy in the country.",
+      "strategicImportance": "Strengthens India's scientific documentation of sovereign marine bio-resources, supporting international commitments under the Convention on Biological Diversity (CBD) and UN Sustainable Development Goal 14 (Life Below Water).",
+      "staticGkConnection": "Lakshadweep is India's smallest Union Territory, comprising a group of 36 islands. It is a coral-atoll archipelago located in the Arabian Sea.",
+      "stakeholders": [
+        "Zoological Survey of India (ZSI)",
+        "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+        "Marine Researchers",
+        "Local Island Communities"
+      ],
+      "relatedTopics": [
+        "Coral Reef Ecosystems & Bleaching",
+        "Marine Protected Areas",
+        "Biodiversity Conservation in India"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which premier institution discovered the new coral species in Lakshadweep?",
+          "What are the primary environmental threats faced by coral reef ecosystems globally?"
+        ],
+        "interviewQuestions": [
+          "Why are coral reefs considered vital barometers of marine health and climate change?",
+          "How can India balance island tourism development with sensitive marine ecosystem conservation?"
+        ],
+        "ssbDiscussionTopics": [
+          "Ocean conservation and India's island strategy in the Indo-Pacific."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which organization recently discovered a new coral species in the Lakshadweep archipelago?",
+          "options": [
+            "Botanical Survey of India (BSI)",
+            "Zoological Survey of India (ZSI)",
+            "National Institute of Oceanography (NIO)",
+            "Central Marine Fisheries Research Institute (CMFRI)"
+          ],
+          "correct": 1,
+          "explanation": "Scientists from the Zoological Survey of India (ZSI) discovered the new coral species in Lakshadweep, marking a milestone in marine biodiversity documentation."
+        },
+        {
+          "question": "Consider the following statements regarding coral reefs in India: \n1. Lakshadweep is an archipelago formed entirely of coral atolls. \n2. Coral bleaching is primarily triggered by elevated sea surface temperatures and ocean acidification. \nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. Lakshadweep islands are coral atolls in the Arabian Sea, and coral bleaching is fundamentally caused by stress factors such as high water temperatures causing corals to expel symbiotic algae."
+        }
+      ],
+      "topicColor": "#059669"
+    },
+    {
       "id": "december-2026-auto-1796633288736-1",
       "topic": "Defence & Security",
       "subtopic": "Military Heritage & Leadership",
