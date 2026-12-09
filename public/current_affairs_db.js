@@ -29763,6 +29763,95 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796804198439-1",
+      "topic": "Polity & Governance",
+      "subtopic": "Parliamentary Delimitation & Electoral Reforms",
+      "text": "Parliament passes the historic Delimitation Bill 2026, setting the stage for expanding the strength of Parliament, redrawing electoral constituencies, and implementing long-awaited legislative reforms.",
+      "publicationDate": "2026-12-03",
+      "originalSource": "PIB / Parliament of India",
+      "relatedOfficialDocuments": "Delimitation Act and Associated Constitutional Amendment Bills",
+      "upscHighlights": [
+        "Parliament successfully passed the landmark Delimitation Bill 2026 to update electoral boundaries and legislative seat counts.",
+        "Addresses long-standing demographic shifts across states while balancing federal representation principles.",
+        "Complements recent constitutional steps towards ensuring enhanced women's representation in legislative bodies.",
+        "Sparked intense national debate among constitutional experts regarding regional representation equity and impact assessments."
+      ],
+      "quickSummary": "The Indian Parliament has officially passed the Delimitation Bill 2026, marking a monumental structural update to the nation's democratic architecture. Prime Minister Narendra Modi hailed the legislation as a historic milestone. The move aims to redraw electoral maps and expand legislative capacities to reflect contemporary population dynamics, drawing widespread discussion across legal, political, and civil society platforms.",
+      "detailedAnalysis": "The passage of the Delimitation Bill 2026 represents one of the most consequential structural overhauls of India's legislative framework in decades. Constitutional provisions under Article 82 historically froze delimitation exercises to encourage population control measures, creating massive demographic imbalances between southern and northern states over subsequent decades. The 2026 legislation revives the framework to account for current realities, raising critical questions regarding cooperative federalism, the weight of parliamentary votes across states, and the administrative mechanisms required to execute a massive nationwide constituency redraw without compromising minority representation or administrative efficiency.",
+      "backgroundContext": "Under Article 82 of the Indian Constitution, the allocation of Lok Sabha seats to states is readjusted after every Census. However, the 42nd Constitutional Amendment Act of 1976 froze delimitation until the first Census after 2001, which was further extended by the 84th Amendment to 2026 to prevent penalizing states that successfully managed population growth.",
+      "strategicImportance": "Ensuring an equitable, demographically accurate, and functioning legislature is vital for India's internal stability, democratic legitimacy, and robust policy formulation as the nation approaches its centenary of independence.",
+      "staticGkConnection": "Articles 81, 82, and 170 of the Constitution of India; Composition of Parliament; Role and Constitutional status of the Delimitation Commission.",
+      "stakeholders": [
+        "Parliament of India",
+        "Ministry of Law and Justice",
+        "Election Commission of India",
+        "State Governments"
+      ],
+      "relatedTopics": [
+        "Lok Sabha Expansion",
+        "Federalism",
+        "Constitutional Amendments",
+        "Electoral Reforms"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 92,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary constitutional objective of the Delimitation Bill 2026?",
+          "Explain the historical background of the freeze on delimitation exercises in India."
+        ],
+        "interviewQuestions": [
+          "How does the expansion of Parliament through delimitation impact federal balance between northern and southern states?",
+          "What are the checks and balances required when redrawing electoral boundaries in a diverse democracy like India?"
+        ],
+        "ssbDiscussionTopics": [
+          "Delimitation 2026: Balancing population growth accountability with equitable federal representation.",
+          "Strengthening parliamentary productivity alongside physical infrastructure expansion."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which Article of the Indian Constitution provides for the readjustment of seat allocations in the Lok Sabha after each census?",
+          "options": [
+            "Article 79",
+            "Article 82",
+            "Article 356",
+            "Article 370"
+          ],
+          "correct": 1,
+          "explanation": "Article 82 of the Indian Constitution mandates that upon the completion of each census, the allocation of seats in the Lok Sabha to the States and the division of each State into territorial constituencies shall be readjusted by such authority and in such manner as Parliament may by law determine."
+        },
+        {
+          "question": "Which Constitutional Amendment Act originally froze the delimitation of parliamentary constituencies until the year 2001?",
+          "options": [
+            "42nd Amendment Act, 1976",
+            "44th Amendment Act, 1978",
+            "86th Amendment Act, 2002",
+            "103rd Amendment Act, 2019"
+          ],
+          "correct": 0,
+          "explanation": "The 42nd Constitutional Amendment Act, 1976 froze the allocation of seats in the Lok Sabha to the States and the total number of seats in the Legislative Assemblies of the States on the basis of the 1971 Census until the figures for the first Census taken after the year 2001 were published."
+        },
+        {
+          "question": "The Delimitation Commission is appointed by whom and works under whose orders?",
+          "options": [
+            "Prime Minister of India",
+            "President of India",
+            "Chief Justice of India",
+            "Speaker of the Lok Sabha"
+          ],
+          "correct": 1,
+          "explanation": "The Delimitation Commission is appointed by the President of India and works in collaboration with the Election Commission of India."
+        }
+      ],
+      "topicColor": "#4f46e5"
+    },
+    {
       "id": "december-2026-auto-1796769795864-1",
       "topic": "Defence & Security",
       "subtopic": "Military Leadership & Infrastructure",
