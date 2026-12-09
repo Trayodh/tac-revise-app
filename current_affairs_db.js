@@ -29763,6 +29763,83 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796817181334-1",
+      "topic": "Defence & Security",
+      "subtopic": "Military History & Commemorations",
+      "text": "The Indian Armed Forces observed Armed Forces Flag Day 2026, honouring the supreme sacrifices of soldiers, sailors, and airmen while generating nationwide solidarity and welfare contributions for veterans and their families.",
+      "publicationDate": "2026-12-07",
+      "originalSource": "PIB / MoD",
+      "relatedOfficialDocuments": "Armed Forces Flag Day Fund Guidelines",
+      "upscHighlights": [
+        "Observed annually across India on December 7th since 1949 to collect funds for the welfare of Indian Armed Forces personnel and veterans.",
+        "Highlights the nation's collective responsibility towards war widows, disabled veterans, and dependents of fallen heroes.",
+        "Serves as a vital bridge connecting civil society with military institutions, promoting a culture of gratitude and national security awareness.",
+        "Funds managed under the Armed Forces Flag Day Fund (AFFDF) overseen by the Kendriya Sainik Board under the Ministry of Defence."
+      ],
+      "quickSummary": "The nation observed Armed Forces Flag Day on December 7, 2026, paying rich tributes to the valour and sacrifice of military personnel. The day focuses on raising public contributions for the Armed Forces Flag Day Fund, dedicated to the rehabilitation of war widows, disabled soldiers, and ex-servicemen welfare.",
+      "detailedAnalysis": "Armed Forces Flag Day holds immense significance in fostering a strong civil-military bond. Established to honour those who stand guard at the nation's borders, the day symbolizes the solidarity of citizens with the defence forces. Contributions made to the fund are utilized through various welfare schemes managed by the Kendriya Sainik Board, addressing urgent needs like healthcare, education for children of martyrs, and pension support for non-pensioners. In the context of contemporary security challenges where hybrid warfare and continuous border vigilance impose severe physiological and psychological tolls on troops, national backing through such observances reinforces service morale.",
+      "backgroundContext": "The tradition of observing Flag Day dates back to August 1949 when a committee set up by the Defence Minister of India decided to earmark December 7 for annual collection of voluntary donations through the distribution of flags and car stickers.",
+      "strategicImportance": "Maintains high troop morale by assuring soldiers that a grateful nation stands firmly behind their families, directly supporting national security preparedness and veteran welfare ecosystems.",
+      "staticGkConnection": "Kendriya Sainik Board functions under the administrative control of the Department of Ex-Servicemen Welfare, Ministry of Defence. Armed Forces Flag Day was first observed in 1949.",
+      "stakeholders": [
+        "Ministry of Defence",
+        "Kendriya Sainik Board",
+        "Indian Armed Forces",
+        "Ex-Servicemen and War Widows"
+      ],
+      "relatedTopics": [
+        "Ex-Servicemen Contributory Health Scheme (ECHS)",
+        "National War Memorial",
+        "Department of Ex-Servicemen Welfare"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "When is Armed Forces Flag Day observed in India?",
+          "What is the primary objective of the Armed Forces Flag Day Fund?"
+        ],
+        "interviewQuestions": [
+          "How does the welfare of military veterans impact overall national security and recruitment morale?",
+          "What steps can civil society take to better integrate retired defence personnel into nation-building?"
+        ],
+        "ssbDiscussionTopics": [
+          "Civil-military synergy in India and the importance of veteran rehabilitation.",
+          "The psychological and social challenges faced by young military veterans transitioning to civilian careers."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "When is Armed Forces Flag Day officially observed in India?",
+          "options": [
+            "15th August",
+            "7th December",
+            "4th December",
+            "26th January"
+          ],
+          "correct": 1,
+          "explanation": "Armed Forces Flag Day has been observed annually on December 7th since 1949 to collect funds for the welfare of Indian Armed Forces personnel and veterans."
+        },
+        {
+          "question": "Which organization administers the Armed Forces Flag Day Fund (AFFDF) in India?",
+          "options": [
+            "National Cadet Corps (NCC)",
+            "Kendriya Sainik Board under Ministry of Defence",
+            "Army Welfare Education Society",
+            "NITI Aayog"
+          ],
+          "correct": 1,
+          "explanation": "The Kendriya Sainik Board, operating under the Department of Ex-Servicemen Welfare, Ministry of Defence, manages the welfare funds and schemes for ex-servicemen."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
       "id": "december-2026-auto-1796804198439-1",
       "topic": "Polity & Governance",
       "subtopic": "Parliamentary Delimitation & Electoral Reforms",
