@@ -29763,6 +29763,160 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796914001792-1",
+      "topic": "International Relations",
+      "subtopic": "Bilateral Strategic Policy",
+      "text": "Canada unveils its first major foreign policy framework in over two decades, officially designating India as a 'trusted partner' ahead of the Prime Minister's anticipated diplomatic visit.",
+      "publicationDate": "2026-12-10",
+      "originalSource": "The Hindu / DD News",
+      "relatedOfficialDocuments": "Canada New Foreign Policy Framework (North Star)",
+      "upscHighlights": [
+        "Canada released its first foreign policy framework in over twenty years, explicitly categorizing India as a 'trusted partner'.",
+        "Marks a significant diplomatic reset and strategic thaw in bilateral relations following past friction.",
+        "Lays the groundwork for enhanced trade, energy cooperation, and high-level diplomatic visits.",
+        "Aligns with India's expanding Indo-Pacific outreach and middle-power engagement strategy."
+      ],
+      "quickSummary": "Canada has released its first foreign policy framework in over 20 years, officially naming India as a 'trusted partner'. This diplomatic milestone signals a major thaw in bilateral relations, creating new windows for trade, technology, and strategic cooperation in the Indo-Pacific region ahead of upcoming high-level leadership visits.",
+      "detailedAnalysis": "The release of Canada's new foreign policy framework marks a watershed moment in bilateral ties. For over two decades, Canadian foreign policy lacked a coherent long-term strategic blueprint regarding South Asia. By officially designating India as a 'trusted partner', Ottawa has signaled a pragmatic recalibration driven by mutual economic interests, critical supply chains, and shared security concerns in the Indo-Pacific. This diplomatic U-turn opens lucrative avenues for defence manufacturing, clean energy partnerships, and technology transfer, while providing institutional stability to bilateral engagements.",
+      "backgroundContext": "Bilateral relations between India and Canada experienced significant diplomatic headwinds in recent years over security disputes and political friction. However, converging geopolitical imperatives in the Indo-Pacific and mutual economic synergies have catalyzed this strategic recalibration.",
+      "strategicImportance": "Canada's formal recognition of India as a trusted partner enhances India's diplomatic weight among Western democracies and strengthens its multilateral positioning within North America, complementing existing partnerships with the US.",
+      "staticGkConnection": "Geographically, Canada is bordered by three oceans (Atlantic, Pacific, Arctic) and shares the world's longest land border with the United States. Its capital is Ottawa and currency is the Canadian Dollar.",
+      "stakeholders": [
+        "Government of India",
+        "Government of Canada",
+        "Ministry of External Affairs (MEA)",
+        "Global Affairs Canada"
+      ],
+      "relatedTopics": [
+        "Indo-Pacific Strategy",
+        "India-Canada Relations",
+        "North Star Foreign Policy Framework"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the significance of Canada's new foreign policy framework regarding India?",
+          "How does Canada's new policy shift impact the Indo-Pacific geopolitical matrix?"
+        ],
+        "interviewQuestions": [
+          "How do you view the recent diplomatic thaw between India and Canada in light of past friction?",
+          "What are the strategic economic benefits for India from Canada's updated foreign policy?"
+        ],
+        "ssbDiscussionTopics": [
+          "Indo-Canadian Relations: Challenges, Strategic Convergence, and Future Outlook",
+          "Middle Powers and Their Role in Shaping Indo-Pacific Security"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which country recently released its first foreign policy framework in over two decades, officially naming India as a 'trusted partner'?",
+          "options": [
+            "Australia",
+            "Canada",
+            "United Kingdom",
+            "France"
+          ],
+          "correct": 1,
+          "explanation": "Canada unveiled its first comprehensive foreign policy framework in over 20 years, officially designating India as a 'trusted partner' and signaling a major diplomatic reset."
+        },
+        {
+          "question": "Consider the following statements regarding Canada's new foreign policy shift: 1. It explicitly designates India as a trusted partner. 2. It aims to strengthen engagement in the Indo-Pacific region. Which of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. The framework seeks to recalibrate Canada's international posture by building robust partnerships in the Indo-Pacific, with a primary focus on India."
+        }
+      ],
+      "topicColor": "#7c3aed"
+    },
+    {
+      "id": "december-2026-auto-1796914001792-2",
+      "topic": "Defence & Security",
+      "subtopic": "Defence Manufacturing & Industrial Corridors",
+      "text": "Anadrone Systems breaks ground on a landmark ₹275 crore high-speed target drone manufacturing plant in Nellore, Andhra Pradesh, bolstering Atmanirbhar Bharat in unmanned aerial systems.",
+      "publicationDate": "2026-12-10",
+      "originalSource": "The Economic Times / Tech Observer",
+      "relatedOfficialDocuments": "MoD Defence Production Policy Guidelines",
+      "upscHighlights": [
+        "Anadrone Systems performed 'Bhoomi Poojan' for a ₹275 crore defence manufacturing facility in Nellore.",
+        "The plant will specialize in producing high-speed aerial target drones for military weapon evaluation.",
+        "Directly supports the Ministry of Defence's goal of achieving self-reliance (Atmanirbhar Bharat) in military hardware.",
+        "Boosts regional industrial growth along the Andhra Pradesh defence manufacturing corridor."
+      ],
+      "quickSummary": "Gurgaon-based Anadrone Systems has initiated construction on a state-of-the-art ₹275 crore defence manufacturing plant in Nellore, Andhra Pradesh. Dedicated to producing high-speed target drones used for testing advanced air defence systems, this facility represents a vital private-sector contribution to India's defence self-reliance and unmanned aerial vehicle ecosystem.",
+      "detailedAnalysis": "The establishment of Anadrone Systems' manufacturing facility in Nellore marks another significant stride in India's private defence industrialization. Target drones are indispensable assets for training air defence units and rigorously testing surface-to-air and air-to-air missile systems. Historically dependent on imports, India's armed forces will now benefit from indigenous, cost-effective, and rapidly replenishable aerial targets. This investment also anchors regional high-tech employment and strengthens the southern defence manufacturing cluster.",
+      "backgroundContext": "Under the Atmanirbhar Bharat initiative, the Ministry of Defence has actively promoted private sector participation, MSMEs, and domestic startups to design and manufacture critical tactical systems, reducing import dependency.",
+      "strategicImportance": "Indigenizing the production of tactical target drones ensures uninterrupted operational testing for air defence networks and insulates India from global supply chain disruptions during conflict.",
+      "staticGkConnection": "Nellore is situated on the banks of the Pennar River in Andhra Pradesh. Andhra Pradesh is home to key strategic establishments like SDSC SHAR (Sriharikota).",
+      "stakeholders": [
+        "Anadrone Systems",
+        "Ministry of Defence (MoD)",
+        "Government of Andhra Pradesh",
+        "Indian Armed Forces"
+      ],
+      "relatedTopics": [
+        "Atmanirbhar Bharat in Defence",
+        "Unmanned Aerial Systems (UAS)",
+        "Defence Industrial Corridors"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary purpose of the newly announced defence plant in Nellore by Anadrone Systems?",
+          "How do high-speed target drones assist the Indian Armed Forces?"
+        ],
+        "interviewQuestions": [
+          "What role do private MSMEs and startups play in transforming India into a net defence exporter?",
+          "Why is indigenous manufacturing of tactical training targets vital for military preparedness?"
+        ],
+        "ssbDiscussionTopics": [
+          "Private Sector Participation in India's Defence Production",
+          "Technological Self-Reliance: The Backbone of National Security"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Anadrone Systems recently broke ground on a ₹275 crore defence manufacturing plant specializing in high-speed target drones in which city?",
+          "options": [
+            "Visakhapatnam, Andhra Pradesh",
+            "Nellore, Andhra Pradesh",
+            "Hosur, Tamil Nadu",
+            "Bengaluru, Karnataka"
+          ],
+          "correct": 1,
+          "explanation": "Anadrone Systems performed the 'Bhoomi Poojan' for its ₹275 crore defence manufacturing plant in Nellore, Andhra Pradesh, focusing on high-speed target drones."
+        },
+        {
+          "question": "What is the primary military utility of high-speed target drones produced by domestic defence firms?",
+          "options": [
+            "Carrying out strategic nuclear strikes",
+            "Testing and evaluating air defence weapon systems and training personnel",
+            "Providing satellite reconnaissance over borders",
+            "Conducting deep-sea submarine rescue operations"
+          ],
+          "correct": 1,
+          "explanation": "High-speed target drones simulate incoming enemy threats to test, validate, and train operators on surface-to-air and air-to-air defence weapon systems."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
       "id": "december-2026-auto-1796867571619-1",
       "topic": "Sports",
       "subtopic": "National Sports Federations & Olympic Preparations",
