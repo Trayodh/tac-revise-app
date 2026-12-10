@@ -29763,6 +29763,96 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796867571619-1",
+      "topic": "Sports",
+      "subtopic": "National Sports Federations & Olympic Preparations",
+      "text": "Dr. RP Singh assumes office as the newly elected President of Hockey India, defeating his opponent in a landslide vote, succeeding Dilip Tirkey with an explicit strategic focus on expanding hockey's grassroots footprint and securing podium finishes at the LA 2028 Olympics.",
+      "publicationDate": "2026-12-05",
+      "originalSource": "The Times of India / ANI",
+      "relatedOfficialDocuments": "Hockey India Electoral General Body Records",
+      "upscHighlights": [
+        "Dr. RP Singh elected as Hockey India President, securing a decisive victory in the federation elections.",
+        "Succeeds former captain Dilip Tirkey at the helm of national hockey administration.",
+        "Primary institutional mandate targets structural expansion of grassroots hockey and podium success at the LA 2028 Olympic Games.",
+        "Aligns with India's broader national sports governance reforms and talent identification pipelines."
+      ],
+      "quickSummary": "Dr. RP Singh has officially taken over as the President of Hockey India following a decisive electoral victory. Succeeding legendary former captain Dilip Tirkey, the new leadership has outlined an ambitious roadmap focused on expanding hockey infrastructure across tier-2 and tier-3 cities, modernizing domestic leagues, and optimizing training protocols for the Indian men's and women's teams in preparation for the Los Angeles 2028 Olympic Games.",
+      "detailedAnalysis": "The transition in Hockey India leadership arrives at a critical juncture for Indian hockey as the nation seeks to build upon its recent Olympic successes and elevate its international competitiveness. Dr. RP Singh's administration inherits a robust talent pool but faces systemic challenges in grassroots coaching standardization, financial sustainability for regional academies, and bridging the gap between domestic competitions and elite international standards. With the LA 2028 Olympics serving as the ultimate benchmark, Hockey India's strategic focus is heavily pinned on sports science integration, junior-to-senior squad transitions, and international exposure tours.",
+      "backgroundContext": "Hockey India is the governing body for men's and women's hockey in India, recognized by the Ministry of Youth Affairs and Sports and affiliated with the International Hockey Federation (FIH).",
+      "strategicImportance": "Elite sports administration directly impacts India's soft power, national prestige, and youth engagement on global platforms like the Olympic Games.",
+      "staticGkConnection": "History of Indian Olympic hockey (8 gold medals), International Hockey Federation (FIH) headquarters in Lausanne, Switzerland.",
+      "stakeholders": [
+        "Hockey India",
+        "Ministry of Youth Affairs and Sports",
+        "Sports Authority of India (SAI)",
+        "Indian Olympic Association (IOA)",
+        "International Hockey Federation (FIH)"
+      ],
+      "relatedTopics": [
+        "LA 2028 Olympics",
+        "National Sports Federations",
+        "Khelo India Scheme",
+        "Sports Governance"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "Medium",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 75,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Who is the newly elected President of Hockey India succeeding Dilip Tirkey?",
+          "What are the key strategic priorities outlined by Hockey India for the LA 2028 Olympics?"
+        ],
+        "interviewQuestions": [
+          "How can India institutionalize its resurgence in field hockey to maintain consistent global dominance?",
+          "What role do National Sports Federations play in fostering an Olympic culture in India?"
+        ],
+        "ssbDiscussionTopics": [
+          "Revival of Indian Hockey: Grassroots Development vs Elite Training",
+          "Sports Administration and Transparency in National Federations"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Who succeeded Dilip Tirkey as the President of Hockey India following the internal federation elections?",
+          "options": [
+            "Gagan Narang",
+            "Dr. RP Singh",
+            "PR Sreejesh",
+            "Abhinav Bindra"
+          ],
+          "correct": 1,
+          "explanation": "Dr. RP Singh was elected as the President of Hockey India, defeating his challenger to succeed former captain Dilip Tirkey."
+        },
+        {
+          "question": "The international governing body for field hockey, headquartered in Lausanne, Switzerland, is known as:",
+          "options": [
+            "International Olympic Committee (IOC)",
+            "Federation Internationale de Hockey (FIH)",
+            "World Hockey Association (WHA)",
+            "Global Hockey Federation (GHF)"
+          ],
+          "correct": 1,
+          "explanation": "The International Hockey Federation (FIH) is the international governing body of field hockey and indoor field hockey, headquartered in Lausanne, Switzerland."
+        },
+        {
+          "question": "Consider the following statements regarding Hockey India:\n1. It is the sole governing body recognized by the Ministry of Youth Affairs and Sports for administering both men's and women's hockey in India.\n2. It conducts the Hockey India League (HIL).\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. Hockey India is recognized by the MYAS as the apex body for men's and women's hockey in the country and organizes domestic showcases like the Hockey India League."
+        }
+      ],
+      "topicColor": "#0d9488"
+    },
+    {
       "id": "december-2026-auto-1796817181334-1",
       "topic": "Defence & Security",
       "subtopic": "Military History & Commemorations",
