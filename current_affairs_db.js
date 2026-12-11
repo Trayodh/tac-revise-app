@@ -29763,6 +29763,95 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1796964900996-1",
+      "topic": "Defence & Security",
+      "subtopic": "Military Leadership & Appointments",
+      "text": "Lieutenant General Dhiraj Seth has been officially appointed as the next Chief of the Army Staff, slated to assume command of the 1.3 million-strong Indian Army on June 30.",
+      "publicationDate": "2026-12-10",
+      "originalSource": "ANI News",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Lt Gen Dhiraj Seth appointed as the next Chief of the Army Staff (COAS).",
+        "Scheduled to take over command on June 30, succeeding the incumbent leadership.",
+        "Highlights the rigorous selection process and career milestones within the Indian Army's top brass.",
+        "Crucial update for defense exam aspirants tracking senior military appointments and organizational command structures."
+      ],
+      "quickSummary": "Lieutenant General Dhiraj Seth has been designated as the next Chief of the Army Staff, with his formal assumption of office scheduled for June 30. This high-level military appointment underscores strategic leadership continuity within the Indian Armed Forces.",
+      "detailedAnalysis": "The appointment of Lieutenant General Dhiraj Seth as the Chief of the Army Staff represents a significant leadership transition for the Indian Army. Selected based on seniority, operational experience, and strategic acumen, the incoming COAS will helm the world's second-largest standing army during a period marked by ongoing modernization, theaterization reforms, and complex geopolitical security dynamics along India's northern and western borders. His leadership will be pivotal in steering indigenous defense integration, capability development under Atmanirbhar Bharat, and human resource optimizations.",
+      "backgroundContext": "The Chief of the Army Staff (COAS) is a Four-Star General and the professional head of the Indian Army, operating under the Ministry of Defence. Appointments to this apex post are made by the Appointments Committee of the Cabinet (ACC) based on seniority among eligible Army Commanders.",
+      "strategicImportance": "With active operational commitments across high-altitude borders and counter-terrorism domains, the continuity and vision of the Army Chief dictate India's land-warfare doctrines, tactical readiness, and joint-service synergy under the Chief of Defence Staff (CDS).",
+      "staticGkConnection": "The first Commander-in-Chief of the independent Indian Army was General Sir Robert Lockhart (1947), while General K.M. Cariappa was the first Indian Commander-in-Chief (1949).",
+      "stakeholders": [
+        "Ministry of Defence",
+        "Indian Army",
+        "Appointments Committee of the Cabinet (ACC)",
+        "Lt Gen Dhiraj Seth"
+      ],
+      "relatedTopics": [
+        "Chief of the Army Staff",
+        "Ministry of Defence",
+        "Military Leadership",
+        "Indian Army Command"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 92,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Who has been appointed as the next Chief of the Army Staff to take charge on June 30?",
+          "What is the constitutional and administrative role of the Chief of the Army Staff in India?"
+        ],
+        "interviewQuestions": [
+          "How do leadership transitions at the apex level of the Indian Armed Forces impact ongoing military reforms and theaterization?",
+          "What are the primary strategic challenges awaiting the incoming Army Chief?"
+        ],
+        "ssbDiscussionTopics": [
+          "Leadership qualities required at the apex command level of the Indian Armed Forces.",
+          "The evolution of military command structures and the importance of jointness."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Who has been appointed as the next Chief of the Army Staff (COAS) to assume office on June 30?",
+          "options": [
+            "Lt Gen NS Raja Subramani",
+            "Lt Gen Dhiraj Seth",
+            "Lt Gen Suresh Bhambhu",
+            "General Upendra Dwivedi"
+          ],
+          "correct": 1,
+          "explanation": "Lt Gen Dhiraj Seth has been appointed as the next Chief of the Army Staff, scheduled to take over charge on June 30."
+        },
+        {
+          "question": "Under whose administrative control does the Chief of the Army Staff function?",
+          "options": [
+            "Ministry of External Affairs",
+            "Ministry of Home Affairs",
+            "Ministry of Defence",
+            "Cabinet Secretariat"
+          ],
+          "correct": 2,
+          "explanation": "The Chief of the Army Staff functions under the Ministry of Defence, Government of India."
+        },
+        {
+          "question": "Who was the first Indian Commander-in-Chief of the Indian Army post-independence?",
+          "options": [
+            "General K.M. Cariappa",
+            "General S.H.F.J. Manekshaw",
+            "General K.S. Thimayya",
+            "General V.K. Singh"
+          ],
+          "correct": 0,
+          "explanation": "General K.M. Cariappa was the first Indian Commander-in-Chief of the Indian Army, taking over on January 15, 1949."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
       "id": "december-2026-auto-1796914001792-1",
       "topic": "International Relations",
       "subtopic": "Bilateral Strategic Policy",
