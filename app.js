@@ -10625,9 +10625,9 @@ function fetchMilitaryExercises() {
 
     .then(data => {
 
-      // Overwrite global window variable if valid data is received
+      // Overwrite global window variable only if non-empty object data is received
 
-      if (data && typeof data === 'object') {
+      if (data && typeof data === 'object' && !Array.isArray(data) && Object.keys(data).length > 0) {
 
         window.MILITARY_EXERCISES_LIVE = data;
 
@@ -10665,6 +10665,160 @@ let currentMeData = [];
 
 
 
+function escapeMeHtml(value) {
+
+  return String(value ?? '')
+
+    .replace(/&/g, '&amp;')
+
+    .replace(/</g, '&lt;')
+
+    .replace(/>/g, '&gt;')
+
+    .replace(/"/g, '&quot;')
+
+    .replace(/'/g, '&#39;');
+
+}
+
+
+
+function formatMeMonth(ex) {
+
+  if (ex.month && String(ex.month).trim()) return String(ex.month).trim();
+
+  const rawDate = ex.start_date || ex.end_date || ex.date;
+
+  if (rawDate) {
+
+    const parsed = new Date(rawDate);
+
+    if (!Number.isNaN(parsed.getTime())) {
+
+      return parsed.toLocaleString('en-US', { month: 'long', year: 'numeric' });
+
+    }
+
+  }
+
+  return ex.year ? String(ex.year) : 'Not specified';
+
+}
+
+
+
+function formatMeLocation(loc) {
+
+  if (typeof loc === 'string') {
+
+    return loc.trim() || 'Not specified';
+
+  }
+
+  if (loc && typeof loc === 'object') {
+
+    const parts = [loc.city, loc.state, loc.country].filter(p => p && String(p).trim());
+
+    const base = parts.join(', ');
+
+    if (base && loc.region) return `${base} (${loc.region})`;
+
+    if (base) return base;
+
+    if (loc.region) return String(loc.region).trim();
+
+  }
+
+  return 'Not specified';
+
+}
+
+
+
+function getMeUnitsEntries(ex) {
+
+  const entries = [];
+
+  if (ex.units_and_hardware && typeof ex.units_and_hardware === 'object') {
+
+    Object.entries(ex.units_and_hardware).forEach(([nation, units]) => {
+
+      if (Array.isArray(units) && units.length > 0) {
+
+        entries.push({ label: nation, items: units });
+
+      }
+
+    });
+
+  }
+
+  if (entries.length === 0) {
+
+    const indianList = [...(ex.indian_units || []), ...(ex.indian_service || []), ...(ex.equipment_used?.india || [])];
+
+    const foreignList = [...(ex.foreign_units || []), ...(ex.foreign_services || []), ...(ex.equipment_used?.foreign || [])];
+
+    if (indianList.length > 0) entries.push({ label: 'India', items: [...new Set(indianList)] });
+
+    if (foreignList.length > 0) entries.push({ label: 'Foreign', items: [...new Set(foreignList)] });
+
+  }
+
+  return entries;
+
+}
+
+
+
+function formatMeUnitsHtml(ex) {
+
+  const entries = getMeUnitsEntries(ex);
+
+  if (entries.length === 0) return 'Not specified';
+
+  return entries
+
+    .map(({ label, items }) => `<span><strong>${escapeMeHtml(label)}:</strong> ${escapeMeHtml(items.join(', '))}</span>`)
+
+    .join(' <span style="opacity:0.6;">|</span> ');
+
+}
+
+
+
+function getMeSortTimestamp(ex) {
+
+  if (ex.end_date || ex.start_date) {
+
+    const ts = Date.parse(ex.end_date || ex.start_date);
+
+    if (!Number.isNaN(ts)) return ts;
+
+  }
+
+  if (ex.month) {
+
+    const ts = Date.parse('1 ' + ex.month);
+
+    if (!Number.isNaN(ts)) return ts;
+
+  }
+
+  if (ex.year) {
+
+    const ts = Date.parse('1 January ' + ex.year);
+
+    if (!Number.isNaN(ts)) return ts;
+
+  }
+
+  return 0;
+
+}
+
+
+
 function renderMilitaryExercisesDashboard() {
 
   const grid = document.getElementById("me-grid");
@@ -10697,7 +10851,7 @@ function renderMilitaryExercisesDashboard() {
 
 
 
-  // Flatten
+  // Flatten while preserving the conducted month key from liveData
 
   let allExercises = [];
 
@@ -10707,7 +10861,11 @@ function renderMilitaryExercisesDashboard() {
 
       if (Array.isArray(liveData[month])) {
 
-        allExercises = allExercises.concat(liveData[month]);
+        liveData[month].forEach(ex => {
+
+          allExercises.push({ ...ex, month: ex.month || month });
+
+        });
 
       }
 
@@ -10721,9 +10879,9 @@ function renderMilitaryExercisesDashboard() {
 
 
 
-  // Sort Descending
+  // Sort Descending chronologically by date / month
 
-  filtered.sort((a, b) => new Date(b.end_date || b.start_date) - new Date(a.end_date || a.start_date));
+  filtered.sort((a, b) => getMeSortTimestamp(b) - getMeSortTimestamp(a));
 
   currentMeData = filtered;
 
@@ -10805,25 +10963,49 @@ function renderMePage() {
 
     else if (ex.tier === 3) tierBadge = `<span style="background: rgba(59,130,246,0.15); color: #3b82f6; padding: 2px 6px; border-radius: 4px; font-size: 0.75rem; font-weight: bold; border: 1px solid #3b82f6;">TIER 3</span>`;
 
+
+
+    const titleText = ex.exercise_name ? (ex.exercise_name + (ex.edition ? ` ${ex.edition}` : '')) : ex.title;
+
+    const monthLabel = formatMeMonth(ex);
+
+    const dateSuffix = ex.date && ex.date !== monthLabel ? ` (${ex.date})` : '';
+
+    const locationLabel = formatMeLocation(ex.location);
+
+    const unitsHtml = formatMeUnitsHtml(ex);
+
+    const participantsLabel = Array.isArray(ex.participant_nations) && ex.participant_nations.length > 0
+
+      ? ex.participant_nations.join(', ')
+
+      : (ex.countries || 'N/A');
+
     
 
     card.innerHTML = `
 
-      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px;">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 8px;">
 
         ${tierBadge}
 
-        <span style="font-size: 0.75rem; color: var(--text-muted);">${ex.year}</span>
+        <span style="font-size: 0.75rem; font-weight: 600; color: var(--accent); background: rgba(59,130,246,0.12); padding: 2px 8px; border-radius: 4px; border: 1px solid rgba(59,130,246,0.3);">${escapeMeHtml(monthLabel)}</span>
 
       </div>
 
-      <h3 style="margin: 0 0 8px 0; color: var(--accent); font-size: 1.1rem;">${ex.exercise_name ? (ex.exercise_name + (ex.edition ? ` ${ex.edition}` : '')) : ex.title}</h3>
+      <h3 style="margin: 0 0 6px 0; color: var(--accent); font-size: 1.1rem;">${escapeMeHtml(titleText)}</h3>
 
-      <p style="margin: 0 0 12px 0; font-size: 0.85rem; color: var(--text-secondary); flex-grow: 1;">${ex.type}</p>
+      <p style="margin: 0 0 10px 0; font-size: 0.85rem; color: var(--text-secondary);">${escapeMeHtml(ex.type || '')}</p>
 
-      <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 4px;"><strong>Participants:</strong> ${ex.participant_nations?.join(', ') || 'N/A'}</div>
+      <div style="font-size: 0.8rem; color: var(--text-primary); margin-bottom: 5px; line-height: 1.4;"><strong>Month:</strong> ${escapeMeHtml(monthLabel + dateSuffix)}</div>
 
-      <div style="font-size: 0.8rem; color: var(--text-muted);"><strong>Domain:</strong> ${ex.exercise_domain?.join(', ') || 'N/A'}</div>
+      <div style="font-size: 0.8rem; color: var(--text-primary); margin-bottom: 5px; line-height: 1.4;"><strong>Where Held:</strong> ${escapeMeHtml(locationLabel)}</div>
+
+      <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 5px; line-height: 1.4; flex-grow: 1;"><strong>Units Participated:</strong> ${unitsHtml}</div>
+
+      <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 4px;"><strong>Nations:</strong> ${escapeMeHtml(participantsLabel)}</div>
+
+      <div style="font-size: 0.8rem; color: var(--text-muted);"><strong>Domain:</strong> ${escapeMeHtml(ex.exercise_domain?.join(', ') || 'N/A')}</div>
 
     `;
 
@@ -10867,15 +11049,45 @@ function openMeDetailModal(ex) {
 
   const content = document.getElementById("me-detail-content");
 
+  const titleText = ex.exercise_name ? (ex.exercise_name + (ex.edition ? ` ${ex.edition}` : '')) : ex.title;
+
+  const monthLabel = formatMeMonth(ex);
+
+  const exactDates = ex.date
+
+    ? ex.date
+
+    : (ex.start_date || ex.end_date
+
+        ? `${ex.start_date || 'Unknown'} - ${ex.end_date || 'Unknown'}${ex.duration ? ` (${ex.duration})` : ''}`
+
+        : monthLabel);
+
+  const locationLabel = formatMeLocation(ex.location);
+
+  const participantsLabel = Array.isArray(ex.participant_nations) && ex.participant_nations.length > 0
+
+    ? ex.participant_nations.join(', ')
+
+    : (ex.countries || 'None listed');
+
+  const unitEntries = getMeUnitsEntries(ex);
+
+  const unitsListHtml = unitEntries.length > 0
+
+    ? unitEntries.map(({ label, items }) => `<div style="font-size: 0.9rem; margin-top: 4px;"><strong>${escapeMeHtml(label)}:</strong> ${escapeMeHtml(items.join(', '))}</div>`).join('')
+
+    : '<div style="font-size: 0.9rem; margin-top: 4px; color: var(--text-muted);">No unit details listed.</div>';
+
   
 
   let html = `
 
     <div style="margin-bottom: 20px;">
 
-      <h2 style="color: var(--accent); margin: 0 0 5px 0;">${ex.exercise_name ? (ex.exercise_name + (ex.edition ? ` ${ex.edition}` : '')) : ex.title}</h2>
+      <h2 style="color: var(--accent); margin: 0 0 5px 0;">${escapeMeHtml(titleText)}</h2>
 
-      <div style="color: var(--text-secondary); font-size: 0.95rem;">${ex.type} | ${ex.status}</div>
+      <div style="color: var(--text-secondary); font-size: 0.95rem;">${escapeMeHtml(ex.type || '')}${ex.status ? ` | ${escapeMeHtml(ex.status)}` : ''}</div>
 
     </div>
 
@@ -10885,17 +11097,17 @@ function openMeDetailModal(ex) {
 
       <div style="background: rgba(0,0,0,0.1); padding: 12px; border-radius: 6px; border: 1px solid var(--border);">
 
-        <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 4px;">DATES</div>
+        <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 4px;">MONTH CONDUCTED</div>
 
-        <div style="color: var(--text-primary);">${ex.start_date || 'Unknown'} - ${ex.end_date || 'Unknown'} ${ex.duration ? `(${ex.duration})` : ''}</div>
+        <div style="color: var(--text-primary);"><strong>${escapeMeHtml(monthLabel)}</strong>${exactDates !== monthLabel ? `<div style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 2px;">${escapeMeHtml(exactDates)}</div>` : ''}</div>
 
       </div>
 
       <div style="background: rgba(0,0,0,0.1); padding: 12px; border-radius: 6px; border: 1px solid var(--border);">
 
-        <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 4px;">LOCATION</div>
+        <div style="font-size: 0.8rem; color: var(--text-muted); margin-bottom: 4px;">WHERE HELD</div>
 
-        <div style="color: var(--text-primary);">${ex.location?.city ? ex.location.city + ', ' : ''}${ex.location?.state ? ex.location.state + ', ' : ''}${ex.location?.country || ''} (${ex.location?.region || ''})</div>
+        <div style="color: var(--text-primary);">${escapeMeHtml(locationLabel)}</div>
 
       </div>
 
@@ -10905,17 +11117,19 @@ function openMeDetailModal(ex) {
 
     <div style="margin-bottom: 20px;">
 
-      <h4 style="color: var(--primary); margin: 0 0 8px 0; border-bottom: 1px solid var(--border); padding-bottom: 4px;">Participants & Units</h4>
+      <h4 style="color: var(--primary); margin: 0 0 8px 0; border-bottom: 1px solid var(--border); padding-bottom: 4px;">Participating Nations &amp; Units</h4>
 
-      <div style="font-size: 0.9rem;"><strong>Nations:</strong> ${ex.participant_nations?.join(', ') || 'None listed'}</div>
+      <div style="font-size: 0.9rem;"><strong>Nations:</strong> ${escapeMeHtml(participantsLabel)}</div>
 
-      <div style="font-size: 0.9rem; margin-top: 4px;"><strong>Indian Services:</strong> ${ex.indian_service?.join(', ') || 'None listed'}</div>
+      ${ex.indian_service && ex.indian_service.length > 0 ? `<div style="font-size: 0.9rem; margin-top: 4px;"><strong>Indian Services:</strong> ${escapeMeHtml(ex.indian_service.join(', '))}</div>` : ''}
 
-      ${ex.indian_units && ex.indian_units.length > 0 ? `<div style="font-size: 0.9rem; margin-top: 4px;"><strong>Indian Units:</strong> ${ex.indian_units.join(', ')}</div>` : ''}
+      ${ex.indian_units && ex.indian_units.length > 0 ? `<div style="font-size: 0.9rem; margin-top: 4px;"><strong>Indian Units:</strong> ${escapeMeHtml(ex.indian_units.join(', '))}</div>` : ''}
 
-      <div style="font-size: 0.9rem; margin-top: 4px;"><strong>Foreign Services:</strong> ${ex.foreign_services?.join(', ') || 'None listed'}</div>
+      ${ex.foreign_services && ex.foreign_services.length > 0 ? `<div style="font-size: 0.9rem; margin-top: 4px;"><strong>Foreign Services:</strong> ${escapeMeHtml(ex.foreign_services.join(', '))}</div>` : ''}
 
-      ${ex.foreign_units && ex.foreign_units.length > 0 ? `<div style="font-size: 0.9rem; margin-top: 4px;"><strong>Foreign Units:</strong> ${ex.foreign_units.join(', ')}</div>` : ''}
+      ${ex.foreign_units && ex.foreign_units.length > 0 ? `<div style="font-size: 0.9rem; margin-top: 4px;"><strong>Foreign Units:</strong> ${escapeMeHtml(ex.foreign_units.join(', '))}</div>` : ''}
+
+      ${unitsListHtml}
 
     </div>
 
@@ -10935,67 +11149,13 @@ function openMeDetailModal(ex) {
 
       <h4 style="color: var(--primary); margin: 0 0 4px 0;">Exam Focus</h4>
 
-      <p style="font-size: 0.9rem; margin:0; color: var(--text-primary);">${ex.exam_importance || 'N/A'}</p>
+      <p style="font-size: 0.9rem; margin:0; color: var(--text-primary);">${escapeMeHtml(ex.exam_importance || 'N/A')}</p>
 
     </div>
 
   `;
 
   
-
-  if (ex.units_and_hardware) {
-
-     let hardwareHtml = Object.entries(ex.units_and_hardware)
-
-       .map(([nation, units]) => `<div style="font-size: 0.9rem; margin-top: 4px;"><strong>${nation}:</strong> ${units.join(', ')}</div>`)
-
-       .join('');
-
-     
-
-     if (hardwareHtml) {
-
-         html += `
-
-         <div style="margin-bottom: 20px;">
-
-           <h4 style="color: var(--primary); margin: 0 0 8px 0; border-bottom: 1px solid var(--border); padding-bottom: 4px;">Units & Hardware</h4>
-
-           ${hardwareHtml}
-
-         </div>
-
-         `;
-
-     }
-
-  } else if (ex.equipment_used) {
-
-     const indEq = ex.equipment_used.india?.join(', ') || 'None listed';
-
-     const forEq = ex.equipment_used.foreign?.join(', ') || 'None listed';
-
-     if (indEq !== 'None listed' || forEq !== 'None listed') {
-
-         html += `
-
-         <div style="margin-bottom: 20px;">
-
-           <h4 style="color: var(--primary); margin: 0 0 8px 0; border-bottom: 1px solid var(--border); padding-bottom: 4px;">Equipment & Platforms</h4>
-
-           <div style="font-size: 0.9rem;"><strong>India:</strong> ${indEq}</div>
-
-           <div style="font-size: 0.9rem; margin-top: 4px;"><strong>Foreign:</strong> ${forEq}</div>
-
-         </div>
-
-         `;
-
-     }
-
-  }
-
-
 
   content.innerHTML = html;
 
