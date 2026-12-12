@@ -10278,6 +10278,1353 @@ let CURRENT_AFFAIRS_DB = {
   ],
   "November 2026": [
     {
+      "id": "november-2026-auto-1796014275202-1",
+      "topic": "Economy & Finance",
+      "text": "India's Q2 GDP (July-September 2026) grows by 7.7-7.8%, prompting discussions on potential RBI rate hikes amidst inflation concerns.",
+      "publicationDate": "2026-11-30",
+      "originalSource": "CNBC TV18, News18, India Today, Business Standard, NewsBytes",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "India's Q2 FY2026-27 GDP growth estimated at 7.7-7.8%.",
+        "Strong economic expansion noted despite global headwinds.",
+        "RBI's potential monetary policy response, including interest rate hikes, to manage inflation.",
+        "Impact on stock market and overall economic sentiment.",
+        "Significance of GDP data for policy formulation."
+      ],
+      "quickSummary": "India's economy demonstrated robust growth in the second quarter of fiscal year 2026-27, with GDP expanding by an estimated 7.7-7.8%. This strong performance has led to speculation about the Reserve Bank of India's (RBI) future monetary policy, with economists suggesting potential interest rate hikes to curb inflationary pressures. The data underscores India's economic resilience and its position as a fast-growing major economy.",
+      "detailedAnalysis": "The release of India's Q2 (July-September) GDP figures for FY2026-27, showing a growth rate of 7.7-7.8%, indicates a strong economic rebound and sustained momentum. This growth is primarily driven by robust domestic demand, government capital expenditure, and a resilient services sector. However, the accompanying discussions highlight persistent inflationary concerns, which could compel the Reserve Bank of India (RBI) to consider further monetary tightening measures, such as repo rate hikes. A strong GDP print, while positive for economic sentiment, often necessitates a cautious approach from the central bank to prevent overheating and maintain price stability. The market will closely watch the upcoming RBI policy review for cues on future interest rate trajectories.",
+      "backgroundContext": "India's economy has been navigating a complex global landscape marked by geopolitical tensions, supply chain disruptions, and fluctuating commodity prices. The RBI has maintained a neutral stance on monetary policy, balancing growth support with inflation control. Previous quarters have also shown healthy growth, positioning India as one of the fastest-growing large economies. The Q2 data provides a crucial mid-year assessment of the economic health and trajectory.",
+      "strategicImportance": "High GDP growth is crucial for national development, job creation, and improving living standards. The RBI's monetary policy decisions directly influence investment, consumption, and inflation, impacting all sectors of the economy. Sustained growth enhances India's global economic standing and its ability to attract foreign investment. Managing inflation is vital for macroeconomic stability and protecting purchasing power.",
+      "staticGkConnection": "Gross Domestic Product (GDP), Monetary Policy Committee (MPC), Repo Rate, Inflation, Fiscal Year, Reserve Bank of India (RBI), National Income Accounting.",
+      "stakeholders": [
+        "Ministry of Finance",
+        "Reserve Bank of India (RBI)",
+        "NITI Aayog",
+        "Economists",
+        "Businesses (MSMEs, large corporations)",
+        "Investors",
+        "General Public"
+      ],
+      "relatedTopics": [
+        "Economic Indicators",
+        "Inflation Targeting",
+        "Monetary Policy",
+        "Fiscal Policy",
+        "Indian Economy",
+        "Financial Markets"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 90,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What was India's estimated GDP growth for Q2 FY2026-27?",
+          "Why might the RBI consider rate hikes despite strong GDP growth?"
+        ],
+        "interviewQuestions": [
+          "Discuss the current state of India's economy, highlighting key drivers of growth and challenges like inflation.",
+          "How do RBI's monetary policy decisions impact economic growth and stability?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's economic growth trajectory: Opportunities and challenges for achieving a $5 trillion economy."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "What was India's estimated GDP growth rate for the second quarter (July-September) of fiscal year 2026-27?",
+          "options": [
+            "6.5%",
+            "7.2%",
+            "7.8%",
+            "8.5%"
+          ],
+          "correct": 2,
+          "explanation": "Reports indicate India's Q2 FY2026-27 GDP growth was pegged at 7.7-7.8%."
+        },
+        {
+          "question": "A strong GDP growth rate, coupled with inflationary concerns, typically prompts the Reserve Bank of India (RBI) to consider which of the following monetary policy actions?",
+          "options": [
+            "Reducing the repo rate",
+            "Increasing the repo rate",
+            "Maintaining a dovish stance",
+            "Implementing quantitative easing"
+          ],
+          "correct": 1,
+          "explanation": "To curb inflationary pressures in a high-growth environment, the RBI often considers increasing the repo rate, making borrowing more expensive and reducing money supply."
+        },
+        {
+          "question": "Which of the following bodies is primarily responsible for formulating and implementing monetary policy in India?",
+          "options": [
+            "Ministry of Finance",
+            "NITI Aayog",
+            "Reserve Bank of India (RBI)",
+            "Securities and Exchange Board of India (SEBI)"
+          ],
+          "correct": 2,
+          "explanation": "The Reserve Bank of India (RBI) is the central bank of India and is responsible for formulating and implementing monetary policy."
+        }
+      ]
+    },
+    {
+      "id": "november-2026-auto-1796014275202-2",
+      "topic": "International Relations & Environment",
+      "text": "India and Denmark adopt a comprehensive five-year action plan to deepen bilateral ties, with a significant focus on their Green Strategic Partnership.",
+      "publicationDate": "2026-11-29",
+      "originalSource": "DW.com",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Adoption of a five-year action plan (2027-2031) between India and Denmark.",
+        "Emphasis on strengthening the Green Strategic Partnership.",
+        "Cooperation areas include renewable energy, water management, circular economy, and sustainable urban development.",
+        "Bilateral commitment to climate action and sustainable development goals.",
+        "Enhancement of overall diplomatic and economic relations."
+      ],
+      "quickSummary": "India and Denmark have formalized their commitment to enhanced bilateral cooperation by adopting a five-year action plan. This plan, effective from 2027 to 2031, is designed to significantly boost their strategic partnership, particularly focusing on the 'Green Strategic Partnership'. Key areas of collaboration include renewable energy, water resource management, circular economy principles, and sustainable urban solutions, reflecting a shared vision for climate action and sustainable development.",
+      "detailedAnalysis": "The adoption of a five-year action plan between India and Denmark signifies a structured approach to deepening their bilateral engagement. The core of this plan lies in the 'Green Strategic Partnership', which aims to leverage Danish expertise in green technologies and sustainable solutions to support India's ambitious climate and environmental goals. This includes collaboration on offshore wind energy, smart water solutions, waste-to-energy projects, and promoting circular economy models. The action plan will facilitate technology transfer, joint research and development, and policy dialogues, fostering a robust framework for sustainable growth and addressing global climate challenges.",
+      "backgroundContext": "India and Denmark established their Green Strategic Partnership in 2020, aiming to create a framework for cooperation in green and sustainable solutions. This partnership is a key component of India's broader strategy to achieve its climate targets and transition to a low-carbon economy. Denmark is a global leader in renewable energy and environmental technologies, making it a valuable partner for India.",
+      "strategicImportance": "This partnership is strategically important for India's energy security, environmental sustainability, and technological advancement. It supports India's commitments under the Paris Agreement and its goal of achieving net-zero emissions. For Denmark, it provides an opportunity to expand its green technology market and contribute to global climate action. The collaboration also strengthens India's diplomatic ties with European nations.",
+      "staticGkConnection": "Green Strategic Partnership, Renewable Energy, Sustainable Development Goals (SDGs), Paris Agreement, Bilateral Relations, Circular Economy.",
+      "stakeholders": [
+        "Ministry of External Affairs (India)",
+        "Ministry of Environment, Forest and Climate Change (India)",
+        "Ministry of New and Renewable Energy (India)",
+        "Danish Ministry of Foreign Affairs",
+        "Private Sector (both countries)",
+        "Research Institutions"
+      ],
+      "relatedTopics": [
+        "Climate Change",
+        "Energy Transition",
+        "Water Security",
+        "International Cooperation",
+        "Diplomacy"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary focus of the India-Denmark five-year action plan?",
+          "When was the Green Strategic Partnership between India and Denmark established?"
+        ],
+        "interviewQuestions": [
+          "Discuss the significance of India's 'Green Strategic Partnership' with countries like Denmark in achieving its climate goals.",
+          "What are the key areas of cooperation under this partnership?"
+        ],
+        "ssbDiscussionTopics": [
+          "The role of international partnerships in India's transition to a green economy."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "India and Denmark recently adopted a five-year action plan with a strong focus on which key area?",
+          "options": [
+            "Defence cooperation",
+            "Space exploration",
+            "Green Strategic Partnership",
+            "Cultural exchange programs"
+          ],
+          "correct": 2,
+          "explanation": "The five-year action plan between India and Denmark emphasizes elevating their Green Strategic Partnership."
+        },
+        {
+          "question": "The Green Strategic Partnership between India and Denmark was established in which year?",
+          "options": [
+            "2018",
+            "2019",
+            "2020",
+            "2021"
+          ],
+          "correct": 2,
+          "explanation": "The Green Strategic Partnership between India and Denmark was established in 2020."
+        },
+        {
+          "question": "Which of the following is NOT typically a focus area under a 'Green Strategic Partnership'?",
+          "options": [
+            "Renewable energy",
+            "Water management",
+            "Circular economy",
+            "Conventional arms trade"
+          ],
+          "correct": 3,
+          "explanation": "Conventional arms trade is not a typical focus area of a 'Green Strategic Partnership', which primarily deals with environmental and sustainable solutions."
+        }
+      ]
+    },
+    {
+      "id": "november-2026-auto-1796014275202-3",
+      "topic": "Science & Technology / Economy & Finance",
+      "text": "India's first banking humanoid robot makes its debut in Chennai, signaling a new era of AI integration in the financial sector.",
+      "publicationDate": "2026-11-25",
+      "originalSource": "Elets BFSI",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Launch of India's first banking humanoid robot.",
+        "Debut in Chennai, indicating technological advancement in the financial sector.",
+        "Integration of Artificial Intelligence (AI) and robotics in banking services.",
+        "Potential for enhanced customer experience and operational efficiency.",
+        "Impact on future of banking and employment in the sector."
+      ],
+      "quickSummary": "Chennai has witnessed the debut of India's first banking humanoid robot, marking a significant milestone in the integration of artificial intelligence and robotics within the country's financial sector. This development aims to revolutionize customer service and operational efficiency in banks, offering a glimpse into the future of automated banking. The humanoid is expected to assist with routine inquiries, transactions, and provide personalized services, enhancing the overall banking experience.",
+      "detailedAnalysis": "The introduction of India's first banking humanoid in Chennai represents a leap forward in the adoption of advanced technologies in the financial services industry. These humanoids, powered by sophisticated AI algorithms, are designed to interact with customers, answer queries, guide them through banking processes, and potentially even perform basic transactions. The benefits include 24/7 availability, reduced waiting times, and consistent service delivery. However, challenges such as data security, ethical considerations, and the impact on human employment in the banking sector will need to be carefully addressed as this technology scales. This move aligns with the broader trend of digital transformation in Indian banking.",
+      "backgroundContext": "India has been rapidly adopting digital technologies in its financial sector, from UPI to digital banking platforms. The government's 'Digital India' initiative and the RBI's focus on financial inclusion through technology have paved the way for such innovations. Globally, humanoid robots are being explored in various service industries, and their entry into banking signifies a maturing technological landscape in India.",
+      "strategicImportance": "This development is strategically important for India's position as a technology-driven economy. It showcases indigenous innovation capabilities and the potential for AI to transform critical sectors. For the banking industry, it offers a competitive edge, improved customer satisfaction, and cost efficiencies. It also raises important policy questions regarding automation, skill development, and the future of work.",
+      "staticGkConnection": "Artificial Intelligence (AI), Robotics, Financial Technology (FinTech), Digital India, Banking Sector Reforms, Customer Service Automation.",
+      "stakeholders": [
+        "Reserve Bank of India (RBI)",
+        "Commercial Banks",
+        "FinTech Companies",
+        "AI Developers",
+        "Customers",
+        "Bank Employees",
+        "Ministry of Electronics and Information Technology"
+      ],
+      "relatedTopics": [
+        "Digital Banking",
+        "Automation",
+        "Machine Learning",
+        "Human-Robot Interaction",
+        "Financial Inclusion"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 80,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Where did India's first banking humanoid make its debut?",
+          "What are the potential benefits of using humanoids in banking?"
+        ],
+        "interviewQuestions": [
+          "Discuss the implications of AI and robotics on the Indian financial sector, considering both opportunities and challenges.",
+          "How can India balance technological advancement with employment concerns in banking?"
+        ],
+        "ssbDiscussionTopics": [
+          "The future of work in an AI-driven economy: Are we prepared for widespread automation?"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "India's first banking humanoid robot was recently launched in which city?",
+          "options": [
+            "Mumbai",
+            "Bengaluru",
+            "Chennai",
+            "Hyderabad"
+          ],
+          "correct": 2,
+          "explanation": "India's first banking humanoid robot made its debut in Chennai."
+        },
+        {
+          "question": "The introduction of banking humanoids primarily leverages which advanced technology?",
+          "options": [
+            "Biotechnology",
+            "Nanotechnology",
+            "Artificial Intelligence (AI)",
+            "Quantum Computing"
+          ],
+          "correct": 2,
+          "explanation": "Banking humanoids are powered by Artificial Intelligence (AI) and robotics."
+        },
+        {
+          "question": "Which of the following is a potential benefit of integrating humanoids in banking services?",
+          "options": [
+            "Increased human employment",
+            "Reduced operational efficiency",
+            "24/7 customer service availability",
+            "Decreased data security"
+          ],
+          "correct": 2,
+          "explanation": "Humanoids can provide 24/7 customer service, enhancing availability and efficiency."
+        }
+      ]
+    },
+    {
+      "id": "november-2026-auto-1796014275202-4",
+      "topic": "Environment & Ecology / Disaster Management",
+      "text": "A new report reveals India experienced extreme climate events on 92% of days in 2026, highlighting escalating climate vulnerability.",
+      "publicationDate": "2026-11-30",
+      "originalSource": "India Today",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Report indicating extreme climate events on 92% of days in India during 2026.",
+        "Highlights increasing climate vulnerability and frequency of extreme weather.",
+        "Implications for agriculture, infrastructure, public health, and economy.",
+        "Urgency for enhanced climate adaptation and mitigation strategies.",
+        "Connection to global climate change trends and COP discussions."
+      ],
+      "quickSummary": "A recent report has unveiled a stark reality for India in 2026, indicating that the country was affected by extreme climate events on an alarming 92% of its days. This finding underscores India's escalating vulnerability to climate change, manifesting as heatwaves, heavy rainfall, droughts, and cyclones. The report emphasizes the urgent need for robust climate adaptation and mitigation strategies to protect lives, livelihoods, and critical infrastructure from these increasingly frequent and intense weather phenomena.",
+      "detailedAnalysis": "The revelation that India experienced extreme climate events on 92% of days in 2026 is a critical indicator of the accelerating impact of climate change. This includes a wide spectrum of phenomena such as prolonged heatwaves, unseasonal heavy rainfall leading to floods, extended dry spells causing droughts, and intensified cyclonic activity. The consequences are far-reaching, affecting agricultural productivity, water security, public health (e.g., heat-related illnesses, vector-borne diseases), and economic stability. The report serves as a wake-up call for policymakers to fast-track the implementation of climate resilience measures, invest in early warning systems, and integrate climate considerations into all developmental planning. It also reinforces India's stance in international climate negotiations for greater climate finance and technology transfer.",
+      "backgroundContext": "India is highly susceptible to climate change due to its diverse geography, large population, and reliance on climate-sensitive sectors like agriculture. The frequency and intensity of extreme weather events have been on the rise globally, and India has consistently been ranked among the most affected countries. This report provides concrete data for the year 2026, reinforcing previous observations and projections.",
+      "strategicImportance": "This data has profound strategic importance for national security, economic planning, and disaster management. It necessitates a re-evaluation of infrastructure development, agricultural practices, and public health systems. Addressing climate vulnerability is crucial for sustainable development and protecting the most marginalized communities. It also strengthens India's advocacy for climate justice and common but differentiated responsibilities in global forums.",
+      "staticGkConnection": "Climate Change, Extreme Weather Events, Disaster Management, National Disaster Management Authority (NDMA), Paris Agreement, Climate Adaptation, Climate Mitigation, Indian Monsoon.",
+      "stakeholders": [
+        "Ministry of Environment, Forest and Climate Change",
+        "India Meteorological Department (IMD)",
+        "National Disaster Management Authority (NDMA)",
+        "Ministry of Agriculture",
+        "State Governments",
+        "Farmers",
+        "Coastal Communities",
+        "Urban Planners"
+      ],
+      "relatedTopics": [
+        "Global Warming",
+        "Environmental Policy",
+        "Sustainable Development",
+        "Public Health",
+        "Food Security",
+        "Water Scarcity"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 95,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What percentage of days in 2026 did India experience extreme climate events, according to a recent report?",
+          "Name two sectors significantly impacted by extreme climate events in India."
+        ],
+        "interviewQuestions": [
+          "Discuss the socio-economic implications of increasing extreme climate events in India.",
+          "What measures can India take to enhance its climate resilience?"
+        ],
+        "ssbDiscussionTopics": [
+          "Climate Change as a National Security Threat: India's Preparedness and Response."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "According to a recent report, India experienced extreme climate events on what percentage of days in 2026?",
+          "options": [
+            "50%",
+            "75%",
+            "92%",
+            "100%"
+          ],
+          "correct": 2,
+          "explanation": "A new report revealed India was hit by extreme climate on 92% of days in 2026."
+        },
+        {
+          "question": "Which of the following is NOT typically considered an extreme climate event?",
+          "options": [
+            "Heatwaves",
+            "Heavy rainfall",
+            "Mild winter temperatures",
+            "Cyclones"
+          ],
+          "correct": 2,
+          "explanation": "Mild winter temperatures are not typically classified as an extreme climate event, unlike heatwaves, heavy rainfall, or cyclones."
+        },
+        {
+          "question": "The increasing frequency of extreme climate events in India primarily highlights the country's escalating:",
+          "options": [
+            "Economic growth",
+            "Technological advancement",
+            "Climate vulnerability",
+            "Cultural diversity"
+          ],
+          "correct": 2,
+          "explanation": "The increasing frequency of extreme climate events highlights India's escalating climate vulnerability."
+        }
+      ]
+    },
+    {
+      "id": "november-2026-auto-1796014275202-5",
+      "topic": "Economy & Governance",
+      "text": "Prime Minister Narendra Modi pitches for shifting India's fiscal year at a NITI Aayog meeting, reigniting debate on calendar alignment.",
+      "publicationDate": "2026-11-17",
+      "originalSource": "Elets BFSI",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "PM Modi's proposal to shift India's fiscal year.",
+        "Discussion held at a NITI Aayog meeting.",
+        "Potential alignment with the calendar year (January-December).",
+        "Implications for budgeting, economic data collection, and monsoon cycle.",
+        "Reignites a long-standing debate on fiscal year reform."
+      ],
+      "quickSummary": "Prime Minister Narendra Modi has once again advocated for a change in India's fiscal year, proposing the shift at a recent NITI Aayog meeting. This move aims to align the financial year with the calendar year (January-December), a change that has been debated for decades. Proponents argue it would better synchronize with the monsoon cycle, agricultural patterns, and global financial practices, potentially leading to more accurate budgeting and economic forecasting.",
+      "detailedAnalysis": "PM Modi's renewed push to change India's fiscal year from the current April-March cycle to a January-December cycle at the NITI Aayog meeting brings a significant economic and administrative reform back into focus. The primary arguments for this shift include better alignment with the agricultural crop cycle, as the monsoon season (June-September) significantly impacts India's agrarian economy, allowing for more accurate budget projections. It would also synchronize India's financial reporting with major global economies, simplifying international comparisons and investment decisions. However, the transition would involve massive administrative and legislative changes, including amendments to tax laws, company acts, and budgeting processes, requiring careful planning and execution to avoid disruption.",
+      "backgroundContext": "The idea of changing India's fiscal year has been discussed for decades. Various committees, including the Shankar Acharya Committee (2016), have examined this issue. The current April-March fiscal year was adopted in 1867 to align with the British government's financial year. Many countries, including the US, Canada, and Japan, use a different fiscal year, while a large number follow the calendar year.",
+      "strategicImportance": "A shift in the fiscal year has profound strategic implications for India's economic governance. It could lead to more realistic budgeting, especially for the agriculture sector, and improve the accuracy of economic data. Better alignment with global practices could enhance India's ease of doing business and attract foreign investment. However, the transition management itself is a strategic challenge requiring careful coordination across all government departments and the private sector.",
+      "staticGkConnection": "Fiscal Year, NITI Aayog, Budget, Economic Survey, Monsoon, Agricultural Cycle, Tax Laws, Administrative Reforms.",
+      "stakeholders": [
+        "Prime Minister's Office (PMO)",
+        "NITI Aayog",
+        "Ministry of Finance",
+        "Reserve Bank of India (RBI)",
+        "Ministry of Agriculture",
+        "State Governments",
+        "Businesses",
+        "Taxpayers",
+        "Economists"
+      ],
+      "relatedTopics": [
+        "Economic Reforms",
+        "Public Finance",
+        "Governance",
+        "Agricultural Economy",
+        "International Economic Relations"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 92,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What change did PM Modi propose regarding India's fiscal year?",
+          "What is one major argument in favor of shifting the fiscal year to January-December?"
+        ],
+        "interviewQuestions": [
+          "Discuss the pros and cons of shifting India's fiscal year from April-March to January-December.",
+          "What administrative challenges would such a transition entail?"
+        ],
+        "ssbDiscussionTopics": [
+          "Reforming India's economic calendar: A necessary step for growth or an administrative nightmare?"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Prime Minister Narendra Modi recently proposed shifting India's fiscal year at a meeting of which organization?",
+          "options": [
+            "Reserve Bank of India (RBI)",
+            "Ministry of Finance",
+            "NITI Aayog",
+            "Parliamentary Standing Committee"
+          ],
+          "correct": 2,
+          "explanation": "PM Modi pitched for shifting India's fiscal year at a NITI Aayog meeting."
+        },
+        {
+          "question": "The current fiscal year in India runs from:",
+          "options": [
+            "January 1 to December 31",
+            "April 1 to March 31",
+            "July 1 to June 30",
+            "October 1 to September 30"
+          ],
+          "correct": 1,
+          "explanation": "The current fiscal year in India runs from April 1 to March 31."
+        },
+        {
+          "question": "A key argument for aligning India's fiscal year with the calendar year is better synchronization with which of the following?",
+          "options": [
+            "Industrial production cycles",
+            "Monsoon and agricultural patterns",
+            "Global stock market trends",
+            "Educational academic sessions"
+          ],
+          "correct": 1,
+          "explanation": "A major argument for the shift is better alignment with the monsoon cycle and agricultural patterns, which significantly impact India's economy."
+        }
+      ]
+    },
+    {
+      "id": "november-2026-auto-1795981238392-1",
+      "topic": "Defence & Security",
+      "text": "Inaugural India–Myanmar Bilateral Tri-Services HADR Exercise ‘Rahat Mitra’ Concludes at Chennai.",
+      "publicationDate": "2026-11-09",
+      "originalSource": "PIB",
+      "relatedOfficialDocuments": "Press Release on Exercise Rahat Mitra",
+      "upscHighlights": [
+        "First-ever Tri-Services Humanitarian Assistance and Disaster Relief (HADR) exercise between India and Myanmar.",
+        "Named 'Rahat Mitra', it focused on joint response mechanisms for natural calamities.",
+        "Conducted in Chennai, emphasizing maritime and coastal HADR operations.",
+        "Enhances interoperability and coordination between the armed forces of both nations.",
+        "Reinforces India's 'Act East' policy and SAGAR (Security and Growth for All in the Region) vision."
+      ],
+      "quickSummary": "The inaugural bilateral Tri-Services Humanitarian Assistance and Disaster Relief (HADR) exercise 'Rahat Mitra' between India and Myanmar concluded in Chennai on November 9, 2026. This landmark exercise aimed to enhance interoperability and coordination between the armed forces of both countries in responding to natural disasters. The focus was on joint planning and execution of HADR operations, reflecting India's commitment to regional security and humanitarian cooperation under its 'Act East' policy and SAGAR vision.",
+      "detailedAnalysis": "The 'Rahat Mitra' exercise marks a significant step in India-Myanmar defence cooperation, moving beyond traditional military exchanges to encompass critical HADR capabilities. The tri-services format (Army, Navy, Air Force) ensures a comprehensive approach to disaster response, covering aspects from initial assessment and search & rescue to medical aid and logistics. The choice of Chennai as the venue highlights the importance of coastal and maritime HADR, given the vulnerability of both nations to cyclones and tsunamis. This exercise is crucial for building mutual trust, sharing best practices, and developing a seamless response mechanism for future humanitarian crises in the Bay of Bengal region. It also underscores India's role as a net security provider and a responsible stakeholder in the Indian Ocean Region.",
+      "backgroundContext": "India and Myanmar share a long land and maritime border, making cooperation in disaster management vital. Both countries are prone to natural disasters, necessitating robust HADR capabilities. India's 'Act East' policy seeks to strengthen ties with Southeast Asian nations, and defence cooperation, including HADR exercises, is a key pillar of this engagement. The SAGAR doctrine further emphasizes India's commitment to security and growth in the Indian Ocean Region through collaborative approaches.",
+      "strategicImportance": "Strategically, 'Rahat Mitra' enhances India's regional influence and demonstrates its capacity to lead and coordinate HADR efforts. It strengthens bilateral ties with Myanmar, a crucial neighbour for India's security and economic interests. Improved HADR capabilities contribute to regional stability and resilience, which are vital for economic development and security. The exercise also serves as a platform for showcasing India's indigenous HADR equipment and expertise.",
+      "staticGkConnection": "Geography of India and Myanmar, Bay of Bengal, Indian Ocean Region (IOR), India's Act East Policy, SAGAR Doctrine, Types of Military Exercises (Bilateral, Tri-Services, HADR).",
+      "stakeholders": [
+        "Indian Armed Forces",
+        "Royal Myanmar Armed Forces",
+        "Ministry of Defence (India)",
+        "Ministry of External Affairs (India)",
+        "National Disaster Management Authority (NDMA)"
+      ],
+      "relatedTopics": [
+        "Humanitarian Assistance and Disaster Relief (HADR)",
+        "India-Myanmar Relations",
+        "Tri-Services Exercise",
+        "Act East Policy",
+        "SAGAR Doctrine",
+        "Bay of Bengal",
+        "Regional Security"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC CSE": "Medium"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What was the primary objective of Exercise Rahat Mitra?",
+          "Which countries participated in 'Rahat Mitra'?",
+          "Where was the inaugural 'Rahat Mitra' exercise conducted?",
+          "How does 'Rahat Mitra' align with India's Act East Policy?",
+          "What is the significance of a Tri-Services HADR exercise?"
+        ],
+        "interviewQuestions": [
+          "Discuss the strategic implications of India's HADR exercises with its neighbours, citing 'Rahat Mitra' as an example.",
+          "How do bilateral military exercises like 'Rahat Mitra' contribute to regional stability and India's foreign policy objectives?",
+          "Evaluate the role of India as a 'net security provider' in the Indian Ocean Region, with reference to HADR initiatives."
+        ],
+        "ssbDiscussionTopics": [
+          "The growing importance of HADR in India's defence diplomacy.",
+          "India's role in fostering regional cooperation and stability in Southeast Asia.",
+          "Challenges and opportunities in conducting multi-national HADR operations."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The inaugural bilateral Tri-Services HADR exercise 'Rahat Mitra' was conducted between India and which country?",
+          "options": [
+            "Sri Lanka",
+            "Bangladesh",
+            "Myanmar",
+            "Thailand"
+          ],
+          "correct": 2,
+          "explanation": "The inaugural 'Rahat Mitra' exercise was a bilateral Tri-Services HADR exercise between India and Myanmar."
+        },
+        {
+          "question": "What does 'HADR' stand for in the context of military exercises?",
+          "options": [
+            "High-Altitude Disaster Response",
+            "Humanitarian Assistance and Disaster Relief",
+            "Hazard Assessment and Damage Reduction",
+            "Homeland Air Defence Readiness"
+          ],
+          "correct": 1,
+          "explanation": "HADR stands for Humanitarian Assistance and Disaster Relief, focusing on joint responses to natural calamities."
+        },
+        {
+          "question": "Which Indian city hosted the conclusion of the 'Rahat Mitra' exercise?",
+          "options": [
+            "Visakhapatnam",
+            "Kochi",
+            "Chennai",
+            "Port Blair"
+          ],
+          "correct": 2,
+          "explanation": "The inaugural India–Myanmar bilateral Tri-Services HADR exercise ‘Rahat Mitra’ concluded at Chennai."
+        }
+      ]
+    },
+    {
+      "id": "november-2026-auto-1795981238392-2",
+      "topic": "Defence & Security",
+      "text": "Armed Forces Chiefs Underline 'Aatmanirbharta' as Key to India's Preparedness for Future Wars.",
+      "publicationDate": "2026-11-16",
+      "originalSource": "ANI News",
+      "relatedOfficialDocuments": "Statements by Service Chiefs",
+      "upscHighlights": [
+        "Indian Armed Forces chiefs emphasized 'Aatmanirbharta' (self-reliance) as foundational for combat readiness.",
+        "Stressed the critical role of indigenous defence manufacturing in future warfare scenarios.",
+        "Highlighted the need for rapid development and procurement of advanced battlefield technology.",
+        "Reinforces the government's 'Make in India' and 'Aatmanirbhar Bharat' initiatives in defence.",
+        "Aims to reduce dependence on foreign imports and build a robust domestic defence industrial base."
+      ],
+      "quickSummary": "The chiefs of the Indian Armed Forces collectively underscored 'Aatmanirbharta' (self-reliance) as the cornerstone of India's combat readiness for future wars. They emphasized that indigenous defence manufacturing and the rapid development of advanced battlefield technology are crucial to ensure national security and reduce dependence on foreign imports. This statement aligns with the government's broader 'Make in India' and 'Aatmanirbhar Bharat' initiatives, aiming to build a robust domestic defence industrial base.",
+      "detailedAnalysis": "The joint emphasis by the Army, Navy, and Air Force chiefs on 'Aatmanirbharta' signifies a unified strategic vision for India's defence sector. This goes beyond mere procurement to encompass research, design, development, and manufacturing within the country. The statement reflects a recognition that future conflicts will be characterized by technological superiority and the ability to rapidly innovate and adapt. By prioritizing indigenous capabilities, India aims to secure its supply chains, foster technological independence, and create a defence ecosystem that can meet evolving security challenges without external reliance. This push for self-reliance also has significant economic implications, promoting job creation, skill development, and boosting the overall industrial base.",
+      "backgroundContext": "India has historically been one of the largest importers of defence equipment globally. The 'Aatmanirbhar Bharat Abhiyan' launched in 2020, with a special focus on defence, aims to reverse this trend. The Ministry of Defence has implemented various policies, including the Positive Indigenisation Lists, to encourage domestic manufacturing. The statements from the service chiefs provide a strong endorsement and operational imperative for these policy initiatives, linking self-reliance directly to national security and combat effectiveness.",
+      "strategicImportance": "Achieving 'Aatmanirbharta' in defence is paramount for India's strategic autonomy. It ensures that critical defence needs are met domestically, reducing vulnerability to geopolitical pressures and supply chain disruptions. It also positions India as a potential defence exporter, enhancing its strategic partnerships and economic influence. The focus on indigenous technology development is crucial for maintaining a qualitative edge over adversaries and adapting to hybrid and asymmetric warfare scenarios.",
+      "staticGkConnection": "Aatmanirbhar Bharat Abhiyan, Make in India, Defence Acquisition Procedure (DAP), Defence Public Sector Undertakings (DPSUs), DRDO, Defence Industrial Corridors, National Security Strategy.",
+      "stakeholders": [
+        "Indian Army",
+        "Indian Navy",
+        "Indian Air Force",
+        "Ministry of Defence (MoD)",
+        "DRDO",
+        "Defence Public Sector Undertakings (DPSUs)",
+        "Private Defence Industry",
+        "Startups in Defence"
+      ],
+      "relatedTopics": [
+        "Defence Indigenisation",
+        "Self-Reliance in Defence",
+        "Military Modernization",
+        "Defence Procurement",
+        "National Security",
+        "Combat Readiness",
+        "Defence Technology"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC CSE": "High"
+      },
+      "examImportanceScore": 90,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is 'Aatmanirbharta' in the context of Indian defence?",
+          "Why is indigenous defence manufacturing crucial for India's future wars?",
+          "Name two government initiatives promoting self-reliance in defence.",
+          "Who emphasized 'Aatmanirbharta' as key to combat readiness?",
+          "How does self-reliance impact India's strategic autonomy?"
+        ],
+        "interviewQuestions": [
+          "Discuss the challenges and opportunities in achieving complete 'Aatmanirbharta' in India's defence sector.",
+          "How can the collaboration between DRDO, DPSUs, and private industry accelerate defence indigenisation?",
+          "Critically analyze the statement by the Armed Forces chiefs regarding 'Aatmanirbharta' and its implications for India's defence strategy."
+        ],
+        "ssbDiscussionTopics": [
+          "The role of private sector and startups in boosting India's defence manufacturing capabilities.",
+          "Balancing defence imports with indigenous production for optimal combat readiness.",
+          "The impact of geopolitical shifts on India's pursuit of defence self-reliance."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which concept was recently underlined by the Indian Armed Forces chiefs as foundational for combat readiness in future wars?",
+          "options": [
+            "Global Partnerships",
+            "Aatmanirbharta",
+            "Offshore Procurement",
+            "Technological Dependence"
+          ],
+          "correct": 1,
+          "explanation": "The Indian Armed Forces chiefs emphasized 'Aatmanirbharta' (self-reliance) as key to India's preparedness for future wars."
+        },
+        {
+          "question": "The push for 'Aatmanirbharta' in defence primarily aims to achieve what?",
+          "options": [
+            "Increase defence exports only",
+            "Reduce dependence on foreign imports",
+            "Focus solely on military exercises",
+            "Privatize all defence PSUs"
+          ],
+          "correct": 1,
+          "explanation": "The primary aim of 'Aatmanirbharta' in defence is to reduce dependence on foreign imports and build a robust domestic defence industrial base."
+        },
+        {
+          "question": "Which of the following government initiatives is directly related to promoting self-reliance in defence?",
+          "options": [
+            "Swachh Bharat Abhiyan",
+            "Digital India",
+            "Aatmanirbhar Bharat Abhiyan",
+            "Smart Cities Mission"
+          ],
+          "correct": 2,
+          "explanation": "The 'Aatmanirbhar Bharat Abhiyan' is a key government initiative promoting self-reliance, with a significant focus on the defence sector."
+        }
+      ]
+    },
+    {
+      "id": "november-2026-auto-1795981238392-3",
+      "topic": "Science & Technology",
+      "text": "ISRO Chief Dr. V Narayanan Announces Target for Indian on Moon by 2040.",
+      "publicationDate": "2026-11-29",
+      "originalSource": "The New Indian Express",
+      "relatedOfficialDocuments": "ISRO statements, Vision 2040 documents",
+      "upscHighlights": [
+        "ISRO Chairman Dr. V Narayanan set a target for an Indian astronaut to land on the Moon by 2040.",
+        "This ambitious goal aligns with India's long-term space exploration roadmap.",
+        "Follows the success of Chandrayaan missions and the ongoing Gaganyaan human spaceflight program.",
+        "Requires significant advancements in propulsion, life support, and lunar landing technologies.",
+        "Positions India among a select few nations with lunar human exploration capabilities."
+      ],
+      "quickSummary": "ISRO Chairman Dr. V Narayanan announced an ambitious target for India to land an astronaut on the Moon by 2040. This declaration signifies a major leap in India's space exploration aspirations, building upon the successes of its Chandrayaan lunar missions and the ongoing Gaganyaan human spaceflight program. Achieving this goal will necessitate substantial technological advancements in various critical areas, firmly establishing India as a frontrunner in global space exploration.",
+      "detailedAnalysis": "The 'Indian on Moon by 2040' target is a testament to ISRO's growing capabilities and India's strategic vision for space. This mission will likely involve multiple phases, including further robotic lunar exploration, development of advanced heavy-lift launch vehicles, sophisticated lunar landers, and robust life support systems for extended human presence. The Gaganyaan mission, which aims to send Indian astronauts to Low Earth Orbit, serves as a crucial precursor, providing invaluable experience in human spaceflight. This lunar ambition will drive innovation across various scientific and engineering disciplines, fostering a new generation of space scientists and engineers. It also has geopolitical implications, enhancing India's prestige and influence in the international space community.",
+      "backgroundContext": "India has made significant strides in space exploration, notably with Chandrayaan-1 (2008), Mangalyaan (Mars Orbiter Mission, 2013), and Chandrayaan-3 (2023), which successfully landed on the lunar south pole. The Gaganyaan program, initiated in 2018, aims to demonstrate India's human spaceflight capability. The 'Moon by 2040' target builds on this foundation, setting a clear long-term objective for ISRO's human space exploration efforts.",
+      "strategicImportance": "A successful human lunar landing would solidify India's position as a major space power, demonstrating advanced technological prowess and strategic autonomy in space. It would inspire scientific and technological innovation, foster national pride, and potentially open avenues for international collaboration in future lunar missions, such as the Artemis Accords. The ability to conduct human missions to the Moon also has potential defence and resource exploration implications in the long run.",
+      "staticGkConnection": "ISRO, Chandrayaan Missions, Gaganyaan Mission, Lunar Exploration, Space Technology, Propulsion Systems, Life Support Systems, Artemis Accords, Space Agencies (NASA, ESA, Roscosmos, CNSA).",
+      "stakeholders": [
+        "ISRO",
+        "Department of Space",
+        "Indian Government",
+        "Indian Industry (private space sector)",
+        "Academic and Research Institutions"
+      ],
+      "relatedTopics": [
+        "Human Spaceflight",
+        "Lunar Mission",
+        "Space Exploration",
+        "Gaganyaan",
+        "Chandrayaan",
+        "Space Technology",
+        "National Space Policy"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC CSE": "High"
+      },
+      "examImportanceScore": 95,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the target year for India's human lunar landing mission?",
+          "Who announced the 'Indian on Moon by 2040' target?",
+          "Which ISRO mission is a precursor to human lunar exploration?",
+          "Name two technological challenges for a human lunar mission.",
+          "How does this target align with India's broader space vision?"
+        ],
+        "interviewQuestions": [
+          "Discuss the significance of India's 'Indian on Moon by 2040' target for its global standing and technological development.",
+          "What are the key technological advancements required for a successful human lunar mission, and how is ISRO preparing for them?",
+          "Compare India's lunar exploration strategy with that of other major spacefaring nations."
+        ],
+        "ssbDiscussionTopics": [
+          "The economic and scientific benefits of ambitious space exploration programs like a human lunar mission.",
+          "Challenges and ethical considerations in establishing a long-term human presence on the Moon.",
+          "India's role in shaping the future of international lunar exploration and governance."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The ISRO Chairman recently announced a target for an Indian astronaut to land on the Moon by which year?",
+          "options": [
+            "2030",
+            "2035",
+            "2040",
+            "2050"
+          ],
+          "correct": 2,
+          "explanation": "ISRO Chairman Dr. V Narayanan set a target for an Indian astronaut to land on the Moon by 2040."
+        },
+        {
+          "question": "Which of the following Indian space missions is considered a crucial precursor to a human lunar landing?",
+          "options": [
+            "Mangalyaan",
+            "Chandrayaan-1",
+            "Gaganyaan",
+            "Aditya-L1"
+          ],
+          "correct": 2,
+          "explanation": "The Gaganyaan mission, India's human spaceflight program, is a crucial precursor to human lunar exploration."
+        },
+        {
+          "question": "The successful landing of Chandrayaan-3 on the lunar south pole occurred in which year?",
+          "options": [
+            "2021",
+            "2022",
+            "2023",
+            "2024"
+          ],
+          "correct": 2,
+          "explanation": "Chandrayaan-3 successfully landed on the lunar south pole in 2023, paving the way for future lunar missions."
+        }
+      ]
+    },
+    {
+      "id": "november-2026-auto-1795981238392-4",
+      "topic": "International Relations & Security",
+      "text": "Rehman Gul Appointed New Commander-in-Chief of Baloch Liberation Army (BLA).",
+      "publicationDate": "2026-11-15",
+      "originalSource": "Moneycontrol.com (reported Nov 15, 2026, news pub Nov 21, 2026)",
+      "relatedOfficialDocuments": "N/A",
+      "upscHighlights": [
+        "Rehman Gul has been appointed as the new Commander-in-Chief of the Baloch Liberation Army (BLA).",
+        "BLA is a proscribed terrorist organization operating in Pakistan's Balochistan province.",
+        "The appointment signifies potential shifts in the leadership and operational strategies of the militant group.",
+        "BLA is known for its separatist agenda and attacks on Pakistani security forces and Chinese interests.",
+        "Developments in Balochistan have implications for regional stability and India's security interests."
+      ],
+      "quickSummary": "Rehman Gul has been appointed as the new Commander-in-Chief of the Baloch Liberation Army (BLA), a proscribed terrorist organization active in Pakistan's Balochistan province. This leadership change could signal new operational strategies for the separatist group, known for its attacks on Pakistani security forces and Chinese projects. The development is significant for regional security, given Balochistan's strategic importance and its proximity to India.",
+      "detailedAnalysis": "The appointment of Rehman Gul as the BLA's new chief comes at a critical juncture for the organization, which has faced significant pressure from Pakistani security forces. Leadership changes in militant groups often lead to shifts in tactics, alliances, and targets. The BLA's activities, particularly against Chinese investments under the China-Pakistan Economic Corridor (CPEC), have drawn international attention. For India, developments in Balochistan are closely monitored due to their potential impact on regional stability and the broader security landscape. Any escalation of conflict or changes in the BLA's operational focus could have ripple effects, influencing India's strategic calculations in the region.",
+      "backgroundContext": "The Baloch Liberation Army (BLA) is one of several militant groups operating in Balochistan, Pakistan's largest and resource-rich province. The BLA seeks an independent Balochistan and has been involved in an insurgency against the Pakistani state for decades. It has been designated as a terrorist organization by Pakistan, the United Kingdom, and the United States. The region is also central to the China-Pakistan Economic Corridor (CPEC), a flagship project of China's Belt and Road Initiative, making it a target for Baloch separatists who view CPEC as an exploitative venture.",
+      "strategicImportance": "The leadership change in BLA has strategic implications for Pakistan's internal security and its relationship with China. For India, stability in its neighbourhood is crucial. While India officially maintains a policy of non-interference in Pakistan's internal affairs, developments in Balochistan are of interest due to their potential to destabilize the region, impact CPEC (which passes close to India's borders), and influence the broader geopolitical dynamics of South Asia. Monitoring such leadership changes is vital for intelligence agencies.",
+      "staticGkConnection": "Balochistan Province (Pakistan), China-Pakistan Economic Corridor (CPEC), Belt and Road Initiative (BRI), Separatist Movements, Terrorism, Geopolitics of South Asia, India-Pakistan Relations.",
+      "stakeholders": [
+        "Baloch Liberation Army (BLA)",
+        "Government of Pakistan",
+        "Pakistan Army",
+        "China",
+        "India (as a regional stakeholder)"
+      ],
+      "relatedTopics": [
+        "Balochistan Insurgency",
+        "Terrorism in South Asia",
+        "CPEC Security",
+        "Pakistan Internal Security",
+        "Regional Geopolitics",
+        "Separatist Movements"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High",
+        "UPSC CSE": "High"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Who was recently appointed as the new Commander-in-Chief of the Baloch Liberation Army (BLA)?",
+          "In which country does the Baloch Liberation Army primarily operate?",
+          "What is the main objective of the BLA?",
+          "How do BLA activities impact the China-Pakistan Economic Corridor (CPEC)?",
+          "Why is the leadership change in BLA significant for regional security?"
+        ],
+        "interviewQuestions": [
+          "Discuss the implications of leadership changes in militant organizations like the BLA for regional security and counter-terrorism efforts.",
+          "Analyze the strategic importance of Balochistan and how developments there affect India's security interests.",
+          "Evaluate the challenges faced by Pakistan in addressing the Baloch insurgency and the role of external factors."
+        ],
+        "ssbDiscussionTopics": [
+          "The impact of internal conflicts in neighbouring countries on India's national security.",
+          "The role of economic corridors (like CPEC) in exacerbating or mitigating regional conflicts.",
+          "Strategies for countering cross-border terrorism and separatist movements in South Asia."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Rehman Gul was recently appointed as the Commander-in-Chief of which organization?",
+          "options": [
+            "Tehrik-i-Taliban Pakistan (TTP)",
+            "Baloch Liberation Army (BLA)",
+            "Lashkar-e-Taiba (LeT)",
+            "Jaish-e-Mohammed (JeM)"
+          ],
+          "correct": 1,
+          "explanation": "Rehman Gul has been appointed as the new Commander-in-Chief of the Baloch Liberation Army (BLA)."
+        },
+        {
+          "question": "The Baloch Liberation Army (BLA) primarily operates in which region?",
+          "options": [
+            "Khyber Pakhtunkhwa, Pakistan",
+            "Balochistan, Pakistan",
+            "Sindh, Pakistan",
+            "Punjab, Pakistan"
+          ],
+          "correct": 1,
+          "explanation": "The BLA is a proscribed terrorist organization operating in Pakistan's Balochistan province."
+        },
+        {
+          "question": "Which major economic corridor is often targeted by Baloch separatist groups like the BLA?",
+          "options": [
+            "Trans-Afghan Pipeline (TAP)",
+            "Turkmenistan-Afghanistan-Pakistan-India (TAPI) Pipeline",
+            "China-Pakistan Economic Corridor (CPEC)",
+            "Iran-Pakistan-India (IPI) Pipeline"
+          ],
+          "correct": 2,
+          "explanation": "The BLA is known for its attacks on Chinese interests, particularly projects under the China-Pakistan Economic Corridor (CPEC)."
+        }
+      ]
+    },
+    {
+      "id": "november-2026-auto-1795981238392-5",
+      "topic": "Education & Policy",
+      "text": "Parliamentary Consultative Committee Meeting on Internationalisation of Indian Education Chaired by Union Minister Pralhad Joshi.",
+      "publicationDate": "2026-11-25",
+      "originalSource": "indiagazette.com",
+      "relatedOfficialDocuments": "N/A",
+      "upscHighlights": [
+        "Union Minister Pralhad Joshi chaired a Parliamentary Consultative Committee meeting on the internationalisation of Indian education.",
+        "Focuses on strategies to attract foreign students and establish India as a global education hub.",
+        "Discussed measures to enhance the quality and global competitiveness of Indian educational institutions.",
+        "Explored policies for academic collaborations, faculty exchange, and dual degree programs with international universities.",
+        "Aims to implement key recommendations from the National Education Policy (NEP) 2020 regarding global outreach."
+      ],
+      "quickSummary": "Union Minister Pralhad Joshi chaired a Parliamentary Consultative Committee meeting to discuss the internationalisation of Indian education. The discussions focused on strategies to transform India into a global education hub by attracting foreign students, enhancing the quality and global competitiveness of Indian institutions, and fostering international academic collaborations. This initiative aligns with the National Education Policy (NEP) 2020's vision for global outreach and aims to boost India's soft power.",
+      "detailedAnalysis": "The internationalisation of Indian education is a multi-faceted strategy aimed at leveraging India's demographic dividend and academic potential on a global stage. The consultative committee meeting likely addressed various aspects, including streamlining admission processes for foreign students, developing world-class infrastructure, ensuring quality assurance, and promoting Indian languages and culture abroad. Key policy interventions could involve offering scholarships, facilitating visa processes, and encouraging Indian universities to establish offshore campuses or collaborate with top global institutions. This move is expected to not only enhance India's soft power but also bring in foreign exchange, foster cross-cultural understanding, and enrich the academic environment within the country.",
+      "backgroundContext": "The National Education Policy (NEP) 2020 explicitly advocates for the internationalisation of education, envisioning India as a 'Vishwa Guru' (global teacher). Several initiatives, such as 'Study in India' program, have been launched to attract international students. However, challenges remain in terms of global rankings, infrastructure, and regulatory frameworks. This consultative meeting indicates a high-level parliamentary focus on accelerating these efforts and addressing existing bottlenecks.",
+      "strategicImportance": "Internationalisation of education is a crucial component of India's soft power diplomacy. By attracting global talent and fostering academic partnerships, India can enhance its global standing, promote cultural exchange, and build long-term diplomatic ties. Economically, it can generate revenue and create a vibrant knowledge economy. Strategically, it helps in talent retention and brain gain, contributing to national development and innovation.",
+      "staticGkConnection": "National Education Policy (NEP) 2020, Study in India program, Higher Education Commission of India (HECI), University Grants Commission (UGC), Soft Power Diplomacy, Global University Rankings.",
+      "stakeholders": [
+        "Ministry of Education",
+        "Ministry of External Affairs",
+        "Parliamentary Consultative Committee",
+        "Indian Universities and Higher Education Institutions",
+        "Foreign Universities",
+        "International Students"
+      ],
+      "relatedTopics": [
+        "Education Policy",
+        "Higher Education",
+        "International Relations",
+        "Soft Power",
+        "Academic Collaboration",
+        "National Education Policy 2020"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "Medium",
+        "AFCAT": "Low",
+        "CAPF": "Medium",
+        "UPSC CSE": "High"
+      },
+      "examImportanceScore": 75,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What was the main agenda of the Parliamentary Consultative Committee meeting chaired by Pralhad Joshi?",
+          "How does the internationalisation of education contribute to India's soft power?",
+          "Name one key recommendation of NEP 2020 related to global outreach in education.",
+          "What are some challenges India faces in becoming a global education hub?",
+          "Which government program aims to attract international students to India?"
+        ],
+        "interviewQuestions": [
+          "Discuss the potential benefits and challenges of internationalizing Indian education, considering both academic and geopolitical aspects.",
+          "How can India effectively compete with established global education hubs to attract top international talent?",
+          "Evaluate the role of parliamentary committees in shaping and overseeing major policy initiatives like education internationalisation."
+        ],
+        "ssbDiscussionTopics": [
+          "The balance between preserving national educational values and adopting global standards for internationalisation.",
+          "The impact of international student influx on India's social and economic landscape.",
+          "Strategies for promoting Indian higher education institutions on the global stage."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The Parliamentary Consultative Committee meeting on the internationalisation of Indian education was chaired by which Union Minister?",
+          "options": [
+            "Dharmendra Pradhan",
+            "S. Jaishankar",
+            "Pralhad Joshi",
+            "Nirmala Sitharaman"
+          ],
+          "correct": 2,
+          "explanation": "Union Minister Pralhad Joshi chaired the Parliamentary Consultative Committee meeting on the internationalisation of Indian education."
+        },
+        {
+          "question": "Which national policy provides the overarching framework for the internationalisation of Indian education?",
+          "options": [
+            "Sarva Shiksha Abhiyan",
+            "National Skill Development Policy",
+            "National Education Policy (NEP) 2020",
+            "Right to Education Act 2009"
+          ],
+          "correct": 2,
+          "explanation": "The National Education Policy (NEP) 2020 explicitly advocates for the internationalisation of education."
+        },
+        {
+          "question": "The internationalisation of education is primarily aimed at achieving which of the following?",
+          "options": [
+            "Reducing domestic student enrollment",
+            "Establishing India as a global education hub",
+            "Limiting foreign academic collaborations",
+            "Decreasing government expenditure on education"
+          ],
+          "correct": 1,
+          "explanation": "The primary aim of internationalisation of education is to establish India as a global education hub by attracting foreign students and enhancing quality."
+        }
+      ]
+    },
+    {
+      "id": "november-2026-auto-1795981238392-6",
+      "topic": "Social Issues & Governance",
+      "text": "Odisha's KG-to-PG Free Education Scheme Faces Challenge with 17,250 College Dropouts in Three Years.",
+      "publicationDate": "2026-11-28",
+      "originalSource": "ET Education",
+      "relatedOfficialDocuments": "Odisha Higher Education Department Reports",
+      "upscHighlights": [
+        "Odisha's 'KG-to-PG Free Education Scheme' has seen 17,250 college dropouts in three years.",
+        "The scheme aims to provide free education from kindergarten to postgraduate levels in government institutions.",
+        "Despite boosting undergraduate admissions by 14,758, high dropout rates indicate underlying challenges.",
+        "Factors contributing to dropouts may include economic pressures, lack of relevance, or quality concerns.",
+        "Highlights the need for comprehensive support systems beyond just fee waivers to ensure retention and completion."
+      ],
+      "quickSummary": "Odisha's ambitious 'KG-to-PG Free Education Scheme', designed to provide free education from kindergarten to postgraduate levels in government institutions, is facing a significant challenge. Despite successfully increasing undergraduate admissions by 14,758, the state has recorded 17,250 college dropouts over the past three years. This high dropout rate suggests that while access to education has improved, underlying issues such as economic pressures, curriculum relevance, or quality of education may be hindering student retention and completion.",
+      "detailedAnalysis": "The 'KG-to-PG Free Education Scheme' is a progressive step towards universal education, aiming to remove financial barriers. While the increase in admissions is a positive indicator of enhanced access, the high dropout rate points to systemic issues that mere fee waivers cannot resolve. Potential reasons for dropouts could include the need for students to join the workforce due to family economic conditions, lack of adequate career counseling, perceived low quality or relevance of courses, or insufficient support for students from disadvantaged backgrounds. Addressing this requires a multi-pronged approach, including vocational training integration, improved teaching methodologies, mentorship programs, and robust feedback mechanisms to understand and mitigate the root causes of attrition. The data calls for a re-evaluation of the scheme's implementation to ensure not just enrollment, but also successful completion and meaningful outcomes for students.",
+      "backgroundContext": "Odisha has been at the forefront of implementing various social welfare schemes, including those in education. The 'KG-to-PG Free Education Scheme' is a flagship initiative aimed at improving literacy rates and educational attainment across the state. While the scheme has been lauded for increasing access, the dropout statistics highlight the complex socio-economic realities that impact educational outcomes, even when financial barriers are removed. Kalahandi district, for instance, showed a significant rise in admissions, indicating the scheme's reach in backward regions.",
+      "strategicImportance": "High dropout rates undermine the long-term goals of educational schemes and represent a significant loss of human potential and public investment. For Odisha, addressing this challenge is crucial for sustainable development, improving human development indices, and ensuring that its youth are equipped for the future workforce. It also provides valuable lessons for other states considering similar comprehensive free education models, emphasizing the need for holistic support beyond just financial aid.",
+      "staticGkConnection": "Right to Education Act, National Education Policy (NEP) 2020, Human Development Index (HDI), Literacy Rates, Social Welfare Schemes, State Government Initiatives, Education Statistics.",
+      "stakeholders": [
+        "Odisha State Government",
+        "Odisha Higher Education Department",
+        "Students and Families",
+        "Educational Institutions",
+        "Policy Makers",
+        "Economists and Sociologists"
+      ],
+      "relatedTopics": [
+        "Education Access",
+        "Education Equity",
+        "Dropout Rates",
+        "Higher Education",
+        "Social Welfare",
+        "Odisha State Policy",
+        "Human Development"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Low",
+        "CDS": "Low",
+        "AFCAT": "Low",
+        "CAPF": "Medium",
+        "UPSC CSE": "High"
+      },
+      "examImportanceScore": 70,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the 'KG-to-PG Free Education Scheme'?",
+          "How many college dropouts were recorded in Odisha under the scheme in three years?",
+          "What are some potential reasons for high dropout rates despite free education?",
+          "Which state implemented the 'KG-to-PG Free Education Scheme'?",
+          "How does this dropout data impact the scheme's effectiveness?"
+        ],
+        "interviewQuestions": [
+          "Analyze the effectiveness of free education schemes like Odisha's 'KG-to-PG' in achieving universal education, considering both enrollment and retention challenges.",
+          "What holistic measures can state governments implement to reduce college dropout rates, beyond just providing financial aid?",
+          "Discuss the socio-economic factors that contribute to high dropout rates in higher education in India."
+        ],
+        "ssbDiscussionTopics": [
+          "The role of government in ensuring not just access but also quality and completion in education.",
+          "Balancing free education with the need for vocational training and skill development to reduce dropouts.",
+          "The long-term consequences of high dropout rates on a state's human capital and economic development."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which Indian state's 'KG-to-PG Free Education Scheme' recently reported a high number of college dropouts?",
+          "options": [
+            "Bihar",
+            "Uttar Pradesh",
+            "Odisha",
+            "Rajasthan"
+          ],
+          "correct": 2,
+          "explanation": "Odisha's 'KG-to-PG Free Education Scheme' has recorded 17,250 college dropouts in three years."
+        },
+        {
+          "question": "The reported number of college dropouts in Odisha over three years under the free education scheme was approximately:",
+          "options": [
+            "5,000",
+            "10,000",
+            "17,250",
+            "25,000"
+          ],
+          "correct": 2,
+          "explanation": "The state recorded 17,250 college dropouts over the past three years."
+        },
+        {
+          "question": "A high dropout rate in an education scheme, despite increased admissions, primarily indicates a challenge in:",
+          "options": [
+            "Funding allocation",
+            "Student retention and completion",
+            "Curriculum development",
+            "Faculty recruitment"
+          ],
+          "correct": 1,
+          "explanation": "High dropout rates, despite increased admissions, indicate challenges in student retention and ensuring completion of education."
+        }
+      ]
+    },
+    {
+      "id": "november-2026-auto-1795981238392-7",
+      "topic": "Sports & Culture",
+      "text": "Jay Shah Wins Second ICC Term as Cricket Eyes Olympic Return; Indian Cricket Team's LA 2028 Qualification Path Explained.",
+      "publicationDate": "2026-11-17",
+      "originalSource": "sports.economictimes.indiatimes.com, Olympics.com",
+      "relatedOfficialDocuments": "ICC Board Resolutions, IOC Cricket Inclusion Guidelines",
+      "upscHighlights": [
+        "Jay Shah was re-elected for his second term as the Chairman of the International Cricket Council (ICC).",
+        "His re-election reinforces India's strong influence in global cricket administration.",
+        "Cricket is actively pursuing inclusion in the Los Angeles 2028 (LA28) Olympic Games.",
+        "The qualification path for the Indian cricket team for LA28 Olympics has been outlined.",
+        "Inclusion in Olympics would significantly boost cricket's global reach and development."
+      ],
+      "quickSummary": "Jay Shah was re-elected for his second term as the Chairman of the International Cricket Council (ICC), solidifying India's pivotal role in global cricket governance. This development comes as cricket actively campaigns for its inclusion in the Los Angeles 2028 Olympic Games. The potential Olympic return has led to discussions and explanations regarding the qualification pathway for the Indian cricket team, highlighting the sport's ambition to expand its global footprint and gain Olympic recognition.",
+      "detailedAnalysis": "Jay Shah's re-election as ICC Chairman is a significant event, reflecting the consensus among member boards and India's undeniable economic and administrative power in cricket. His continued leadership is expected to drive key initiatives, including the push for cricket's Olympic inclusion. The prospect of cricket at the LA28 Olympics is a game-changer, offering immense opportunities for global growth, funding, and exposure, especially in non-traditional cricket markets. The qualification pathway for teams like India would likely involve a combination of ICC rankings, continental qualifiers, and potentially a host nation spot. For India, a strong performance in such qualifiers would be essential, given the immense popularity of the sport domestically and the desire to showcase its prowess on the Olympic stage. The format for Olympic cricket is expected to be T20, making it accessible and fast-paced.",
+      "backgroundContext": "Cricket was last played at the Olympics in 1900. For decades, there has been a strong movement to bring it back, gaining momentum with the rise of T20 cricket. The ICC, under previous leadership and now with Jay Shah, has been actively engaging with the International Olympic Committee (IOC). The LA28 organizers have shown interest, and the final decision rests with the IOC. Jay Shah's first term saw significant reforms and strategic planning for the sport's future.",
+      "strategicImportance": "Cricket's inclusion in the Olympics would be a massive strategic win for the sport, opening up new funding streams from national Olympic committees and increasing its appeal to a younger, more diverse global audience. For India, it would be an opportunity to further assert its dominance in a global sporting event, potentially leading to increased government support and infrastructure development for cricket. Jay Shah's leadership is crucial in navigating the complex landscape of international sports politics to achieve this goal.",
+      "staticGkConnection": "International Cricket Council (ICC), International Olympic Committee (IOC), Los Angeles 2028 Olympics (LA28), T20 Cricket, Cricket History, Sports Governance, India's Soft Power through Sports.",
+      "stakeholders": [
+        "Jay Shah",
+        "International Cricket Council (ICC)",
+        "Board of Control for Cricket in India (BCCI)",
+        "International Olympic Committee (IOC)",
+        "Los Angeles 2028 Organizing Committee",
+        "National Cricket Boards",
+        "Indian Olympic Association (IOA)"
+      ],
+      "relatedTopics": [
+        "Cricket Olympics",
+        "LA28 Games",
+        "Sports Governance",
+        "ICC Chairman",
+        "Indian Cricket Team",
+        "T20 Cricket",
+        "Global Sports Development"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium",
+        "UPSC CSE": "Medium"
+      },
+      "examImportanceScore": 87,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Who was recently re-elected as the Chairman of the ICC?",
+          "Which Olympic Games is cricket aiming for inclusion?",
+          "What is the likely format of cricket if included in the Olympics?",
+          "Why is cricket's Olympic inclusion significant for its global development?",
+          "When was cricket last played at the Olympics?"
+        ],
+        "interviewQuestions": [
+          "Discuss the implications of Jay Shah's re-election as ICC Chairman for the future of global cricket and India's role in it.",
+          "Analyze the challenges and opportunities for cricket's inclusion in the Olympic Games, particularly for the Indian team.",
+          "How does the potential Olympic inclusion of cricket align with India's broader sports diplomacy and national aspirations?"
+        ],
+        "ssbDiscussionTopics": [
+          "The commercialization of sports versus its Olympic spirit: A debate on cricket's Olympic bid.",
+          "The impact of T20 cricket on the sport's global appeal and its suitability for multi-sport events.",
+          "India's responsibility and influence in shaping the future of international cricket."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Who was recently re-elected as the Chairman of the International Cricket Council (ICC)?",
+          "options": [
+            "Sourav Ganguly",
+            "Greg Barclay",
+            "Jay Shah",
+            "Anurag Thakur"
+          ],
+          "correct": 2,
+          "explanation": "Jay Shah was re-elected for his second term as the Chairman of the International Cricket Council (ICC)."
+        },
+        {
+          "question": "Cricket is actively campaigning for its inclusion in which upcoming Olympic Games?",
+          "options": [
+            "Paris 2024",
+            "Brisbane 2032",
+            "Los Angeles 2028",
+            "Tokyo 2020 (held in 2021)"
+          ],
+          "correct": 2,
+          "explanation": "Cricket is actively pursuing inclusion in the Los Angeles 2028 (LA28) Olympic Games."
+        },
+        {
+          "question": "The format of cricket most likely to be included in the Olympics is:",
+          "options": [
+            "Test Cricket",
+            "One Day Internationals (ODIs)",
+            "T20 Cricket",
+            "First-Class Cricket"
+          ],
+          "correct": 2,
+          "explanation": "The format for Olympic cricket is expected to be T20, making it accessible and fast-paced for a multi-sport event."
+        }
+      ]
+    },
+    {
+      "id": "november-2026-auto-1795981238392-8",
+      "topic": "Science & Technology",
+      "text": "ISRO Invites Indian Industry to Develop Human Spaceflight Analog Simulation Facility.",
+      "publicationDate": "2026-11-28",
+      "originalSource": "The Hindu",
+      "relatedOfficialDocuments": "ISRO Procurement Notices, Gaganyaan Program Documents",
+      "upscHighlights": [
+        "ISRO has invited Indian industry to develop a Human Spaceflight Analog Simulation Facility.",
+        "The facility will simulate lunar and Martian environments for astronaut training and research.",
+        "Aims to prepare for future long-duration human space missions, including lunar and Martian bases.",
+        "Encourages private sector participation in India's ambitious space exploration programs.",
+        "Builds upon India's first Analog Space Mission 'Hab-1' launched in Leh, Ladakh."
+      ],
+      "quickSummary": "The Indian Space Research Organisation (ISRO) has extended an invitation to the Indian industry to develop a Human Spaceflight Analog Simulation Facility. This facility will be crucial for simulating lunar and Martian environments, enabling comprehensive training for astronauts and advanced research for future long-duration human space missions, including the establishment of lunar and Martian bases. This initiative underscores ISRO's commitment to fostering private sector involvement in its ambitious space exploration endeavors, building on the experience from its 'Hab-1' analog mission.",
+      "detailedAnalysis": "The development of a dedicated Human Spaceflight Analog Simulation Facility is a critical step in India's journey towards deep space human exploration. Such a facility would allow ISRO to conduct extensive research on human factors in space, test advanced life support systems, evaluate crew performance under simulated stress, and refine operational procedures for lunar and Martian missions. By involving the Indian industry, ISRO aims to leverage private sector expertise, accelerate technological development, and create a robust domestic ecosystem for human spaceflight. This collaboration is vital for cost-effectiveness, innovation, and ensuring the long-term sustainability of India's space program. The facility will complement the 'Hab-1' mission, providing a more controlled and extensive testing environment.",
+      "backgroundContext": "India launched its first-ever Analog Space Mission, 'Hab-1', in Leh, Ladakh on November 1, 2026, to simulate interplanetary living conditions. This new invitation to industry signifies a scaling up of efforts in human spaceflight preparation. Analog missions and simulation facilities are standard practice globally for space agencies like NASA and ESA to prepare for complex missions, mitigating risks and optimizing crew training before actual space travel.",
+      "strategicImportance": "This initiative is strategically important for several reasons: it accelerates India's human spaceflight capabilities, fosters indigenous technological development, and strengthens the public-private partnership model in the space sector. It positions India as a serious contender in the global race for lunar and Martian exploration, enhancing its scientific and technological prestige. Furthermore, the research conducted at such a facility will have spin-off benefits for terrestrial applications, particularly in extreme environment survival and resource management.",
+      "staticGkConnection": "ISRO, Gaganyaan Mission, Analog Space Missions, Human Spaceflight, Lunar Bases, Martian Exploration, Space Simulation, Public-Private Partnership (PPP) in Space, Space Technology.",
+      "stakeholders": [
+        "ISRO",
+        "Indian Private Space Industry",
+        "Department of Space",
+        "Academic and Research Institutions",
+        "Future Indian Astronauts"
+      ],
+      "relatedTopics": [
+        "Human Spaceflight",
+        "Space Exploration",
+        "Analog Missions",
+        "Lunar Colonization",
+        "Mars Mission",
+        "Space Infrastructure",
+        "Gaganyaan"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC CSE": "High"
+      },
+      "examImportanceScore": 90,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What kind of facility has ISRO invited Indian industry to develop?",
+          "What is the purpose of a Human Spaceflight Analog Simulation Facility?",
+          "Which previous Indian mission is related to analog space simulation?",
+          "How does this initiative promote private sector involvement in space?",
+          "What environments will the facility simulate?"
+        ],
+        "interviewQuestions": [
+          "Discuss the critical role of analog simulation facilities in preparing for long-duration human space missions, with reference to ISRO's initiative.",
+          "How can public-private partnerships accelerate India's human spaceflight program and foster innovation in the space sector?",
+          "Evaluate the challenges and opportunities for Indian industry in developing advanced space simulation infrastructure."
+        ],
+        "ssbDiscussionTopics": [
+          "The necessity of human spaceflight for India's scientific and strategic ambitions.",
+          "The balance between indigenous development and international collaboration in complex space projects.",
+          "The potential spin-off technologies and societal benefits from human spaceflight research."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "ISRO has invited Indian industry to develop a facility for simulating which environments?",
+          "options": [
+            "Deep-sea and volcanic",
+            "Polar and desert",
+            "Lunar and Martian",
+            "High-altitude and subterranean"
+          ],
+          "correct": 2,
+          "explanation": "ISRO has invited Indian industry to develop a Human Spaceflight Analog Simulation Facility to simulate lunar and Martian environments."
+        },
+        {
+          "question": "What was the name of India's first-ever Analog Space Mission, launched in Leh, Ladakh?",
+          "options": [
+            "LunarSim",
+            "MarsHab",
+            "Hab-1",
+            "AstroLab"
+          ],
+          "correct": 2,
+          "explanation": "India's first-ever Analog Space Mission was named 'Hab-1', launched in Leh, Ladakh."
+        },
+        {
+          "question": "The primary goal of involving Indian industry in this project is to:",
+          "options": [
+            "Reduce ISRO's budget",
+            "Leverage private sector expertise and accelerate development",
+            "Outsource all future space missions",
+            "Focus solely on robotic missions"
+          ],
+          "correct": 1,
+          "explanation": "By involving the Indian industry, ISRO aims to leverage private sector expertise, accelerate technological development, and create a robust domestic ecosystem for human spaceflight."
+        }
+      ]
+    },
+    {
+      "id": "november-2026-auto-1795981238392-9",
+      "topic": "Science & Technology",
+      "text": "ISRO Expanding Student Participation in Space Missions, 11 Student Satellites Already Launched.",
+      "publicationDate": "2026-11-27",
+      "originalSource": "DD News",
+      "relatedOfficialDocuments": "ISRO Annual Reports, Department of Space Statements",
+      "upscHighlights": [
+        "ISRO is actively expanding student participation in space missions and projects.",
+        "Union Minister Jitendra Singh announced that 11 student satellites have already been launched by ISRO.",
+        "Aims to foster scientific temper, innovation, and interest in space technology among youth.",
+        "Promotes collaboration between ISRO and academic institutions across India.",
+        "Contributes to building a skilled workforce for India's growing space sector."
+      ],
+      "quickSummary": "ISRO is significantly increasing student participation in its space missions, with Union Minister Jitendra Singh announcing that 11 student satellites have already been successfully launched. This initiative aims to cultivate scientific temper, promote innovation, and generate interest in space technology among the youth. By fostering collaboration between ISRO and academic institutions, India is actively building a skilled workforce essential for the future growth and development of its burgeoning space sector.",
+      "detailedAnalysis": "The initiative to involve students in space missions is a strategic move by ISRO to democratize space technology and inspire the next generation of scientists and engineers. Student satellites, often developed by university teams with ISRO's guidance and launch support, provide invaluable hands-on experience in satellite design, fabrication, testing, and operations. This not only enhances practical skills but also encourages interdisciplinary research and problem-solving. The successful launch of 11 such satellites demonstrates the potential of Indian academic institutions and the effectiveness of ISRO's mentorship. This program is crucial for creating a pipeline of talent for both ISRO and the rapidly expanding private space industry in India.",
+      "backgroundContext": "ISRO has a long history of engaging with academic institutions, but recent years have seen a more structured approach to student satellite programs. The Indian government, through its National Space Policy, emphasizes the role of academia and private sector in space activities. Initiatives like 'Yuva Vigyani Karyakram' (YUVIKA) for young scientists further underscore this commitment. Student satellites typically serve educational, scientific, or technological demonstration purposes, often carrying small payloads for Earth observation, atmospheric studies, or communication experiments.",
+      "strategicImportance": "Expanding student participation is vital for India's long-term space ambitions. It ensures a continuous supply of skilled human resources, fosters a culture of innovation, and strengthens the academic-industrial-government nexus in the space sector. By nurturing talent from an early stage, India can maintain its competitive edge in space technology and exploration. These small satellites also contribute to ISRO's overall mission objectives by providing cost-effective platforms for technology demonstration and scientific data collection.",
+      "staticGkConnection": "ISRO, National Space Policy, Yuva Vigyani Karyakram (YUVIKA), Satellite Technology, Space Education, STEM (Science, Technology, Engineering, Mathematics) Education, Indian Universities.",
+      "stakeholders": [
+        "ISRO",
+        "Department of Space",
+        "Ministry of Education",
+        "Indian Universities and Engineering Colleges",
+        "Students",
+        "Private Space Companies"
+      ],
+      "relatedTopics": [
+        "Space Education",
+        "Student Satellites",
+        "Space Technology",
+        "Innovation in Space",
+        "STEM Education",
+        "ISRO Outreach",
+        "Youth Engagement"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium",
+        "UPSC CSE": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "How many student satellites has ISRO launched so far?",
+          "What is the primary objective of ISRO's student participation program?",
+          "Name one benefit of student satellites for academic institutions.",
+          "Which Union Minister provided an update on student satellites?",
+          "How does this initiative contribute to India's space sector workforce?"
+        ],
+        "interviewQuestions": [
+          "Discuss the impact of ISRO's student satellite program on fostering innovation and skill development in India's youth.",
+          "How can academic institutions further collaborate with ISRO to enhance space education and research?",
+          "Evaluate the role of small satellites, including student-built ones, in advancing space technology and exploration."
+        ],
+        "ssbDiscussionTopics": [
+          "The importance of practical experience and hands-on projects in STEM education.",
+          "Strategies to encourage more students, especially from diverse backgrounds, to pursue careers in space science.",
+          "The future potential of student-led space initiatives in contributing to national space goals."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "According to Union Minister Jitendra Singh, how many student satellites have already been launched by ISRO?",
+          "options": [
+            "5",
+            "8",
+            "11",
+            "15"
+          ],
+          "correct": 2,
+          "explanation": "Union Minister Jitendra Singh announced that 11 student satellites have already been launched by ISRO."
+        },
+        {
+          "question": "The expansion of student participation in space missions primarily aims to achieve which of the following?",
+          "options": [
+            "Reduce ISRO's operational costs",
+            "Increase international collaborations only",
+            "Foster scientific temper and build a skilled workforce",
+            "Focus solely on commercial satellite launches"
+          ],
+          "correct": 2,
+          "explanation": "The initiative aims to foster scientific temper, innovation, and interest in space technology among youth, contributing to a skilled workforce."
+        },
+        {
+          "question": "Which of the following is a key benefit of student satellites for academic institutions?",
+          "options": [
+            "Providing direct revenue generation",
+            "Offering hands-on experience in satellite development",
+            "Replacing ISRO's primary satellite programs",
+            "Facilitating military intelligence gathering"
+          ],
+          "correct": 1,
+          "explanation": "Student satellites provide invaluable hands-on experience in satellite design, fabrication, testing, and operations for academic institutions."
+        }
+      ]
+    },
+    {
       "id": "nov-2026-045",
       "topic": "Awards & Appointments",
       "publicationDate": "2026-11-25",
@@ -28413,6 +29760,2682 @@ let CURRENT_AFFAIRS_DB = {
       "topicColor": "#7c3aed",
       "subtopic": "International Relations, Economy"
     }
+  ],
+  "December 2026": [
+    {
+      "id": "dec-2026-001",
+      "topic": "Indian Navy Day & Maritime Security",
+      "publicationDate": "2026-12-04",
+      "originalSource": "PIB / Indian Navy",
+      "relatedOfficialDocuments": "55th Indian Navy Day (Dec 4, 2026 — Kochi) & Operation Urja Suraksha",
+      "text": "The **Indian Navy** celebrated its **55th Navy Day** on **December 4, 2026**, at **Ernakulam Wharf, Kochi (Southern Naval Command)** under the theme ***'Surakshit Sagar, Samriddh Bharat'*** (Safe Seas, Prosperous India), with **CNS Admiral Krishna Swaminathan** reviewing operational displays and highlighting **Operation Urja Suraksha** in the Western Arabian Sea.",
+      "details": {
+        "winner": "Indian Navy (CNS Admiral Krishna Swaminathan)",
+        "award": "55th Indian Navy Day — Operation Trident (1971) & Operation Urja Suraksha",
+        "nationality": "India (Hosted at Southern Naval Command, Kochi)",
+        "summary": "Commemorates the 1971 Operation Trident missile-boat raid on Karachi harbour; ~20 Indian Navy warships deployed under Operation Urja Suraksha to escort energy cargo through the Western Arabian Sea and Strait of Hormuz."
+      },
+      "upscHighlights": [
+        "Historical Anchor (Dec 4, 1971): Commemorates **Operation Trident**, when Indian Navy Vidyut-class missile boats (*INS Nipat, INS Nirghat, INS Veer*) armed with Styx missiles crippled Karachi harbour and sank Pakistani naval vessels without suffering a single Indian casualty (followed by *Operation Python* on Dec 8–9).",
+        "2026 Theme & Venue: Theme ***'Surakshit Sagar, Samriddh Bharat'***; main operational demonstration hosted by **Southern Naval Command at Ernakulam Wharf, Kochi** (Chief Guest: **CNS Admiral Krishna Swaminathan**).",
+        "Operation Urja Suraksha: Indian Navy deployed ~20 warships across the **Western Arabian Sea and Strait of Hormuz** to escort energy tankers and safeguard India's sea lanes of communication (SLOCs)."
+      ],
+      "institutionalContext": "Earlier on Dec 1, 2026, Raksha Mantri Rajnath Singh and UP CM Yogi Adityanath also inaugurated the 'Nausena Shaurya Vatika' in Lucknow celebrating naval heritage.",
+      "strategicImportance": "Guaranteed CDS/NDA/AFCAT question on Indian Navy Day theme, Operation Trident, and Operation Urja Suraksha.",
+      "quickSummary": "India marked its <mark class=\"exam-target\">55th Navy Day (Dec 4, 2026)</mark> at <mark class=\"exam-target\">Kochi</mark> on the theme <em>'Surakshit Sagar, Samriddh Bharat'</em> (honouring 1971's <mark class=\"exam-target\">Operation Trident</mark>), spotlighting <mark class=\"exam-target\">Operation Urja Suraksha</mark> energy-escort deployments.",
+      "detailedAnalysis": "Remember the Indian Navy's 3 Commands: **Western Naval Command** (HQ: Mumbai — sword arm), **Eastern Naval Command** (HQ: Visakhapatnam), and **Southern Naval Command** (HQ: Kochi — Training Command), plus India's ongoing maritime escorts *Operation Sankalp* and *Operation Urja Suraksha*.",
+      "backgroundContext": "Also note the three Armed Forces Days in the exam calendar: Army Day (Jan 15), Air Force Day (Oct 8), and Navy Day (Dec 4).",
+      "stakeholders": [
+        "Indian Navy (CNS Admiral Krishna Swaminathan)",
+        "Southern Naval Command (Kochi)",
+        "Ministry of Defence"
+      ],
+      "relatedTopics": [
+        "Operation Trident (1971) & Operation Python",
+        "Operation Urja Suraksha & Operation Sankalp",
+        "Indian Navy 3 Commands"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "Medium"
+      },
+      "mcq": {
+        "question": "What was the official theme of the 55th Indian Navy Day (December 4, 2026), hosted at Kochi, alongside the Indian Navy's deployment of warships under 'Operation Urja Suraksha' to escort energy cargo?",
+        "options": [
+          "Combat Ready, Credible, Cohesive and Future Proof",
+          "Surakshit Sagar, Samriddh Bharat (Safe Seas, Prosperous India)",
+          "Operational Efficiency, Readiness and Mission Accomplishment",
+          "Sam No Varunah: Guardians of the Indo-Pacific"
+        ],
+        "correct": 1,
+        "explanation": "The 55th Indian Navy Day (Dec 4, 2026, Kochi) was observed on the theme 'Surakshit Sagar, Samriddh Bharat' (Safe Seas, Prosperous India), while Operation Urja Suraksha deployed ~20 warships in the Western Arabian Sea and Strait of Hormuz to escort energy cargo."
+      }
+    },
+    {
+      "id": "dec-2026-002",
+      "topic": "Defence Procurement & Armed Forces",
+      "publicationDate": "2026-12-09",
+      "originalSource": "PIB / Ministry of Defence",
+      "relatedOfficialDocuments": "DAC ₹1.10 Lakh Crore Clearance (Dec 2), Armed Forces Flag Day (Dec 7), HAL ₹650 Cr ICG Dornier Contract (Dec 9) & Inno-Yoddha 2026-27 (Dec 11)",
+      "text": "In early December 2026, the **Defence Acquisition Council (DAC)** cleared capital proposals worth **₹1.10 lakh crore** (~**98% indigenous**), the MoD signed a **₹650 crore contract with HAL** (Dec 9) for **EO/IR upgrades on 32 Coast Guard Dornier aircraft**, India observed **Armed Forces Flag Day** (Dec 7), and **COAS General Dhiraj Seth** reviewed **Inno-Yoddha 2026-27** (Dec 11).",
+      "details": {
+        "winner": "MoD / DAC / HAL / Indian Coast Guard & Indian Army",
+        "award": "₹1.10L Cr DAC AoN, ₹650 Cr HAL ICG Dornier EO/IR Upgrade & Inno-Yoddha",
+        "nationality": "India",
+        "summary": "98% of DAC's ₹1.10 lakh crore AoN earmarked for domestic industry; HAL to upgrade 32 ICG Dorniers with indigenous EO/IR sensors; Raksha Expo Hyderabad & Aero India 2027 Ambassadors' Round Table (93 nations)."
+      },
+      "upscHighlights": [
+        "DAC ₹1.10 Lakh Crore AoN (Dec 2): Chaired by Raksha Mantri Rajnath Singh; roughly **98% designated for domestic Indian industry** under *Aatmanirbhar Bharat*.",
+        "MoD–HAL ₹650 Crore Contract (Dec 9): Under *Buy (Indian)* category to equip **32 Indian Coast Guard (ICG) Dornier** maritime patrol aircraft with upgraded **Electro Optical Infra-Red (EO/IR)** systems (replacing older CoMPASS-III systems).",
+        "Armed Forces Flag Day (Dec 7, observed since 1949) & Defence R&D: RM Rajnath Singh addressed **Raksha Expo Hyderabad (Dec 7)** and **Aero India 2027 Ambassadors' Round Table** (93 countries), noting India's defence production reached **₹1.78 lakh crore** and exports **₹38,424 crore** across 80+ countries.",
+        "Inno-Yoddha 2026-27 (Dec 11, Manekshaw Centre, New Delhi): Reviewed by **31st COAS General Dhiraj Seth** (assumed office June 30, 2026) transferring soldier-built innovations to industry."
+      ],
+      "institutionalContext": "Armed Forces Flag Day Fund (AFFDF) is administered by the Kendriya Sainik Board (Department of Ex-Servicemen Welfare, MoD).",
+      "strategicImportance": "Top-tier Defence Economy, Procurement & Indigenisation question for CDS, NDA, and AFCAT.",
+      "quickSummary": "DAC cleared <mark class=\"exam-target\">₹1.10 lakh crore</mark> in acquisitions (98% indigenous); MoD signed a <mark class=\"exam-target\">₹650 crore</mark> deal with <mark class=\"exam-target\">HAL</mark> (Dec 9) for EO/IR upgrades on 32 ICG Dorniers; and COAS Gen. Dhiraj Seth reviewed <mark class=\"exam-target\">Inno-Yoddha 2026-27</mark> (Dec 11).",
+      "detailedAnalysis": "Note the Defence Acquisition Council (DAC) hierarchy: chaired by the **Raksha Mantri**, with CDS, three Service Chiefs, Defence Secretary, DRDO Chairman, and Secretary (Defence Production) as members. Grants **Acceptance of Necessity (AoN)**.",
+      "backgroundContext": "Complemented by Anadrone Systems breaking ground on a ₹275 crore high-speed target drone manufacturing plant in Nellore, Andhra Pradesh (Dec 10).",
+      "stakeholders": [
+        "Ministry of Defence & DAC",
+        "Hindustan Aeronautics Limited (HAL) & ICG",
+        "COAS General Dhiraj Seth & Kendriya Sainik Board"
+      ],
+      "relatedTopics": [
+        "Defence Acquisition Council (DAC) & AoN",
+        "Armed Forces Flag Day (Dec 7)",
+        "ICG Dornier EO/IR Upgrade & Inno-Yoddha"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "Medium"
+      },
+      "mcq": {
+        "question": "On December 9, 2026, the Ministry of Defence signed a ₹650 crore contract with Hindustan Aeronautics Limited (HAL) under the Buy (Indian) category to install upgraded Electro Optical Infra-Red (EO/IR) systems on 32 Dornier aircraft of which force?",
+        "options": [
+          "Indian Air Force",
+          "Indian Navy",
+          "Indian Coast Guard (ICG)",
+          "Border Security Force (Air Wing)"
+        ],
+        "correct": 2,
+        "explanation": "On December 9, 2026, MoD signed a ₹650 crore contract with HAL to upgrade 32 Indian Coast Guard (ICG) Dornier maritime surveillance aircraft with EO/IR systems replacing older CoMPASS-III systems."
+      }
+    },
+    {
+      "id": "dec-2026-003",
+      "topic": "Military Appointments & Women Leadership",
+      "publicationDate": "2026-12-08",
+      "originalSource": "PIB / MoD / SP's Aviation",
+      "relatedOfficialDocuments": "DRDO Chairman Dr. Jagannath Nayak (Dec 2), Wg Cdr Khushboo Gupta Historic Command (Dec 8) & Delhi HC Armed Forces Ruling",
+      "text": "Key early-December 2026 defence leadership milestones saw **Dr. Jagannath Nayak** assume charge as **Chairman of DRDO** (Dec 2), **Wing Commander Khushboo Gupta** become the **first woman IAF officer to command an operational flying unit** (frontline helicopter unit, Dec 8), and **Lt Gen Suresh Bhambhu** take over as **29th GOC of Konark Corps (X Corps)** (Dec 1).",
+      "details": {
+        "winner": "Dr. Jagannath Nayak (DRDO) & Wg Cdr Khushboo Gupta (IAF)",
+        "award": "Key Defence Appointments & Historic Women Command Milestone",
+        "nationality": "India",
+        "summary": "Former DG (Missiles & Strategic Systems) Dr. Jagannath Nayak heads DRDO; Wg Cdr Khushboo Gupta commands frontline helicopter unit; CDS Gen. N.S. Raja Subramani emphasizes cyber/tech sovereignty."
+      },
+      "upscHighlights": [
+        "New DRDO Chairman (Dec 2, 2026): Distinguished scientist and former DG (Missiles & Strategic Systems) **Dr. Jagannath Nayak** assumed charge as Secretary, Department of Defence R&D and **Chairman, DRDO**.",
+        "Historic IAF First (Dec 8, 2026): **Wing Commander Khushboo Gupta** became the **first woman officer in IAF history to command a frontline operational flying unit** (helicopter unit).",
+        "Other Apex Commands: **General N.S. Raja Subramani** (3rd CDS) allocated first designated official CDS residence in New Delhi; **Lt Gen Suresh Bhambhu** took over as 29th GOC, Konark Corps (X Corps, HQ Jodhpur); **Delhi HC (Dec 4)** ruled women cannot be denied vacant armed forces seats meant for male candidates."
+      ],
+      "institutionalContext": "Complements earlier historic women-command milestones such as Col Ponung Doming (BRO) and Capt Shiva Chouhan (Siachen).",
+      "strategicImportance": "Guaranteed AFCAT, CDS, and NDA Appointments & Women in Armed Forces question.",
+      "quickSummary": "<mark class=\"exam-target\">Dr. Jagannath Nayak</mark> took charge as <mark class=\"exam-target\">DRDO Chairman</mark> (Dec 2), while <mark class=\"exam-target\">Wing Commander Khushboo Gupta</mark> made history as the <mark class=\"exam-target\">1st woman IAF officer</mark> to command an operational flying unit (Dec 8).",
+      "detailedAnalysis": "Update your apex defence leadership checklist (Dec 2026): **CDS** — General N.S. Raja Subramani (3rd CDS); **COAS** — General Dhiraj Seth (31st COAS); **CNS** — Admiral Krishna Swaminathan; **DRDO Chairman** — Dr. Jagannath Nayak.",
+      "backgroundContext": "DRDO has also opened 24 key test facilities to private industry and allocated 25% of R&D funding to startups, MSMEs, and academia.",
+      "stakeholders": [
+        "DRDO (Chairman Dr. Jagannath Nayak)",
+        "Indian Air Force (Wg Cdr Khushboo Gupta)",
+        "HQ IDS & Indian Army (Konark Corps)"
+      ],
+      "relatedTopics": [
+        "DRDO Leadership & Missile Programmes",
+        "Women in the Indian Armed Forces",
+        "Apex Military Commands of India"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "Medium"
+      },
+      "mcq": {
+        "question": "Who assumed charge as the new Chairman of the Defence Research and Development Organisation (DRDO) on December 2, 2026, and who became the first woman IAF officer to command an operational flying unit in December 2026?",
+        "options": [
+          "Dr. Samir V. Kamat; Sqn Ldr Avani Chaturvedi",
+          "Dr. Jagannath Nayak; Wing Commander Khushboo Gupta",
+          "Dr. G. Satheesh Reddy; Wg Cdr Shaliza Dhami",
+          "Dr. Tessy Thomas; Flt Lt Bhawana Kanth"
+        ],
+        "correct": 1,
+        "explanation": "Dr. Jagannath Nayak (former DG, Missiles & Strategic Systems) assumed charge as Chairman, DRDO on December 2, 2026, while Wing Commander Khushboo Gupta became the first woman IAF officer to command an operational flying unit (frontline helicopter unit)."
+      }
+    },
+    {
+      "id": "dec-2026-004",
+      "topic": "Bilateral Military Exercises & Joint Operations",
+      "publicationDate": "2026-12-08",
+      "originalSource": "PIB / Ministry of Defence",
+      "relatedOfficialDocuments": "20th Exercise Surya Kiran (Nov 25–Dec 8, Saljhandi, Nepal), Ex Dweep Shakti 2026 (ANC) & 5th India–Tanzania JDCC",
+      "text": "The **20th edition** of the India–Nepal joint military exercise **'Surya Kiran'** concluded on **December 8, 2026**, at the **Nepal Army Battle School in Saljhandi, Nepal** (Nov 25–Dec 8), alongside the **Andaman & Nicobar Command's (ANC)** multi-domain **'Ex Dweep Shakti 2026'** (Dec 2) and the **5th India–Tanzania JDCC** in Jaipur (Dec 3).",
+      "details": {
+        "winner": "Indian Army & Nepali Army (Surya Kiran XX) + ANC (Dweep Shakti)",
+        "award": "Exercise Surya Kiran (20th Ed.) & Ex Dweep Shakti 2026",
+        "nationality": "India & Nepal / Tri-Service ANC",
+        "summary": "Surya Kiran XX enhanced jungle warfare, counter-terror, and disaster-response interoperability; Ex Dweep Shakti showcased India's only operational Tri-Service Theatre Command (ANC)."
+      },
+      "upscHighlights": [
+        "20th Exercise Surya Kiran (Nov 25–Dec 8, 2026): Conducted at **Saljhandi, Nepal** between the Indian Army and Nepali Army focusing on counter-insurgency, jungle warfare, and HADR.",
+        "Ex Dweep Shakti 2026 (Dec 2, 2026): Multi-domain joint warfighting exercise executed by the **Andaman & Nicobar Command (ANC, HQ Port Blair / Sri Vijaya Puram)** — India's only operational Tri-Service Theatre Command (established 2001).",
+        "5th India–Tanzania JDCC (Dec 3, Jaipur) & Royal Bhutan Army COO Visit (Dec 4, New Delhi): Strengthened African and Himalayan defence-industrial and border-security ties."
+      ],
+      "institutionalContext": "Surya Kiran alternates annually between India (e.g., Pithoragarh, Uttarakhand) and Nepal (Saljhandi).",
+      "strategicImportance": "Classic CDS/NDA bilateral exercise and Tri-Service Theatre Command question.",
+      "quickSummary": "The 20th India–Nepal Army exercise <mark class=\"exam-target\">Surya Kiran</mark> concluded at <mark class=\"exam-target\">Saljhandi, Nepal</mark> (Dec 8), alongside ANC's <mark class=\"exam-target\">Ex Dweep Shakti 2026</mark> and the 5th India–Tanzania JDCC in Jaipur.",
+      "detailedAnalysis": "Note the strategic geography of **ANC (Sri Vijaya Puram / Port Blair)**: overlooks the **Malacca Strait** and **Ten Degree Channel** (separating Little Andaman and Car Nicobar), making it the linchpin of India's eastern maritime deterrence.",
+      "backgroundContext": "Follows Nepal PM Balendra Shah's Nov 22–23 state visit to New Delhi announcing a ₹15,000 crore package.",
+      "stakeholders": [
+        "Indian Army & Nepali Army",
+        "Andaman & Nicobar Command (ANC)",
+        "India–Tanzania Joint Defence Cooperation Committee"
+      ],
+      "relatedTopics": [
+        "Exercise Surya Kiran XX (Saljhandi, Nepal)",
+        "Andaman & Nicobar Command (Ex Dweep Shakti)",
+        "India–Africa Defence Cooperation (Tanzania JDCC)"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium",
+        "UPSC": "Medium"
+      },
+      "mcq": {
+        "question": "Where was the 20th edition of the India–Nepal joint military exercise 'Surya Kiran' conducted from November 25 to December 8, 2026, and which command executed 'Ex Dweep Shakti 2026'?",
+        "options": [
+          "Pithoragarh, Uttarakhand; Western Command",
+          "Saljhandi, Nepal; Andaman and Nicobar Command (ANC)",
+          "Kathmandu, Nepal; Eastern Naval Command",
+          "Chaubattia, Uttarakhand; Strategic Forces Command"
+        ],
+        "correct": 1,
+        "explanation": "The 20th edition of Exercise Surya Kiran (Nov 25–Dec 8, 2026) was held at the Nepal Army Battle School in Saljhandi, Nepal, while Ex Dweep Shakti 2026 was executed by the Tri-Service Andaman and Nicobar Command (ANC)."
+      }
+    },
+    {
+      "id": "dec-2026-005",
+      "topic": "Polity & Constitutional Amendments",
+      "publicationDate": "2026-12-10",
+      "originalSource": "PIB / Parliament of India",
+      "relatedOfficialDocuments": "Constitution (132nd Amendment) Bill, 2026 — State Ratification Milestone (14/28 States)",
+      "text": "On **December 10, 2026**, the landmark **Constitution (132nd Amendment) Bill, 2026** (Delimitation & Legislative Expansion Bill, passed by Parliament on Dec 3) crossed the mandatory **half-state ratification threshold** (**14 of 28 states** under **Article 368(2)**), advancing for Presidential assent.",
+      "details": {
+        "winner": "Parliament of India & Ratifying State Legislatures",
+        "award": "Constitution (132nd Amendment) Bill, 2026 (Delimitation Reform)",
+        "nationality": "India",
+        "summary": "Proposes expanding Lok Sabha to 850 seats, increasing State Assembly strengths by ~50%, operationalizing 33% women's reservation, and freezing relative state seat shares until 2051."
+      },
+      "upscHighlights": [
+        "Constitutional Procedure (Article 368(2)): Since the Bill alters the representation of states in Parliament (federal provision), it required passage by a **Special Majority** in both Houses PLUS **ratification by at least half of the State Legislatures (14 of 28 states)** by simple majority before Presidential assent (Article 111).",
+        "Key Architectural Changes: Proposes expanding Lok Sabha strength to **850 seats**, raising State Legislative Assembly strengths by ~**50%**, operationalizing **33% reservation for women** (*Nari Shakti Vandan*), and freezing inter-state seat share proportions until **2051**.",
+        "Static Polity Link: Earlier freezes on Lok Sabha seat allocation were enacted by the **42nd Amendment (1976)** (till 2001) and the **84th Amendment (2001)** (till 2026); **Article 82** mandates a Delimitation Act after every Census."
+      ],
+      "institutionalContext": "States including West Bengal, Odisha, Gujarat, and Maharashtra completed ratification by December 10, 2026.",
+      "strategicImportance": "Guaranteed UPSC/CDS/NDA/CAPF Polity question on Article 368(2) state ratification and Delimitation history.",
+      "quickSummary": "The <mark class=\"exam-target\">Constitution (132nd Amendment) Bill, 2026</mark> cleared the 14-state ratification mark on <mark class=\"exam-target\">Dec 10</mark> under Article 368(2), setting up <mark class=\"exam-target\">850 Lok Sabha seats</mark>, 33% women's reservation, and a state-share freeze until 2051.",
+      "detailedAnalysis": "Exam trap alert on Article 368: Under the 24th Amendment Act (1971), the President is **constitutionally bound** to give assent to a Constitutional Amendment Bill presented after due passage (no veto or return).",
+      "backgroundContext": "Previously, the 106th Constitutional Amendment Act (2023) introduced 33% reservation for women subject to delimitation after the first post-enactment census.",
+      "stakeholders": [
+        "Parliament of India",
+        "State Legislative Assemblies",
+        "Election Commission of India & Delimitation Commission"
+      ],
+      "relatedTopics": [
+        "Article 368(2) Federal Ratification",
+        "Article 82 & 84th Amendment (2001)",
+        "106th Constitutional Amendment (Nari Shakti Vandan)"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "Consider the following statements regarding the Constitution (132nd Amendment) Bill, 2026 (Delimitation Bill), which crossed the 14-state ratification mark on December 10, 2026:\n1. Under Article 368(2) of the Constitution, amendments affecting the representation of states in Parliament require ratification by not less than one-half of the State Legislatures.\n2. The Bill proposes expanding the Lok Sabha strength to 850 seats, operationalizing 33% women's reservation, and freezing relative inter-state seat shares until 2051.\n3. Under Article 368 as amended by the 24th Amendment Act (1971), the President must give assent to a duly passed Constitutional Amendment Bill.\nWhich of the statements given above are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three statements are correct. The Constitution (132nd Amendment) Bill, 2026 required half-state ratification under Article 368(2), proposes 850 Lok Sabha seats with 33% women's reservation and a freeze until 2051, and Presidential assent is mandatory under Article 368."
+      }
+    },
+    {
+      "id": "dec-2026-006",
+      "topic": "Economy, RBI & NITI Aayog",
+      "publicationDate": "2026-12-11",
+      "originalSource": "RBI / NITI Aayog / MoSPI",
+      "relatedOfficialDocuments": "64th RBI MPC Repo Rate Decision (Dec 4), Q2 GDP 7.9% & NITI Aayog Quantum Risk Framework (Dec 11)",
+      "text": "At its **64th Monetary Policy Committee (MPC)** meeting (**Dec 2–4, 2026**), the **RBI** led by Governor **Sanjay Malhotra** raised the **policy repo rate by 50 bps to 6.00%** (*'calibrated tightening'* stance) after Q2 FY27 GDP surged to **7.9%**, while **NITI Aayog Vice Chair Dr. Ashok Kumar Lahiri** launched the **Quantum Risk Assessment Framework** on **December 11**.",
+      "details": {
+        "winner": "RBI Monetary Policy Committee & NITI Aayog",
+        "award": "Repo Rate 6.00% (+50 bps), FY27 GDP 7.5% & Quantum Risk Framework",
+        "nationality": "India",
+        "summary": "64th MPC raised repo rate from 5.50% to 6.00% and upgraded FY27 GDP forecast to 7.5% amid >6% October inflation; NITI Aayog released 10th Trade Watch Quarterly (Dec 10) and Quantum Risk Framework (Dec 11)."
+      },
+      "upscHighlights": [
+        "64th RBI MPC (Dec 2–4, 2026): Chaired by 26th RBI Governor **Sanjay Malhotra**; raised **repo rate by 50 bps (5.50% → 6.00%)** under a **'calibrated tightening'** stance to curb inflation while projecting **7.5% FY27 GDP growth** (after MoSPI reported **7.9% Q2 GDP**).",
+        "NITI Aayog Leadership & Rollouts: Vice Chairperson **Dr. Ashok Kumar Lahiri** released the 10th edition of **Trade Watch Quarterly (Dec 10)** and launched NITI Aayog's **Quantum Risk Assessment Framework (Dec 11)** to secure critical digital infrastructure against quantum-era decryption threats.",
+        "MPC Statutory Structure (RBI Act, 1934 Sec 45ZB): **6 members** — 3 from RBI (Governor as ex-officio Chairperson with casting vote, Deputy Governor, 1 officer) + 3 Central Government nominees; inflation target **4% ± 2%**."
+      ],
+      "institutionalContext": "Follows the appointment of IAS officer Anurag Jain as CEO of NITI Aayog in late November 2026.",
+      "strategicImportance": "High-yield Economy & Monetary Policy question for CDS, CAPF, and UPSC.",
+      "quickSummary": "The 64th <mark class=\"exam-target\">RBI MPC</mark> (Dec 4) hiked the <mark class=\"exam-target\">repo rate by 50 bps to 6.00%</mark> ('calibrated tightening') and lifted FY27 GDP growth to 7.5%, while NITI Aayog Vice Chair <mark class=\"exam-target\">Dr. Ashok Kumar Lahiri</mark> launched the Quantum Risk Assessment Framework (Dec 11).",
+      "detailedAnalysis": "Note how Monetary Policy works in exams: raising the **Repo Rate** (rate at which RBI lends short-term funds to commercial banks against government securities under LAF) tightens liquidity and tames demand-pull inflation.",
+      "backgroundContext": "The RBI Act, 1934 was amended via the Finance Act, 2016 to institutionalize the flexible inflation-targeting MPC framework.",
+      "stakeholders": [
+        "Reserve Bank of India (Governor Sanjay Malhotra)",
+        "NITI Aayog (Vice Chair Dr. Ashok Kumar Lahiri)",
+        "MoSPI"
+      ],
+      "relatedTopics": [
+        "64th RBI MPC (Repo Rate 6.00%)",
+        "NITI Aayog Quantum Risk Framework & Trade Watch",
+        "Monetary Policy Committee (6 Members, Sec 45ZB)"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "At the 64th Monetary Policy Committee (MPC) meeting in December 2026 chaired by RBI Governor Sanjay Malhotra, the RBI raised the policy repo rate by 50 basis points to what level?",
+        "options": [
+          "5.50%",
+          "6.00%",
+          "6.25%",
+          "6.50%"
+        ],
+        "correct": 1,
+        "explanation": "In December 2026, the 64th RBI MPC voted to raise the policy repo rate by 50 basis points from 5.50% to 6.00% under a 'calibrated tightening' stance."
+      }
+    },
+    {
+      "id": "dec-2026-007",
+      "topic": "International Relations & Diplomacy",
+      "publicationDate": "2026-12-10",
+      "originalSource": "MEA / PIB",
+      "relatedOfficialDocuments": "PM Modi Visit to Prague, Czech Republic (Dec 10), Canada 'Trusted Partner' Framework & Kimberley Process 2027 Handover",
+      "text": "On **December 10, 2026**, Prime Minister **Narendra Modi** visited **Prague**, elevating **India–Czech Republic** ties to a **Strategic Partnership** with **7 bilateral pacts**, while **Canada** designated India a **'trusted partner'** in its new foreign policy framework and India handed over the **2027 Kimberley Process Chair** to **Ghana** in New Delhi.",
+      "details": {
+        "winner": "India–Czech Republic, India–Canada & Kimberley Process",
+        "award": "Strategic Partnership with Czech Republic (Dec 10) & KP 2027 Handover",
+        "nationality": "India / Czech Republic / Canada / Ghana",
+        "summary": "PM Modi signed 7 pacts in Prague; Canada's first foreign policy framework in 20+ years termed India a trusted partner; India handed Kimberley Process 2027 Chair to Ghana at Bharat Mandapam."
+      },
+      "upscHighlights": [
+        "PM Modi in Prague (Dec 10, 2026): Elevated **India–Czech Republic** relations to a **Strategic Partnership** signing **7 bilateral pacts** (engineering, heavy defence manufacturing, clean energy, tech).",
+        "Canada Foreign Policy Reset (Dec 10, 2026): Canada's first major foreign policy framework in over two decades designated India as a **'trusted partner'** ahead of high-level visits.",
+        "Kimberley Process (KP) Plenary (Bharat Mandapam, New Delhi): India concluded its KP 2026 Chairmanship and handed over the **2027 Kimberley Process Chair to Ghana** (KPCS prevents trade in **'conflict / blood diamonds'** since 2003)."
+      ],
+      "institutionalContext": "Czechia (capital Prague, river Vltava) is a key Central European EU/NATO partner and historical supplier of Tatra heavy-mobility defence trucks to India.",
+      "strategicImportance": "High-yield Bilateral Visits & Global Governance question for CDS, AFCAT, and UPSC.",
+      "quickSummary": "PM Modi visited <mark class=\"exam-target\">Prague (Dec 10)</mark> elevating India–Czech Republic ties to a <mark class=\"exam-target\">Strategic Partnership</mark> (7 pacts); Canada named India a <mark class=\"exam-target\">'trusted partner'</mark>; and India handed the <mark class=\"exam-target\">Kimberley Process 2027 Chair</mark> to Ghana.",
+      "detailedAnalysis": "Remember the **Kimberley Process Certification Scheme (KPCS)**: established in **2003** via UNGA Resolution 55/56 to eliminate trade in **conflict diamonds** (rough diamonds used by rebel movements to finance wars against legitimate governments); India is a founding member and major global diamond-polishing hub (Surat).",
+      "backgroundContext": "Also in Dec 2026 security cooperation: MHA's **Indian Cyber Crime Coordination Centre (I4C)** conducted multi-state raids across 8 states arresting 49 suspects in APK-fraud syndicates.",
+      "stakeholders": [
+        "Ministry of External Affairs",
+        "Government of Czech Republic",
+        "Kimberley Process Certification Scheme (Ghana 2027)"
+      ],
+      "relatedTopics": [
+        "India–Czech Republic Strategic Partnership",
+        "Kimberley Process (Conflict Diamonds & Ghana 2027)",
+        "I4C (Indian Cyber Crime Coordination Centre)"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "Which country did Prime Minister Narendra Modi visit on December 10, 2026, elevating bilateral relations to a Strategic Partnership with 7 pacts, and to which country did India hand over the 2027 Chair of the Kimberley Process?",
+        "options": [
+          "Poland; South Africa",
+          "Czech Republic (Prague); Ghana",
+          "Austria; Botswana",
+          "Hungary; Namibia"
+        ],
+        "correct": 1,
+        "explanation": "On December 10, 2026, PM Modi visited Prague, elevating India–Czech Republic relations to a Strategic Partnership (7 pacts), while India handed over the 2027 Kimberley Process Chair to Ghana at Bharat Mandapam, New Delhi."
+      }
+    },
+    {
+      "id": "dec-2026-008",
+      "topic": "Environment & International Treaties",
+      "publicationDate": "2026-12-08",
+      "originalSource": "PIB / MoEFCC / ZSI",
+      "relatedOfficialDocuments": "Union Cabinet Approves Ratification of UN High Seas Treaty (BBNJ) & ZSI New Coral Discovery in Lakshadweep",
+      "text": "The **Union Cabinet** approved India's formal ratification of the **UN High Seas Treaty (BBNJ Agreement — Biodiversity Beyond National Jurisdiction)**, while scientists from the **Zoological Survey of India (ZSI)** discovered a **new coral species** in the **Lakshadweep archipelago** (Dec 8, 2026).",
+      "details": {
+        "winner": "MoEFCC & Zoological Survey of India (ZSI)",
+        "award": "BBNJ High Seas Treaty Ratification & Lakshadweep Coral Discovery",
+        "nationality": "India / United Nations",
+        "summary": "BBNJ Agreement operates under UNCLOS to establish Marine Protected Areas (MPAs) and benefit-sharing for marine genetic resources in Areas Beyond National Jurisdiction (ABNJ)."
+      },
+      "upscHighlights": [
+        "UN High Seas Treaty (BBNJ Agreement): Adopted under **UNCLOS (1982)** covering **Areas Beyond National Jurisdiction (ABNJ)** (>200 nautical miles EEZ, ~64% of global oceans). Covers 4 pillars: (1) Marine Genetic Resources & fair benefit-sharing, (2) Area-Based Management Tools / MPAs, (3) Environmental Impact Assessments (EIAs), (4) Capacity building & marine tech transfer.",
+        "ZSI Lakshadweep Coral Discovery (Dec 8): **Zoological Survey of India (HQ: Kolkata, est. 1916)** identified a new coral species in **Lakshadweep** (India's smallest UT, 36 coral atoll islands in the Arabian Sea separated from Minicoy by the **9 Degree Channel**).",
+        "Static Environment Anchor: **Coral Bleaching** occurs when warming ocean temperatures (>1–2°C anomaly) or acidification cause corals to expel symbiotic **zooxanthellae** algae."
+      ],
+      "institutionalContext": "MoEFCC serves as the nodal ministry for BBNJ alongside the Ministry of Earth Sciences (Deep Ocean Mission / Samudrayaan).",
+      "strategicImportance": "Guaranteed UPSC Prelims, CDS, and CAPF Environment & Geography question.",
+      "quickSummary": "The Union Cabinet approved India's formal ratification of the <mark class=\"exam-target\">UN High Seas Treaty (BBNJ Agreement)</mark> under UNCLOS, while <mark class=\"exam-target\">ZSI</mark> scientists discovered a new coral species in <mark class=\"exam-target\">Lakshadweep</mark> (Dec 8).",
+      "detailedAnalysis": "Remember the 3 maritime channels in the Lakshadweep–Maldives–Andaman exam matrix: **8 Degree Channel** (Minicoy & Maldives), **9 Degree Channel** (Minicoy & main Lakshadweep / Kavarattti), and **10 Degree Channel** (Little Andaman & Car Nicobar).",
+      "backgroundContext": "The BBNJ treaty directly aligns with the Kunming–Montreal Global Biodiversity Framework's '30x30' target (protecting 30% of land and oceans by 2030).",
+      "stakeholders": [
+        "Union Cabinet & MoEFCC",
+        "Ministry of Earth Sciences",
+        "Zoological Survey of India (ZSI)"
+      ],
+      "relatedTopics": [
+        "UN High Seas Treaty (BBNJ / UNCLOS)",
+        "Lakshadweep Atolls & 8°/9°/10° Channels",
+        "Coral Bleaching & Zooxanthellae"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "Which of the following are the core pillars of the UN High Seas Treaty (BBNJ Agreement), whose ratification was approved by the Union Cabinet in December 2026?\n1. Conservation and sustainable use of marine biodiversity in Areas Beyond National Jurisdiction (beyond 200 NM EEZs)\n2. Fair sharing of benefits from Marine Genetic Resources (MGRs) and establishment of Marine Protected Areas (MPAs)\n3. Conducting Environmental Impact Assessments (EIAs) for planned high-seas activities\nSelect the correct answer using the code given below:",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three are core pillars of the BBNJ (Biodiversity Beyond National Jurisdiction) Agreement under UNCLOS, alongside capacity building and marine technology transfer."
+      }
+    },
+    {
+      "id": "dec-2026-009",
+      "topic": "Science, Space & Indigenous Drones",
+      "publicationDate": "2026-12-10",
+      "originalSource": "ISRO / PIB / Industry",
+      "relatedOfficialDocuments": "Gaganyaan IADT-02 Air Drop Test, NavIC Full Operational Status (NVS-03), NASA Moon Base Invite & Anadrone ₹275 Cr Nellore Plant",
+      "text": "ISRO successfully completed the **Integrated Air Drop Test (IADT-02)** for **Gaganyaan**, declared **NavIC** fully operational following **NVS-03**, received a **NASA invitation** to join its **Moon Base program**, and announced **Mission Antariksh** (underwater simulator), while **Anadrone Systems** broke ground on a **₹275 crore target drone plant in Nellore, AP** (Dec 10).",
+      "details": {
+        "winner": "ISRO, Skyroot Aerospace & Anadrone Systems",
+        "award": "Gaganyaan IADT-02, NavIC Full Operational Status & Nellore Target Drone Plant",
+        "nationality": "India",
+        "summary": "Validates Gaganyaan parachute deceleration via IADT-02; strengthens NavIC 7-satellite constellation; Skyroot targets monthly Vikram-1 orbital launches by late 2027; Anadrone builds ₹275 Cr target drone facility in Nellore."
+      },
+      "upscHighlights": [
+        "Gaganyaan IADT-02 & Mission Antariksh: ISRO validated Crew Module parachute deceleration via **Integrated Air Drop Test (IADT-02)** and announced an underwater space-station simulator (**Mission Antariksh**); NASA invited ISRO to its international **Moon Base** programme.",
+        "NavIC Operational Milestone (Dec 4): Following integration of **NVS-03** (launched via GSLV-F18), India's indigenous **Navigation with Indian Constellation (NavIC — 7 satellites: 3 GEO + 4 GSO)** achieved full operational status.",
+        "Private Space & Defence UAVs: **Skyroot Aerospace** (which launched India's 1st private orbital rocket *Vikram-1 / Mission Aagaman* in July 2026) unveiled plans to scale to monthly launches by late 2027; **Anadrone Systems** broke ground on a **₹275 crore** high-speed target drone facility in **Nellore, Andhra Pradesh** (Dec 10)."
+      ],
+      "institutionalContext": "NavIC covers India and a 1,500 km surrounding region with L1, L5, and S-band signals (2nd-generation NVS series adds civilian L1 band and indigenous Rubidium atomic clocks).",
+      "strategicImportance": "High-yield Space & Defence Tech question for CDS, NDA, AFCAT, and UPSC.",
+      "quickSummary": "ISRO completed <mark class=\"exam-target\">Gaganyaan IADT-02</mark> and brought <mark class=\"exam-target\">NavIC</mark> to full operational status with NVS-03; NASA invited ISRO to its Moon Base programme; and Anadrone launched a ₹275 Cr target drone plant in <mark class=\"exam-target\">Nellore</mark>.",
+      "detailedAnalysis": "Distinguish **IADT** (Integrated Air Drop Test — testing parachute deployment from an IAF Chinook helicopter) from **TV-D1 / Pad Abort Test** (Crew Escape System testing) in the Gaganyaan qualification roadmap.",
+      "backgroundContext": "NVS-01, NVS-02, and NVS-03 replenish the original IRNSS-1 series with indigenous atomic clocks developed by Space Applications Centre (SAC), Ahmedabad.",
+      "stakeholders": [
+        "ISRO (Gaganyaan / NavIC)",
+        "NASA",
+        "Skyroot Aerospace & Anadrone Systems"
+      ],
+      "relatedTopics": [
+        "Gaganyaan IADT-02 & Crew Escape Tests",
+        "NavIC Constellation (3 GEO + 4 GSO, NVS-03)",
+        "Skyroot Vikram-1 & Nellore Drone Hub"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "Which Indian indigenous satellite navigation system achieved full operational status in December 2026 following the successful integration of the NVS-03 satellite, while ISRO also completed the IADT-02 parachute test for Gaganyaan?",
+        "options": [
+          "GAGAN",
+          "NavIC (IRNSS)",
+          "Bhuvan",
+          "Aditya-L1"
+        ],
+        "correct": 1,
+        "explanation": "ISRO's indigenous Navigation with Indian Constellation (NavIC) achieved full operational status following the integration of NVS-03, alongside completion of Gaganyaan's Integrated Air Drop Test (IADT-02)."
+      }
+    },
+    {
+      "id": "dec-2026-010",
+      "topic": "Awards & Global Recognition",
+      "publicationDate": "2026-12-10",
+      "originalSource": "TIME / Nobel Foundation",
+      "relatedOfficialDocuments": "TIME Person of the Year 2026 (Dario Amodei) & 2026 Nobel Prize Ceremonies (Dec 10, Stockholm & Oslo)",
+      "text": "**TIME magazine** named Anthropic CEO **Dario Amodei** as the **2026 Person of the Year**, coinciding with the **2026 Nobel Prize Ceremonies** in **Stockholm and Oslo** on **December 10** (Alfred Nobel's death anniversary) honouring **Francis Halzen, Henri Kagan, Kenso Soai, Karl Deisseroth, Peter Hegemann, Georg Nagel, Anne Carson, Navi Pillay, Robert Hall, and Michael Woodford**.",
+      "details": {
+        "winner": "Dario Amodei (TIME Person of the Year 2026) & 2026 Nobel Laureates",
+        "award": "TIME Person of the Year 2026 & Dec 10 Nobel Ceremonies",
+        "nationality": "USA / International",
+        "summary": "TIME recognised Dario Amodei for pioneering AI leadership and safety; Dec 10 Nobel Ceremonies marked 130th anniversary of Alfred Nobel's death (Dec 10, 1896)."
+      },
+      "upscHighlights": [
+        "TIME Person of the Year 2026: **Dario Amodei** (CEO & co-founder of Anthropic) for steering frontier Artificial Intelligence development and safety.",
+        "December 10 Nobel Ceremony Tradition: Peace Prize awarded in **Oslo, Norway** (**Navanethem 'Navi' Pillay**); Physics (**Francis Halzen**), Chemistry (**Henri B. Kagan & Kenso Soai**), Medicine (**Karl Deisseroth, Peter Hegemann & Georg Nagel**), Literature (**Anne Carson**), and Economics (**Robert E. Hall & Michael Woodford**) awarded in **Stockholm, Sweden**.",
+        "Dual Dec 10 Significance: Alfred Nobel's death anniversary (10 Dec 1896) AND **UN Human Rights Day** (1948 Universal Declaration of Human Rights)."
+      ],
+      "institutionalContext": "The Nobel Prizes were first awarded in 1901; Economics (Sveriges Riksbank Prize) was instituted in 1968 and first awarded in 1969.",
+      "strategicImportance": "Classic AFCAT, CDS, and NDA Awards & Personalities question.",
+      "quickSummary": "<mark class=\"exam-target\">Dario Amodei</mark> (Anthropic CEO) was named <mark class=\"exam-target\">TIME Person of the Year 2026</mark>, while Stockholm and Oslo hosted the <mark class=\"exam-target\">Dec 10 Nobel Prize ceremonies</mark> for the 2026 laureates.",
+      "detailedAnalysis": "Remember the city split on December 10: **Oslo (Norway)** presents ONLY the **Nobel Peace Prize** (selected by the Norwegian Nobel Committee); **Stockholm (Sweden)** presents Physics, Chemistry, Medicine, Literature, and Economic Sciences.",
+      "backgroundContext": "TIME has awarded Person of the Year annually since 1927 (initially 'Man of the Year').",
+      "stakeholders": [
+        "TIME Magazine",
+        "Nobel Foundation (Stockholm & Oslo)"
+      ],
+      "relatedTopics": [
+        "TIME Person of the Year 2026 (Dario Amodei)",
+        "2026 Nobel Laureates Complete List",
+        "Stockholm vs Oslo Nobel Tradition (Dec 10)"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium",
+        "UPSC": "Medium"
+      },
+      "mcq": {
+        "question": "Who was named TIME magazine's 2026 Person of the Year in December 2026?",
+        "options": [
+          "Sam Altman",
+          "Dario Amodei (CEO of Anthropic)",
+          "Jensen Huang",
+          "Demis Hassabis"
+        ],
+        "correct": 1,
+        "explanation": "TIME magazine named Anthropic CEO Dario Amodei as the 2026 Person of the Year for his leading role in artificial intelligence."
+      }
+    },
+    {
+      "id": "dec-2026-011",
+      "topic": "Sports & Sports Governance",
+      "publicationDate": "2026-12-06",
+      "originalSource": "FIDE / BWF / IOA / Hockey India",
+      "relatedOfficialDocuments": "World Chess Championship 2026 Final (Geneva), IOA & Hockey India Elections (Dec 5) & Guwahati Masters 2026 (Dec 1–6)",
+      "text": "Uzbekistan's **Javokhir Sindarov** defeated defending Indian champion **D. Gukesh** (**7.5–5.5**) in **Geneva** to become the **19th undisputed World Chess Champion**; Olympic medallist **Gagan Narang** was elected **IOA President** and **Dr. R.P. Singh** elected **Hockey India President** (Dec 5); and **Isharani Baruah** won Women's Singles at **Guwahati Masters 2026** (Dec 6).",
+      "details": {
+        "winner": "Javokhir Sindarov (Chess), Gagan Narang (IOA), Dr. R.P. Singh (Hockey India), Isharani Baruah & Arnaud Merklé (Badminton)",
+        "award": "2026 World Chess Championship, IOA & Hockey India Leadership, Guwahati Masters",
+        "nationality": "Uzbekistan / India / France",
+        "summary": "Sindarov sealed title in Game 13 (7.5–5.5); Gagan Narang became 1st Olympic medallist athlete to head IOA (2026–2030) succeeding P.T. Usha; Isharani Baruah beat Tanvi Sharma in Guwahati."
+      },
+      "upscHighlights": [
+        "2026 FIDE World Chess Championship (Geneva): **Javokhir Sindarov** (21, Uzbekistan) defeated India's **D. Gukesh** **7.5–5.5** (clinching the match after Game 13) to become the **19th undisputed World Chess Champion**.",
+        "Indian Olympic Association (IOA) Election (Dec 5, 2026): London 2012 bronze-medallist shooter **Gagan Narang** was elected unopposed as **IOA President (2026–2030)**, succeeding **P.T. Usha** and becoming the first Olympic medallist to lead the IOA.",
+        "Hockey India & Guwahati Masters: Triple Asian Games medallist **Dr. R.P. Singh** elected **Hockey India President** (succeeding Dilip Tirkey); at **Guwahati Masters 2026** (BWF Super 100, Dec 1–6), India's **Isharani Baruah** won Women's Singles (def. Tanvi Sharma) and **Arnaud Merklé** (France) won Men's Singles (def. India's Rounak Chouhan)."
+      ],
+      "institutionalContext": "IOA drives India's formal bid to host the 2036 Summer Olympic & Paralympic Games.",
+      "strategicImportance": "High-yield Sports & Appointments question for AFCAT, CDS, and NDA.",
+      "quickSummary": "<mark class=\"exam-target\">Javokhir Sindarov</mark> (Uzbekistan) defeated <mark class=\"exam-target\">D. Gukesh</mark> (7.5–5.5) to win the 2026 World Chess Championship; <mark class=\"exam-target\">Gagan Narang</mark> was elected IOA President (Dec 5); <mark class=\"exam-target\">Dr. R.P. Singh</mark> became Hockey India President; and <mark class=\"exam-target\">Isharani Baruah</mark> won Guwahati Masters.",
+      "detailedAnalysis": "Note the back-to-back BWF titles in India for Frenchman **Arnaud Merklé** (winning both Syed Modi Super 300 in Lucknow and Guwahati Masters Super 100 in Assam), while Indian youngster **Tanvi Sharma** reached back-to-back Women's Singles finals.",
+      "backgroundContext": "Gagan Narang won Bronze in the Men's 10m Air Rifle at the 2012 London Olympics and was awarded the Rajiv Gandhi Khel Ratna (2010–11).",
+      "stakeholders": [
+        "FIDE & AICF",
+        "Indian Olympic Association (Gagan Narang)",
+        "Hockey India (Dr. R.P. Singh) & BAI"
+      ],
+      "relatedTopics": [
+        "2026 World Chess Championship (Sindarov vs Gukesh)",
+        "Gagan Narang (IOA President) & Dr. R.P. Singh (Hockey India)",
+        "Guwahati Masters 2026 (Isharani Baruah)"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium",
+        "UPSC": "Low"
+      },
+      "mcq": {
+        "question": "Which Olympic medallist was elected unopposed as President of the Indian Olympic Association (IOA) on December 5, 2026, succeeding P.T. Usha, on the same day Dr. R.P. Singh was elected President of Hockey India?",
+        "options": [
+          "Abhinav Bindra",
+          "Gagan Narang",
+          "Rajyavardhan Singh Rathore",
+          "Yogeshwar Dutt"
+        ],
+        "correct": 1,
+        "explanation": "Olympic bronze-medallist shooter Gagan Narang was elected unopposed as President of the IOA (2026–2030) on December 5, 2026, succeeding P.T. Usha, while Dr. R.P. Singh succeeded Dilip Tirkey as Hockey India President."
+      }
+    },
+    {
+      "id": "dec-2026-012",
+      "topic": "Important Days & Themes (Dec 1–10)",
+      "publicationDate": "2026-12-10",
+      "originalSource": "UN / WHO / PIB",
+      "relatedOfficialDocuments": "World AIDS Day (Dec 1), BSF Raising Day (Dec 1), Navy Day (Dec 4), Armed Forces Flag Day (Dec 7) & Human Rights Day (Dec 10, 2026)",
+      "text": "Early December 2026 featured key national and UN observances: **World AIDS Day** (**Dec 1** — *'Ending AIDS starts with access'*), **BSF Raising Day** (**Dec 1**, est. 1965), **National Pollution Control Day** (**Dec 2**, 1984 Bhopal tragedy), **55th Indian Navy Day** (**Dec 4** — *'Surakshit Sagar, Samriddh Bharat'*), **World Soil Day** (**Dec 5**), **Armed Forces Flag Day** (**Dec 7**), and **Human Rights Day** (**Dec 10** — *'Making Humanity Together'*).",
+      "details": {
+        "winner": "UN / WHO / Indian Armed Forces & CAPFs",
+        "award": "December 1–10 Important Days & 2026 Official Themes",
+        "nationality": "India / International",
+        "summary": "Covers World AIDS Day ('Ending AIDS starts with access'), BSF Raising Day, Bhopal Gas Tragedy remembrance (Dec 2), Navy Day (Dec 4), Armed Forces Flag Day (Dec 7), and Human Rights Day ('Making Humanity Together')."
+      },
+      "upscHighlights": [
+        "December 1 — World AIDS Day & BSF Raising Day: 2026 UN/WHO theme ***'Ending AIDS starts with access'***; **Border Security Force (BSF)** raised on **1 Dec 1965** (post-1965 war, guards India–Pakistan & India–Bangladesh borders; motto *'Duty Unto Death'*).",
+        "December 2 — National Pollution Control Day: Honours victims of the **1984 Bhopal Gas Tragedy** (Methyl Isocyanate leak at Union Carbide).",
+        "December 10 — Human Rights Day: Marks the adoption of the **Universal Declaration of Human Rights (UDHR)** by UNGA in Paris on **10 December 1948**; 2026 theme: ***'Making Humanity Together'*** (*Building our shared humanity*). In India, **NHRC** was established in **1993** under the Protection of Human Rights Act."
+      ],
+      "institutionalContext": "Also note Dec 5 (World Soil Day — FAO, HQ Rome) and Dec 7 (Armed Forces Flag Day & International Civil Aviation Day — ICAO).",
+      "strategicImportance": "High-yield Important Days & CAPF/Static GK question for NDA, CDS, AFCAT, and CAPF.",
+      "quickSummary": "**Dec 1**: <mark class=\"exam-target\">World AIDS Day</mark> (*'Ending AIDS starts with access'*) & BSF Raising Day; **Dec 2**: National Pollution Control Day; **Dec 4**: <mark class=\"exam-target\">55th Navy Day</mark>; **Dec 7**: Armed Forces Flag Day; **Dec 10**: <mark class=\"exam-target\">Human Rights Day</mark> (*'Making Humanity Together'*).",
+      "detailedAnalysis": "CAPF Raising Days to distinguish in exams: **BSF** (1 Dec 1965), **ITBP** (24 Oct 1962), **CRPF** (27 Jul 1939), **CISF** (10 Mar 1969), **SSB** (20 Dec 1963), **Assam Rifles** (1835 — oldest paramilitary).",
+      "backgroundContext": "Human Rights Day (Dec 10) also closes the UN's annual 16 Days of Activism against Gender-Based Violence (Nov 25–Dec 10).",
+      "stakeholders": [
+        "UNAIDS / WHO & UN OHCHR",
+        "Border Security Force (BSF) & Kendriya Sainik Board",
+        "NHRC India"
+      ],
+      "relatedTopics": [
+        "World AIDS Day 2026 & Human Rights Day 2026",
+        "BSF Raising Day (Dec 1) vs Armed Forces Flag Day (Dec 7)",
+        "1984 Bhopal Gas Tragedy (MIC) & NHRC 1993"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "Which of the following pairs of December Observances and their 2026 Themes / Significance is/are correctly matched?\n1. World AIDS Day (Dec 1) — 'Ending AIDS starts with access'\n2. Indian Navy Day (Dec 4) — 'Surakshit Sagar, Samriddh Bharat'\n3. Human Rights Day (Dec 10) — 'Making Humanity Together'\nSelect the correct answer using the code given below:",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three pairs are correctly matched for December 2026: World AIDS Day ('Ending AIDS starts with access'), 55th Indian Navy Day ('Surakshit Sagar, Samriddh Bharat'), and Human Rights Day ('Making Humanity Together')."
+      }
+    },
+    {
+      "id": "dec-2026-auto-01",
+      "topic": "International Relations",
+      "subtopic": "Bilateral Strategic Policy",
+      "text": "Canada unveils its first major foreign policy framework in over two decades, officially designating India as a 'trusted partner' ahead of the Prime Minister's anticipated diplomatic visit.",
+      "publicationDate": "2026-12-10",
+      "originalSource": "The Hindu / DD News",
+      "relatedOfficialDocuments": "Canada New Foreign Policy Framework (North Star)",
+      "upscHighlights": [
+        "Canada released its first foreign policy framework in over twenty years, explicitly categorizing India as a 'trusted partner'.",
+        "Marks a significant diplomatic reset and strategic thaw in bilateral relations following past friction.",
+        "Lays the groundwork for enhanced trade, energy cooperation, and high-level diplomatic visits.",
+        "Aligns with India's expanding Indo-Pacific outreach and middle-power engagement strategy."
+      ],
+      "quickSummary": "Canada has released its first foreign policy framework in over 20 years, officially naming India as a 'trusted partner'. This diplomatic milestone signals a major thaw in bilateral relations, creating new windows for trade, technology, and strategic cooperation in the Indo-Pacific region ahead of upcoming high-level leadership visits.",
+      "detailedAnalysis": "The release of Canada's new foreign policy framework marks a watershed moment in bilateral ties. For over two decades, Canadian foreign policy lacked a coherent long-term strategic blueprint regarding South Asia. By officially designating India as a 'trusted partner', Ottawa has signaled a pragmatic recalibration driven by mutual economic interests, critical supply chains, and shared security concerns in the Indo-Pacific. This diplomatic U-turn opens lucrative avenues for defence manufacturing, clean energy partnerships, and technology transfer, while providing institutional stability to bilateral engagements.",
+      "backgroundContext": "Bilateral relations between India and Canada experienced significant diplomatic headwinds in recent years over security disputes and political friction. However, converging geopolitical imperatives in the Indo-Pacific and mutual economic synergies have catalyzed this strategic recalibration.",
+      "strategicImportance": "Canada's formal recognition of India as a trusted partner enhances India's diplomatic weight among Western democracies and strengthens its multilateral positioning within North America, complementing existing partnerships with the US.",
+      "staticGkConnection": "Geographically, Canada is bordered by three oceans (Atlantic, Pacific, Arctic) and shares the world's longest land border with the United States. Its capital is Ottawa and currency is the Canadian Dollar.",
+      "stakeholders": [
+        "Government of India",
+        "Government of Canada",
+        "Ministry of External Affairs (MEA)",
+        "Global Affairs Canada"
+      ],
+      "relatedTopics": [
+        "Indo-Pacific Strategy",
+        "India-Canada Relations",
+        "North Star Foreign Policy Framework"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the significance of Canada's new foreign policy framework regarding India?",
+          "How does Canada's new policy shift impact the Indo-Pacific geopolitical matrix?"
+        ],
+        "interviewQuestions": [
+          "How do you view the recent diplomatic thaw between India and Canada in light of past friction?",
+          "What are the strategic economic benefits for India from Canada's updated foreign policy?"
+        ],
+        "ssbDiscussionTopics": [
+          "Indo-Canadian Relations: Challenges, Strategic Convergence, and Future Outlook",
+          "Middle Powers and Their Role in Shaping Indo-Pacific Security"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which country recently released its first foreign policy framework in over two decades, officially naming India as a 'trusted partner'?",
+          "options": [
+            "Australia",
+            "Canada",
+            "United Kingdom",
+            "France"
+          ],
+          "correct": 1,
+          "explanation": "Canada unveiled its first comprehensive foreign policy framework in over 20 years, officially designating India as a 'trusted partner' and signaling a major diplomatic reset."
+        },
+        {
+          "question": "Consider the following statements regarding Canada's new foreign policy shift: 1. It explicitly designates India as a trusted partner. 2. It aims to strengthen engagement in the Indo-Pacific region. Which of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. The framework seeks to recalibrate Canada's international posture by building robust partnerships in the Indo-Pacific, with a primary focus on India."
+        }
+      ],
+      "topicColor": "#7c3aed"
+    },
+    {
+      "id": "dec-2026-auto-02",
+      "topic": "Defence & Security",
+      "subtopic": "Defence Manufacturing & Industrial Corridors",
+      "text": "Anadrone Systems breaks ground on a landmark ₹275 crore high-speed target drone manufacturing plant in Nellore, Andhra Pradesh, bolstering Atmanirbhar Bharat in unmanned aerial systems.",
+      "publicationDate": "2026-12-10",
+      "originalSource": "The Economic Times / Tech Observer",
+      "relatedOfficialDocuments": "MoD Defence Production Policy Guidelines",
+      "upscHighlights": [
+        "Anadrone Systems performed 'Bhoomi Poojan' for a ₹275 crore defence manufacturing facility in Nellore.",
+        "The plant will specialize in producing high-speed aerial target drones for military weapon evaluation.",
+        "Directly supports the Ministry of Defence's goal of achieving self-reliance (Atmanirbhar Bharat) in military hardware.",
+        "Boosts regional industrial growth along the Andhra Pradesh defence manufacturing corridor."
+      ],
+      "quickSummary": "Gurgaon-based Anadrone Systems has initiated construction on a state-of-the-art ₹275 crore defence manufacturing plant in Nellore, Andhra Pradesh. Dedicated to producing high-speed target drones used for testing advanced air defence systems, this facility represents a vital private-sector contribution to India's defence self-reliance and unmanned aerial vehicle ecosystem.",
+      "detailedAnalysis": "The establishment of Anadrone Systems' manufacturing facility in Nellore marks another significant stride in India's private defence industrialization. Target drones are indispensable assets for training air defence units and rigorously testing surface-to-air and air-to-air missile systems. Historically dependent on imports, India's armed forces will now benefit from indigenous, cost-effective, and rapidly replenishable aerial targets. This investment also anchors regional high-tech employment and strengthens the southern defence manufacturing cluster.",
+      "backgroundContext": "Under the Atmanirbhar Bharat initiative, the Ministry of Defence has actively promoted private sector participation, MSMEs, and domestic startups to design and manufacture critical tactical systems, reducing import dependency.",
+      "strategicImportance": "Indigenizing the production of tactical target drones ensures uninterrupted operational testing for air defence networks and insulates India from global supply chain disruptions during conflict.",
+      "staticGkConnection": "Nellore is situated on the banks of the Pennar River in Andhra Pradesh. Andhra Pradesh is home to key strategic establishments like SDSC SHAR (Sriharikota).",
+      "stakeholders": [
+        "Anadrone Systems",
+        "Ministry of Defence (MoD)",
+        "Government of Andhra Pradesh",
+        "Indian Armed Forces"
+      ],
+      "relatedTopics": [
+        "Atmanirbhar Bharat in Defence",
+        "Unmanned Aerial Systems (UAS)",
+        "Defence Industrial Corridors"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary purpose of the newly announced defence plant in Nellore by Anadrone Systems?",
+          "How do high-speed target drones assist the Indian Armed Forces?"
+        ],
+        "interviewQuestions": [
+          "What role do private MSMEs and startups play in transforming India into a net defence exporter?",
+          "Why is indigenous manufacturing of tactical training targets vital for military preparedness?"
+        ],
+        "ssbDiscussionTopics": [
+          "Private Sector Participation in India's Defence Production",
+          "Technological Self-Reliance: The Backbone of National Security"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Anadrone Systems recently broke ground on a ₹275 crore defence manufacturing plant specializing in high-speed target drones in which city?",
+          "options": [
+            "Visakhapatnam, Andhra Pradesh",
+            "Nellore, Andhra Pradesh",
+            "Hosur, Tamil Nadu",
+            "Bengaluru, Karnataka"
+          ],
+          "correct": 1,
+          "explanation": "Anadrone Systems performed the 'Bhoomi Poojan' for its ₹275 crore defence manufacturing plant in Nellore, Andhra Pradesh, focusing on high-speed target drones."
+        },
+        {
+          "question": "What is the primary military utility of high-speed target drones produced by domestic defence firms?",
+          "options": [
+            "Carrying out strategic nuclear strikes",
+            "Testing and evaluating air defence weapon systems and training personnel",
+            "Providing satellite reconnaissance over borders",
+            "Conducting deep-sea submarine rescue operations"
+          ],
+          "correct": 1,
+          "explanation": "High-speed target drones simulate incoming enemy threats to test, validate, and train operators on surface-to-air and air-to-air defence weapon systems."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "dec-2026-auto-03",
+      "topic": "Sports",
+      "subtopic": "National Sports Federations & Olympic Preparations",
+      "text": "Dr. RP Singh assumes office as the newly elected President of Hockey India, defeating his opponent in a landslide vote, succeeding Dilip Tirkey with an explicit strategic focus on expanding hockey's grassroots footprint and securing podium finishes at the LA 2028 Olympics.",
+      "publicationDate": "2026-12-05",
+      "originalSource": "The Times of India / ANI",
+      "relatedOfficialDocuments": "Hockey India Electoral General Body Records",
+      "upscHighlights": [
+        "Dr. RP Singh elected as Hockey India President, securing a decisive victory in the federation elections.",
+        "Succeeds former captain Dilip Tirkey at the helm of national hockey administration.",
+        "Primary institutional mandate targets structural expansion of grassroots hockey and podium success at the LA 2028 Olympic Games.",
+        "Aligns with India's broader national sports governance reforms and talent identification pipelines."
+      ],
+      "quickSummary": "Dr. RP Singh has officially taken over as the President of Hockey India following a decisive electoral victory. Succeeding legendary former captain Dilip Tirkey, the new leadership has outlined an ambitious roadmap focused on expanding hockey infrastructure across tier-2 and tier-3 cities, modernizing domestic leagues, and optimizing training protocols for the Indian men's and women's teams in preparation for the Los Angeles 2028 Olympic Games.",
+      "detailedAnalysis": "The transition in Hockey India leadership arrives at a critical juncture for Indian hockey as the nation seeks to build upon its recent Olympic successes and elevate its international competitiveness. Dr. RP Singh's administration inherits a robust talent pool but faces systemic challenges in grassroots coaching standardization, financial sustainability for regional academies, and bridging the gap between domestic competitions and elite international standards. With the LA 2028 Olympics serving as the ultimate benchmark, Hockey India's strategic focus is heavily pinned on sports science integration, junior-to-senior squad transitions, and international exposure tours.",
+      "backgroundContext": "Hockey India is the governing body for men's and women's hockey in India, recognized by the Ministry of Youth Affairs and Sports and affiliated with the International Hockey Federation (FIH).",
+      "strategicImportance": "Elite sports administration directly impacts India's soft power, national prestige, and youth engagement on global platforms like the Olympic Games.",
+      "staticGkConnection": "History of Indian Olympic hockey (8 gold medals), International Hockey Federation (FIH) headquarters in Lausanne, Switzerland.",
+      "stakeholders": [
+        "Hockey India",
+        "Ministry of Youth Affairs and Sports",
+        "Sports Authority of India (SAI)",
+        "Indian Olympic Association (IOA)",
+        "International Hockey Federation (FIH)"
+      ],
+      "relatedTopics": [
+        "LA 2028 Olympics",
+        "National Sports Federations",
+        "Khelo India Scheme",
+        "Sports Governance"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "Medium",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 75,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Who is the newly elected President of Hockey India succeeding Dilip Tirkey?",
+          "What are the key strategic priorities outlined by Hockey India for the LA 2028 Olympics?"
+        ],
+        "interviewQuestions": [
+          "How can India institutionalize its resurgence in field hockey to maintain consistent global dominance?",
+          "What role do National Sports Federations play in fostering an Olympic culture in India?"
+        ],
+        "ssbDiscussionTopics": [
+          "Revival of Indian Hockey: Grassroots Development vs Elite Training",
+          "Sports Administration and Transparency in National Federations"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Who succeeded Dilip Tirkey as the President of Hockey India following the internal federation elections?",
+          "options": [
+            "Gagan Narang",
+            "Dr. RP Singh",
+            "PR Sreejesh",
+            "Abhinav Bindra"
+          ],
+          "correct": 1,
+          "explanation": "Dr. RP Singh was elected as the President of Hockey India, defeating his challenger to succeed former captain Dilip Tirkey."
+        },
+        {
+          "question": "The international governing body for field hockey, headquartered in Lausanne, Switzerland, is known as:",
+          "options": [
+            "International Olympic Committee (IOC)",
+            "Federation Internationale de Hockey (FIH)",
+            "World Hockey Association (WHA)",
+            "Global Hockey Federation (GHF)"
+          ],
+          "correct": 1,
+          "explanation": "The International Hockey Federation (FIH) is the international governing body of field hockey and indoor field hockey, headquartered in Lausanne, Switzerland."
+        },
+        {
+          "question": "Consider the following statements regarding Hockey India:\n1. It is the sole governing body recognized by the Ministry of Youth Affairs and Sports for administering both men's and women's hockey in India.\n2. It conducts the Hockey India League (HIL).\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. Hockey India is recognized by the MYAS as the apex body for men's and women's hockey in the country and organizes domestic showcases like the Hockey India League."
+        }
+      ],
+      "topicColor": "#0d9488"
+    },
+    {
+      "id": "dec-2026-auto-04",
+      "topic": "Defence & Security",
+      "subtopic": "Military History & Commemorations",
+      "text": "The Indian Armed Forces observed Armed Forces Flag Day 2026, honouring the supreme sacrifices of soldiers, sailors, and airmen while generating nationwide solidarity and welfare contributions for veterans and their families.",
+      "publicationDate": "2026-12-07",
+      "originalSource": "PIB / MoD",
+      "relatedOfficialDocuments": "Armed Forces Flag Day Fund Guidelines",
+      "upscHighlights": [
+        "Observed annually across India on December 7th since 1949 to collect funds for the welfare of Indian Armed Forces personnel and veterans.",
+        "Highlights the nation's collective responsibility towards war widows, disabled veterans, and dependents of fallen heroes.",
+        "Serves as a vital bridge connecting civil society with military institutions, promoting a culture of gratitude and national security awareness.",
+        "Funds managed under the Armed Forces Flag Day Fund (AFFDF) overseen by the Kendriya Sainik Board under the Ministry of Defence."
+      ],
+      "quickSummary": "The nation observed Armed Forces Flag Day on December 7, 2026, paying rich tributes to the valour and sacrifice of military personnel. The day focuses on raising public contributions for the Armed Forces Flag Day Fund, dedicated to the rehabilitation of war widows, disabled soldiers, and ex-servicemen welfare.",
+      "detailedAnalysis": "Armed Forces Flag Day holds immense significance in fostering a strong civil-military bond. Established to honour those who stand guard at the nation's borders, the day symbolizes the solidarity of citizens with the defence forces. Contributions made to the fund are utilized through various welfare schemes managed by the Kendriya Sainik Board, addressing urgent needs like healthcare, education for children of martyrs, and pension support for non-pensioners. In the context of contemporary security challenges where hybrid warfare and continuous border vigilance impose severe physiological and psychological tolls on troops, national backing through such observances reinforces service morale.",
+      "backgroundContext": "The tradition of observing Flag Day dates back to August 1949 when a committee set up by the Defence Minister of India decided to earmark December 7 for annual collection of voluntary donations through the distribution of flags and car stickers.",
+      "strategicImportance": "Maintains high troop morale by assuring soldiers that a grateful nation stands firmly behind their families, directly supporting national security preparedness and veteran welfare ecosystems.",
+      "staticGkConnection": "Kendriya Sainik Board functions under the administrative control of the Department of Ex-Servicemen Welfare, Ministry of Defence. Armed Forces Flag Day was first observed in 1949.",
+      "stakeholders": [
+        "Ministry of Defence",
+        "Kendriya Sainik Board",
+        "Indian Armed Forces",
+        "Ex-Servicemen and War Widows"
+      ],
+      "relatedTopics": [
+        "Ex-Servicemen Contributory Health Scheme (ECHS)",
+        "National War Memorial",
+        "Department of Ex-Servicemen Welfare"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "When is Armed Forces Flag Day observed in India?",
+          "What is the primary objective of the Armed Forces Flag Day Fund?"
+        ],
+        "interviewQuestions": [
+          "How does the welfare of military veterans impact overall national security and recruitment morale?",
+          "What steps can civil society take to better integrate retired defence personnel into nation-building?"
+        ],
+        "ssbDiscussionTopics": [
+          "Civil-military synergy in India and the importance of veteran rehabilitation.",
+          "The psychological and social challenges faced by young military veterans transitioning to civilian careers."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "When is Armed Forces Flag Day officially observed in India?",
+          "options": [
+            "15th August",
+            "7th December",
+            "4th December",
+            "26th January"
+          ],
+          "correct": 1,
+          "explanation": "Armed Forces Flag Day has been observed annually on December 7th since 1949 to collect funds for the welfare of Indian Armed Forces personnel and veterans."
+        },
+        {
+          "question": "Which organization administers the Armed Forces Flag Day Fund (AFFDF) in India?",
+          "options": [
+            "National Cadet Corps (NCC)",
+            "Kendriya Sainik Board under Ministry of Defence",
+            "Army Welfare Education Society",
+            "NITI Aayog"
+          ],
+          "correct": 1,
+          "explanation": "The Kendriya Sainik Board, operating under the Department of Ex-Servicemen Welfare, Ministry of Defence, manages the welfare funds and schemes for ex-servicemen."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "dec-2026-auto-05",
+      "topic": "Polity & Governance",
+      "subtopic": "Parliamentary Delimitation & Electoral Reforms",
+      "text": "Parliament passes the historic Delimitation Bill 2026, setting the stage for expanding the strength of Parliament, redrawing electoral constituencies, and implementing long-awaited legislative reforms.",
+      "publicationDate": "2026-12-03",
+      "originalSource": "PIB / Parliament of India",
+      "relatedOfficialDocuments": "Delimitation Act and Associated Constitutional Amendment Bills",
+      "upscHighlights": [
+        "Parliament successfully passed the landmark Delimitation Bill 2026 to update electoral boundaries and legislative seat counts.",
+        "Addresses long-standing demographic shifts across states while balancing federal representation principles.",
+        "Complements recent constitutional steps towards ensuring enhanced women's representation in legislative bodies.",
+        "Sparked intense national debate among constitutional experts regarding regional representation equity and impact assessments."
+      ],
+      "quickSummary": "The Indian Parliament has officially passed the Delimitation Bill 2026, marking a monumental structural update to the nation's democratic architecture. Prime Minister Narendra Modi hailed the legislation as a historic milestone. The move aims to redraw electoral maps and expand legislative capacities to reflect contemporary population dynamics, drawing widespread discussion across legal, political, and civil society platforms.",
+      "detailedAnalysis": "The passage of the Delimitation Bill 2026 represents one of the most consequential structural overhauls of India's legislative framework in decades. Constitutional provisions under Article 82 historically froze delimitation exercises to encourage population control measures, creating massive demographic imbalances between southern and northern states over subsequent decades. The 2026 legislation revives the framework to account for current realities, raising critical questions regarding cooperative federalism, the weight of parliamentary votes across states, and the administrative mechanisms required to execute a massive nationwide constituency redraw without compromising minority representation or administrative efficiency.",
+      "backgroundContext": "Under Article 82 of the Indian Constitution, the allocation of Lok Sabha seats to states is readjusted after every Census. However, the 42nd Constitutional Amendment Act of 1976 froze delimitation until the first Census after 2001, which was further extended by the 84th Amendment to 2026 to prevent penalizing states that successfully managed population growth.",
+      "strategicImportance": "Ensuring an equitable, demographically accurate, and functioning legislature is vital for India's internal stability, democratic legitimacy, and robust policy formulation as the nation approaches its centenary of independence.",
+      "staticGkConnection": "Articles 81, 82, and 170 of the Constitution of India; Composition of Parliament; Role and Constitutional status of the Delimitation Commission.",
+      "stakeholders": [
+        "Parliament of India",
+        "Ministry of Law and Justice",
+        "Election Commission of India",
+        "State Governments"
+      ],
+      "relatedTopics": [
+        "Lok Sabha Expansion",
+        "Federalism",
+        "Constitutional Amendments",
+        "Electoral Reforms"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 92,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary constitutional objective of the Delimitation Bill 2026?",
+          "Explain the historical background of the freeze on delimitation exercises in India."
+        ],
+        "interviewQuestions": [
+          "How does the expansion of Parliament through delimitation impact federal balance between northern and southern states?",
+          "What are the checks and balances required when redrawing electoral boundaries in a diverse democracy like India?"
+        ],
+        "ssbDiscussionTopics": [
+          "Delimitation 2026: Balancing population growth accountability with equitable federal representation.",
+          "Strengthening parliamentary productivity alongside physical infrastructure expansion."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which Article of the Indian Constitution provides for the readjustment of seat allocations in the Lok Sabha after each census?",
+          "options": [
+            "Article 79",
+            "Article 82",
+            "Article 356",
+            "Article 370"
+          ],
+          "correct": 1,
+          "explanation": "Article 82 of the Indian Constitution mandates that upon the completion of each census, the allocation of seats in the Lok Sabha to the States and the division of each State into territorial constituencies shall be readjusted by such authority and in such manner as Parliament may by law determine."
+        },
+        {
+          "question": "Which Constitutional Amendment Act originally froze the delimitation of parliamentary constituencies until the year 2001?",
+          "options": [
+            "42nd Amendment Act, 1976",
+            "44th Amendment Act, 1978",
+            "86th Amendment Act, 2002",
+            "103rd Amendment Act, 2019"
+          ],
+          "correct": 0,
+          "explanation": "The 42nd Constitutional Amendment Act, 1976 froze the allocation of seats in the Lok Sabha to the States and the total number of seats in the Legislative Assemblies of the States on the basis of the 1971 Census until the figures for the first Census taken after the year 2001 were published."
+        },
+        {
+          "question": "The Delimitation Commission is appointed by whom and works under whose orders?",
+          "options": [
+            "Prime Minister of India",
+            "President of India",
+            "Chief Justice of India",
+            "Speaker of the Lok Sabha"
+          ],
+          "correct": 1,
+          "explanation": "The Delimitation Commission is appointed by the President of India and works in collaboration with the Election Commission of India."
+        }
+      ],
+      "topicColor": "#4f46e5"
+    },
+    {
+      "id": "dec-2026-auto-06",
+      "topic": "Defence & Security",
+      "subtopic": "Military Leadership & Infrastructure",
+      "text": "Chief of Defence Staff (CDS) General NS Raja Subramani is allocated the first-ever designated official residence for the CDS in Lutyens' Delhi, marking a major institutional step in consolidating the apex military command structure.",
+      "publicationDate": "2026-12-08",
+      "originalSource": "SSBCrack / MoD",
+      "relatedOfficialDocuments": "Cabinet Committee on Security (CCS) Directives on Jointness and Integration",
+      "upscHighlights": [
+        "First designated official residence allocated for the Chief of Defence Staff (CDS) in Lutyens' Delhi.",
+        "Symbolizes the institutional permanence and apex status of the Department of Military Affairs (DMA).",
+        "Reinforces the ongoing military reforms toward higher jointness, integration, and theaterization of the Armed Forces.",
+        "Complements strategic moves like the commemoration of Operation Trident Legacy and joint warfighting exercises."
+      ],
+      "quickSummary": "Chief of Defence Staff General NS Raja Subramani has been assigned the first dedicated official residence in Lutyens' Delhi. This milestone institutionalizes the office of the CDS, which was established in 2019 to provide single-point military advice to the government and drive tri-service synergy, theaterization, and joint operational planning.",
+      "detailedAnalysis": "The allocation of a permanent official residence to the Chief of Defence Staff (CDS) represents more than just a bureaucratic amenity; it underscores the institutional maturation of India's supreme military command. Since the creation of the post in December 2019 following the demise of India's first CDS, General Bipin Rawat, the office has steadily integrated the apex planning structures of the Indian Army, Navy, and Air Force. As the Permanent Chairman of the Chiefs of Staff Committee and Secretary of the Department of Military Affairs (DMA), the CDS requires a centralized, secure nodal hub close to the seat of national power. This development enhances inter-service coordination, streamline procurement through joint capability development, and solidifies the framework for upcoming theater commands.",
+      "backgroundContext": "The post of Chief of Defence Staff was created to bridge communication gaps between the political leadership and the three service chiefs, optimizing defence resource utilization and enforcing joint operational doctrines.",
+      "strategicImportance": "A permanent, high-security official residence for the CDS symbolizes institutional stability at the apex of India's national security architecture, vital for swift decision-making during multi-domain crises.",
+      "staticGkConnection": "The Department of Military Affairs (DMA) functions under the Ministry of Defence and is headed by the CDS. The first CDS of India was General Bipin Rawat.",
+      "stakeholders": [
+        "Ministry of Defence",
+        "Department of Military Affairs",
+        "Chief of Defence Staff",
+        "Indian Armed Forces"
+      ],
+      "relatedTopics": [
+        "Theaterization of Armed Forces",
+        "Department of Military Affairs",
+        "National Security Architecture",
+        "Chief of Defence Staff"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary mandate of the Chief of Defence Staff (CDS)?",
+          "Under which ministry does the Department of Military Affairs (DMA) operate?"
+        ],
+        "interviewQuestions": [
+          "How does the establishment of a dedicated residence and secretariat for the CDS help in achieving jointness among the armed forces?"
+        ],
+        "ssbDiscussionTopics": [
+          "Theaterization of the Indian Armed Forces: Challenges and Way Forward."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The Chief of Defence Staff (CDS) also functions as the Secretary of which of the following government departments?",
+          "options": [
+            "Department of Defence Production",
+            "Department of Military Affairs",
+            "Department of Defence Research and Development",
+            "Department of Ex-Servicemen Welfare"
+          ],
+          "correct": 1,
+          "explanation": "The CDS concurrently serves as the Secretary to the Government of India in the Department of Military Affairs (DMA), which falls under the Ministry of Defence."
+        },
+        {
+          "question": "Consider the following statements regarding the Chief of Defence Staff (CDS):\n1. The CDS acts as the permanent Chairman of the Chiefs of Staff Committee.\n2. The post was created upon the recommendation of the Lt Gen Shekatkar Committee.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. The CDS is the permanent Chairman of the COSC and the creation of the post stems from structural defense reforms recommended by committees including the Shekatkar Committee."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "dec-2026-auto-07",
+      "topic": "Defence & Security",
+      "subtopic": "Women in Armed Forces",
+      "text": "Wing Commander Khushboo Gupta makes history as the first woman officer in the Indian Air Force to command a frontline operational helicopter unit.",
+      "publicationDate": "2026-12-08",
+      "originalSource": "SP's Aviation / India Sentinels",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Wing Commander Khushboo Gupta assumes command of a frontline operational helicopter unit of the IAF.",
+        "Marks a monumental stride in breaking the glass ceiling for women in combat support and command roles.",
+        "Reinforces the IAF's commitment to progressive gender mainstreaming and equal leadership opportunities.",
+        "Highlights the expanding charter of duties assigned to women officers across all three branches of the Armed Forces."
+      ],
+      "quickSummary": "Wing Commander Khushboo Gupta has been appointed as the first woman officer to command a frontline operational helicopter unit in the Indian Air Force. This landmark milestone underscores the Indian military's evolving policy toward total gender inclusivity and leadership empowerment for women officers.",
+      "detailedAnalysis": "The appointment of Wing Commander Khushboo Gupta represents a paradigm shift in the operational command structure of the Indian Air Force. Traditionally, command assignments of frontline units were restricted to male officers. However, successive policy overhauls, statutory rulings, and progressive leadership directives have opened up command berths for women. Helicopter units play a critical tactical role in Siachen, high-altitude rescue missions, disaster relief, and tactical troop insertion. Placing a woman officer at the helm of such a critical frontline formation demonstrates complete institutional trust in their tactical and leadership competence, setting a powerful precedent for future generations of women aspirants joining through NDA and CDS entries.",
+      "backgroundContext": "Over the past few years, the Ministry of Defence and service headquarters have systematically expanded avenues for women, including granting Permanent Commission (PC), opening combat streams in select domains, and facilitating entry into National Defence Academy (NDA).",
+      "strategicImportance": "Demonstrates the modernization and progressive social ethos of the Indian Armed Forces, enhancing operational human resource utilization while projecting a modern, inclusive military posture globally.",
+      "staticGkConnection": "The Indian Air Force (IAF) was officially established on October 8, 1932. The Chief of the Air Staff (CAS) is Air Chief Marshal Amar Preet Singh.",
+      "stakeholders": [
+        "Indian Air Force",
+        "Ministry of Defence",
+        "Wing Commander Khushboo Gupta"
+      ],
+      "relatedTopics": [
+        "Gender Equality in Armed Forces",
+        "IAF Helicopter Units",
+        "Permanent Commission for Women"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Name the first woman officer to command a frontline operational helicopter unit in the IAF.",
+          "What significance does the appointment of women to operational command posts hold for the Indian military?"
+        ],
+        "interviewQuestions": [
+          "How do you view the progressive induction and assignment of command roles to women officers in the armed forces?",
+          "What operational challenges do frontline helicopter units face in high-altitude sectors like the Himalayas?"
+        ],
+        "ssbDiscussionTopics": [
+          "Gender-neutral military roles and the path toward full combat integration in the Indian Armed Forces."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Who became the first woman officer in the Indian Air Force to command a frontline operational helicopter unit?",
+          "options": [
+            "Squadron Leader Minty Agarwal",
+            "Wing Commander Khushboo Gupta",
+            "Captain Abhilasha Barak",
+            "Flight Lieutenant Bhawana Kanth"
+          ],
+          "correct": 1,
+          "explanation": "Wing Commander Khushboo Gupta made history by becoming the first woman officer to command a frontline operational helicopter unit in the Indian Air Force."
+        },
+        {
+          "question": "Consider the following statements regarding women in the Indian Armed Forces: \n1. Permanent Commission has been extended to women officers across multiple streams. \n2. Women are now eligible to enter the National Defence Academy (NDA). \nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. Women officers are eligible for Permanent Commission, and women candidates are now successfully trained and commissioned through the National Defence Academy (NDA)."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "dec-2026-auto-08",
+      "topic": "Economy & Finance",
+      "subtopic": "Monetary Policy & Inflation",
+      "text": "Reserve Bank of India delivers a sharper-than-expected 50 basis points repo rate hike to 6.0%, signalling an aggressive stance against rising inflation risks.",
+      "publicationDate": "2026-12-04",
+      "originalSource": "RBI / Bloomberg / Wall Street Journal",
+      "relatedOfficialDocuments": "RBI Monetary Policy Statement December 2026",
+      "upscHighlights": [
+        "RBI Monetary Policy Committee (MPC) raises the repo rate by 50 basis points to 6.0%.",
+        "Action reflects heightened vigilance against stubborn inflation pressures despite robust GDP growth figures.",
+        "Revises growth forecasts while prioritizing macroeconomic price stability and anchoring inflation expectations.",
+        "Economists project potential trajectory adjustments toward a 6.5% repo rate ceiling if external commodity shocks persist."
+      ],
+      "quickSummary": "The Reserve Bank of India's Monetary Policy Committee announced a aggressive 50 basis points hike in the repo rate, bringing it to 6.0%. This jumbo rate hike highlights the central bank's firm resolve to rein in inflationary pressures fueled by domestic demand momentum and external geopolitical headwinds, even as India's GDP growth remains robust.",
+      "detailedAnalysis": "The decision by the RBI's MPC to implement a half-point rate hike underscores a delicate balancing act between sustaining post-pandemic economic momentum and curbing creeping inflationary spikes. While recent quarterly GDP prints have outperformed expectations (surpassing 7.5%-7.9%), persistent supply chain volatility, commodity price fluctuations, and risks from weather aberrations necessitate a proactive monetary tightening cycle. Raising the repo rate increases the cost of borrowing for commercial banks, subsequently filtering down to retail and corporate loans, cooling domestic aggregate demand, and ensuring price stability as mandated under the RBI Act, 1934.",
+      "backgroundContext": "Under the amended RBI Act of 1934, the primary mandate of the MPC is to maintain price stability while keeping in mind the objective of growth, targeting a Consumer Price Index (CPI) inflation rate of 4% with a tolerance band of +/- 2%.",
+      "strategicImportance": "Maintains foreign investor confidence by displaying central bank autonomy and strict adherence to inflation targeting, safeguarding the rupee's external stability against global monetary tightening.",
+      "staticGkConnection": "The Monetary Policy Committee (MPC) consists of 6 members (3 from RBI and 3 external members appointed by the Central Government). The Governor of the RBI serves as the ex-officio Chairperson.",
+      "stakeholders": [
+        "Reserve Bank of India",
+        "Monetary Policy Committee",
+        "Commercial Banks",
+        "Retail and Corporate Borrowers"
+      ],
+      "relatedTopics": [
+        "Repo Rate & Reverse Repo Rate",
+        "Consumer Price Index (CPI) Inflation",
+        "RBI Monetary Policy Framework"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary statutory mandate of the RBI's Monetary Policy Committee (MPC)?",
+          "How does a hike in the repo rate impact money supply and inflation in the economy?"
+        ],
+        "interviewQuestions": [
+          "How does the RBI balance economic growth objectives with aggressive rate hikes during inflationary cycles?",
+          "What are the primary tools available to the RBI under its quantitative credit control measures?"
+        ],
+        "ssbDiscussionTopics": [
+          "Balancing growth versus inflation in emerging market economies like India."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Under the RBI Act, 1934, what is the targeted inflation rate (measured by CPI) that the Monetary Policy Committee is mandated to maintain?",
+          "options": [
+            "2% with a band of +/- 1%",
+            "4% with a band of +/- 2%",
+            "5% with a band of +/- 1.5%",
+            "3% with a band of +/- 2%"
+          ],
+          "correct": 1,
+          "explanation": "The inflation target under the RBI framework is set at 4% Consumer Price Index (CPI) inflation with a band of +/- 2%."
+        },
+        {
+          "question": "An increase in the Repo Rate by the Reserve Bank of India typically leads to which of the following?",
+          "options": [
+            "Increase in commercial bank lending rates and cooling of credit demand",
+            "Decrease in lending rates and surge in speculative borrowing",
+            "Immediate depreciation of foreign exchange reserves",
+            "Expansionary impact on money supply in the rural economy"
+          ],
+          "correct": 0,
+          "explanation": "An increase in the repo rate makes borrowing more expensive for commercial banks, which translates to higher lending rates for consumers and businesses, thereby cooling credit demand and inflationary pressures."
+        }
+      ],
+      "topicColor": "#0891b2"
+    },
+    {
+      "id": "dec-2026-auto-09",
+      "topic": "Environment & Ecology",
+      "subtopic": "Marine Biodiversity & Conservation",
+      "text": "Zoological Survey of India (ZSI) scientists discover a new coral species in the Lakshadweep archipelago, marking a major milestone in Indian marine biodiversity research.",
+      "publicationDate": "2026-12-08",
+      "originalSource": "PIB / Zoological Survey of India",
+      "relatedOfficialDocuments": "ZSI Marine Exploration Reports 2026",
+      "upscHighlights": [
+        "Zoological Survey of India (ZSI) discovers a unique new coral species in Lakshadweep waters.",
+        "Highlights the rich, fragile, and largely underexplored marine ecosystems of India's coral atolls.",
+        "Reinforces the critical necessity of marine protected areas (MPAs) and climate resilience frameworks.",
+        "Significantly adds to India's taxonomic inventory of marine fauna under the Ministry of Environment, Forest and Climate Change."
+      ],
+      "quickSummary": "Scientists from the Zoological Survey of India (ZSI) have discovered a brand-new coral species in the pristine waters of Lakshadweep. This significant taxonomic find sheds light on the rich marine biodiversity of India's coral reefs, underlining the ecological significance of the Lakshadweep atolls and reinforcing conservation priorities against climate change-induced coral bleaching.",
+      "detailedAnalysis": "Coral reefs are often referred to as the 'rainforests of the sea' due to their unmatched biodiversity and crucial role in supporting marine life, protecting coastlines from storm surges, and sustaining local fisheries. The discovery of a new coral species in the Lakshadweep archipelago underscores the vitality of sustained taxonomic exploration in India's island ecosystems. However, these fragile ecosystems face acute threats from ocean warming, marine heatwaves, acidification, and anthropogenic pressures. This discovery provides crucial baseline data for researchers and policymakers aiming to formulate targeted conservation strategies under national and international biodiversity frameworks.",
+      "backgroundContext": "The Zoological Survey of India (ZSI), founded in 1916 under the Ministry of Environment, Forest and Climate Change (MoEFCC), is the premier apex organization in taxonomic research and animal taxonomy in the country.",
+      "strategicImportance": "Strengthens India's scientific documentation of sovereign marine bio-resources, supporting international commitments under the Convention on Biological Diversity (CBD) and UN Sustainable Development Goal 14 (Life Below Water).",
+      "staticGkConnection": "Lakshadweep is India's smallest Union Territory, comprising a group of 36 islands. It is a coral-atoll archipelago located in the Arabian Sea.",
+      "stakeholders": [
+        "Zoological Survey of India (ZSI)",
+        "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+        "Marine Researchers",
+        "Local Island Communities"
+      ],
+      "relatedTopics": [
+        "Coral Reef Ecosystems & Bleaching",
+        "Marine Protected Areas",
+        "Biodiversity Conservation in India"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which premier institution discovered the new coral species in Lakshadweep?",
+          "What are the primary environmental threats faced by coral reef ecosystems globally?"
+        ],
+        "interviewQuestions": [
+          "Why are coral reefs considered vital barometers of marine health and climate change?",
+          "How can India balance island tourism development with sensitive marine ecosystem conservation?"
+        ],
+        "ssbDiscussionTopics": [
+          "Ocean conservation and India's island strategy in the Indo-Pacific."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which organization recently discovered a new coral species in the Lakshadweep archipelago?",
+          "options": [
+            "Botanical Survey of India (BSI)",
+            "Zoological Survey of India (ZSI)",
+            "National Institute of Oceanography (NIO)",
+            "Central Marine Fisheries Research Institute (CMFRI)"
+          ],
+          "correct": 1,
+          "explanation": "Scientists from the Zoological Survey of India (ZSI) discovered the new coral species in Lakshadweep, marking a milestone in marine biodiversity documentation."
+        },
+        {
+          "question": "Consider the following statements regarding coral reefs in India: \n1. Lakshadweep is an archipelago formed entirely of coral atolls. \n2. Coral bleaching is primarily triggered by elevated sea surface temperatures and ocean acidification. \nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. Lakshadweep islands are coral atolls in the Arabian Sea, and coral bleaching is fundamentally caused by stress factors such as high water temperatures causing corals to expel symbiotic algae."
+        }
+      ],
+      "topicColor": "#059669"
+    },
+    {
+      "id": "dec-2026-auto-10",
+      "topic": "Defence & Security",
+      "subtopic": "Military Heritage & Leadership",
+      "text": "Lt Gen MS Sodhi (Retd), the oldest living legend of the Indian Army's Corps of Signals, marked his centenarian milestone, celebrating a lifetime of pioneering contributions to military telecommunications.",
+      "publicationDate": "2026-11-30",
+      "originalSource": "The Times of India",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Lt Gen MS Sodhi (Retd) turns 100, representing the living history of the Indian Army's Corps of Signals.",
+        "The Corps of Signals is the tactical and strategic communications backbone of the Indian Armed Forces.",
+        "Highlights the evolution of military telecommunications from early post-independence wire and radio systems to modern cyber-warfare networks.",
+        "Serves as an inspiration for young officer cadets and technical corps personnel across defence institutions."
+      ],
+      "quickSummary": "Lieutenant General MS Sodhi (Retd), the oldest surviving veteran of the Indian Army's Corps of Signals, celebrated his 100th birthday. His distinguished career spans the formative decades of India's military signal infrastructure, underlining the critical role of secure communications in national defence.",
+      "detailedAnalysis": "The centennial milestone of Lt Gen MS Sodhi (Retd) brings to light the rich institutional heritage of the Indian Army's Corps of Signals. Established alongside modern independent military structures, the Corps of Signals has evolved from basic field telephony and wireless sets into an advanced network-centric warfare enabler handling satellite communications, electronic warfare, and cyber defense. Recognizing veterans of such standing connects contemporary military officers with foundational ethos, discipline, and technological adaptation required in modern multi-domain battlefields.",
+      "backgroundContext": "The Corps of Signals was officially established on February 15, 1911, and has been vital in maintaining unbroken command and control channels through every major conflict involving independent India, including the 1947-48, 1965, and 1971 wars.",
+      "strategicImportance": "Secure, jam-proof, and resilient communications are the bedrock of joint warfighting and theaterization. Honoring veteran pioneers reinforces institutional memory and morale within technical branches of the armed forces.",
+      "staticGkConnection": "The motto of the Corps of Signals is 'Teevra Chetah' (Swift and Secure). The corps celebrates its Raising Day annually on February 15.",
+      "stakeholders": [
+        "Indian Army",
+        "Corps of Signals",
+        "Ministry of Defence"
+      ],
+      "relatedTopics": [
+        "Corps of Signals",
+        "Military Communications",
+        "Armed Forces Veterans"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "Medium",
+        "AFCAT": "Low",
+        "CAPF": "Low"
+      },
+      "examImportanceScore": 45,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the motto of the Indian Army's Corps of Signals?",
+          "When is the Corps of Signals Raising Day observed?"
+        ],
+        "interviewQuestions": [
+          "Why is military communication considered the nervous system of an army in modern warfare?"
+        ],
+        "ssbDiscussionTopics": [
+          "The evolution of military communications from tactical radio to quantum cryptography and cyber warfare."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "What is the official motto of the Indian Army's Corps of Signals?",
+          "options": [
+            "Service Before Self",
+            "Teevra Chetah (Swift and Secure)",
+            "Yudhaya Kritanischaya",
+            "Valour and Wisdom"
+          ],
+          "correct": 1,
+          "explanation": "The motto of the Indian Army's Corps of Signals is 'Teevra Chetah', translating to 'Swift and Secure'."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "dec-2026-auto-11",
+      "topic": "Awards & Appointments",
+      "subtopic": "Key Institutional Appointments",
+      "text": "Ashok Kumar Lahiri is appointed as the Vice Chairperson of NITI Aayog, receiving best wishes from the Prime Minister for steering national developmental goals.",
+      "publicationDate": "2026-12-06",
+      "originalSource": "PIB / News On AIR",
+      "relatedOfficialDocuments": "Cabinet Appointments Committee Notification",
+      "upscHighlights": [
+        "Ashok Kumar Lahiri formally takes charge as the Vice Chairperson of NITI Aayog.",
+        "NITI Aayog functions as the apex public policy think tank of the Government of India providing strategic input.",
+        "The appointment underscores the emphasis on expert economic guidance for cooperative federalism and developmental strategy.",
+        "Highlights key leadership transitions across premier national institutions."
+      ],
+      "quickSummary": "Eminent economist and policymaker Ashok Kumar Lahiri has been appointed as the Vice Chairperson of NITI Aayog. Prime Minister extended best wishes for his tenure, highlighting the think tank's crucial role in fostering cooperative federalism, driving structural reforms, and formulating long-term national development strategies.",
+      "detailedAnalysis": "The appointment of Ashok Kumar Lahiri brings extensive macroeconomic and fiscal expertise to NITI Aayog. As India navigates complex growth trajectories, green transitions, and technological transformations, the Vice Chairperson role is vital in coordinating policy frameworks between the Union and State governments. NITI Aayog serves as the quintessential knowledge and innovation hub, superseding the erstwhile Planning Commission to emphasize bottom-up planning and competitive federalism.",
+      "backgroundContext": "NITI Aayog (National Institution for Transforming India) was established on January 1, 2015, as an extra-constitutional, non-statutory body. The Prime Minister serves as its Chairperson, while the Vice Chairperson is appointed by the Union Government.",
+      "strategicImportance": "Effective leadership at NITI Aayog is crucial for aligning regional developmental goals with national economic targets, ensuring robust policy implementation across states.",
+      "staticGkConnection": "Structure and composition of NITI Aayog, Governing Council, Regional Councils, and its distinction from the former Planning Commission.",
+      "stakeholders": [
+        "NITI Aayog",
+        "Cabinet Appointments Committee",
+        "State Governments",
+        "Ministry of Finance"
+      ],
+      "relatedTopics": [
+        "NITI Aayog",
+        "Cooperative Federalism",
+        "Economic Policy",
+        "Institutional Appointments"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Low",
+        "CDS": "Medium",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 75,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Who is the Chairperson of NITI Aayog by virtue of office?",
+          "What is the primary mandate of NITI Aayog in India's governance structure?"
+        ],
+        "interviewQuestions": [
+          "How does NITI Aayog differ structurally and functionally from the erstwhile Planning Commission?",
+          "What role do think tanks play in shaping sub-national and national development?"
+        ],
+        "ssbDiscussionTopics": [
+          "Cooperative vs. Competitive Federalism in India's Development Journey",
+          "The Evolving Role of NITI Aayog in Policy Formulation"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Who serves as the Chairperson of NITI Aayog?",
+          "options": [
+            "The President of India",
+            "The Prime Minister of India",
+            "The Finance Minister",
+            "The Vice Chairperson of NITI Aayog"
+          ],
+          "correct": 1,
+          "explanation": "The Prime Minister of India serves as the Chairperson of NITI Aayog by virtue of office."
+        },
+        {
+          "question": "NITI Aayog is best described as which of the following?",
+          "options": [
+            "A statutory body established under an Act of Parliament",
+            "A constitutional body under Article 280",
+            "An extra-constitutional, non-statutory executive think tank",
+            "A judicial body under the Supreme Court"
+          ],
+          "correct": 2,
+          "explanation": "NITI Aayog was formed via a Union Cabinet resolution on January 1, 2015. It is neither a constitutional nor a statutory body; it functions as the apex executive policy think tank."
+        },
+        {
+          "question": "Which of the following councils is a part of NITI Aayog structure comprising all Chief Ministers and Lieutenant Governors?",
+          "options": [
+            "National Development Council",
+            "Inter-State Council",
+            "Governing Council",
+            "Zonal Council"
+          ],
+          "correct": 2,
+          "explanation": "The Governing Council of NITI Aayog comprises all Chief Ministers of States and Lieutenant Governors of Union Territories, embodying cooperative federalism."
+        }
+      ],
+      "topicColor": "#6d28d9"
+    },
+    {
+      "id": "dec-2026-auto-12",
+      "topic": "Awards & Appointments",
+      "subtopic": "Scientific Leadership Appointments",
+      "text": "Jagannath Nayak takes charge as the new DRDO Chief, outlining critical priorities for indigenous defence R&D, missile technology modernization, and private sector collaboration.",
+      "publicationDate": "2026-12-02",
+      "originalSource": "MoD / Education Times",
+      "relatedOfficialDocuments": "Appointments Committee of the Cabinet (ACC) Notification",
+      "upscHighlights": [
+        "Jagannath Nayak assumes leadership of the Defence Research and Development Organisation (DRDO).",
+        "Focuses heavily on accelerated indigenous defence technology development and reducing import dependence.",
+        "Emphasizes strengthening collaboration with Indian industry, MSMEs, and academia.",
+        "Critical appointment for steering India's defence self-reliance (Atmanirbhar Bharat) agenda."
+      ],
+      "quickSummary": "Eminent scientist Jagannath Nayak has assumed charge as the Chief of the Defence Research and Development Organisation (DRDO). Tasked with driving India's defence R&D ecosystem, his leadership emphasizes accelerating missile programs, advanced electronic warfare systems, artificial intelligence in combat, and deepening co-development partnerships with domestic private industries.",
+      "detailedAnalysis": "The appointment of Jagannath Nayak comes at a crucial juncture for India's defence modernization. With DRDO facing increasing expectations to deliver cutting-edge indigenous systems—such as advanced radars, directed energy weapons, hypersonics, and next-generation propulsion—the new leadership is expected to streamline project execution timelines, bridge the gap between laboratory prototypes and mass manufacturing, and foster robust public-private partnership models.",
+      "backgroundContext": "DRDO is the premier agency under the Department of Defence Research and Development in the Ministry of Defence, charged with military R&D since its inception in 1958.",
+      "strategicImportance": "Technological self-reliance in defence R&D is the cornerstone of national strategic autonomy, insulating India from foreign supply chain vulnerabilities during geopolitical crises.",
+      "staticGkConnection": "Establishment of DRDO in 1958, motto ('Balasya Moolam Vigyanam' - The source of strength is in science), and its network of laboratories across India.",
+      "stakeholders": [
+        "DRDO",
+        "Ministry of Defence",
+        "Indian Armed Forces",
+        "Domestic Defence Industry & MSMEs"
+      ],
+      "relatedTopics": [
+        "DRDO",
+        "Defence R&D",
+        "Atmanirbhar Bharat",
+        "Indigenous Defence Production"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 80,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the official motto of DRDO?",
+          "Under which Union Ministry does the Defence Research and Development Organisation operate?"
+        ],
+        "interviewQuestions": [
+          "What are the major structural challenges in bridging the gap between DRDO prototypes and induction into the Armed Forces?",
+          "How has private sector participation transformed India's defence manufacturing landscape?"
+        ],
+        "ssbDiscussionTopics": [
+          "Achieving Indigenisation in Defence Technology: Progress and Roadblocks",
+          "The Role of R&D in Shaping Future Warfare"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "When was the Defence Research and Development Organisation (DRDO) established?",
+          "options": [
+            "1947",
+            "1950",
+            "1958",
+            "1971"
+          ],
+          "correct": 2,
+          "explanation": "DRDO was formed in 1958 by the amalgamation of the Technical Development Establishment and the Directorate of Technical Development and Production with the Defence Science Organisation."
+        },
+        {
+          "question": "What is the Sanskrit motto of DRDO?",
+          "options": [
+            "Satyameva Jayate",
+            "Balasya Moolam Vigyanam",
+            "Vande Mataram",
+            "Sham No Varunah"
+          ],
+          "correct": 1,
+          "explanation": "The motto of DRDO is 'Balasya Moolam Vigyanam', which translates from Sanskrit as 'The source of strength is in science'."
+        },
+        {
+          "question": "DRDO operates as the R&D wing of which of the following ministries?",
+          "options": [
+            "Ministry of Science and Technology",
+            "Ministry of Defence",
+            "Ministry of Commerce and Industry",
+            "Ministry of Electronics and Information Technology"
+          ],
+          "correct": 1,
+          "explanation": "DRDO operates under the Department of Defence Research and Development within the Ministry of Defence, Government of India."
+        }
+      ],
+      "topicColor": "#6d28d9"
+    },
+    {
+      "id": "dec-2026-auto-13",
+      "topic": "Science & Technology",
+      "subtopic": "Space Technology & Private Sector",
+      "text": "Skyroot Aerospace prepares to launch its first private orbital mission 'Vikram-1', hailed by leadership as a historic frontier for India's space privatization journey.",
+      "publicationDate": "2026-12-04",
+      "originalSource": "PIB / DD News",
+      "relatedOfficialDocuments": "IN-SPACe Authorization Framework",
+      "upscHighlights": [
+        "Skyroot Aerospace's Vikram-1 represents India's entry into private orbital launch capabilities.",
+        "Facilitated by space sector reforms and regulatory clearances through IN-SPACe (Indian National Space Promotion and Authorization Centre).",
+        "Demonstrates the growing shift towards commercial space operations and public-private partnerships in India's space ecosystem.",
+        "Positions India competitively in the fast-growing global small satellite launch market."
+      ],
+      "quickSummary": "Skyroot Aerospace is gearing up to launch its first orbital rocket, Vikram-1, marking a monumental milestone in India's space privatization trajectory. Enabled by sweeping reforms through IN-SPACe, this mission underscores the expanding role of private startups in building indigenous launch vehicle technologies and cementing India's footprint in the global commercial space economy.",
+      "detailedAnalysis": "The upcoming launch of Vikram-1 by Skyroot Aerospace signifies the maturation of India's commercial space sector. Following the successful suborbital flight of Vikram-S, this orbital mission tests advanced carbon-composite solid propulsion stages, avionics, and navigation systems entirely designed and built by a private entity. It reflects the success of the Indian government's policy of opening the space sector to private enterprises, reducing the burden on ISRO while fostering a vibrant innovation-driven space-tech ecosystem.",
+      "backgroundContext": "IN-SPACe was established as an autonomous single-window nodal agency under the Department of Space to promote, authorize, and supervise private space activities in India following policy reforms initiated in 2020.",
+      "strategicImportance": "Commercial space capabilities are dual-use assets critical for strategic communication, earth observation, and assured access to space, reducing dependency on foreign launch providers and boosting national security resilience.",
+      "staticGkConnection": "IN-SPACe, ISRO, Department of Space, PSLV/GSLV launch vehicles, and private space startups in India (like Skyroot and Agnikul).",
+      "stakeholders": [
+        "Skyroot Aerospace",
+        "IN-SPACe",
+        "ISRO / Department of Space",
+        "Private Space Sector Startups"
+      ],
+      "relatedTopics": [
+        "Space Privatization in India",
+        "Vikram Launch Vehicles",
+        "Commercial Satellite Launch Market",
+        "Space Sector Reforms"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the significance of Skyroot's Vikram-1 mission for India's space sector?",
+          "Which nodal agency regulates and authorizes private space activities in India?"
+        ],
+        "interviewQuestions": [
+          "How do private space startups complement ISRO's strategic mission objectives?",
+          "What are the security implications of commercializing space launch capabilities?"
+        ],
+        "ssbDiscussionTopics": [
+          "Privatization of Space Sector: Opportunities and Regulatory Challenges",
+          "India's Potential to Become a Global Hub for Commercial Small Satellite Launches"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which private aerospace company is preparing to launch India's first private orbital mission 'Vikram-1'?",
+          "options": [
+            "Agnikul Cosmos",
+            "Skyroot Aerospace",
+            "Bellatrix Aerospace",
+            "Pixxel"
+          ],
+          "correct": 1,
+          "explanation": "Skyroot Aerospace developed the Vikram-1 orbital rocket as a milestone for private space exploration in India."
+        },
+        {
+          "question": "What is the primary mandate of IN-SPACe in India's space ecosystem?",
+          "options": [
+            "To execute interplanetary deep space missions exclusively",
+            "To act as a single-window nodal agency for promoting and authorizing private space activities",
+            "To manufacture cryogenic engines for ISRO",
+            "To oversee military satellite communications"
+          ],
+          "correct": 1,
+          "explanation": "IN-SPACe (Indian National Space Promotion and Authorization Centre) acts as an autonomous agency to facilitate private sector participation in space activities."
+        },
+        {
+          "question": "Which department of the Government of India oversees ISRO and IN-SPACe?",
+          "options": [
+            "Ministry of Science and Technology",
+            "Ministry of Defence",
+            "Department of Space",
+            "Ministry of Commerce and Industry"
+          ],
+          "correct": 2,
+          "explanation": "Both ISRO and IN-SPACe function directly under the Department of Space, Government of India."
+        }
+      ],
+      "topicColor": "#d97706"
+    },
+    {
+      "id": "dec-2026-auto-14",
+      "topic": "Defence & Security",
+      "subtopic": "Judicial Rulings & Armed Forces",
+      "text": "Delhi High Court rules that women cannot be denied vacant armed forces seats specifically reserved for male candidates, strengthening gender inclusivity in military recruitment.",
+      "publicationDate": "2026-12-04",
+      "originalSource": "SSBCrack / Delhi High Court",
+      "relatedOfficialDocuments": "Armed Forces Service Rules",
+      "upscHighlights": [
+        "Delhi High Court delivered a landmark verdict on gender representation in the military.",
+        "Ruled that vacant seats reserved for men in armed forces training/entries cannot be denied to women.",
+        "Aligns with progressive Supreme Court and High Court rulings expanding Permanent Commission and NDA entry for women.",
+        "Directly impacts NDA, CDS, and AFCAT aspirant demographics and policy frameworks."
+      ],
+      "quickSummary": "In a major boost to gender mainstreaming within India's military establishments, the Delhi High Court has ruled that women candidates cannot be barred from filling vacant seats in the armed forces that were originally reserved for men. This judicial pronouncement addresses structural bottlenecks in military recruitment, ensuring optimal capacity utilization and expanding career avenues for female defense aspirants.",
+      "detailedAnalysis": "The ruling by the Delhi High Court represents a critical milestone in the ongoing transformation of India's defense forces toward gender neutrality. Over recent years, landmark judgments by the Supreme Court—such as enabling women's entry into the National Defence Academy (NDA) and granting Permanent Commission (PC) to women officers across all 10 combat support arms—have dismantled historical barriers. The latest ruling addresses a practical discrepancy where unfilled quotas designated for male candidates previously remained vacant despite qualified female candidates being available. By mandating that these vacancies be accessible to women, the judiciary has reinforced the doctrine of meritocracy and optimal resource utilization within military training academies.",
+      "backgroundContext": "Historically, military recruitment in India maintained strict gender-based compartmentalization, with specific entry quotas allocated exclusively for male or female candidates. While women's induction began through short-service commission streams in medical and legal branches, successive policy shifts and judicial interventions have opened combat arms, artillery, armored corps, and tri-service academies to women.",
+      "strategicImportance": "Expanding the talent pool by integrating more women into operational roles enhances human resource resilience and diversity within the military. As modern warfare demands multi-domain proficiency, cognitive agility, and technological expertise, gender parity is a strategic imperative for optimizing India's demographic dividend in defense.",
+      "staticGkConnection": "Key historical milestones for women in the Indian Armed Forces include Puneet Arora (first woman Lieutenant General), Mitali Madhumita (first woman Sena Medal gallantry awardee), and the opening of the National Defence Academy (NDA) to female cadets following the 2021 Supreme Court interim order.",
+      "stakeholders": [
+        "Ministry of Defence",
+        "Indian Army, Navy, and Air Force",
+        "Delhi High Court",
+        "UPSC NDA/CDS Aspirants"
+      ],
+      "relatedTopics": [
+        "Permanent Commission for Women",
+        "NDA Entry Scheme",
+        "Gender Equality in Armed Forces",
+        "Military Law"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What was the core ruling of the Delhi High Court regarding vacant armed forces seats?",
+          "How does this ruling impact gender inclusivity in the Indian military?"
+        ],
+        "interviewQuestions": [
+          "Do you think opening all military entry streams to women strengthens national security?",
+          "What operational and infrastructural challenges do you foresee with complete gender integration in combat units?"
+        ],
+        "ssbDiscussionTopics": [
+          "Gender Neutrality vs. Combat Effectiveness in the Armed Forces",
+          "The Evolution of Women in Uniform: Challenges and Milestones"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Recently, which court ruled that women cannot be denied vacant armed forces seats reserved for men?",
+          "options": [
+            "Supreme Court of India",
+            "Delhi High Court",
+            "Bombay High Court",
+            "Kerala High Court"
+          ],
+          "correct": 1,
+          "explanation": "The Delhi High Court ruled that women candidates cannot be denied vacant seats in the armed forces that were initially reserved for men, promoting optimal seat utilization and gender inclusivity."
+        },
+        {
+          "question": "Which of the following historical milestones marked the entry of women cadets into tri-service institutional training at the entry level?",
+          "options": [
+            "Opening of the National Defence Academy (NDA) to women following judicial intervention",
+            "Establishment of the Women's Auxiliary Corps in 1942",
+            "Induction of women into the Corps of Engineers in 1992",
+            "Granting of Permanent Commission to Legal Branch officers"
+          ],
+          "correct": 0,
+          "explanation": "The historic opening of the National Defence Academy (NDA) to female cadets following Supreme Court directions marked a major watershed in entry-level tri-service gender integration."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "dec-2026-auto-15",
+      "topic": "Defence & Security",
+      "subtopic": "Naval Operations & Military Heritage",
+      "text": "The Indian Navy marked Navy Day 2026 with the observance of Operation Trident Legacy, holding wreath-laying ceremonies at the National War Memorial led by the CDS and service chiefs, and reaffirming its commitment to maritime security.",
+      "publicationDate": "2026-12-04",
+      "originalSource": "PIB / Ministry of Defence",
+      "relatedOfficialDocuments": "Navy Day 2026 Commemorative Directives",
+      "upscHighlights": [
+        "Observed nationwide to commemorate Operation Trident (1971 Indo-Pak War).",
+        "CDS and Tri-service chiefs paid solemn tribute to fallen war heroes at the National War Memorial in New Delhi.",
+        "Highlighted the Indian Navy's transition into a self-reliant (Aatmanirbhar) blue-water combat force.",
+        "Emphasized maritime domain awareness and operational readiness across the Indo-Pacific."
+      ],
+      "quickSummary": "The Indian Navy celebrated Navy Day 2026 by honoring the legendary success of Operation Trident during the 1971 Indo-Pak War. The Chief of Defence Staff and the three Service Chiefs laid wreaths at the National War Memorial, highlighting jointness, martial valor, and India's rapid strides in indigenous naval shipbuilding and maritime security.",
+      "detailedAnalysis": "Navy Day serves as both a commemoration of historical naval triumphs and a demonstration of contemporary combat readiness. Operation Trident—the audacious missile boat attack on Karachi harbour on December 4, 1971—remains a watershed moment in naval warfare history, showcasing tactical surprise and electronic warfare superiority. In 2026, the commemorations underscored the Navy's strategic evolution toward theaterization, indigenous aircraft carrier operations (INS Vikrant), and cutting-edge underwater warfare capabilities, reinforcing India's role as the preferred security partner in the Indian Ocean Region.",
+      "backgroundContext": "Navy Day is celebrated annually on December 4 to mark the launch of Operation Trident in 1971, which crippled Pakistan Navy's maritime infrastructure and resulted in zero Indian casualties.",
+      "strategicImportance": "Reinforces deterrence in the Indo-Pacific theatre and highlights India's unwavering commitment to protecting critical sea lanes of communication (SLOCs).",
+      "staticGkConnection": "Operation Trident (1971), National War Memorial (New Delhi), Indian Navy Motto: 'Sam No Varunah', First Chief of Naval Staff (R.D. Katari).",
+      "stakeholders": [
+        "Indian Navy",
+        "Ministry of Defence",
+        "Chief of Defence Staff",
+        "Tri-Services"
+      ],
+      "relatedTopics": [
+        "1971 Indo-Pak War",
+        "Indo-Pacific Maritime Security",
+        "Aatmanirbhar Bharat in Defence",
+        "Naval Jointness"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Why is December 4 celebrated as Navy Day in India?",
+          "What was the strategic significance of Operation Trident during the 1971 War?"
+        ],
+        "interviewQuestions": [
+          "How has the role of the Indian Navy evolved from a coastal defense force to a blue-water navy?",
+          "What lessons from Operation Trident remain relevant for modern multi-domain naval warfare?"
+        ],
+        "ssbDiscussionTopics": [
+          "Naval modernization and the push for indigenous aircraft carriers.",
+          "India's net security provider role in the Indian Ocean Region."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Operation Trident, commemorated during Navy Day, was executed during which conflict?",
+          "options": [
+            "1962 Indo-China War",
+            "1965 Indo-Pak War",
+            "1971 Indo-Pak War",
+            "Kargil War (1999)"
+          ],
+          "correct": 2,
+          "explanation": "Operation Trident was a devastating missile boat attack launched by the Indian Navy on the Pakistani port city of Karachi during the 1971 Indo-Pak War."
+        },
+        {
+          "question": "What is the official motto of the Indian Navy?",
+          "options": [
+            "Service Before Self",
+            "Sam No Varunah (May the Lord of Water be auspicious unto us)",
+            "Veer Bhogya Vasundhara",
+            "Nabhah Sprsham Deepam"
+          ],
+          "correct": 1,
+          "explanation": "The motto of the Indian Navy is 'Sam No Varunah', taken from the Vedic hymns, invoking Varuna, the god of water."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "dec-2026-auto-16",
+      "topic": "Defence & Security",
+      "subtopic": "Bilateral Military Diplomacy",
+      "text": "Indian Army Chief and Royal Bhutan Army Chief of Operations (COO) hold high-level bilateral discussions in New Delhi, focusing on further deepening long-standing defence cooperation, strategic coordination, and regional security along the Himalayan borders.",
+      "publicationDate": "2026-12-04",
+      "originalSource": "Ministry of Defence / PIB",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Reviewed ongoing bilateral defence cooperation and institutionalized military-to-military engagements between India and Bhutan.",
+        "Emphasized mutual security interests, border management, and high-altitude warfare training collaborations.",
+        "Reiterated India's commitment to capacity building and modernization support for the Royal Bhutan Army (RBA).",
+        "Highlighted the unique, multi-faceted and trust-based diplomatic-security partnership anchored in the India-Bhutan Friendship Treaty."
+      ],
+      "quickSummary": "The Indian Army Chief and the Chief of Operations of the Royal Bhutan Army met in New Delhi to discuss deepening bilateral military ties, enhancing border security, and expanding cooperative defence training initiatives. The talks underscored the enduring, special strategic partnership between India and Bhutan.",
+      "detailedAnalysis": "The meeting between the leadership of the Indian Army and the Royal Bhutan Army highlights the bedrock of India's 'Neighbourhood First' policy and security calculus in the Eastern Himalayas. Bhutan occupies a critical geographical buffer zone for India's national security, particularly concerning the Siliguri Corridor (Chicken's Neck). The discussions involved bolstering interoperability, joint intelligence sharing, infrastructure resilience, and high-altitude training programs. By ensuring sustained military dialogue, India aims to address evolving regional security challenges and counter external pressures along disputed Himalayan boundaries.",
+      "backgroundContext": "India and Bhutan share a historically unique and robust security relationship underpinned by the 2007 India-Bhutan Friendship Treaty. The Indian Military Training Team (IMTRAT) has been stationed in Bhutan for decades to train officers and personnel of the Royal Bhutan Army.",
+      "strategicImportance": "Geopolitically, Bhutan's security is inextricably linked to India's territorial integrity. Strengthening military cooperation counters strategic encroachment by adversaries in the Himalayan sector and secures critical choke points near northeastern India.",
+      "staticGkConnection": "India-Bhutan Friendship Treaty (2007), Operation All Clear (2003), IMTRAT (Indian Military Training Team) stationed in Haa, Bhutan.",
+      "stakeholders": [
+        "Indian Army",
+        "Royal Bhutan Army",
+        "Ministry of Defence, India",
+        "Ministry of Foreign Affairs"
+      ],
+      "relatedTopics": [
+        "Himalayan Security",
+        "Siliguri Corridor",
+        "Neighbourhood First Policy",
+        "Bilateral Defence Cooperation"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the significance of the India-Bhutan military partnership for India's national security?",
+          "What role does IMTRAT play in bilateral defence ties?"
+        ],
+        "interviewQuestions": [
+          "How does India balance its strategic security interests with the sovereignty of smaller neighbours like Bhutan?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's 'Neighbourhood First' policy and its implications for regional stability in South Asia."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which military training team of the Indian Army is permanently stationed in Bhutan to assist in training Royal Bhutan Army personnel?",
+          "options": [
+            "IMTRAT (Indian Military Training Team)",
+            "FAST (Force Assistance Security Team)",
+            "BHUDAF (Bhutan-India Defence Advisory Force)",
+            "Himalayan Security Mission (HSM)"
+          ],
+          "correct": 0,
+          "explanation": "IMTRAT (Indian Military Training Team) is a training mission of the Indian Army stationed in western Bhutan, responsible for training personnel of the Royal Bhutan Army."
+        },
+        {
+          "question": "The India-Bhutan Friendship Treaty, which guides modern bilateral relations including strategic cooperation, was signed or revised in which year?",
+          "options": [
+            "1949",
+            "1971",
+            "2007",
+            "2015"
+          ],
+          "correct": 2,
+          "explanation": "The original 1949 Treaty of Friendship was substantially updated and signed as the revised India-Bhutan Friendship Treaty in 2007, updating provisions on mutual cooperation and national sovereignty."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "dec-2026-auto-17",
+      "topic": "Defence & Security",
+      "subtopic": "Defence Exhibitions & International Cooperation",
+      "text": "Defence Minister invites senior military leadership from friendly foreign nations and global defence industry representatives to Aero India 2027, emphasizing co-development, co-production, and robust partnerships.",
+      "publicationDate": "2026-12-04",
+      "originalSource": "PIB / MoD",
+      "relatedOfficialDocuments": "Aero India 2027 Charter",
+      "upscHighlights": [
+        "Raksha Mantri formally extended invitations for Aero India 2027 to international delegations.",
+        "Highlighted India's shift from a major arms importer to an emerging net defence exporter.",
+        "Stressed the significance of co-development and co-production (Make in India) for global peace and security.",
+        "Aero India serves as Asia's premier aerospace and defence exhibition held biennially at Air Force Station, Yelahanka, Bengaluru."
+      ],
+      "quickSummary": "The Defence Minister of India has invited senior military leaders and global defence manufacturers to participate in Aero India 2027. During the outreach, India emphasized its growing defence-industrial ecosystem, urging friendly nations to engage in co-development and co-production initiatives to ensure global peace and technological self-reliance.",
+      "detailedAnalysis": "Aero India is a premier aerospace exhibition and air show held biennially in Bengaluru, India, managed by the Defence Exhibition Organisation, Ministry of Defence. The upcoming edition highlights India's ambitious defence export targets (aiming for ₹50,000 crore by 2028-29) and robust indigenization policies under DAP (Defence Acquisition Procedure). By inviting foreign original equipment manufacturers (OEMs) for joint co-development and co-production, India reinforces its commitment to technology transfer and strengthening bilateral strategic ties across the Indo-Pacific and beyond.",
+      "backgroundContext": "Aero India has grown exponentially over its previous editions, transitioning from a localized trade show into a major global arena for aerospace giants, startups, and military delegations to witness indigenous platforms like LCA Tejas, Prachand LCH, and Advanced Medium Combat Aircraft (AMCA) designs.",
+      "strategicImportance": "Promotes 'Make in India, Make for the World', counters regional security challenges through collective defence partnerships, and cements India's position as a reliable security provider in the Indian Ocean Region and Global South.",
+      "staticGkConnection": "Aero India is traditionally hosted at Air Force Station Yelahanka, Bengaluru, Karnataka. The Department of Defence Production functions under the Ministry of Defence, Government of India.",
+      "stakeholders": [
+        "Ministry of Defence",
+        "Department of Defence Production",
+        "Indian Air Force",
+        "HAL, BEL, BDL, and Private Defence Industries",
+        "Friendly Foreign Countries"
+      ],
+      "relatedTopics": [
+        "Aero India 2027",
+        "Defence Exports",
+        "Make in India",
+        "Defence Acquisition Procedure (DAP)"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary objective of Aero India 2027 as highlighted by the Ministry of Defence?",
+          "Name the nodal agency responsible for organizing Aero India exhibitions."
+        ],
+        "interviewQuestions": [
+          "How do mega defence exhibitions like Aero India help India transform from a defence consumer into a defence exporter?",
+          "What role do co-development and co-production play in India's current foreign and security policy?"
+        ],
+        "ssbDiscussionTopics": [
+          "Atmanirbhar Bharat in Defence: Achievements, bottlenecks, and the path forward.",
+          "India's defense export potential and strategic diplomacy in the Indo-Pacific."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Aero India, Asia's premier aerospace and defence exhibition, is traditionally held biennially at which of the following locations?",
+          "options": [
+            "Air Force Station Palam, New Delhi",
+            "Air Force Station Yelahanka, Bengaluru",
+            "Naval Air Station Hansa, Goa",
+            "Air Force Station Hindan, Ghaziabad"
+          ],
+          "correct": 1,
+          "explanation": "Aero India is traditionally hosted at Air Force Station Yelahanka in Bengaluru, Karnataka."
+        },
+        {
+          "question": "Consider the following statements regarding India's defence manufacturing policy:\n1. The policy strongly encourages co-development and co-production with international partners.\n2. India currently aims to reduce domestic military expenditure by entirely halting indigenous research.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct as India actively promotes co-development and co-production with global allies under Atmanirbhar Bharat. Statement 2 is incorrect because India is expanding, not halting, indigenous research and development (DRDO, iDEX, etc.)."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "dec-2026-auto-18",
+      "topic": "Science & Technology",
+      "subtopic": "Space Navigation & ISRO",
+      "text": "ISRO's indigenous navigation system 'NavIC' achieves full operational status following the successful deployment and integration of the NVS-03 navigation satellite, bolstering India's independent satellite navigation capabilities.",
+      "publicationDate": "2026-12-04",
+      "originalSource": "PIB",
+      "relatedOfficialDocuments": "NVS-03 Operationalization Gazette Notification",
+      "upscHighlights": [
+        "NavIC (Navigation with Indian Constellation) relies on a constellation of operational satellites providing regional satellite navigation.",
+        "The NVS-03 satellite introduces L1 frequency signals for civilian user base compatibility alongside L5 and S bands.",
+        "Offers positional accuracy better than 20 meters over the Indian mainland and surrounding 1,500 km region.",
+        "Reduces strategic dependency on foreign GPS systems for critical military and commercial navigation applications."
+      ],
+      "quickSummary": "ISRO's regional navigation satellite system, NavIC, has become fully operational following the activation of the NVS-03 satellite. The upgraded system features advanced rubidium atomic clocks and introduces civil-friendly L1 frequencies, ensuring supreme navigational sovereignty and precision for both defense and commercial sectors.",
+      "detailedAnalysis": "The full operationalization of NavIC via the NVS-03 satellite marks a major leap in India's technological autonomy. Unlike global systems like GPS or GLONASS, NavIC is specifically tailored for the Indian subcontinent and adjacent oceanic regions, ensuring dedicated coverage during geopolitical crises or conflicts where foreign signals might be degraded or denied. The inclusion of the L1 frequency band makes NavIC compatible with standard consumer mobile chipsets and civilian handheld devices, expanding its utility from purely strategic military guidance to mass-market navigation, fleet management, and disaster response.",
+      "backgroundContext": "NavIC, formerly known as the Indian Regional Navigation Satellite System (IRNSS), was conceived to provide independent, reliable positioning and timing services. The system utilizes a combination of geostationary (GEO) and inclined geosynchronous orbit (IGSO) satellites. Challenges with atomic clocks in older generation satellites prompted ISRO to develop and deploy advanced indigenous rubidium atomic clocks aboard newer satellites like NVS-03.",
+      "strategicImportance": "NavIC ensures unhindered access to precise positioning and timing data for the Indian Armed Forces, securing guidance systems for missiles, drones, and naval assets. It eliminates vulnerability to external signal manipulation or denial by foreign operators during active military engagements.",
+      "staticGkConnection": "NavIC covers an area extending up to 1,500 km beyond India's borders (Primary Service Area). It uses dual frequencies (L5 and S-band, expanding to L1). ISRO headquarters is located in Bengaluru, Karnataka, and current missions are spearheaded under Department of Space frameworks.",
+      "stakeholders": [
+        "ISRO",
+        "Department of Space",
+        "Ministry of Defence",
+        "Indian Armed Forces"
+      ],
+      "relatedTopics": [
+        "Gaganyaan Mission",
+        "Satellite Navigation Systems",
+        "GPS and GLONASS",
+        "IRNSS"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 90,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary service area of India's navigation system NavIC?",
+          "How does the inclusion of the L1 frequency benefit civilian users of NavIC?",
+          "Name the satellite whose operationalization recently restored full momentum to the NavIC constellation."
+        ],
+        "interviewQuestions": [
+          "Why is strategic autonomy in satellite navigation critical for a rising regional power like India?",
+          "How does NavIC differ in architecture and coverage from global systems like GPS?"
+        ],
+        "ssbDiscussionTopics": [
+          "Technological Self-Reliance: Analyzing India's journey from foreign dependency to indigenous space supremacy.",
+          "Dual-use space assets and their implications for national security and modern warfare."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Consider the following statements regarding NavIC (Navigation with Indian Constellation):\n1. It is a global satellite navigation system providing uninterrupted coverage worldwide.\n2. The NVS-03 satellite helps introduce the civilian-friendly L1 frequency signal.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 1,
+          "explanation": "NavIC is a regional navigation satellite system (not global), covering India and a region extending 1,500 km around it. Statement 2 is correct as newer generation satellites like NVS-03 introduce L1 band signals for improved civilian compatibility."
+        },
+        {
+          "question": "Which organization develops and operates the NavIC satellite constellation?",
+          "options": [
+            "DRDO",
+            "ISRO",
+            "HAL",
+            "BEL"
+          ],
+          "correct": 1,
+          "explanation": "ISRO (Indian Space Research Organisation) builds, launches, and operates the NavIC constellation under the Department of Space."
+        },
+        {
+          "question": "What is the approximate primary coverage radius of NavIC beyond India's borders?",
+          "options": [
+            "500 km",
+            "1,000 km",
+            "1,500 km",
+            "5,000 km"
+          ],
+          "correct": 2,
+          "explanation": "NavIC's primary service area covers India and a region extending approximately 1,500 km beyond its borders."
+        }
+      ],
+      "topicColor": "#d97706"
+    },
+    {
+      "id": "dec-2026-auto-19",
+      "topic": "Defence & Security",
+      "subtopic": "Bilateral Military Exercises",
+      "text": "The 5th meeting of the India-Tanzania Joint Defence Cooperation Committee (JDCC) was successfully held in Jaipur, boosting bilateral defense-industrial and strategic cooperation.",
+      "publicationDate": "2026-12-03",
+      "originalSource": "PIB",
+      "relatedOfficialDocuments": "India-Tanzania JDCC Minutes of Meeting",
+      "upscHighlights": [
+        "5th meeting of India-Tanzania JDCC concluded in Jaipur, Rajasthan.",
+        "Focuses on maritime security, defence industry collaboration, training, and capacity building.",
+        "Reinforces India's strategic outreach in the Western Indian Ocean and East Africa.",
+        "Aligns with India's SAGAR (Security and Growth for All in the Region) doctrine."
+      ],
+      "quickSummary": "The 5th India-Tanzania Joint Defence Cooperation Committee (JDCC) meeting concluded in Jaipur on December 3, 2026. The discussions emphasized expanding military-to-military engagement, joint training initiatives, and defence industrial cooperation under the framework of bilateral strategic partnerships in East Africa.",
+      "detailedAnalysis": "Tanzania represents a critical partner for India in East Africa due to its strategic location along major maritime trade routes in the Western Indian Ocean. The JDCC meeting serves as the apex institutional forum for reviewing and deepening bilateral defence ties. Key takeaways included enhanced maritime domain awareness (MDA) cooperation, joint counter-terrorism training exercises, and exploring procurement options for Indian-manufactured defence equipment, supporting India's push for defence exports.",
+      "backgroundContext": "India and Tanzania share historically warm diplomatic and defence relations. Defence cooperation has expanded steadily over the past decade, characterized by port calls by Indian Naval ships, training slots for Tanzanian military personnel in premier Indian institutions, and joint hydrographic surveys.",
+      "strategicImportance": "This partnership is vital for countering extra-regional maritime influence in the Western Indian Ocean, ensuring sea lines of communication (SLOCs) remain secure, and consolidating India's role as a preferred security partner in the Global South.",
+      "staticGkConnection": "Capital of Tanzania: Dodoma / Dar es Salaam; Currency: Tanzanian Shilling; Key Maritime Chokepoint: Mozambique Channel.",
+      "stakeholders": [
+        "Ministry of Defence, India",
+        "Ministry of Defence and National Service, Tanzania",
+        "Indian Armed Forces"
+      ],
+      "relatedTopics": [
+        "India-Africa Relations",
+        "SAGAR Doctrine",
+        "Maritime Security",
+        "Defence Exports"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Where was the 5th India-Tanzania Joint Defence Cooperation Committee meeting held?",
+          "What is the primary strategic objective of India's defence engagements with East African nations like Tanzania?"
+        ],
+        "interviewQuestions": [
+          "How do bilateral defence committees with African nations contribute to India's larger Indo-Pacific and Western Indian Ocean strategy?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's growing defence partnership with African nations as a pillar of South-South cooperation."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The 5th meeting of the India-Tanzania Joint Defence Cooperation Committee (JDCC) was held in which Indian city?",
+          "options": [
+            "Visakhapatnam",
+            "Jaipur",
+            "Kochi",
+            "New Delhi"
+          ],
+          "correct": 1,
+          "explanation": "The 5th meeting of the India-Tanzania JDCC was held in Jaipur, focusing on enhancing defence-industrial cooperation and maritime security."
+        },
+        {
+          "question": "Which doctrine guides India's maritime security and cooperative engagements in the Indian Ocean Region including East Africa?",
+          "options": [
+            "Act East Policy",
+            "Monroe Doctrine",
+            "SAGAR (Security and Growth for All in the Region)",
+            "Gujral Doctrine"
+          ],
+          "correct": 2,
+          "explanation": "SAGAR (Security and Growth for All in the Region) is India's overarching framework for maritime cooperation in the Indian Ocean Region."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "dec-2026-auto-20",
+      "topic": "Defence & Security",
+      "subtopic": "Military Appointments",
+      "text": "Lieutenant General Suresh Bhambhu formally takes command of the Indian Army's strategically vital Konark Corps (X Corps) as its 29th General Officer Commanding (GOC).",
+      "publicationDate": "2026-12-01",
+      "originalSource": "PIB / Army HQ",
+      "relatedOfficialDocuments": "Army HQ Appointment Notification",
+      "upscHighlights": [
+        "Lt Gen Suresh Bhambhu assumes command of the Konark Corps (X Corps) based in Jodhpur.",
+        "Succeeds Lt Gen AVS Rathee.",
+        "Konark Corps is responsible for operational readiness and security along India's western desert frontier.",
+        "Highlights key leadership rotations within the Indian Army's field formations."
+      ],
+      "quickSummary": "Lieutenant General Suresh Bhambhu assumed charge as the 29th General Officer Commanding (GOC) of the Indian Army's Konark Corps (X Corps) in Jodhpur on December 1, 2026. He succeeded Lt Gen AVS Rathee. The Konark Corps plays a critical role in guarding India's western international border across the Thar Desert terrain.",
+      "detailedAnalysis": "Command appointments in frontline corps formations like the X Corps (Konark Corps) are critical for maintaining high operational preparedness, mechanised warfare capabilities, and multi-domain readiness along the western border. Lt Gen Bhambhu brings extensive tactical and operational experience to the command, overseeing desert warfare strategies and inter-service coordination in the sector.",
+      "backgroundContext": "The Konark Corps (X Corps) was raised to defend the western desert sectors of Rajasthan and Gujarat. It specializes in desert strike operations, armoured warfare, and rapid mobilization under harsh climatic conditions.",
+      "strategicImportance": "Ensuring robust operational leadership along the western frontier acts as a vital deterrence against hostile border movements and maintains high combat readiness in desert terrain.",
+      "staticGkConnection": "Headquarters of X Corps (Konark Corps): Jodhpur, Rajasthan; Major Commands of Indian Army: Northern, Southern, Eastern, Western, Central, South-Western, and Army Training Command (ARTRAC).",
+      "stakeholders": [
+        "Indian Army",
+        "Southern Command",
+        "Ministry of Defence"
+      ],
+      "relatedTopics": [
+        "Indian Army Corps Formations",
+        "Desert Warfare",
+        "Military Leadership"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 75,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which formation is known as the Konark Corps and where is its headquarters located?",
+          "Who succeeded Lt Gen AVS Rathee as the GOC of the Konark Corps?"
+        ],
+        "interviewQuestions": [
+          "What are the unique operational challenges faced by military formations operating in desert terrain?"
+        ],
+        "ssbDiscussionTopics": [
+          "The evolution of mechanised and armored warfare tactics in India's western sector."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Lieutenant General Suresh Bhambhu recently took command of which operational corps of the Indian Army?",
+          "options": [
+            "Chinar Corps",
+            "Konark Corps",
+            "Vajra Corps",
+            "Brahmastra Corps"
+          ],
+          "correct": 1,
+          "explanation": "Lt Gen Suresh Bhambhu took command as the 29th GOC of the Konark Corps (X Corps) based in Jodhpur."
+        },
+        {
+          "question": "Where is the headquarters of the Indian Army's X Corps (Konark Corps) located?",
+          "options": [
+            "Jaipur",
+            "Jodhpur",
+            "Bikaner",
+            "Ahmedabad"
+          ],
+          "correct": 1,
+          "explanation": "The Konark Corps headquarters is located in Jodhpur, Rajasthan."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "dec-2026-auto-21",
+      "topic": "Science & Technology",
+      "subtopic": "Space Exploration & ISRO",
+      "text": "NASA officially invites the Indian Space Research Organisation (ISRO) to join its ambitious international Moon Base program, marking a major milestone in bilateral space cooperation.",
+      "publicationDate": "2026-12-03",
+      "originalSource": "PIB / NASA",
+      "relatedOfficialDocuments": "NASA-ISRO Space Cooperation Framework",
+      "upscHighlights": [
+        "NASA invites ISRO to participate in its international Moon Base programme.",
+        "Follows milestone achievements including the Artemis Accords partnership.",
+        "Enhances collaborative deep space exploration, lunar resource utilization, and human spaceflight research.",
+        "Solidifies India's position as a premier space-faring nation with advanced indigenous capabilities."
+      ],
+      "quickSummary": "In a major international development, NASA has invited ISRO to join its ambitious Moon Base programme. This invitation underscores India's growing technological prowess in lunar exploration, highlighted by the historic success of Chandrayaan-3 and ongoing preparations for future lunar missions, paving the way for joint deep-space endeavours.",
+      "detailedAnalysis": "The invitation to join the Moon Base initiative reflects global recognition of ISRO's cost-effective, highly reliable space engineering capabilities. Collaborating on a permanent lunar base involves complex engineering challenges, including sustainable power systems, in-situ resource utilization (ISRU), life support systems, and long-duration habitation modules. This partnership will synergize NASA's advanced funding and heavy-lift capabilities with ISRO's precision engineering and deep-space navigation expertise.",
+      "backgroundContext": "India signed the Artemis Accords in 2023, establishing a foundational framework for civil space exploration cooperation with the United States. Subsequent joint efforts include the NISAR satellite mission and bilateral agreements on human spaceflight.",
+      "strategicImportance": "Participation in international lunar habitation initiatives ensures India has a seat at the table in shaping future space governance, celestial resource laws, and strategic technological standards for deep space.",
+      "staticGkConnection": "NASA Administrator: Appointed by US President; ISRO Chairman: Dr. Jagannath Nayak; Artemis Program Goal: Return humans to the Moon and establish sustainable infrastructure.",
+      "stakeholders": [
+        "ISRO",
+        "NASA",
+        "Department of Space, Government of India"
+      ],
+      "relatedTopics": [
+        "Chandrayaan Missions",
+        "Artemis Accords",
+        "Lunar Exploration",
+        "Space Diplomacy"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which international space agency recently invited ISRO to join its Moon Base programme?",
+          "Name the foundational framework agreement signed between India and the US for civil space cooperation."
+        ],
+        "interviewQuestions": [
+          "How does international collaboration in deep space exploration benefit India's domestic space program and geopolitical standing?"
+        ],
+        "ssbDiscussionTopics": [
+          "The commercialization of space and the geopolitics of lunar exploration."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which space agency has invited ISRO to join its international Moon Base programme?",
+          "options": [
+            "ESA (European Space Agency)",
+            "JAXA (Japan)",
+            "NASA (United States)",
+            "Roscosmos (Russia)"
+          ],
+          "correct": 2,
+          "explanation": "NASA has invited ISRO to join its Moon Base programme, building upon previous collaborative frameworks like the Artemis Accords."
+        },
+        {
+          "question": "India signed which major international civil space exploration framework agreement with the United States in 2023?",
+          "options": [
+            "Outer Space Treaty",
+            "Artemis Accords",
+            "Moon Treaty",
+            "Washington Space Pact"
+          ],
+          "correct": 1,
+          "explanation": "India signed the Artemis Accords during the state visit in 2023, laying the groundwork for cooperative lunar and deep-space missions."
+        }
+      ],
+      "topicColor": "#d97706"
+    },
+    {
+      "id": "dec-2026-auto-22",
+      "topic": "Defence & Security",
+      "text": "Andaman and Nicobar Command (ANC) executes comprehensive multi-domain joint warfighting exercises during 'Ex Dweep Shakti 2026', showcasing integrated tri-service operational readiness.",
+      "publicationDate": "2026-12-02",
+      "originalSource": "Andaman Sheekha",
+      "relatedOfficialDocuments": "Ex Dweep Shakti 2026 Operational Directive",
+      "upscHighlights": [
+        "Conducted by India's only joint-command theater institution, the Andaman and Nicobar Command (ANC).",
+        "Focused on multi-domain warfare integrating Army, Navy, Air Force, and amphibious forces.",
+        "Highlighted operational synergy, island defense, and Indo-Pacific power projection capabilities.",
+        "Tested advanced network-centric warfare capabilities and joint logistics synchronization."
+      ],
+      "quickSummary": "The Andaman and Nicobar Command (ANC) successfully spearheaded 'Ex Dweep Shakti 2026', a major multi-domain joint military exercise. The exercise tested the tactical integration and combat readiness of the Indian Army, Navy, and Air Force operating within India's strategically vital island territories, underlining enhanced jointness and theaterization goals.",
+      "detailedAnalysis": "Exercises like 'Ex Dweep Shakti 2026' are critical testbeds for India's ongoing military reforms toward theaterization and joint command structures. As the Andaman and Nicobar Command serves as India's premier integrated theater command, drills conducted here evaluate how seamlessly air, naval, and land assets can coordinate under a unified commander. The exercise emphasized amphibious landings, rapid troop insertions, electronic warfare, and maritime domain awareness across the crucial choke points of the Malacca Strait.",
+      "backgroundContext": "The Andaman and Nicobar Command was established in 2001 as India's first and currently only tri-service theater command. It acts as a vital strategic outpost safeguarding India's eastern maritime approaches and protecting critical sea lines of communication (SLOCs).",
+      "strategicImportance": "Securing the Indo-Pacific theater requires absolute dominance and rapid response capabilities around India's island territories. Ex Dweep Shakti validates India's capacity to project power, deter adversarial expansion, and secure critical trade corridors in the eastern Indian Ocean.",
+      "staticGkConnection": "The Andaman and Nicobar Command is headquartered at Port Blair. It is commanded by a Three-Star General (Commander-in-Chief Andaman and Nicobar Command - CINCAN) rotating among the three services.",
+      "stakeholders": [
+        "Andaman and Nicobar Command (ANC)",
+        "Indian Army",
+        "Indian Navy",
+        "Indian Air Force",
+        "Ministry of Defence"
+      ],
+      "relatedTopics": [
+        "Theaterisation of Armed Forces",
+        "Amphibious Warfare",
+        "Indo-Pacific Security",
+        "Ex Dweep Shakti 2026"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary significance of the Andaman and Nicobar Command in India's defence architecture?",
+          "Name the multi-domain joint warfighting exercise recently conducted by the Andaman and Nicobar Command."
+        ],
+        "interviewQuestions": [
+          "How do joint military exercises like Ex Dweep Shakti contribute to the transition toward integrated theater commands in India?",
+          "What are the strategic vulnerabilities and advantages of the Andaman and Nicobar Islands for India's maritime security?"
+        ],
+        "ssbDiscussionTopics": [
+          "Theaterisation of the Indian Armed Forces: Challenges and Imperatives.",
+          "Geopolitical significance of the Andaman and Nicobar Islands in countering regional naval hegemony in the Indo-Pacific."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which of the following military exercises was recently conducted by the Andaman and Nicobar Command focusing on multi-domain joint warfighting?",
+          "options": [
+            "Ex Dweep Shakti 2026",
+            "Ex Malabar",
+            "Ex Garuda Shakti",
+            "Ex Amphex"
+          ],
+          "correct": 0,
+          "explanation": "Ex Dweep Shakti 2026 is the multi-domain joint warfighting exercise led by the Andaman and Nicobar Command to test tri-service integration and island defense readiness."
+        },
+        {
+          "question": "When was the Andaman and Nicobar Command (ANC) established as India's first unified tri-service command?",
+          "options": [
+            "1999",
+            "2001",
+            "2005",
+            "2014"
+          ],
+          "correct": 1,
+          "explanation": "The Andaman and Nicobar Command (ANC) was established in October 2001 as India's first integrated theater command."
+        },
+        {
+          "question": "The Commander-in-Chief of the Andaman and Nicobar Command (CINCAN) reports directly to which of the following authorities?",
+          "options": [
+            "Chief of Army Staff",
+            "Chief of Naval Staff",
+            "Chief of Defence Staff (CDS) and Chiefs of Staff Committee",
+            "Home Minister"
+          ],
+          "correct": 2,
+          "explanation": "As a unified tri-service command, the CINCAN reports through the Chiefs of Staff Committee (COSC) led by the Chief of Defence Staff (CDS)."
+        }
+      ]
+    },
+    {
+      "id": "dec-2026-auto-23",
+      "topic": "Defence & Security",
+      "text": "Defence Acquisition Council (DAC) clears major defence acquisition proposals worth Rs 1.10 lakh crore to boost indigenous military capabilities and modernization.",
+      "publicationDate": "2026-12-02",
+      "originalSource": "DD News / PIB",
+      "relatedOfficialDocuments": "DAC Clearance Notification December 2026",
+      "upscHighlights": [
+        "DAC cleared capital acquisition proposals worth Rs 1.10 lakh crore under 'Buy (Indian-IDDM)' and 'Buy (Indian)' categories.",
+        "Focus remains heavily on indigenous design, development, and manufacturing (IDDM) to fulfill the vision of Aatmanirbharta.",
+        "Enhances the combat readiness of the Indian Army, Navy, and Air Force through induction of state-of-the-art platforms.",
+        "Aligns with long-term strategic preparedness against evolving multi-domain security challenges along India's borders."
+      ],
+      "quickSummary": "The Defence Acquisition Council (DAC), chaired by the Defence Minister, has cleared capital acquisition proposals worth Rs 1.10 lakh crore. This major push aims to strengthen the operational capabilities of the Indian Armed Forces through indigenous procurement, reinforcing the policy of defense self-reliance (Aatmanirbharta).",
+      "detailedAnalysis": "The clearance of Rs 1.10 lakh crore worth of defence acquisition proposals by the DAC marks a critical milestone in India's military modernization journey. In an era defined by rapid technological disruptions and hybrid warfare, these acquisitions prioritize domestic manufacturing under the 'Make in India' framework, specifically targeting 'Buy (Indian-IDDM)' categories. By channeling funds into indigenous platforms, sensors, and weapon systems, the Ministry of Defence seeks to insulate India's supply chains from external geopolitical shocks while building a robust domestic defence industrial ecosystem involving PSUs, MSMEs, and private sector startups.",
+      "backgroundContext": "The Defence Acquisition Council is the apex decision-making body in the Ministry of Defence for deciding on new policies and capital acquisitions for the three services and the Indian Coast Guard. Regular high-value clearances are part of India's ongoing transition from a major arms importer to a net defence exporter.",
+      "strategicImportance": "Reduces strategic vulnerability arising from external dependency on military hardware, strengthens deterrence along contested borders, and cements India's defense manufacturing base as a pillar of national power.",
+      "staticGkConnection": "The Defence Acquisition Council (DAC) is headed by the Raksha Mantri (Defence Minister). It was formed after the Group of Ministers recommendations on 'Reforming the National Security System' in 2001, following the Kargil War.",
+      "stakeholders": [
+        "Ministry of Defence",
+        "Defence Acquisition Council (DAC)",
+        "Indian Army",
+        "Indian Navy",
+        "Indian Air Force",
+        "Domestic Defence Industry (DRDO, DPSUs, Private Sector)"
+      ],
+      "relatedTopics": [
+        "Defence Procurement Procedure (DPP)",
+        "Aatmanirbhar Bharat in Defence",
+        "Capital Acquisitions",
+        "Make in India"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 92,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary objective of the Defence Acquisition Council (DAC) clearances under the IDDM category?",
+          "Name the apex body responsible for approving capital acquisitions for the Indian Armed Forces."
+        ],
+        "interviewQuestions": [
+          "How does indigenous defence manufacturing contribute to India's strategic autonomy?",
+          "What are the major challenges faced by domestic private players in India's defence manufacturing sector?"
+        ],
+        "ssbDiscussionTopics": [
+          "Aatmanirbharta in Defence: Myth vs Reality",
+          "Balancing import of critical military technology with indigenous R&D"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which body is the apex decision-making authority in the Ministry of Defence for clearing capital acquisitions for the Armed Forces?",
+          "options": [
+            "Defence Research and Development Organisation (DRDO)",
+            "Defence Acquisition Council (DAC)",
+            "Integrated Defence Staff (IDS)",
+            "Department of Military Affairs (DMA)"
+          ],
+          "correct": 1,
+          "explanation": "The Defence Acquisition Council (DAC) is the highest decision-making body in the Ministry of Defence regarding capital acquisition policy and approvals for the Indian Armed Forces."
+        },
+        {
+          "question": "In the context of Indian defence procurement, what does the acronym IDDM stand for?",
+          "options": [
+            "Indigenously Developed, Designed and Manufactured",
+            "Internationally Distributed Defence Mechanism",
+            "Industrial Development and Defence Modernization",
+            "Integrated Digital Defence Management"
+          ],
+          "correct": 0,
+          "explanation": "IDDM stands for Indigenously Designed, Developed and Manufactured, which forms the topmost priority category under India's Defence Acquisition Procedure (DAP)."
+        }
+      ]
+    },
+    {
+      "id": "dec-2026-auto-24",
+      "topic": "Defence & Security",
+      "text": "Raksha Mantri and Chief Minister of Uttar Pradesh jointly inaugurate the ‘Nausena Shaurya Vatika’ in Lucknow, celebrating naval heritage and inspiring youth.",
+      "publicationDate": "2026-12-01",
+      "originalSource": "PIB",
+      "relatedOfficialDocuments": "MoD Press Release - Nausena Shaurya Vatika Inauguration",
+      "upscHighlights": [
+        "Inaugurated in Lucknow, Uttar Pradesh by top dignitaries.",
+        "Aims to showcase maritime heritage and naval valor to the hinterland.",
+        "Reinforces civil-military synergy and awareness about the Indian Navy.",
+        "Part of ongoing outreach programs to inspire youth toward defence careers."
+      ],
+      "quickSummary": "The Raksha Mantri and Uttar Pradesh Chief Minister inaugurated the 'Nausena Shaurya Vatika' in Lucknow on December 1, 2026. The installation is designed to highlight the glorious history, valor, and technological evolution of the Indian Navy, promoting maritime consciousness within India's heartland.",
+      "detailedAnalysis": "The establishment of 'Nausena Shaurya Vatika' in Lucknow represents a strategic shift towards increasing defence awareness and maritime consciousness away from India's coastal regions. Historically, India's naval history has been predominantly appreciated in coastal states. By bringing naval heritage monuments into major inland urban centers like Lucknow, the Ministry of Defence aims to foster deeper national integration, inspire youth to join the armed forces, and pay homage to naval personnel's sacrifices.",
+      "backgroundContext": "The Indian Navy has been actively pursuing outreach initiatives under its 'Outreach to Hinterland' campaign to ensure that young citizens across all states understand the critical role of maritime security in national economic growth and sovereignty.",
+      "strategicImportance": "Builds psychological and cultural connect with maritime security across non-coastal states, essential for a nation with extensive peninsular interests and a growing blue-water navy.",
+      "staticGkConnection": "Indian Navy Commands: Western Naval Command (Mumbai), Eastern Naval Command (Visakhapatnam), Southern Naval Command (Kochi). Current Chief of Naval Staff.",
+      "stakeholders": [
+        "Ministry of Defence",
+        "Government of Uttar Pradesh",
+        "Indian Navy"
+      ],
+      "relatedTopics": [
+        "Nausena Shaurya Vatika",
+        "Indian Navy Maritime Heritage",
+        "Defence Outreach Programs"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Where was the 'Nausena Shaurya Vatika' recently inaugurated?",
+          "What is the primary objective of establishing defence vatikas in inland cities?"
+        ],
+        "interviewQuestions": [
+          "Why is it important to propagate maritime consciousness in non-coastal states of India?"
+        ],
+        "ssbDiscussionTopics": [
+          "Civil-military integration and instilling national security consciousness among the youth."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The 'Nausena Shaurya Vatika' was recently inaugurated in which of the following cities?",
+          "options": [
+            "New Delhi",
+            "Lucknow",
+            "Visakhapatnam",
+            "Kochi"
+          ],
+          "correct": 1,
+          "explanation": "The Nausena Shaurya Vatika was inaugurated by the Raksha Mantri and the Chief Minister of Uttar Pradesh in Lucknow."
+        },
+        {
+          "question": "What is the primary purpose of setting up naval galleries and vatikas in inland cities like Lucknow?",
+          "options": [
+            "To establish new naval shipyards",
+            "To promote maritime consciousness and inspire youth towards naval careers in non-coastal areas",
+            "To station reserve naval troops for land security",
+            "To conduct joint army-navy amphibious exercises inland"
+          ],
+          "correct": 1,
+          "explanation": "Inland installations like Nausena Shaurya Vatika aim to build maritime consciousness and inspire youth in non-coastal regions regarding India's naval history and defence."
+        }
+      ]
+    },
+    {
+      "id": "dec-2026-auto-25",
+      "topic": "Science & Technology",
+      "text": "ISRO successfully completes the Integrated Air Drop Test (IADT-02) as a vital milestone for the indigenous Gaganyaan Human Spaceflight Mission.",
+      "publicationDate": "2026-11-30",
+      "originalSource": "ISRO / PIB",
+      "relatedOfficialDocuments": "Gaganyaan Programme Mission Updates",
+      "upscHighlights": [
+        "Successfully completed Integrated Air Drop Test (IADT-02).",
+        "Tests parachute deployment system and deceleration mechanics for crew module recovery.",
+        "Crucial validation step for the upcoming Gaganyaan human spaceflight mission.",
+        "Demonstrates indigenous capability in complex crew safety systems."
+      ],
+      "quickSummary": "ISRO achieved a significant milestone for the Gaganyaan human spaceflight mission with the successful execution of the Integrated Air Drop Test (IADT-02). The test rigorously evaluated the performance of parachute-based deceleration systems designed to safely land the crew module back on Earth.",
+      "detailedAnalysis": "The Integrated Air Drop Test is an essential sequence in validating the Crew Module Recovery System (CMRS). For a human-rated space mission like Gaganyaan, ensuring the absolute reliability of parachutes and pyrotechnic release systems under varying atmospheric conditions is paramount. IADT-02 tested extreme scenarios of deployment, verifying structural integrity and aerodynamic stability during descent.",
+      "backgroundContext": "Gaganyaan is India's maiden human spaceflight mission aiming to send a crew to low Earth orbit and safely return them. Testing recovery systems via drop tests from helicopters or transport aircraft is a standard pre-requisite before uncrewed and crewed orbital flights.",
+      "strategicImportance": "Validates critical human-rated safety architecture, demonstrating India's technological maturity in autonomous crew recovery and crewed space flight capabilities.",
+      "staticGkConnection": "ISRO Chairman: S. Somanath (or current leadership). Headquarters: Bengaluru. Gaganyaan Launch Vehicle: LVM3 (GSLV Mk III).",
+      "stakeholders": [
+        "ISRO",
+        "Department of Space",
+        "Indian Air Force"
+      ],
+      "relatedTopics": [
+        "Gaganyaan Mission",
+        "Integrated Air Drop Test (IADT)",
+        "Crew Module Recovery System"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 90,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary objective of ISRO's IADT test series under the Gaganyaan mission?",
+          "Which launch vehicle is designated for India's Gaganyaan human spaceflight mission?"
+        ],
+        "interviewQuestions": [
+          "Discuss the technological challenges involved in developing indigenous human-rated space flight systems for India."
+        ],
+        "ssbDiscussionTopics": [
+          "India's emergence as a premier space power and the strategic implications of crewed space programs."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "In the context of ISRO's Gaganyaan mission, what does IADT stand for?",
+          "options": [
+            "International Atmospheric Descent Test",
+            "Integrated Air Drop Test",
+            "Ignition and Aerodynamic Deceleration Technology",
+            "Inertial Autonomous Descent Trajectory"
+          ],
+          "correct": 1,
+          "explanation": "IADT stands for Integrated Air Drop Test, which evaluates parachute deployment and crew module recovery systems."
+        },
+        {
+          "question": "Which launch vehicle is configured to carry India's Gaganyaan human spaceflight mission?",
+          "options": [
+            "PSLV-C50",
+            "SSLV-D2",
+            "LVM3 (GSLV Mk III)",
+            "Rlv-TD"
+          ],
+          "correct": 2,
+          "explanation": "LVM3 (Launch Vehicle Mark 3) has been human-rated and designated as the launch vehicle for the Gaganyaan mission."
+        }
+      ]
+    },
+    {
+      "id": "dec-2026-auto-26",
+      "topic": "Economy & Banking",
+      "text": "India's Q2 GDP growth surges to 7.9%, surpassing RBI forecasts, driven robustly by manufacturing, construction, and export sectors.",
+      "publicationDate": "2026-11-30",
+      "originalSource": "Ministry of Statistics and Programme Implementation (MoSPI)",
+      "relatedOfficialDocuments": "Quarterly National Accounts Q2 FY2026-27",
+      "upscHighlights": [
+        "India's Q2 GDP growth recorded at a robust 7.9%.",
+        "Outpaced Reserve Bank of India (RBI) forecasts and market expectations.",
+        "Growth primarily spearheaded by manufacturing, construction, and resilient exports.",
+        "Ignites debates on potential monetary policy tightening and repo rate adjustments."
+      ],
+      "quickSummary": "India's economy registered a stellar growth rate of 7.9% in the July-September quarter (Q2), outperforming RBI projections. The momentum was largely sustained by strong performance across manufacturing lines, construction activity, and expanding merchandise exports, positioning India as one of the fastest-growing major economies amidst global uncertainties.",
+      "detailedAnalysis": "The Q2 GDP print of 7.9% underlines strong domestic economic fundamentals. Manufacturing and construction sectors showed double-digit or near double-digit resilience, pointing towards high capital expenditure multiplier effects from public infrastructure spending. However, this high growth combined with sticky inflation expectations has sparked intense discourse regarding whether the Monetary Policy Committee (MPC) will opt for rate hikes to preempt inflationary overheating.",
+      "backgroundContext": "Quarterly GDP estimates are released by the National Statistical Office (NSO), MoSPI. Managing growth-inflation trade-offs remains a central pillar of India's macroeconomic management in a volatile global trade environment.",
+      "strategicImportance": "Economic resilience acts as the bedrock for national security funding, indigenous defence manufacturing investments, and geopolitical leverage.",
+      "staticGkConnection": "Components of GDP (Expenditure vs Output method), functions of RBI MPC, CPI vs WPI inflation metrics.",
+      "stakeholders": [
+        "Ministry of Finance",
+        "Reserve Bank of India",
+        "National Statistical Office (NSO)"
+      ],
+      "relatedTopics": [
+        "India GDP Growth Q2",
+        "RBI Monetary Policy",
+        "Macroeconomic Indicators"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which organization computes and releases quarterly GDP data in India?",
+          "What key sectors drove India's robust GDP growth in Q2 of FY 2026-27?"
+        ],
+        "interviewQuestions": [
+          "How does high GDP growth complicate the central bank's task of managing inflation?"
+        ],
+        "ssbDiscussionTopics": [
+          "Balancing high economic growth with equitable income distribution and inflation control."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which government body is responsible for releasing the National Accounts and quarterly GDP statistics in India?",
+          "options": [
+            "NITI Aayog",
+            "Reserve Bank of India",
+            "National Statistical Office (NSO), Ministry of Statistics and Programme Implementation",
+            "Ministry of Commerce and Industry"
+          ],
+          "correct": 2,
+          "explanation": "The National Statistical Office (NSO) under the Ministry of Statistics and Programme Implementation compiles and releases GDP estimates."
+        },
+        {
+          "question": "Which key sectors were cited as primary drivers for India's GDP growth exceeding forecasts in Q2?",
+          "options": [
+            "Agriculture and allied services exclusively",
+            "Manufacturing, construction, and exports",
+            "Information Technology and hospitality only",
+            "Mining and quarrying alone"
+          ],
+          "correct": 1,
+          "explanation": "Manufacturing, construction, and exports were the primary growth engines driving the Q2 GDP surge."
+        }
+      ]
+    }
   ]
 };
 
@@ -35942,6 +39965,18 @@ const NOTES_DATABASE = {
     "title": "Current Affairs & GK",
     "chapters": [
       {
+        "id": "ca-december-2026-capsule",
+        "title": "December 2026 Master Current Affairs Capsule",
+        "icon": "fa-solid fa-star",
+        "topics": [
+          {
+            "id": "ca-december-2026-capsule",
+            "title": "December 2026 Master Current Affairs Capsule",
+            "notes": "<div class=\"revision-card\" style=\"background: rgba(20,20,30,0.4); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px; margin-bottom: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.25);\">\n  <div style=\"display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:12px; margin-bottom:16px;\">\n    <h3 style=\"color: #4ade80; margin:0; font-weight: 700; font-size:1.3rem;\">Tactical Sitrep: December 2026 Master Current Affairs Capsule</h3>\n    <span style=\"background:rgba(34,197,94,0.15); color:#4ade80; border:1px solid #4ade80; border-radius:4px; padding:3px 8px; font-size:0.75rem; font-weight:600;\">LATEST SITREP — DEC 12, 2026</span>\n  </div>\n\n  <p style=\"color:#e2e8f0; line-height:1.6;\">\n    December 2026 (updated through <strong>December 12, 2026</strong>) covers the <strong>55th Indian Navy Day</strong> (Dec 4 at Kochi — theme <em>'Surakshit Sagar, Samriddh Bharat'</em> &amp; <strong>Operation Urja Suraksha</strong>), <strong>DAC ₹1.10 lakh crore AoN</strong> (98% indigenous, Dec 2), <strong>MoD–HAL ₹650 crore ICG Dornier EO/IR upgrade</strong> (Dec 9), <strong>Dr. Jagannath Nayak</strong> assuming charge as <strong>DRDO Chairman</strong> (Dec 2), <strong>Wg Cdr Khushboo Gupta</strong> becoming the 1st woman IAF officer to command an operational flying unit (Dec 8), <strong>20th Exercise Surya Kiran</strong> (Saljhandi, Nepal) &amp; ANC's <strong>Ex Dweep Shakti 2026</strong>, <strong>Constitution (132nd Amendment) Bill, 2026</strong> clearing 14-state ratification (Dec 10), <strong>64th RBI MPC</strong> (+50 bps to <strong>6.00%</strong>), <strong>PM Modi's Prague visit</strong> (Strategic Partnership + 7 pacts, Dec 10), <strong>Kimberley Process 2027 Chair</strong> handover to Ghana, <strong>UN High Seas Treaty (BBNJ)</strong> ratification, <strong>Gaganyaan IADT-02 &amp; NavIC NVS-03</strong>, <strong>Dario Amodei</strong> (TIME Person of the Year 2026), <strong>Javokhir Sindarov defeating D. Gukesh (7.5–5.5)</strong> in the World Chess Championship, and <strong>Gagan Narang</strong> (IOA) &amp; <strong>Dr. R.P. Singh</strong> (Hockey India) elections.\n  </p>\n\n  <h4 style=\"color:#4ade80; margin-top:20px; margin-bottom:12px; font-size:1.1rem;\">1. Defence, Armed Forces Leadership &amp; Exercises</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>55th Indian Navy Day (Dec 4, 2026 — Ernakulam Wharf, Kochi):</strong> Observed at Southern Naval Command on the theme <em><strong>'Surakshit Sagar, Samriddh Bharat'</strong></em> (Safe Seas, Prosperous India) with CNS <strong>Admiral Krishna Swaminathan</strong>; honours 1971 <em>Operation Trident</em> and spotlighted <strong>Operation Urja Suraksha</strong> (~20 warships escorting energy cargo in the Western Arabian Sea &amp; Strait of Hormuz). Earlier on Dec 1, RM &amp; UP CM inaugurated <em>Nausena Shaurya Vatika</em> in Lucknow.</li>\n    <li><strong>DAC ₹1.10 Lakh Crore AoN (Dec 2) &amp; MoD–HAL ₹650 Crore Contract (Dec 9):</strong> DAC cleared ₹1.10 lakh crore capital proposals (~98% indigenous); MoD signed a ₹650 crore <em>Buy (Indian)</em> contract with HAL for upgraded <strong>EO/IR systems on 32 Indian Coast Guard Dornier</strong> aircraft. RM also addressed <strong>Raksha Expo Hyderabad (Dec 7)</strong> &amp; <strong>Aero India 2027 Ambassadors' Round Table</strong> (93 nations; production ₹1.78L Cr, exports ₹38,424 Cr), while <strong>31st COAS Gen. Dhiraj Seth</strong> reviewed <strong>Inno-Yoddha 2026-27 (Dec 11)</strong>.</li>\n    <li><strong>Apex Appointments &amp; Historic Firsts:</strong> <strong>Dr. Jagannath Nayak</strong> assumed charge as <strong>DRDO Chairman</strong> (Dec 2); <strong>Wing Commander Khushboo Gupta</strong> became the 1st woman IAF officer to command an operational flying unit (frontline helicopter unit, Dec 8); <strong>Lt Gen Suresh Bhambhu</strong> became 29th GOC Konark Corps (X Corps, Dec 1); <strong>Delhi HC (Dec 4)</strong> ruled women cannot be denied vacant armed forces seats meant for male candidates; <strong>CDS Gen. N.S. Raja Subramani</strong> received the first designated CDS residence.</li>\n    <li><strong>Exercises &amp; Military Diplomacy:</strong> <strong>20th Exercise Surya Kiran</strong> (Nov 25–Dec 8, Saljhandi, Nepal — India &amp; Nepal); <strong>Ex Dweep Shakti 2026</strong> (Dec 2, Tri-Service Andaman &amp; Nicobar Command); <strong>5th India–Tanzania JDCC</strong> (Dec 3, Jaipur); Royal Bhutan Army COO visit (Dec 4).</li>\n  </ul>\n\n  <h4 style=\"color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;\">2. Polity, Economy, Diplomacy &amp; Environment</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>Constitution (132nd Amendment) Bill, 2026 (Delimitation Bill):</strong> Passed Dec 3 and crossed the mandatory <strong>14-of-28 state legislature ratification threshold</strong> under <strong>Article 368(2)</strong> on Dec 10; proposes <strong>850 Lok Sabha seats</strong>, ~50% State Assembly expansion, 33% women's reservation, and an inter-state seat-share freeze until <strong>2051</strong>.</li>\n    <li><strong>64th RBI MPC (Dec 2–4, 2026) &amp; NITI Aayog:</strong> RBI Governor <strong>Sanjay Malhotra</strong> hiked the repo rate by <strong>+50 bps (5.50% &rarr; 6.00%)</strong> under <em>'calibrated tightening'</em> and lifted FY27 GDP growth forecast to <strong>7.5%</strong> (Q2 GDP <strong>7.9%</strong>). NITI Aayog Vice Chair <strong>Dr. Ashok Kumar Lahiri</strong> released the 10th <em>Trade Watch Quarterly</em> (Dec 10) and launched the <strong>Quantum Risk Assessment Framework</strong> (Dec 11).</li>\n    <li><strong>Diplomacy &amp; Global Forums:</strong> <strong>PM Modi visited Prague, Czech Republic (Dec 10)</strong> elevating ties to a <strong>Strategic Partnership</strong> (7 bilateral pacts); <strong>Canada</strong> designated India a <em>'trusted partner'</em> (Dec 10); India handed the <strong>2027 Kimberley Process Chair to Ghana</strong> at Bharat Mandapam; MHA's <strong>I4C</strong> raided APK-fraud rings across 8 states (49 arrests).</li>\n    <li><strong>Environment &amp; Marine Ecology:</strong> Union Cabinet approved ratification of the <strong>UN High Seas Treaty (BBNJ Agreement)</strong> under UNCLOS; <strong>Zoological Survey of India (ZSI)</strong> discovered a new coral species in <strong>Lakshadweep</strong> (Dec 8).</li>\n  </ul>\n\n  <h4 style=\"color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;\">3. Space, Awards, Sports &amp; Important Days (Dec 1–10)</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>Space &amp; Aerospace:</strong> ISRO completed <strong>Gaganyaan IADT-02</strong> parachute drop test, brought <strong>NavIC</strong> to full operational status with <strong>NVS-03</strong> (Dec 4), received a <strong>NASA Moon Base</strong> invite, and announced <strong>Mission Antariksh</strong> (underwater simulator). <strong>Anadrone Systems</strong> broke ground on a ₹275 Cr target drone plant in <strong>Nellore, AP</strong> (Dec 10).</li>\n    <li><strong>Awards &amp; Dec 10 Nobel Ceremonies:</strong> <strong>TIME</strong> named Anthropic CEO <strong>Dario Amodei</strong> the <strong>2026 Person of the Year</strong>; 2026 Nobel Laureates were formally honoured on <strong>December 10</strong> in Oslo (Peace: <em>Navanethem 'Navi' Pillay</em>) and Stockholm (Physics: <em>Francis Halzen</em>; Chemistry: <em>Henri Kagan &amp; Kenso Soai</em>; Medicine: <em>Karl Deisseroth, Peter Hegemann &amp; Georg Nagel</em>; Literature: <em>Anne Carson</em>; Economics: <em>Robert Hall &amp; Michael Woodford</em>).</li>\n    <li><strong>Sports &amp; Governance:</strong> Uzbekistan's <strong>Javokhir Sindarov</strong> defeated <strong>D. Gukesh</strong> (<strong>7.5–5.5</strong> after Game 13 in Geneva) to become the 19th World Chess Champion; <strong>Gagan Narang</strong> was elected unopposed <strong>IOA President</strong> (Dec 5, succeeding P.T. Usha); <strong>Dr. R.P. Singh</strong> was elected <strong>Hockey India President</strong> (Dec 5, succeeding Dilip Tirkey); <strong>Guwahati Masters 2026</strong> (Super 100, Dec 1–6) won by <strong>Isharani Baruah</strong> (WS) &amp; <strong>Arnaud Merklé</strong> (MS).</li>\n    <li><strong>Important Days:</strong> <strong>Dec 1</strong> World AIDS Day (<em>'Ending AIDS starts with access'</em>) &amp; BSF Raising Day (1965); <strong>Dec 2</strong> National Pollution Control Day (1984 Bhopal tragedy); <strong>Dec 4</strong> 55th Navy Day (<em>'Surakshit Sagar, Samriddh Bharat'</em>); <strong>Dec 5</strong> World Soil Day; <strong>Dec 7</strong> Armed Forces Flag Day; <strong>Dec 10</strong> Human Rights Day (<em>'Making Humanity Together'</em>).</li>\n  </ul>\n</div>"
+          }
+        ]
+      },
+      {
         "id": "ca-november-2026-capsule",
         "title": "November 2026 Master Current Affairs Capsule",
         "icon": "fa-solid fa-bolt",
@@ -35949,7 +39984,7 @@ const NOTES_DATABASE = {
           {
             "id": "ca-november-2026-capsule",
             "title": "November 2026 Master Current Affairs Capsule",
-            "notes": "<div class=\"revision-card\" style=\"background: rgba(20,20,30,0.4); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px; margin-bottom: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.25);\">\n  <div style=\"display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:12px; margin-bottom:16px;\">\n    <h3 style=\"color: #4ade80; margin:0; font-weight: 700; font-size:1.3rem;\">Tactical Sitrep: November 2026 Master Current Affairs Capsule</h3>\n    <span style=\"background:rgba(34,197,94,0.15); color:#4ade80; border:1px solid #4ade80; border-radius:4px; padding:3px 8px; font-size:0.75rem; font-weight:600;\">LATEST SITREP — NOV 29, 2026</span>\n  </div>\n\n  <p style=\"color:#e2e8f0; line-height:1.6;\">\n    November 2026 (updated through <strong>November 29, 2026</strong>) covers major military exercises (<strong>Sea Vigil-26</strong>, <strong>Mitra Shakti 2026</strong> in Sri Lanka, <strong>Harimau Shakti 2026</strong> in Malaysia, <strong>Poorvi Prahar</strong>, <strong>Antariksha Abhyas 2026</strong>, <strong>Rahat Mitra</strong>, <strong>Malabar 2026</strong>, <strong>Vajra Prahar</strong>, <strong>Garud Shakti</strong>, <strong>VINBAX</strong>, <strong>AUSTRAHIND</strong>), landmark naval contracts (<strong>₹53,866.50 Cr for 8 Next-Generation Corvettes</strong> &amp; <strong>₹1,976.40 Cr Barak Upgrade</strong>, Draft DAP 2026), DRDO <strong>LRLACM</strong> &amp; <strong>Pralay</strong> tests, President Murmu's <strong>INA Ezhimala POP</strong> &amp; RM's <strong>151st NDA POP / DIAT Pune</strong> convocation, <strong>UNFCCC COP31</strong> (Antalya, Türkiye) &amp; <strong>CCPI 2027</strong>, PM Modi's <strong>Manila (ASEAN/EAS)</strong> &amp; Nepal PM <strong>Balendra Shah</strong> visits, <strong>India–New Zealand FTA</strong>, 26th RBI Governor <strong>Sanjay Malhotra</strong>, <strong>77th Constitution Day</strong> &amp; <strong>53rd CJI Justice Surya Kant</strong>, <strong>National Milk Day &amp; Gopal Ratna Awards</strong>, <strong>57th IFFI Goa</strong>, <strong>World Chess Championship 2026</strong> &amp; <strong>Syed Modi 2026</strong>.\n  </p>\n\n  <h4 style=\"color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;\">1. Joint Military Exercises, Naval Acquisitions &amp; Armed Forces Milestones</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>5th Pan-India Coastal Defence Exercise 'Sea Vigil-26' (Nov 11–19):</strong> Coordinated by the <strong>Indian Navy</strong> across India's entire coastline and EEZ in two stages — <strong>CDSRE phase (Nov 11–17)</strong> and <strong>Sea Phase (Nov 18–19)</strong> — involving Coast Guard, Marine Police, Customs, and Port Authorities as a precursor to <strong>TROPEX</strong>.</li>\n    <li><strong>12th Exercise MITRA SHAKTI 2026 (Nov 13–26 — Maduru Oya, Sri Lanka):</strong> 170-member Indian contingent led by the <strong>Rajputana Rifles</strong> + <strong>IAF</strong> conducting UN Chapter VII semi-urban counter-terrorism drills with Sri Lankan forces.</li>\n    <li><strong>6th Exercise HARIMAU SHAKTI 2026 (Nov 19–30 — Ipoh, Malaysia):</strong> 120 soldiers each from India and Malaysia rehearsing jungle/semi-urban counter-terror tactics with <strong>UAS, Counter-UAS (C-UAS), Manned-Unmanned Teaming (MUM-T)</strong>, and Counter-IED.</li>\n    <li><strong>Inaugural India–Myanmar Tri-Services HADR Exercise 'RAHAT MITRA' (Chennai):</strong> First bilateral Tri-Services disaster-relief drill between India and Myanmar across land, sea, and air domains; <strong>INS Sahyadri</strong> also joined <strong>Exercise Malabar 2026</strong> at Yokosuka, Japan.</li>\n    <li><strong>MoD ₹53,866.50 Cr Next-Generation Corvettes &amp; ₹1,976.40 Cr Barak Upgrade (Nov 18):</strong> Contracts split between <strong>GRSE Kolkata (5 NGCs)</strong> and <strong>GSL Goa (3 NGCs)</strong>; <strong>IAI (Israel)</strong> contracted on Nov 18 for Barak Point Defence Missile System upgrades; <strong>Draft DAP 2026</strong> raises <em>Buy (Indian-IDDM)</em> content to <strong>60%</strong>.</li>\n    <li><strong>INA Ezhimala POP (Nov 28), 151st NDA POP &amp; DIAT Pune Convocation (Nov 29):</strong> President Droupadi Murmu reviewed 427 trainees (69 women, 18 foreign) at INA Ezhimala; RM Rajnath Singh reviewed NDA Khadakwasla's 151st Course, addressed <strong>DIAT Pune's 15th Convocation</strong> &amp; <strong>66th NDC Valedictory (Nov 26)</strong>; <strong>INS Chilka</strong> passed out 3,300+ Agniveers/Naviks (Nov 13); women officers in Armed Forces crossed <strong>11,000</strong>.</li>\n    <li><strong>DRDO LRLACM (Nov 12) &amp; Pralay (Nov 5) Flight Tests:</strong> Maiden flight-test of <strong>1,000+ km Long Range Land Attack Cruise Missile (LRLACM)</strong> from ITR Chandipur (ADE Bengaluru + BDL + BEL; ground &amp; naval UVLM launch) and user-evaluation flight test of <strong>Pralay</strong> quasi-ballistic missile from Dr. APJ Abdul Kalam Island.</li>\n    <li><strong>Tri-Service Exercises 'POORVI PRAHAR' (Nov 10–18) &amp; 'ANTARIKSHA ABHYAS – 2026' (Nov 11–13):</strong> Eastern Command high-altitude Arunachal LAC exercise integrating Navy P-8I &amp; IAF Prachand/Rafale; India's 1st Tri-Service military space exercise by <strong>Defence Space Agency (DSA, HQ IDS)</strong>.</li>\n    <li><strong>Early-November Bilateral Exercises &amp; Indigenisation:</strong> <strong>15th Vajra Prahar</strong> (Idaho, USA), <strong>9th Garud Shakti</strong> (Jakarta, Indonesia), <strong>5th VINBAX</strong> (first Bi-Service Army+IAF format at Ambala), <strong>5th AUSTRAHIND 2026</strong> (Oct 19–Nov 1, Thiruvananthapuram, Kerala), <strong>Mountain Guardian 2026</strong> (India–UAE at Chaubattia, Uttarakhand), <strong>3rd MAHASAGAR</strong> (10 IOR nations), <strong>550 'ASMI' 9&times;19mm</strong> pistols (Northern Command), <strong>Air Marshal Inderpal Singh Walia</strong> as <strong>52nd VCAS</strong>, and <strong>AFCAT 01/2027 Notification</strong>.</li>\n  </ul>\n\n  <h4 style=\"color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;\">2. Climate Summits, Space, Science &amp; Disaster Management</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>UNFCCC COP31 Concludes in Antalya, Türkiye (Nov 9–22, 2026):</strong> Ended without an overarching cover consensus amid fossil-fuel phase-out and finance disputes while advancing Just Transition &amp; electrification tracks. India advocated <strong>Big Cat Conservation</strong> as climate mitigation and a country-specific Just Transition Mechanism; <strong>CCPI 2027</strong> ranked India <strong>28th</strong>.</li>\n    <li><strong>ISRO GSLV-F18 / NVS-03, Hab-1 Analog Mission &amp; ESA Proba-3:</strong> GSLV-F18 deployed NavIC satellite <strong>NVS-03</strong> (Oct 30) alongside ISRO's plan for 4 launch pads by 2029; ISRO HSFC launched India's 1st Analog Space Mission <strong>'Hab-1'</strong> in <strong>Leh, Ladakh</strong>; ESA's twin solar mission <strong>Proba-3</strong> arrived at Sriharikota; Japan launched <strong>LignoSat</strong> (wooden satellite).</li>\n    <li><strong>Cyclone 'Akvan' &amp; Public Health Milestones:</strong> Cyclone <em>Akvan</em> made landfall near <strong>Gopalpur, Odisha</strong> triggering rapid coastal evacuations; India crossed <strong>1 crore HPV vaccination doses</strong> and developed its first indigenous <strong>H5N1 bird flu vaccine</strong>.</li>\n    <li><strong>7th ISA Assembly (New Delhi, Nov 3–6):</strong> <strong>Ashish Khanna</strong> elected 3rd Director General of the International Solar Alliance (HQ: Gurugram).</li>\n  </ul>\n\n  <h4 style=\"color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;\">3. Diplomacy, Economy, Polity &amp; Governance</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>PM Modi Visits Manila (Nov 16–17), Hosts Nepal PM Balendra Shah (Nov 22–23) &amp; 25th IORA (New Delhi):</strong> Proposed ASEAN tourist e-Visa fee waiver in Manila; unveiled 10-pillar Joint Vision &amp; <strong>₹15,000 crore package</strong> with Nepal PM Balendra Shah; hosted <strong>25th IORA Council of Ministers</strong> advancing MAHASAGAR.</li>\n    <li><strong>India's 2026 Trade Deals &amp; FTAs + 26th RBI Governor Sanjay Malhotra:</strong> <strong>India–UK CETA</strong> (in force July 15, 2026), <strong>India–Oman CEPA</strong> (in force June 1, 2026), <strong>India–EU FTA</strong> (negotiations concluded Jan 27, 2026; legal scrubbing), <strong>India–New Zealand FTA</strong> (post-study work rights Nov 16), and <strong>India–Chile CEPA</strong> upgrade talks. 26th RBI Governor <strong>Sanjay Malhotra</strong> maintained repo rate at 5.25% and projected $685B AI value for MSMEs.</li>\n    <li><strong>77th Constitution Day / Samvidhan Diwas (Nov 26) &amp; 53rd CJI Justice Surya Kant:</strong> Celebrated under theme <em>\"The Constitution @77: Dr. B.R. Ambedkar's Constitutional Vision and the Future of Indian Democracy\"</em> with Preamble readings in <strong>23 languages</strong>; <strong>53rd CJI Justice Surya Kant</strong> highlighted Supreme Court tech upgrades and broader access to justice.</li>\n    <li><strong>Major Nov 2026 SC Verdicts &amp; Schemes:</strong> 9-Judge Bench on <strong>Article 39(b)</strong> (8:1, <em>Property Owners Association</em>); 7-Judge Bench on <strong>AMU Article 30(1)</strong> (4:3, overruling <em>Azeez Basha</em>); <strong>Article 142</strong> pan-India anti-bulldozer guidelines (15-day notice); <strong>LMV licence</strong> up to 7,500 kg; <strong>PM-Vidyalaxmi Scheme</strong> (₹3,600 Cr, 75% guarantee up to ₹7.5L).</li>\n    <li><strong>Key Appointments:</strong> <strong>Karthik Muralidharan</strong> appointed Chief Economist of the <strong>Asian Development Bank (ADB, Manila)</strong>; <strong>Dr. Sharan Kumar Limbale</strong> elected President of the <strong>100th Marathi Sahitya Sammelan</strong>.</li>\n  </ul>\n\n  <h4 style=\"color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;\">4. Awards, Sports, Culture &amp; Complete November Important Days</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>57th IFFI Goa (Nov 20–28), Booker Prize 2026, Miss Universe 2026 &amp; Indira Gandhi Peace Prize:</strong> Portuguese-French film <em><strong>Aquí</strong></em> (dir. <strong>Tiago Guedes</strong>) won the <strong>Golden Peacock</strong> at 57th IFFI; <strong>M. John Harrison</strong> won the <strong>Booker Prize 2026</strong> for <em>The End of Everything</em>; <strong>Anant Nag</strong> named for Dadasaheb Phalke Award; <strong>Jennifer Barreto</strong> (Puerto Rico) won <strong>75th Miss Universe 2026</strong>; <strong>Graça Machel</strong> selected for the <strong>Indira Gandhi Prize for Peace, Disarmament and Development</strong>.</li>\n    <li><strong>Sports Highlights (Aug–Nov 2026):</strong> Defending World Champion <strong>D. Gukesh</strong> vs Uzbekistan's <strong>Javokhir Sindarov</strong> in <strong>FIDE World Chess Championship 2026 (Geneva)</strong>; <strong>46th Chess Olympiad (Samarkand)</strong> — India Open Silver, Women's Bronze &amp; Nona Gaprindashvili Cup; <strong>20th Asian Games (Aichi-Nagoya)</strong> — India 4th with <strong>85 medals (21G, 27S, 37B)</strong>; <strong>Ballon d'Or 2026</strong> — Harry Kane &amp; Alexia Putellas; <strong>US Open 2026</strong> — Alexander Zverev &amp; Elena Rybakina; <strong>Syed Modi Super 300 (Lucknow, Nov 24–29)</strong>; <strong>100th Fit India Sundays on Cycle (Nov 29)</strong>; <strong>Pankaj Advani</strong> (28th World Billiards title).</li>\n    <li><strong>Important Days (Nov 1–29):</strong> <strong>Nov 5</strong> World Tsunami Day; <strong>Nov 7</strong> National Cancer Awareness Day (<em>NexCAR19</em>) &amp; Sir C.V. Raman Jayanti; <strong>Nov 9</strong> National Legal Services Day &amp; Uttarakhand Day; <strong>Nov 11</strong> National Education Day (Maulana Azad); <strong>Nov 12</strong> Public Service Broadcasting Day; <strong>Nov 14</strong> Children's Day &amp; World Diabetes Day; <strong>Nov 15</strong> <strong>Janjatiya Gaurav Divas</strong> (151st Birsa Munda Jayanti, PM-JANMAN/DAJGUA) &amp; Jharkhand Day; <strong>Nov 16</strong> <strong>National Press Day</strong> (PCI: <em>\"Journalism: Populist or Responsible\"</em>); <strong>Nov 19</strong> <strong>World Toilet Day</strong> (<em>\"Safe toilets. Equal futures.\"</em> / India <strong>SSGB</strong> campaign); <strong>Nov 26</strong> <strong>77th Constitution Day</strong> &amp; <strong>National Milk Day</strong> (Dr. Verghese Kurien / <strong>National Gopal Ratna Awards 2026</strong> in Patna); <strong>Nov 29</strong> Bhupen Hazarika Birth Centenary Closing (New Delhi) &amp; 100th Fit India Cycle.</li>\n  </ul>\n</div>"
+            "notes": "<div class=\"revision-card\" style=\"background: rgba(20,20,30,0.4); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px; margin-bottom: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.25);\">\n  <div style=\"display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:12px; margin-bottom:16px;\">\n    <h3 style=\"color: #4ade80; margin:0; font-weight: 700; font-size:1.3rem;\">Tactical Sitrep: November 2026 Master Current Affairs Capsule</h3>\n    <span style=\"background:rgba(148,163,184,0.15); color:#cbd5e1; border:1px solid rgba(148,163,184,0.4); border-radius:4px; padding:3px 8px; font-size:0.75rem; font-weight:600;\">NOV 2026 — THROUGH NOV 29</span>\n  </div>\n\n  <p style=\"color:#e2e8f0; line-height:1.6;\">\n    November 2026 (updated through <strong>November 29, 2026</strong>) covers major military exercises (<strong>Sea Vigil-26</strong>, <strong>Mitra Shakti 2026</strong> in Sri Lanka, <strong>Harimau Shakti 2026</strong> in Malaysia, <strong>Poorvi Prahar</strong>, <strong>Antariksha Abhyas 2026</strong>, <strong>Rahat Mitra</strong>, <strong>Malabar 2026</strong>, <strong>Vajra Prahar</strong>, <strong>Garud Shakti</strong>, <strong>VINBAX</strong>, <strong>AUSTRAHIND</strong>), landmark naval contracts (<strong>₹53,866.50 Cr for 8 Next-Generation Corvettes</strong> &amp; <strong>₹1,976.40 Cr Barak Upgrade</strong>, Draft DAP 2026), DRDO <strong>LRLACM</strong> &amp; <strong>Pralay</strong> tests, President Murmu's <strong>INA Ezhimala POP</strong> &amp; RM's <strong>151st NDA POP / DIAT Pune</strong> convocation, <strong>UNFCCC COP31</strong> (Antalya, Türkiye) &amp; <strong>CCPI 2027</strong>, PM Modi's <strong>Manila (ASEAN/EAS)</strong> &amp; Nepal PM <strong>Balendra Shah</strong> visits, <strong>India–New Zealand FTA</strong>, 26th RBI Governor <strong>Sanjay Malhotra</strong>, <strong>77th Constitution Day</strong> &amp; <strong>53rd CJI Justice Surya Kant</strong>, <strong>National Milk Day &amp; Gopal Ratna Awards</strong>, <strong>57th IFFI Goa</strong>, <strong>World Chess Championship 2026</strong> &amp; <strong>Syed Modi 2026</strong>.\n  </p>\n\n  <h4 style=\"color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;\">1. Joint Military Exercises, Naval Acquisitions &amp; Armed Forces Milestones</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>5th Pan-India Coastal Defence Exercise 'Sea Vigil-26' (Nov 11–19):</strong> Coordinated by the <strong>Indian Navy</strong> across India's entire coastline and EEZ in two stages — <strong>CDSRE phase (Nov 11–17)</strong> and <strong>Sea Phase (Nov 18–19)</strong> — involving Coast Guard, Marine Police, Customs, and Port Authorities as a precursor to <strong>TROPEX</strong>.</li>\n    <li><strong>12th Exercise MITRA SHAKTI 2026 (Nov 13–26 — Maduru Oya, Sri Lanka):</strong> 170-member Indian contingent led by the <strong>Rajputana Rifles</strong> + <strong>IAF</strong> conducting UN Chapter VII semi-urban counter-terrorism drills with Sri Lankan forces.</li>\n    <li><strong>6th Exercise HARIMAU SHAKTI 2026 (Nov 19–30 — Ipoh, Malaysia):</strong> 120 soldiers each from India and Malaysia rehearsing jungle/semi-urban counter-terror tactics with <strong>UAS, Counter-UAS (C-UAS), Manned-Unmanned Teaming (MUM-T)</strong>, and Counter-IED.</li>\n    <li><strong>Inaugural India–Myanmar Tri-Services HADR Exercise 'RAHAT MITRA' (Chennai):</strong> First bilateral Tri-Services disaster-relief drill between India and Myanmar across land, sea, and air domains; <strong>INS Sahyadri</strong> also joined <strong>Exercise Malabar 2026</strong> at Yokosuka, Japan.</li>\n    <li><strong>MoD ₹53,866.50 Cr Next-Generation Corvettes &amp; ₹1,976.40 Cr Barak Upgrade (Nov 18):</strong> Contracts split between <strong>GRSE Kolkata (5 NGCs)</strong> and <strong>GSL Goa (3 NGCs)</strong>; <strong>IAI (Israel)</strong> contracted on Nov 18 for Barak Point Defence Missile System upgrades; <strong>Draft DAP 2026</strong> raises <em>Buy (Indian-IDDM)</em> content to <strong>60%</strong>.</li>\n    <li><strong>INA Ezhimala POP (Nov 28), 151st NDA POP &amp; DIAT Pune Convocation (Nov 29):</strong> President Droupadi Murmu reviewed 427 trainees (69 women, 18 foreign) at INA Ezhimala; RM Rajnath Singh reviewed NDA Khadakwasla's 151st Course, addressed <strong>DIAT Pune's 15th Convocation</strong> &amp; <strong>66th NDC Valedictory (Nov 26)</strong>; <strong>INS Chilka</strong> passed out 3,300+ Agniveers/Naviks (Nov 13); women officers in Armed Forces crossed <strong>11,000</strong>.</li>\n    <li><strong>DRDO LRLACM (Nov 12) &amp; Pralay (Nov 5) Flight Tests:</strong> Maiden flight-test of <strong>1,000+ km Long Range Land Attack Cruise Missile (LRLACM)</strong> from ITR Chandipur (ADE Bengaluru + BDL + BEL; ground &amp; naval UVLM launch) and user-evaluation flight test of <strong>Pralay</strong> quasi-ballistic missile from Dr. APJ Abdul Kalam Island.</li>\n    <li><strong>Tri-Service Exercises 'POORVI PRAHAR' (Nov 10–18) &amp; 'ANTARIKSHA ABHYAS – 2026' (Nov 11–13):</strong> Eastern Command high-altitude Arunachal LAC exercise integrating Navy P-8I &amp; IAF Prachand/Rafale; India's 1st Tri-Service military space exercise by <strong>Defence Space Agency (DSA, HQ IDS)</strong>.</li>\n    <li><strong>Early-November Bilateral Exercises &amp; Indigenisation:</strong> <strong>15th Vajra Prahar</strong> (Idaho, USA), <strong>9th Garud Shakti</strong> (Jakarta, Indonesia), <strong>5th VINBAX</strong> (first Bi-Service Army+IAF format at Ambala), <strong>5th AUSTRAHIND 2026</strong> (Oct 19–Nov 1, Thiruvananthapuram, Kerala), <strong>Mountain Guardian 2026</strong> (India–UAE at Chaubattia, Uttarakhand), <strong>3rd MAHASAGAR</strong> (10 IOR nations), <strong>550 'ASMI' 9&times;19mm</strong> pistols (Northern Command), <strong>Air Marshal Inderpal Singh Walia</strong> as <strong>52nd VCAS</strong>, and <strong>AFCAT 01/2027 Notification</strong>.</li>\n  </ul>\n\n  <h4 style=\"color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;\">2. Climate Summits, Space, Science &amp; Disaster Management</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>UNFCCC COP31 Concludes in Antalya, Türkiye (Nov 9–22, 2026):</strong> Ended without an overarching cover consensus amid fossil-fuel phase-out and finance disputes while advancing Just Transition &amp; electrification tracks. India advocated <strong>Big Cat Conservation</strong> as climate mitigation and a country-specific Just Transition Mechanism; <strong>CCPI 2027</strong> ranked India <strong>28th</strong>.</li>\n    <li><strong>ISRO GSLV-F18 / NVS-03, Hab-1 Analog Mission &amp; ESA Proba-3:</strong> GSLV-F18 deployed NavIC satellite <strong>NVS-03</strong> (Oct 30) alongside ISRO's plan for 4 launch pads by 2029; ISRO HSFC launched India's 1st Analog Space Mission <strong>'Hab-1'</strong> in <strong>Leh, Ladakh</strong>; ESA's twin solar mission <strong>Proba-3</strong> arrived at Sriharikota; Japan launched <strong>LignoSat</strong> (wooden satellite).</li>\n    <li><strong>Cyclone 'Akvan' &amp; Public Health Milestones:</strong> Cyclone <em>Akvan</em> made landfall near <strong>Gopalpur, Odisha</strong> triggering rapid coastal evacuations; India crossed <strong>1 crore HPV vaccination doses</strong> and developed its first indigenous <strong>H5N1 bird flu vaccine</strong>.</li>\n    <li><strong>7th ISA Assembly (New Delhi, Nov 3–6):</strong> <strong>Ashish Khanna</strong> elected 3rd Director General of the International Solar Alliance (HQ: Gurugram).</li>\n  </ul>\n\n  <h4 style=\"color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;\">3. Diplomacy, Economy, Polity &amp; Governance</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>PM Modi Visits Manila (Nov 16–17), Hosts Nepal PM Balendra Shah (Nov 22–23) &amp; 25th IORA (New Delhi):</strong> Proposed ASEAN tourist e-Visa fee waiver in Manila; unveiled 10-pillar Joint Vision &amp; <strong>₹15,000 crore package</strong> with Nepal PM Balendra Shah; hosted <strong>25th IORA Council of Ministers</strong> advancing MAHASAGAR.</li>\n    <li><strong>India's 2026 Trade Deals &amp; FTAs + 26th RBI Governor Sanjay Malhotra:</strong> <strong>India–UK CETA</strong> (in force July 15, 2026), <strong>India–Oman CEPA</strong> (in force June 1, 2026), <strong>India–EU FTA</strong> (negotiations concluded Jan 27, 2026; legal scrubbing), <strong>India–New Zealand FTA</strong> (post-study work rights Nov 16), and <strong>India–Chile CEPA</strong> upgrade talks. 26th RBI Governor <strong>Sanjay Malhotra</strong> maintained repo rate at 5.25% and projected $685B AI value for MSMEs.</li>\n    <li><strong>77th Constitution Day / Samvidhan Diwas (Nov 26) &amp; 53rd CJI Justice Surya Kant:</strong> Celebrated under theme <em>\"The Constitution @77: Dr. B.R. Ambedkar's Constitutional Vision and the Future of Indian Democracy\"</em> with Preamble readings in <strong>23 languages</strong>; <strong>53rd CJI Justice Surya Kant</strong> highlighted Supreme Court tech upgrades and broader access to justice.</li>\n    <li><strong>Major Nov 2026 SC Verdicts &amp; Schemes:</strong> 9-Judge Bench on <strong>Article 39(b)</strong> (8:1, <em>Property Owners Association</em>); 7-Judge Bench on <strong>AMU Article 30(1)</strong> (4:3, overruling <em>Azeez Basha</em>); <strong>Article 142</strong> pan-India anti-bulldozer guidelines (15-day notice); <strong>LMV licence</strong> up to 7,500 kg; <strong>PM-Vidyalaxmi Scheme</strong> (₹3,600 Cr, 75% guarantee up to ₹7.5L).</li>\n    <li><strong>Key Appointments:</strong> <strong>Karthik Muralidharan</strong> appointed Chief Economist of the <strong>Asian Development Bank (ADB, Manila)</strong>; <strong>Dr. Sharan Kumar Limbale</strong> elected President of the <strong>100th Marathi Sahitya Sammelan</strong>.</li>\n  </ul>\n\n  <h4 style=\"color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;\">4. Awards, Sports, Culture &amp; Complete November Important Days</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>57th IFFI Goa (Nov 20–28), Booker Prize 2026, Miss Universe 2026 &amp; Indira Gandhi Peace Prize:</strong> Portuguese-French film <em><strong>Aquí</strong></em> (dir. <strong>Tiago Guedes</strong>) won the <strong>Golden Peacock</strong> at 57th IFFI; <strong>M. John Harrison</strong> won the <strong>Booker Prize 2026</strong> for <em>The End of Everything</em>; <strong>Anant Nag</strong> named for Dadasaheb Phalke Award; <strong>Jennifer Barreto</strong> (Puerto Rico) won <strong>75th Miss Universe 2026</strong>; <strong>Graça Machel</strong> selected for the <strong>Indira Gandhi Prize for Peace, Disarmament and Development</strong>.</li>\n    <li><strong>Sports Highlights (Aug–Nov 2026):</strong> Defending World Champion <strong>D. Gukesh</strong> vs Uzbekistan's <strong>Javokhir Sindarov</strong> in <strong>FIDE World Chess Championship 2026 (Geneva)</strong>; <strong>46th Chess Olympiad (Samarkand)</strong> — India Open Silver, Women's Bronze &amp; Nona Gaprindashvili Cup; <strong>20th Asian Games (Aichi-Nagoya)</strong> — India 4th with <strong>85 medals (21G, 27S, 37B)</strong>; <strong>Ballon d'Or 2026</strong> — Harry Kane &amp; Alexia Putellas; <strong>US Open 2026</strong> — Alexander Zverev &amp; Elena Rybakina; <strong>Syed Modi Super 300 (Lucknow, Nov 24–29)</strong>; <strong>100th Fit India Sundays on Cycle (Nov 29)</strong>; <strong>Pankaj Advani</strong> (28th World Billiards title).</li>\n    <li><strong>Important Days (Nov 1–29):</strong> <strong>Nov 5</strong> World Tsunami Day; <strong>Nov 7</strong> National Cancer Awareness Day (<em>NexCAR19</em>) &amp; Sir C.V. Raman Jayanti; <strong>Nov 9</strong> National Legal Services Day &amp; Uttarakhand Day; <strong>Nov 11</strong> National Education Day (Maulana Azad); <strong>Nov 12</strong> Public Service Broadcasting Day; <strong>Nov 14</strong> Children's Day &amp; World Diabetes Day; <strong>Nov 15</strong> <strong>Janjatiya Gaurav Divas</strong> (151st Birsa Munda Jayanti, PM-JANMAN/DAJGUA) &amp; Jharkhand Day; <strong>Nov 16</strong> <strong>National Press Day</strong> (PCI: <em>\"Journalism: Populist or Responsible\"</em>); <strong>Nov 19</strong> <strong>World Toilet Day</strong> (<em>\"Safe toilets. Equal futures.\"</em> / India <strong>SSGB</strong> campaign); <strong>Nov 26</strong> <strong>77th Constitution Day</strong> &amp; <strong>National Milk Day</strong> (Dr. Verghese Kurien / <strong>National Gopal Ratna Awards 2026</strong> in Patna); <strong>Nov 29</strong> Bhupen Hazarika Birth Centenary Closing (New Delhi) &amp; 100th Fit India Cycle.</li>\n  </ul>\n</div>"
           }
         ]
       },

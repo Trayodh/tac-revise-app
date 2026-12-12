@@ -1316,6 +1316,111 @@ let MILITARY_EXERCISES_LIVE = {
         ]
       }
     }
+  ],
+  "December 2026": [
+    {
+      "tier": 1,
+      "year": 2026,
+      "date": "November 25 – December 8, 2026",
+      "exercise_name": "Surya Kiran",
+      "edition": "20th (XX) Edition",
+      "type": "Bilateral Army Exercise",
+      "participant_nations": [
+        "India",
+        "Nepal"
+      ],
+      "exercise_domain": [
+        "Army",
+        "HADR"
+      ],
+      "location": "Nepal Army Battle School, Saljhandi, Nepal",
+      "strategic_significance": "20th edition strengthening bilateral interoperability between the Indian Army and Nepali Army in counter-insurgency, counter-terrorism, jungle warfare, and Humanitarian Assistance and Disaster Relief (HADR).",
+      "exam_importance": "Top-tier CDS/NDA question: 20th edition of India–Nepal Exercise Surya Kiran concluded Dec 8, 2026 at Saljhandi, Nepal.",
+      "units_and_hardware": {
+        "India": [
+          "Indian Army Infantry Battalion Contingent"
+        ],
+        "Nepal": [
+          "Nepali Army Contingent"
+        ]
+      }
+    },
+    {
+      "tier": 1,
+      "year": 2026,
+      "date": "December 2026",
+      "exercise_name": "Ex Dweep Shakti 2026",
+      "edition": "2026 Joint Edition",
+      "type": "Tri-Service Multi-Domain Exercise",
+      "participant_nations": [
+        "India"
+      ],
+      "exercise_domain": [
+        "Army",
+        "Navy",
+        "Air",
+        "Tri-Service"
+      ],
+      "location": "Andaman & Nicobar Islands (Andaman & Nicobar Command)",
+      "strategic_significance": "Comprehensive multi-domain joint warfighting exercise executed by India's only operational Tri-Service Theatre Command (ANC) validating amphibious, air, and maritime deterrence near the Malacca Strait.",
+      "exam_importance": "High-yield CDS/NDA question on Andaman & Nicobar Command (ANC) integrated theatre operations.",
+      "units_and_hardware": {
+        "India": [
+          "Andaman & Nicobar Command (ANC)",
+          "Army, Navy, Air Force & Coast Guard Component Units"
+        ]
+      }
+    },
+    {
+      "tier": 1,
+      "year": 2026,
+      "date": "December 2026",
+      "exercise_name": "Operation Urja Suraksha",
+      "edition": "Active Maritime Escort Operation",
+      "type": "Naval Maritime Security Operation",
+      "participant_nations": [
+        "India"
+      ],
+      "exercise_domain": [
+        "Navy",
+        "Maritime Security"
+      ],
+      "location": "Western Arabian Sea & Strait of Hormuz",
+      "strategic_significance": "Highlighted during the 55th Navy Day (Dec 4, 2026): Indian Navy deployed ~20 warships to escort energy tankers and safeguard India's critical maritime trade routes amid regional volatility.",
+      "exam_importance": "Key Maritime Operations question alongside Operation Sankalp.",
+      "units_and_hardware": {
+        "India": [
+          "~20 Indian Navy Surface Warships & Maritime Reconnaissance Assets"
+        ]
+      }
+    },
+    {
+      "tier": 1,
+      "year": 2026,
+      "date": "December 2–9, 2026",
+      "exercise_name": "DAC ₹1.10L Cr AoN & HAL ₹650 Cr ICG Dornier EO/IR Upgrade",
+      "edition": "MoD December 2026 Procurements",
+      "type": "Procurement",
+      "participant_nations": [
+        "India"
+      ],
+      "exercise_domain": [
+        "Army",
+        "Navy",
+        "Air",
+        "Coast Guard"
+      ],
+      "location": "Ministry of Defence / HAL / Indian Coast Guard",
+      "strategic_significance": "DAC cleared ₹1.10 lakh crore capital acquisition proposals (~98% indigenous) on Dec 2; MoD signed a ₹650 crore contract with HAL (Dec 9) under Buy (Indian) to install upgraded EO/IR systems on 32 ICG Dornier aircraft.",
+      "exam_importance": "High-yield Defence Indigenisation & Acquisitions question.",
+      "units_and_hardware": {
+        "India": [
+          "Hindustan Aeronautics Limited (HAL)",
+          "32 ICG Dornier-228 Maritime Patrol Aircraft",
+          "Tri-Service Capital Acquisitions (98% Domestic)"
+        ]
+      }
+    }
   ]
 };
 

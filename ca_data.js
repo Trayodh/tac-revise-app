@@ -3,13 +3,31 @@
 // =============================================================================
 window.CA_META = {
   "examCycle": "CDS 1/NDA 1 2027 & AFCAT 1 2027",
-  "lastRefreshed": "November 29, 2026",
+  "lastRefreshed": "December 12, 2026",
   "coverageFrom": "August 2026",
   "coverageTo": "April 2027",
   "cycleNote": "CDS/NDA Cycle: Sep 2026 — Apr 2027 | AFCAT Cycle: Aug 2026 — Jan 2027"
 };
 
 window.CA_VISITS_DATA = [
+  {
+    "visit": "PM Narendra Modi's State Visit to Prague, Czech Republic (Strategic Partnership)",
+    "period": "December 10, 2026",
+    "purpose": "PM Narendra Modi visited Prague to elevate India–Czech Republic diplomatic ties to a full Strategic Partnership.",
+    "deals": "Signed 7 bilateral pacts spanning heavy engineering, defence-industrial manufacturing, clean energy, technology, and EU–India market connectivity."
+  },
+  {
+    "visit": "Canada's New Foreign Policy Framework ('Trusted Partner'), 5th India–Tanzania JDCC & Kimberley Process Plenary",
+    "period": "December 2–10, 2026",
+    "purpose": "Canada named India a 'trusted partner' in its first major foreign policy framework in 20+ years; Jaipur hosted the 5th India–Tanzania JDCC (Dec 3); New Delhi hosted the Kimberley Process Plenary.",
+    "deals": "Strengthened bilateral defence-industrial ties with Tanzania and Bhutan (Royal Bhutan Army COO visit Dec 4), and handed over the 2027 Kimberley Process Chair to Ghana at Bharat Mandapam."
+  },
+  {
+    "visit": "20th India–Nepal Exercise Surya Kiran (Saljhandi) & ANC Ex Dweep Shakti 2026",
+    "period": "November 25 – December 8, 2026",
+    "purpose": "20th edition of bilateral Army exercise Surya Kiran concluded in Saljhandi, Nepal (Dec 8), alongside Andaman & Nicobar Command's multi-domain Ex Dweep Shakti 2026 (Dec 2).",
+    "deals": "Enhanced India–Nepal counter-terrorism, jungle warfare, and HADR interoperability; validated India's only operational Tri-Service Theatre Command near the Malacca Strait alongside Navy Day's Operation Urja Suraksha."
+  },
   {
     "visit": "25th IORA Council of Ministers Meeting (New Delhi) — PM Modi & EAM Jaishankar",
     "period": "Late November 2026",
@@ -67,6 +85,14 @@ window.CA_VISITS_DATA = [
 ];
 
 window.CA_AWARDS_DATA = [
+  {
+    "awardName": "TIME Person of the Year 2026",
+    "categoryOfWork": "Artificial Intelligence & Global Technology Leadership",
+    "workName": "Recognized for leading frontier AI development, safety governance, and navigating a transformative technological epoch as CEO of Anthropic",
+    "recipient": "Dario Amodei",
+    "recipientCountry": "United States",
+    "givingCountry": "United States (TIME Magazine, December 2026)"
+  },
   {
     "awardName": "Golden Peacock Award — 57th IFFI Goa 2026",
     "categoryOfWork": "International Cinema (Best Film)",
@@ -640,16 +666,66 @@ window.CA_DATES_DATA = [
     "name": "100th Fit India Sundays on Cycle & Bhupen Hazarika Centenary Closing",
     "theme": "Nasha Mukt Yuva for Viksit Bharat",
     "significance": "Nationwide 100th Fit India Sundays on Cycle milestone alongside closing ceremony of Bharat Ratna Dr. Bhupen Hazarika's birth centenary celebrations in New Delhi."
+  },
+  {
+    "date": "Dec 1",
+    "name": "World AIDS Day & BSF Raising Day",
+    "theme": "Ending AIDS starts with access",
+    "significance": "Marks global solidarity against HIV/AIDS (WHO/UNAIDS 2030 target) and the raising of the Border Security Force (BSF) on 1 December 1965 ('Duty Unto Death')."
+  },
+  {
+    "date": "Dec 2",
+    "name": "National Pollution Control Day & Int. Day for Abolition of Slavery",
+    "theme": "Clean Air, Zero Industrial Hazards",
+    "significance": "Commemorates victims of the 1984 Bhopal Gas Tragedy (Methyl Isocyanate leak at Union Carbide on the night of Dec 2–3, 1984)."
+  },
+  {
+    "date": "Dec 4",
+    "name": "55th Indian Navy Day",
+    "theme": "Surakshit Sagar, Samriddh Bharat (Safe Seas, Prosperous India)",
+    "significance": "Honours Operation Trident (1971 Karachi missile-boat raid); 2026 demonstration hosted at Ernakulam Wharf, Kochi with CNS Admiral Krishna Swaminathan."
+  },
+  {
+    "date": "Dec 5",
+    "name": "World Soil Day (FAO) & International Volunteer Day",
+    "theme": "Caring for Soils: Measure, Monitor, Manage",
+    "significance": "Observed by UN FAO (HQ Rome) alongside India's Soil Health Card Mission."
+  },
+  {
+    "date": "Dec 7",
+    "name": "Armed Forces Flag Day & Int. Civil Aviation Day",
+    "theme": "Honouring Heroes, Supporting Veterans (AFFDF)",
+    "significance": "Observed annually since 1949 across India to honour Armed Forces martyrs and collect contributions for the Armed Forces Flag Day Fund (Kendriya Sainik Board)."
+  },
+  {
+    "date": "Dec 10",
+    "name": "Human Rights Day & Nobel Prize Ceremony Day",
+    "theme": "Making Humanity Together (Building Our Shared Humanity)",
+    "significance": "Marks UNGA adoption of the Universal Declaration of Human Rights (UDHR, 1948) and Alfred Nobel's death anniversary (1896), when Nobel Prizes are presented in Oslo (Peace) and Stockholm."
   }
 ];
 
 window.CA_SPORTS_DATA = [
   {
-    "event": "FIDE World Chess Championship 2026 (Gukesh vs. Sindarov)",
-    "winner": "Defending World Champion D. Gukesh (India) vs Challenger Javokhir Sindarov (Uzbekistan) — Locked Level After First 4 Classical Games (Heading to Game 5 on Nov 29)",
-    "country": "India vs Uzbekistan",
+    "event": "FIDE World Chess Championship 2026 (Final Result)",
+    "winner": "Javokhir Sindarov (Uzbekistan, 21) defeated defending champion D. Gukesh (India) 7.5–5.5 (after Game 13) to become the 19th Undisputed World Chess Champion",
+    "country": "Uzbekistan (Champion) / India (Runner-up)",
     "placeHeld": "Geneva, Switzerland",
     "period": "November–December 2026"
+  },
+  {
+    "event": "IOA & Hockey India Presidential Elections (2026–2030 Term)",
+    "winner": "Gagan Narang Elected Unopposed as IOA President (1st Olympic medallist to head IOA, succeeding P.T. Usha); Dr. R.P. Singh Elected Hockey India President (48–2, succeeding Dilip Tirkey)",
+    "country": "India",
+    "placeHeld": "New Delhi, India",
+    "period": "December 5, 2026"
+  },
+  {
+    "event": "Guwahati Masters 2026 (BWF World Tour Super 100)",
+    "winner": "Women's Singles: Isharani Baruah (India, def. Tanvi Sharma); Men's Singles: Arnaud Merklé (France, def. Rounak Chouhan)",
+    "country": "India / France",
+    "placeHeld": "Sarusajai Sports Complex, Guwahati, Assam, India",
+    "period": "December 1–6, 2026"
   },
   {
     "event": "Syed Modi India International 2026 (BWF World Tour Super 300)",

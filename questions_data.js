@@ -139697,6 +139697,825 @@ const CBT_EXAMS_DATABASE = [
     ]
   },
   {
+    "id": "cds-ca-dec2026",
+    "exam": "CDS",
+    "subject": "Current Affairs",
+    "title": "CDS High-Yield Current Affairs (Dec 1–12, 2026 Sitrep)",
+    "duration": 25,
+    "rules": {
+      "correctMarks": 0.83,
+      "incorrectMarks": -0.27
+    },
+    "questions": [
+      {
+        "question": "What was the official theme of the 55th Indian Navy Day (December 4, 2026) celebrated at Ernakulam Wharf, Kochi, highlighting the Navy's 'Operation Urja Suraksha' energy-escort deployment?",
+        "options": [
+          "Combat Ready, Credible, Cohesive and Future Proof",
+          "Surakshit Sagar, Samriddh Bharat (Safe Seas, Prosperous India)",
+          "Vayam Rakshamah: Guardians of the Blue Economy",
+          "Maritime Synergy across the Indo-Pacific"
+        ],
+        "correct": 1,
+        "explanation": "The 55th Indian Navy Day (Dec 4, 2026, hosted at Kochi by CNS Admiral Krishna Swaminathan) carried the theme 'Surakshit Sagar, Samriddh Bharat' alongside ~20 warships deployed under Operation Urja Suraksha in the Western Arabian Sea and Strait of Hormuz.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "On December 9, 2026, the Ministry of Defence signed a ₹650 crore contract with Hindustan Aeronautics Limited (HAL) under the Buy (Indian) category for Electro Optical Infra-Red (EO/IR) upgrades on 32 Dornier aircraft belonging to which force?",
+        "options": [
+          "Indian Air Force",
+          "Indian Navy",
+          "Indian Coast Guard (ICG)",
+          "Border Security Force Air Wing"
+        ],
+        "correct": 2,
+        "explanation": "MoD signed a ₹650 crore Buy (Indian) contract with HAL on December 9, 2026 to install upgraded EO/IR systems on 32 Indian Coast Guard (ICG) Dornier maritime surveillance aircraft.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "Which of the following early-December 2026 Indian defence procurement and R&D milestones is/are accurate?\n1. The Defence Acquisition Council (DAC) cleared capital proposals worth ₹1.10 lakh crore on Dec 2, with ~98% earmarked for domestic industry.\n2. COAS General Dhiraj Seth (31st COAS) reviewed the Indian Army's Inno-Yoddha 2026-27 innovation display on Dec 11.\n3. Anadrone Systems broke ground on a ₹275 crore high-speed target drone manufacturing facility in Nellore, Andhra Pradesh.\nSelect the correct answer:",
+        "options": [
+          "1 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three statements are accurate: DAC's ₹1.10L Cr AoN (~98% indigenous, Dec 2), 31st COAS Gen. Dhiraj Seth reviewing Inno-Yoddha 2026-27 (Dec 11), and Anadrone Systems' ₹275 Cr Nellore target drone plant (Dec 10).",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "Who assumed charge as the Chairman of DRDO on December 2, 2026, and who became the first woman Indian Air Force (IAF) officer to command an operational flying unit in December 2026?",
+        "options": [
+          "Dr. Samir V. Kamat; Sqn Ldr Avani Chaturvedi",
+          "Dr. Jagannath Nayak; Wing Commander Khushboo Gupta",
+          "Dr. G. Satheesh Reddy; Wg Cdr Shaliza Dhami",
+          "Dr. Tessy Thomas; Flt Lt Mohana Singh"
+        ],
+        "correct": 1,
+        "explanation": "Dr. Jagannath Nayak (former DG, Missiles & Strategic Systems) assumed charge as Chairman, DRDO on Dec 2, 2026, while Wing Commander Khushboo Gupta became the first woman IAF officer to command an operational flying unit (frontline helicopter unit) on Dec 8, 2026.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "Which two military training/operational events took place in early December 2026 involving Nepal and the Andaman & Nicobar Islands respectively?",
+        "options": [
+          "20th Exercise Surya Kiran at Saljhandi, Nepal; Ex Dweep Shakti 2026 by the Andaman & Nicobar Command (ANC)",
+          "19th Exercise Surya Kiran at Pithoragarh; Exercise Sea Vigil-26",
+          "Exercise Dharma Guardian; Exercise Poorvi Prahar",
+          "Exercise Mitra Shakti; Exercise Jal Prahar"
+        ],
+        "correct": 0,
+        "explanation": "The 20th edition of India–Nepal Exercise Surya Kiran concluded Dec 8, 2026 at Saljhandi, Nepal (Nov 25–Dec 8), while the Tri-Service Andaman & Nicobar Command (ANC) executed Ex Dweep Shakti 2026.",
+        "topicId": "bilateral-exercises",
+        "exam": "CDS"
+      },
+      {
+        "question": "Consider the Constitution (132nd Amendment) Bill, 2026 (Delimitation Bill), which crossed the 14-of-28 state ratification mark on December 10, 2026:\n1. Because it alters state representation in Parliament, it required Special Majority in Parliament plus ratification by at least half of the State Legislatures under Article 368(2).\n2. It proposes expanding the Lok Sabha to 850 seats, increasing State Assembly strengths by ~50%, operationalizing 33% women's reservation, and freezing inter-state seat shares until 2051.\n3. Earlier freezes on Lok Sabha seat allocation were enacted by the 42nd and 84th Constitutional Amendment Acts.\nWhich of the statements given above are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three statements are correct under Articles 82 and 368(2) and India's delimitation history (42nd Amendment till 2001, 84th Amendment till 2026).",
+        "topicId": "ca-schemes",
+        "exam": "CDS"
+      },
+      {
+        "question": "At the 64th Monetary Policy Committee (MPC) meeting in December 2026 chaired by RBI Governor Sanjay Malhotra, the policy repo rate was raised by 50 basis points to what level, and what FY27 GDP growth rate did the RBI project?",
+        "options": [
+          "5.75% repo rate; 7.0% FY27 GDP",
+          "6.00% repo rate; 7.5% FY27 GDP",
+          "6.25% repo rate; 7.2% FY27 GDP",
+          "6.50% repo rate; 6.8% FY27 GDP"
+        ],
+        "correct": 1,
+        "explanation": "At the 64th MPC meeting (Dec 2–4, 2026), RBI raised the repo rate by 50 bps from 5.50% to 6.00% ('calibrated tightening') and lifted FY27 GDP growth forecast to 7.5% following a 7.9% Q2 print.",
+        "topicId": "ca-schemes",
+        "exam": "CDS"
+      },
+      {
+        "question": "Who serves as the Vice Chairperson of NITI Aayog who released the 10th edition of 'Trade Watch Quarterly' (Dec 10, 2026) and launched NITI Aayog's 'Quantum Risk Assessment Framework' (Dec 11, 2026)?",
+        "options": [
+          "Suman Bery",
+          "Dr. Ashok Kumar Lahiri",
+          "Dr. V.K. Saraswat",
+          "Prof. Ramesh Chand"
+        ],
+        "correct": 1,
+        "explanation": "NITI Aayog Vice Chairperson Dr. Ashok Kumar Lahiri released the 10th Trade Watch Quarterly on Dec 10 and launched the Quantum Risk Assessment Framework on Dec 11, 2026.",
+        "topicId": "ca-science-tech-space",
+        "exam": "CDS"
+      },
+      {
+        "question": "On December 10, 2026, Prime Minister Narendra Modi visited Prague to elevate bilateral ties to a full Strategic Partnership with 7 bilateral pacts with which European nation?",
+        "options": [
+          "Poland",
+          "Czech Republic",
+          "Slovakia",
+          "Austria"
+        ],
+        "correct": 1,
+        "explanation": "PM Narendra Modi visited Prague on December 10, 2026, elevating India–Czech Republic relations to a Strategic Partnership with 7 bilateral pacts.",
+        "topicId": "ca-relations",
+        "exam": "CDS"
+      },
+      {
+        "question": "At the Kimberley Process (KP) Plenary in New Delhi (Bharat Mandapam) in December 2026, India handed over the 2027 Kimberley Process Chairmanship to which African nation, and what commodity does the KPCS regulate?",
+        "options": [
+          "Botswana; Strategic rare earths",
+          "Ghana; Conflict ('blood') rough diamonds",
+          "South Africa; Gold bullion",
+          "Namibia; Uranium ore"
+        ],
+        "correct": 1,
+        "explanation": "India handed over the 2027 Chair of the Kimberley Process (which prevents trade in 'conflict diamonds' since 2003) to Ghana at Bharat Mandapam, New Delhi.",
+        "topicId": "ca-summits",
+        "exam": "CDS"
+      },
+      {
+        "question": "Which country designated India as a 'trusted partner' in its first major foreign policy framework in over two decades on December 10, 2026?",
+        "options": [
+          "Australia",
+          "Canada",
+          "Germany",
+          "United Kingdom"
+        ],
+        "correct": 1,
+        "explanation": "Canada designated India as a 'trusted partner' in its newly released foreign policy framework on December 10, 2026, signalling a diplomatic reset.",
+        "topicId": "ca-relations",
+        "exam": "CDS"
+      },
+      {
+        "question": "In December 2026, the Union Cabinet approved formal ratification of the UN High Seas Treaty (BBNJ Agreement). It operates as an implementing agreement under which parent international convention?",
+        "options": [
+          "UNFCCC (1992)",
+          "UNCLOS (1982)",
+          "MARPOL (1973)",
+          "Ramsar Convention (1971)"
+        ],
+        "correct": 1,
+        "explanation": "The BBNJ (Biodiversity Beyond National Jurisdiction) High Seas Treaty is an implementing agreement under the 1982 UN Convention on the Law of the Sea (UNCLOS).",
+        "topicId": "ca-summits",
+        "exam": "CDS"
+      },
+      {
+        "question": "In December 2026, scientists from the Zoological Survey of India (ZSI) discovered a new coral species in Lakshadweep. Which maritime channel separates Minicoy Island from the main Lakshadweep archipelago?",
+        "options": [
+          "Eight Degree Channel",
+          "Nine Degree Channel",
+          "Ten Degree Channel",
+          "Duncan Passage"
+        ],
+        "correct": 1,
+        "explanation": "The 9 Degree Channel separates Minicoy from the main Lakshadweep islands (whereas the 8 Degree Channel separates Minicoy from the Maldives, and the 10 Degree Channel separates Little Andaman from Car Nicobar).",
+        "topicId": "ca-science-tech-space",
+        "exam": "CDS"
+      },
+      {
+        "question": "ISRO achieved two major milestones reported in early December 2026: completing the IADT-02 Air Drop Test for Gaganyaan and bringing which indigenous 7-satellite navigation constellation to full operational status following NVS-03?",
+        "options": [
+          "GAGAN",
+          "NavIC (IRNSS)",
+          "Cartosat",
+          "RISAT"
+        ],
+        "correct": 1,
+        "explanation": "ISRO completed Gaganyaan's Integrated Air Drop Test (IADT-02) for crew module parachute validation and declared NavIC fully operational following integration of NVS-03.",
+        "topicId": "ca-science-tech-space",
+        "exam": "CDS"
+      },
+      {
+        "question": "Who was named TIME magazine's '2026 Person of the Year' in December 2026, coinciding with the December 10 Nobel Prize ceremonies in Stockholm and Oslo?",
+        "options": [
+          "Jensen Huang (NVIDIA)",
+          "Dario Amodei (CEO of Anthropic)",
+          "Sam Altman (OpenAI)",
+          "Demis Hassabis (Google DeepMind)"
+        ],
+        "correct": 1,
+        "explanation": "TIME magazine named Anthropic CEO Dario Amodei as its 2026 Person of the Year in December 2026.",
+        "topicId": "ca-awards",
+        "exam": "CDS"
+      },
+      {
+        "question": "Regarding the December 10 Nobel Prize Ceremonies, which Nobel Prize is traditionally presented in Oslo, Norway while all other Nobel Prizes are presented in Stockholm, Sweden?",
+        "options": [
+          "Nobel Prize in Literature",
+          "Nobel Peace Prize (2026 Laureate: Navanethem 'Navi' Pillay)",
+          "Nobel Memorial Prize in Economic Sciences",
+          "Nobel Prize in Physics"
+        ],
+        "correct": 1,
+        "explanation": "By Alfred Nobel's will, the Nobel Peace Prize (2026 Laureate: Navanethem 'Navi' Pillay) is presented in Oslo, Norway, while Physics, Chemistry, Medicine, Literature, and Economics are presented in Stockholm, Sweden on Dec 10.",
+        "topicId": "ca-awards",
+        "exam": "CDS"
+      },
+      {
+        "question": "In the 2026 FIDE World Chess Championship held in Geneva, Switzerland, who defeated India's defending champion D. Gukesh 7.5–5.5 (clinched after Game 13) to become the 19th undisputed World Chess Champion?",
+        "options": [
+          "Nodirbek Abdusattorov",
+          "Javokhir Sindarov (Uzbekistan)",
+          "Alireza Firouzja",
+          "Ian Nepomniachtchi"
+        ],
+        "correct": 1,
+        "explanation": "Uzbekistan's 21-year-old Grandmaster Javokhir Sindarov defeated D. Gukesh 7.5–5.5 after Game 13 in Geneva to become the 19th undisputed World Chess Champion.",
+        "topicId": "ca-sports",
+        "exam": "CDS"
+      },
+      {
+        "question": "On December 5, 2026, two major Indian sports governance elections saw which pair elected President of the Indian Olympic Association (IOA) and President of Hockey India respectively?",
+        "options": [
+          "Abhinav Bindra (IOA) and Bhaichung Bhutia (Hockey India)",
+          "Gagan Narang (IOA, unopposed, 1st Olympic medallist) and Dr. R.P. Singh (Hockey India, 48–2)",
+          "Rajyavardhan Singh Rathore (IOA) and Dhanraj Pillay (Hockey India)",
+          "P.T. Usha (IOA) and Dilip Tirkey (Hockey India)"
+        ],
+        "correct": 1,
+        "explanation": "London 2012 bronze-medallist Gagan Narang was elected unopposed as IOA President (2026–2030, succeeding P.T. Usha) and Dr. R.P. Singh was elected Hockey India President (succeeding Dilip Tirkey) on December 5, 2026.",
+        "topicId": "ca-sports",
+        "exam": "CDS"
+      },
+      {
+        "question": "At the Guwahati Masters 2026 (BWF World Tour Super 100, Dec 1–6), which Indian shuttler won the Women's Singles title by defeating Tanvi Sharma, while France's Arnaud Merklé defeated Rounak Chouhan in Men's Singles?",
+        "options": [
+          "Unnati Hooda",
+          "Isharani Baruah",
+          "Malvika Bansod",
+          "Aakarshi Kashyap"
+        ],
+        "correct": 1,
+        "explanation": "Assam's Isharani Baruah defeated compatriot Tanvi Sharma to win the Women's Singles title at Guwahati Masters 2026 (Sarusajai Sports Complex), while France's Arnaud Merklé defeated India's Rounak Chouhan in Men's Singles.",
+        "topicId": "ca-sports",
+        "exam": "CDS"
+      },
+      {
+        "question": "Match the December Observances (Dec 1–10) with their 2026 themes/origins:\n1. World AIDS Day (Dec 1) — 'Ending AIDS starts with access' (also BSF Raising Day 1965)\n2. National Pollution Control Day (Dec 2) — honours 1984 Bhopal Gas Tragedy (MIC) victims\n3. Human Rights Day (Dec 10) — 'Making Humanity Together' (UDHR 1948)\nWhich of the above statements are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three are correct: World AIDS Day ('Ending AIDS starts with access') & BSF Raising Day (Dec 1, 1965); National Pollution Control Day (Dec 2, Bhopal MIC tragedy); Human Rights Day (Dec 10, 'Making Humanity Together').",
+        "topicId": "ca-dates",
+        "exam": "CDS"
+      }
+    ]
+  },
+  {
+    "id": "nda-ca-dec2026",
+    "exam": "NDA",
+    "subject": "Current Affairs",
+    "title": "NDA High-Yield Current Affairs (Dec 1–12, 2026 Sitrep)",
+    "duration": 25,
+    "rules": {
+      "correctMarks": 4,
+      "incorrectMarks": -1.33
+    },
+    "questions": [
+      {
+        "question": "What was the official theme of the 55th Indian Navy Day (December 4, 2026) celebrated at Ernakulam Wharf, Kochi, highlighting the Navy's 'Operation Urja Suraksha' energy-escort deployment?",
+        "options": [
+          "Combat Ready, Credible, Cohesive and Future Proof",
+          "Surakshit Sagar, Samriddh Bharat (Safe Seas, Prosperous India)",
+          "Vayam Rakshamah: Guardians of the Blue Economy",
+          "Maritime Synergy across the Indo-Pacific"
+        ],
+        "correct": 1,
+        "explanation": "The 55th Indian Navy Day (Dec 4, 2026, hosted at Kochi by CNS Admiral Krishna Swaminathan) carried the theme 'Surakshit Sagar, Samriddh Bharat' alongside ~20 warships deployed under Operation Urja Suraksha in the Western Arabian Sea and Strait of Hormuz.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "On December 9, 2026, the Ministry of Defence signed a ₹650 crore contract with Hindustan Aeronautics Limited (HAL) under the Buy (Indian) category for Electro Optical Infra-Red (EO/IR) upgrades on 32 Dornier aircraft belonging to which force?",
+        "options": [
+          "Indian Air Force",
+          "Indian Navy",
+          "Indian Coast Guard (ICG)",
+          "Border Security Force Air Wing"
+        ],
+        "correct": 2,
+        "explanation": "MoD signed a ₹650 crore Buy (Indian) contract with HAL on December 9, 2026 to install upgraded EO/IR systems on 32 Indian Coast Guard (ICG) Dornier maritime surveillance aircraft.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "Which of the following early-December 2026 Indian defence procurement and R&D milestones is/are accurate?\n1. The Defence Acquisition Council (DAC) cleared capital proposals worth ₹1.10 lakh crore on Dec 2, with ~98% earmarked for domestic industry.\n2. COAS General Dhiraj Seth (31st COAS) reviewed the Indian Army's Inno-Yoddha 2026-27 innovation display on Dec 11.\n3. Anadrone Systems broke ground on a ₹275 crore high-speed target drone manufacturing facility in Nellore, Andhra Pradesh.\nSelect the correct answer:",
+        "options": [
+          "1 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three statements are accurate: DAC's ₹1.10L Cr AoN (~98% indigenous, Dec 2), 31st COAS Gen. Dhiraj Seth reviewing Inno-Yoddha 2026-27 (Dec 11), and Anadrone Systems' ₹275 Cr Nellore target drone plant (Dec 10).",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "Who assumed charge as the Chairman of DRDO on December 2, 2026, and who became the first woman Indian Air Force (IAF) officer to command an operational flying unit in December 2026?",
+        "options": [
+          "Dr. Samir V. Kamat; Sqn Ldr Avani Chaturvedi",
+          "Dr. Jagannath Nayak; Wing Commander Khushboo Gupta",
+          "Dr. G. Satheesh Reddy; Wg Cdr Shaliza Dhami",
+          "Dr. Tessy Thomas; Flt Lt Mohana Singh"
+        ],
+        "correct": 1,
+        "explanation": "Dr. Jagannath Nayak (former DG, Missiles & Strategic Systems) assumed charge as Chairman, DRDO on Dec 2, 2026, while Wing Commander Khushboo Gupta became the first woman IAF officer to command an operational flying unit (frontline helicopter unit) on Dec 8, 2026.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "Which two military training/operational events took place in early December 2026 involving Nepal and the Andaman & Nicobar Islands respectively?",
+        "options": [
+          "20th Exercise Surya Kiran at Saljhandi, Nepal; Ex Dweep Shakti 2026 by the Andaman & Nicobar Command (ANC)",
+          "19th Exercise Surya Kiran at Pithoragarh; Exercise Sea Vigil-26",
+          "Exercise Dharma Guardian; Exercise Poorvi Prahar",
+          "Exercise Mitra Shakti; Exercise Jal Prahar"
+        ],
+        "correct": 0,
+        "explanation": "The 20th edition of India–Nepal Exercise Surya Kiran concluded Dec 8, 2026 at Saljhandi, Nepal (Nov 25–Dec 8), while the Tri-Service Andaman & Nicobar Command (ANC) executed Ex Dweep Shakti 2026.",
+        "topicId": "bilateral-exercises",
+        "exam": "NDA"
+      },
+      {
+        "question": "Consider the Constitution (132nd Amendment) Bill, 2026 (Delimitation Bill), which crossed the 14-of-28 state ratification mark on December 10, 2026:\n1. Because it alters state representation in Parliament, it required Special Majority in Parliament plus ratification by at least half of the State Legislatures under Article 368(2).\n2. It proposes expanding the Lok Sabha to 850 seats, increasing State Assembly strengths by ~50%, operationalizing 33% women's reservation, and freezing inter-state seat shares until 2051.\n3. Earlier freezes on Lok Sabha seat allocation were enacted by the 42nd and 84th Constitutional Amendment Acts.\nWhich of the statements given above are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three statements are correct under Articles 82 and 368(2) and India's delimitation history (42nd Amendment till 2001, 84th Amendment till 2026).",
+        "topicId": "ca-schemes",
+        "exam": "NDA"
+      },
+      {
+        "question": "At the 64th Monetary Policy Committee (MPC) meeting in December 2026 chaired by RBI Governor Sanjay Malhotra, the policy repo rate was raised by 50 basis points to what level, and what FY27 GDP growth rate did the RBI project?",
+        "options": [
+          "5.75% repo rate; 7.0% FY27 GDP",
+          "6.00% repo rate; 7.5% FY27 GDP",
+          "6.25% repo rate; 7.2% FY27 GDP",
+          "6.50% repo rate; 6.8% FY27 GDP"
+        ],
+        "correct": 1,
+        "explanation": "At the 64th MPC meeting (Dec 2–4, 2026), RBI raised the repo rate by 50 bps from 5.50% to 6.00% ('calibrated tightening') and lifted FY27 GDP growth forecast to 7.5% following a 7.9% Q2 print.",
+        "topicId": "ca-schemes",
+        "exam": "NDA"
+      },
+      {
+        "question": "Who serves as the Vice Chairperson of NITI Aayog who released the 10th edition of 'Trade Watch Quarterly' (Dec 10, 2026) and launched NITI Aayog's 'Quantum Risk Assessment Framework' (Dec 11, 2026)?",
+        "options": [
+          "Suman Bery",
+          "Dr. Ashok Kumar Lahiri",
+          "Dr. V.K. Saraswat",
+          "Prof. Ramesh Chand"
+        ],
+        "correct": 1,
+        "explanation": "NITI Aayog Vice Chairperson Dr. Ashok Kumar Lahiri released the 10th Trade Watch Quarterly on Dec 10 and launched the Quantum Risk Assessment Framework on Dec 11, 2026.",
+        "topicId": "ca-science-tech-space",
+        "exam": "NDA"
+      },
+      {
+        "question": "On December 10, 2026, Prime Minister Narendra Modi visited Prague to elevate bilateral ties to a full Strategic Partnership with 7 bilateral pacts with which European nation?",
+        "options": [
+          "Poland",
+          "Czech Republic",
+          "Slovakia",
+          "Austria"
+        ],
+        "correct": 1,
+        "explanation": "PM Narendra Modi visited Prague on December 10, 2026, elevating India–Czech Republic relations to a Strategic Partnership with 7 bilateral pacts.",
+        "topicId": "ca-relations",
+        "exam": "NDA"
+      },
+      {
+        "question": "At the Kimberley Process (KP) Plenary in New Delhi (Bharat Mandapam) in December 2026, India handed over the 2027 Kimberley Process Chairmanship to which African nation, and what commodity does the KPCS regulate?",
+        "options": [
+          "Botswana; Strategic rare earths",
+          "Ghana; Conflict ('blood') rough diamonds",
+          "South Africa; Gold bullion",
+          "Namibia; Uranium ore"
+        ],
+        "correct": 1,
+        "explanation": "India handed over the 2027 Chair of the Kimberley Process (which prevents trade in 'conflict diamonds' since 2003) to Ghana at Bharat Mandapam, New Delhi.",
+        "topicId": "ca-summits",
+        "exam": "NDA"
+      },
+      {
+        "question": "Which country designated India as a 'trusted partner' in its first major foreign policy framework in over two decades on December 10, 2026?",
+        "options": [
+          "Australia",
+          "Canada",
+          "Germany",
+          "United Kingdom"
+        ],
+        "correct": 1,
+        "explanation": "Canada designated India as a 'trusted partner' in its newly released foreign policy framework on December 10, 2026, signalling a diplomatic reset.",
+        "topicId": "ca-relations",
+        "exam": "NDA"
+      },
+      {
+        "question": "In December 2026, the Union Cabinet approved formal ratification of the UN High Seas Treaty (BBNJ Agreement). It operates as an implementing agreement under which parent international convention?",
+        "options": [
+          "UNFCCC (1992)",
+          "UNCLOS (1982)",
+          "MARPOL (1973)",
+          "Ramsar Convention (1971)"
+        ],
+        "correct": 1,
+        "explanation": "The BBNJ (Biodiversity Beyond National Jurisdiction) High Seas Treaty is an implementing agreement under the 1982 UN Convention on the Law of the Sea (UNCLOS).",
+        "topicId": "ca-summits",
+        "exam": "NDA"
+      },
+      {
+        "question": "In December 2026, scientists from the Zoological Survey of India (ZSI) discovered a new coral species in Lakshadweep. Which maritime channel separates Minicoy Island from the main Lakshadweep archipelago?",
+        "options": [
+          "Eight Degree Channel",
+          "Nine Degree Channel",
+          "Ten Degree Channel",
+          "Duncan Passage"
+        ],
+        "correct": 1,
+        "explanation": "The 9 Degree Channel separates Minicoy from the main Lakshadweep islands (whereas the 8 Degree Channel separates Minicoy from the Maldives, and the 10 Degree Channel separates Little Andaman from Car Nicobar).",
+        "topicId": "ca-science-tech-space",
+        "exam": "NDA"
+      },
+      {
+        "question": "ISRO achieved two major milestones reported in early December 2026: completing the IADT-02 Air Drop Test for Gaganyaan and bringing which indigenous 7-satellite navigation constellation to full operational status following NVS-03?",
+        "options": [
+          "GAGAN",
+          "NavIC (IRNSS)",
+          "Cartosat",
+          "RISAT"
+        ],
+        "correct": 1,
+        "explanation": "ISRO completed Gaganyaan's Integrated Air Drop Test (IADT-02) for crew module parachute validation and declared NavIC fully operational following integration of NVS-03.",
+        "topicId": "ca-science-tech-space",
+        "exam": "NDA"
+      },
+      {
+        "question": "Who was named TIME magazine's '2026 Person of the Year' in December 2026, coinciding with the December 10 Nobel Prize ceremonies in Stockholm and Oslo?",
+        "options": [
+          "Jensen Huang (NVIDIA)",
+          "Dario Amodei (CEO of Anthropic)",
+          "Sam Altman (OpenAI)",
+          "Demis Hassabis (Google DeepMind)"
+        ],
+        "correct": 1,
+        "explanation": "TIME magazine named Anthropic CEO Dario Amodei as its 2026 Person of the Year in December 2026.",
+        "topicId": "ca-awards",
+        "exam": "NDA"
+      },
+      {
+        "question": "Regarding the December 10 Nobel Prize Ceremonies, which Nobel Prize is traditionally presented in Oslo, Norway while all other Nobel Prizes are presented in Stockholm, Sweden?",
+        "options": [
+          "Nobel Prize in Literature",
+          "Nobel Peace Prize (2026 Laureate: Navanethem 'Navi' Pillay)",
+          "Nobel Memorial Prize in Economic Sciences",
+          "Nobel Prize in Physics"
+        ],
+        "correct": 1,
+        "explanation": "By Alfred Nobel's will, the Nobel Peace Prize (2026 Laureate: Navanethem 'Navi' Pillay) is presented in Oslo, Norway, while Physics, Chemistry, Medicine, Literature, and Economics are presented in Stockholm, Sweden on Dec 10.",
+        "topicId": "ca-awards",
+        "exam": "NDA"
+      },
+      {
+        "question": "In the 2026 FIDE World Chess Championship held in Geneva, Switzerland, who defeated India's defending champion D. Gukesh 7.5–5.5 (clinched after Game 13) to become the 19th undisputed World Chess Champion?",
+        "options": [
+          "Nodirbek Abdusattorov",
+          "Javokhir Sindarov (Uzbekistan)",
+          "Alireza Firouzja",
+          "Ian Nepomniachtchi"
+        ],
+        "correct": 1,
+        "explanation": "Uzbekistan's 21-year-old Grandmaster Javokhir Sindarov defeated D. Gukesh 7.5–5.5 after Game 13 in Geneva to become the 19th undisputed World Chess Champion.",
+        "topicId": "ca-sports",
+        "exam": "NDA"
+      },
+      {
+        "question": "On December 5, 2026, two major Indian sports governance elections saw which pair elected President of the Indian Olympic Association (IOA) and President of Hockey India respectively?",
+        "options": [
+          "Abhinav Bindra (IOA) and Bhaichung Bhutia (Hockey India)",
+          "Gagan Narang (IOA, unopposed, 1st Olympic medallist) and Dr. R.P. Singh (Hockey India, 48–2)",
+          "Rajyavardhan Singh Rathore (IOA) and Dhanraj Pillay (Hockey India)",
+          "P.T. Usha (IOA) and Dilip Tirkey (Hockey India)"
+        ],
+        "correct": 1,
+        "explanation": "London 2012 bronze-medallist Gagan Narang was elected unopposed as IOA President (2026–2030, succeeding P.T. Usha) and Dr. R.P. Singh was elected Hockey India President (succeeding Dilip Tirkey) on December 5, 2026.",
+        "topicId": "ca-sports",
+        "exam": "NDA"
+      },
+      {
+        "question": "At the Guwahati Masters 2026 (BWF World Tour Super 100, Dec 1–6), which Indian shuttler won the Women's Singles title by defeating Tanvi Sharma, while France's Arnaud Merklé defeated Rounak Chouhan in Men's Singles?",
+        "options": [
+          "Unnati Hooda",
+          "Isharani Baruah",
+          "Malvika Bansod",
+          "Aakarshi Kashyap"
+        ],
+        "correct": 1,
+        "explanation": "Assam's Isharani Baruah defeated compatriot Tanvi Sharma to win the Women's Singles title at Guwahati Masters 2026 (Sarusajai Sports Complex), while France's Arnaud Merklé defeated India's Rounak Chouhan in Men's Singles.",
+        "topicId": "ca-sports",
+        "exam": "NDA"
+      },
+      {
+        "question": "Match the December Observances (Dec 1–10) with their 2026 themes/origins:\n1. World AIDS Day (Dec 1) — 'Ending AIDS starts with access' (also BSF Raising Day 1965)\n2. National Pollution Control Day (Dec 2) — honours 1984 Bhopal Gas Tragedy (MIC) victims\n3. Human Rights Day (Dec 10) — 'Making Humanity Together' (UDHR 1948)\nWhich of the above statements are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three are correct: World AIDS Day ('Ending AIDS starts with access') & BSF Raising Day (Dec 1, 1965); National Pollution Control Day (Dec 2, Bhopal MIC tragedy); Human Rights Day (Dec 10, 'Making Humanity Together').",
+        "topicId": "ca-dates",
+        "exam": "NDA"
+      }
+    ]
+  },
+  {
+    "id": "afcat-ca-dec2026",
+    "exam": "AFCAT",
+    "subject": "Current Affairs",
+    "title": "AFCAT High-Yield Current Affairs (Dec 1–12, 2026 Sitrep)",
+    "duration": 25,
+    "rules": {
+      "correctMarks": 3,
+      "incorrectMarks": -1
+    },
+    "questions": [
+      {
+        "question": "What was the official theme of the 55th Indian Navy Day (December 4, 2026) celebrated at Ernakulam Wharf, Kochi, highlighting the Navy's 'Operation Urja Suraksha' energy-escort deployment?",
+        "options": [
+          "Combat Ready, Credible, Cohesive and Future Proof",
+          "Surakshit Sagar, Samriddh Bharat (Safe Seas, Prosperous India)",
+          "Vayam Rakshamah: Guardians of the Blue Economy",
+          "Maritime Synergy across the Indo-Pacific"
+        ],
+        "correct": 1,
+        "explanation": "The 55th Indian Navy Day (Dec 4, 2026, hosted at Kochi by CNS Admiral Krishna Swaminathan) carried the theme 'Surakshit Sagar, Samriddh Bharat' alongside ~20 warships deployed under Operation Urja Suraksha in the Western Arabian Sea and Strait of Hormuz.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "On December 9, 2026, the Ministry of Defence signed a ₹650 crore contract with Hindustan Aeronautics Limited (HAL) under the Buy (Indian) category for Electro Optical Infra-Red (EO/IR) upgrades on 32 Dornier aircraft belonging to which force?",
+        "options": [
+          "Indian Air Force",
+          "Indian Navy",
+          "Indian Coast Guard (ICG)",
+          "Border Security Force Air Wing"
+        ],
+        "correct": 2,
+        "explanation": "MoD signed a ₹650 crore Buy (Indian) contract with HAL on December 9, 2026 to install upgraded EO/IR systems on 32 Indian Coast Guard (ICG) Dornier maritime surveillance aircraft.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which of the following early-December 2026 Indian defence procurement and R&D milestones is/are accurate?\n1. The Defence Acquisition Council (DAC) cleared capital proposals worth ₹1.10 lakh crore on Dec 2, with ~98% earmarked for domestic industry.\n2. COAS General Dhiraj Seth (31st COAS) reviewed the Indian Army's Inno-Yoddha 2026-27 innovation display on Dec 11.\n3. Anadrone Systems broke ground on a ₹275 crore high-speed target drone manufacturing facility in Nellore, Andhra Pradesh.\nSelect the correct answer:",
+        "options": [
+          "1 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three statements are accurate: DAC's ₹1.10L Cr AoN (~98% indigenous, Dec 2), 31st COAS Gen. Dhiraj Seth reviewing Inno-Yoddha 2026-27 (Dec 11), and Anadrone Systems' ₹275 Cr Nellore target drone plant (Dec 10).",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Who assumed charge as the Chairman of DRDO on December 2, 2026, and who became the first woman Indian Air Force (IAF) officer to command an operational flying unit in December 2026?",
+        "options": [
+          "Dr. Samir V. Kamat; Sqn Ldr Avani Chaturvedi",
+          "Dr. Jagannath Nayak; Wing Commander Khushboo Gupta",
+          "Dr. G. Satheesh Reddy; Wg Cdr Shaliza Dhami",
+          "Dr. Tessy Thomas; Flt Lt Mohana Singh"
+        ],
+        "correct": 1,
+        "explanation": "Dr. Jagannath Nayak (former DG, Missiles & Strategic Systems) assumed charge as Chairman, DRDO on Dec 2, 2026, while Wing Commander Khushboo Gupta became the first woman IAF officer to command an operational flying unit (frontline helicopter unit) on Dec 8, 2026.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which two military training/operational events took place in early December 2026 involving Nepal and the Andaman & Nicobar Islands respectively?",
+        "options": [
+          "20th Exercise Surya Kiran at Saljhandi, Nepal; Ex Dweep Shakti 2026 by the Andaman & Nicobar Command (ANC)",
+          "19th Exercise Surya Kiran at Pithoragarh; Exercise Sea Vigil-26",
+          "Exercise Dharma Guardian; Exercise Poorvi Prahar",
+          "Exercise Mitra Shakti; Exercise Jal Prahar"
+        ],
+        "correct": 0,
+        "explanation": "The 20th edition of India–Nepal Exercise Surya Kiran concluded Dec 8, 2026 at Saljhandi, Nepal (Nov 25–Dec 8), while the Tri-Service Andaman & Nicobar Command (ANC) executed Ex Dweep Shakti 2026.",
+        "topicId": "bilateral-exercises",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Consider the Constitution (132nd Amendment) Bill, 2026 (Delimitation Bill), which crossed the 14-of-28 state ratification mark on December 10, 2026:\n1. Because it alters state representation in Parliament, it required Special Majority in Parliament plus ratification by at least half of the State Legislatures under Article 368(2).\n2. It proposes expanding the Lok Sabha to 850 seats, increasing State Assembly strengths by ~50%, operationalizing 33% women's reservation, and freezing inter-state seat shares until 2051.\n3. Earlier freezes on Lok Sabha seat allocation were enacted by the 42nd and 84th Constitutional Amendment Acts.\nWhich of the statements given above are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three statements are correct under Articles 82 and 368(2) and India's delimitation history (42nd Amendment till 2001, 84th Amendment till 2026).",
+        "topicId": "ca-schemes",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "At the 64th Monetary Policy Committee (MPC) meeting in December 2026 chaired by RBI Governor Sanjay Malhotra, the policy repo rate was raised by 50 basis points to what level, and what FY27 GDP growth rate did the RBI project?",
+        "options": [
+          "5.75% repo rate; 7.0% FY27 GDP",
+          "6.00% repo rate; 7.5% FY27 GDP",
+          "6.25% repo rate; 7.2% FY27 GDP",
+          "6.50% repo rate; 6.8% FY27 GDP"
+        ],
+        "correct": 1,
+        "explanation": "At the 64th MPC meeting (Dec 2–4, 2026), RBI raised the repo rate by 50 bps from 5.50% to 6.00% ('calibrated tightening') and lifted FY27 GDP growth forecast to 7.5% following a 7.9% Q2 print.",
+        "topicId": "ca-schemes",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Who serves as the Vice Chairperson of NITI Aayog who released the 10th edition of 'Trade Watch Quarterly' (Dec 10, 2026) and launched NITI Aayog's 'Quantum Risk Assessment Framework' (Dec 11, 2026)?",
+        "options": [
+          "Suman Bery",
+          "Dr. Ashok Kumar Lahiri",
+          "Dr. V.K. Saraswat",
+          "Prof. Ramesh Chand"
+        ],
+        "correct": 1,
+        "explanation": "NITI Aayog Vice Chairperson Dr. Ashok Kumar Lahiri released the 10th Trade Watch Quarterly on Dec 10 and launched the Quantum Risk Assessment Framework on Dec 11, 2026.",
+        "topicId": "ca-science-tech-space",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "On December 10, 2026, Prime Minister Narendra Modi visited Prague to elevate bilateral ties to a full Strategic Partnership with 7 bilateral pacts with which European nation?",
+        "options": [
+          "Poland",
+          "Czech Republic",
+          "Slovakia",
+          "Austria"
+        ],
+        "correct": 1,
+        "explanation": "PM Narendra Modi visited Prague on December 10, 2026, elevating India–Czech Republic relations to a Strategic Partnership with 7 bilateral pacts.",
+        "topicId": "ca-relations",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "At the Kimberley Process (KP) Plenary in New Delhi (Bharat Mandapam) in December 2026, India handed over the 2027 Kimberley Process Chairmanship to which African nation, and what commodity does the KPCS regulate?",
+        "options": [
+          "Botswana; Strategic rare earths",
+          "Ghana; Conflict ('blood') rough diamonds",
+          "South Africa; Gold bullion",
+          "Namibia; Uranium ore"
+        ],
+        "correct": 1,
+        "explanation": "India handed over the 2027 Chair of the Kimberley Process (which prevents trade in 'conflict diamonds' since 2003) to Ghana at Bharat Mandapam, New Delhi.",
+        "topicId": "ca-summits",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which country designated India as a 'trusted partner' in its first major foreign policy framework in over two decades on December 10, 2026?",
+        "options": [
+          "Australia",
+          "Canada",
+          "Germany",
+          "United Kingdom"
+        ],
+        "correct": 1,
+        "explanation": "Canada designated India as a 'trusted partner' in its newly released foreign policy framework on December 10, 2026, signalling a diplomatic reset.",
+        "topicId": "ca-relations",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "In December 2026, the Union Cabinet approved formal ratification of the UN High Seas Treaty (BBNJ Agreement). It operates as an implementing agreement under which parent international convention?",
+        "options": [
+          "UNFCCC (1992)",
+          "UNCLOS (1982)",
+          "MARPOL (1973)",
+          "Ramsar Convention (1971)"
+        ],
+        "correct": 1,
+        "explanation": "The BBNJ (Biodiversity Beyond National Jurisdiction) High Seas Treaty is an implementing agreement under the 1982 UN Convention on the Law of the Sea (UNCLOS).",
+        "topicId": "ca-summits",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "In December 2026, scientists from the Zoological Survey of India (ZSI) discovered a new coral species in Lakshadweep. Which maritime channel separates Minicoy Island from the main Lakshadweep archipelago?",
+        "options": [
+          "Eight Degree Channel",
+          "Nine Degree Channel",
+          "Ten Degree Channel",
+          "Duncan Passage"
+        ],
+        "correct": 1,
+        "explanation": "The 9 Degree Channel separates Minicoy from the main Lakshadweep islands (whereas the 8 Degree Channel separates Minicoy from the Maldives, and the 10 Degree Channel separates Little Andaman from Car Nicobar).",
+        "topicId": "ca-science-tech-space",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "ISRO achieved two major milestones reported in early December 2026: completing the IADT-02 Air Drop Test for Gaganyaan and bringing which indigenous 7-satellite navigation constellation to full operational status following NVS-03?",
+        "options": [
+          "GAGAN",
+          "NavIC (IRNSS)",
+          "Cartosat",
+          "RISAT"
+        ],
+        "correct": 1,
+        "explanation": "ISRO completed Gaganyaan's Integrated Air Drop Test (IADT-02) for crew module parachute validation and declared NavIC fully operational following integration of NVS-03.",
+        "topicId": "ca-science-tech-space",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Who was named TIME magazine's '2026 Person of the Year' in December 2026, coinciding with the December 10 Nobel Prize ceremonies in Stockholm and Oslo?",
+        "options": [
+          "Jensen Huang (NVIDIA)",
+          "Dario Amodei (CEO of Anthropic)",
+          "Sam Altman (OpenAI)",
+          "Demis Hassabis (Google DeepMind)"
+        ],
+        "correct": 1,
+        "explanation": "TIME magazine named Anthropic CEO Dario Amodei as its 2026 Person of the Year in December 2026.",
+        "topicId": "ca-awards",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Regarding the December 10 Nobel Prize Ceremonies, which Nobel Prize is traditionally presented in Oslo, Norway while all other Nobel Prizes are presented in Stockholm, Sweden?",
+        "options": [
+          "Nobel Prize in Literature",
+          "Nobel Peace Prize (2026 Laureate: Navanethem 'Navi' Pillay)",
+          "Nobel Memorial Prize in Economic Sciences",
+          "Nobel Prize in Physics"
+        ],
+        "correct": 1,
+        "explanation": "By Alfred Nobel's will, the Nobel Peace Prize (2026 Laureate: Navanethem 'Navi' Pillay) is presented in Oslo, Norway, while Physics, Chemistry, Medicine, Literature, and Economics are presented in Stockholm, Sweden on Dec 10.",
+        "topicId": "ca-awards",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "In the 2026 FIDE World Chess Championship held in Geneva, Switzerland, who defeated India's defending champion D. Gukesh 7.5–5.5 (clinched after Game 13) to become the 19th undisputed World Chess Champion?",
+        "options": [
+          "Nodirbek Abdusattorov",
+          "Javokhir Sindarov (Uzbekistan)",
+          "Alireza Firouzja",
+          "Ian Nepomniachtchi"
+        ],
+        "correct": 1,
+        "explanation": "Uzbekistan's 21-year-old Grandmaster Javokhir Sindarov defeated D. Gukesh 7.5–5.5 after Game 13 in Geneva to become the 19th undisputed World Chess Champion.",
+        "topicId": "ca-sports",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "On December 5, 2026, two major Indian sports governance elections saw which pair elected President of the Indian Olympic Association (IOA) and President of Hockey India respectively?",
+        "options": [
+          "Abhinav Bindra (IOA) and Bhaichung Bhutia (Hockey India)",
+          "Gagan Narang (IOA, unopposed, 1st Olympic medallist) and Dr. R.P. Singh (Hockey India, 48–2)",
+          "Rajyavardhan Singh Rathore (IOA) and Dhanraj Pillay (Hockey India)",
+          "P.T. Usha (IOA) and Dilip Tirkey (Hockey India)"
+        ],
+        "correct": 1,
+        "explanation": "London 2012 bronze-medallist Gagan Narang was elected unopposed as IOA President (2026–2030, succeeding P.T. Usha) and Dr. R.P. Singh was elected Hockey India President (succeeding Dilip Tirkey) on December 5, 2026.",
+        "topicId": "ca-sports",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "At the Guwahati Masters 2026 (BWF World Tour Super 100, Dec 1–6), which Indian shuttler won the Women's Singles title by defeating Tanvi Sharma, while France's Arnaud Merklé defeated Rounak Chouhan in Men's Singles?",
+        "options": [
+          "Unnati Hooda",
+          "Isharani Baruah",
+          "Malvika Bansod",
+          "Aakarshi Kashyap"
+        ],
+        "correct": 1,
+        "explanation": "Assam's Isharani Baruah defeated compatriot Tanvi Sharma to win the Women's Singles title at Guwahati Masters 2026 (Sarusajai Sports Complex), while France's Arnaud Merklé defeated India's Rounak Chouhan in Men's Singles.",
+        "topicId": "ca-sports",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Match the December Observances (Dec 1–10) with their 2026 themes/origins:\n1. World AIDS Day (Dec 1) — 'Ending AIDS starts with access' (also BSF Raising Day 1965)\n2. National Pollution Control Day (Dec 2) — honours 1984 Bhopal Gas Tragedy (MIC) victims\n3. Human Rights Day (Dec 10) — 'Making Humanity Together' (UDHR 1948)\nWhich of the above statements are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three are correct: World AIDS Day ('Ending AIDS starts with access') & BSF Raising Day (Dec 1, 1965); National Pollution Control Day (Dec 2, Bhopal MIC tragedy); Human Rights Day (Dec 10, 'Making Humanity Together').",
+        "topicId": "ca-dates",
+        "exam": "AFCAT"
+      }
+    ]
+  },
+  {
     "id": "cds-ca-nov2026",
     "exam": "CDS",
     "subject": "Current Affairs",
@@ -141884,8 +142703,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "cds-ca-cycle-master-2026",
     "exam": "CDS",
     "subject": "Current Affairs",
-    "title": "CDS Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Nov 2026)",
-    "duration": 35,
+    "title": "CDS Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 2026)",
+    "duration": 40,
     "rules": {
       "correctMarks": 0.83,
       "incorrectMarks": -0.27
@@ -142345,6 +143164,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "At Syed Modi 2026 in Lucknow, India's Tanvi Sharma finished runner-up in Women's Singles (to Supanida Katethong) and Treesa Jolly & Gayatri Gopichand finished runners-up in Women's Doubles.",
         "topicId": "ca-sports",
         "exam": "CDS"
+      },
+      {
+        "question": "The 20th edition of the bilateral military exercise 'Surya Kiran' (Nov 25–Dec 8, 2026) was held in Saljhandi, Nepal between India and Nepal, while which Tri-Service Theatre Command executed 'Ex Dweep Shakti 2026' on Dec 2?",
+        "options": [
+          "Strategic Forces Command (SFC)",
+          "Andaman and Nicobar Command (ANC)",
+          "Integrated Defence Staff (IDS)",
+          "Eastern Naval Command (ENC)"
+        ],
+        "correct": 1,
+        "explanation": "Exercise Surya Kiran XX concluded at Saljhandi, Nepal (Dec 8, 2026), while India's only operational Tri-Service Theatre Command, the Andaman and Nicobar Command (ANC), executed Ex Dweep Shakti 2026.",
+        "topicId": "bilateral-exercises",
+        "exam": "CDS"
+      },
+      {
+        "question": "Marking the 55th Indian Navy Day (Dec 4, 2026) under the theme 'Surakshit Sagar, Samriddh Bharat', MoD also signed a ₹650 crore Buy (Indian) contract with HAL on Dec 9 to install upgraded EO/IR systems on 32 Dornier aircraft of which force?",
+        "options": [
+          "Indian Navy",
+          "Indian Coast Guard (ICG)",
+          "Indian Air Force",
+          "National Security Guard"
+        ],
+        "correct": 1,
+        "explanation": "MoD signed a ₹650 crore Buy (Indian) contract with HAL on Dec 9, 2026 for EO/IR upgrades across 32 Indian Coast Guard (ICG) Dornier aircraft, complementing DAC's ₹1.10L Cr AoN (98% domestic).",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "Who was named TIME magazine's '2026 Person of the Year' in December 2026, and who assumed charge as Chairman of DRDO on December 2, 2026?",
+        "options": [
+          "Jensen Huang; Dr. Samir V. Kamat",
+          "Dario Amodei (Anthropic CEO); Dr. Jagannath Nayak",
+          "Demis Hassabis; Dr. G. Satheesh Reddy",
+          "Sam Altman; Dr. Tessy Thomas"
+        ],
+        "correct": 1,
+        "explanation": "TIME named Anthropic CEO Dario Amodei the 2026 Person of the Year, while Dr. Jagannath Nayak assumed charge as Chairman of DRDO on December 2, 2026.",
+        "topicId": "ca-awards",
+        "exam": "CDS"
+      },
+      {
+        "question": "On December 10, 2026, PM Narendra Modi visited Prague to elevate ties to a Strategic Partnership (7 bilateral pacts) with the Czech Republic, while India handed over the 2027 Kimberley Process Chair to which country?",
+        "options": [
+          "Nigeria",
+          "Ghana",
+          "Kenya",
+          "Botswana"
+        ],
+        "correct": 1,
+        "explanation": "PM Modi elevated India–Czech Republic relations to a Strategic Partnership in Prague (Dec 10), while India handed over the 2027 Kimberley Process Chairmanship to Ghana at Bharat Mandapam, New Delhi.",
+        "topicId": "ca-relations",
+        "exam": "CDS"
+      },
+      {
+        "question": "In December 2026 chess and sports governance developments, who defeated D. Gukesh (7.5–5.5) in Geneva to win the 2026 FIDE World Chess Championship, and who was elected unopposed as IOA President on Dec 5?",
+        "options": [
+          "Nodirbek Abdusattorov; Abhinav Bindra",
+          "Javokhir Sindarov (Uzbekistan); Gagan Narang",
+          "Alireza Firouzja; Rajyavardhan Singh Rathore",
+          "Arjun Erigaisi; P.T. Usha"
+        ],
+        "correct": 1,
+        "explanation": "Uzbekistan's Javokhir Sindarov defeated D. Gukesh 7.5–5.5 to become the 19th World Chess Champion, while Olympic medallist Gagan Narang was elected unopposed as IOA President on December 5, 2026.",
+        "topicId": "ca-sports",
+        "exam": "CDS"
       }
     ]
   },
@@ -142352,8 +143236,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "nda-ca-cycle-master-2026",
     "exam": "NDA",
     "subject": "Current Affairs",
-    "title": "NDA Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Nov 2026)",
-    "duration": 35,
+    "title": "NDA Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 2026)",
+    "duration": 40,
     "rules": {
       "correctMarks": 4,
       "incorrectMarks": -1.33
@@ -142813,6 +143697,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "At Syed Modi 2026 in Lucknow, India's Tanvi Sharma finished runner-up in Women's Singles (to Supanida Katethong) and Treesa Jolly & Gayatri Gopichand finished runners-up in Women's Doubles.",
         "topicId": "ca-sports",
         "exam": "NDA"
+      },
+      {
+        "question": "The 20th edition of the bilateral military exercise 'Surya Kiran' (Nov 25–Dec 8, 2026) was held in Saljhandi, Nepal between India and Nepal, while which Tri-Service Theatre Command executed 'Ex Dweep Shakti 2026' on Dec 2?",
+        "options": [
+          "Strategic Forces Command (SFC)",
+          "Andaman and Nicobar Command (ANC)",
+          "Integrated Defence Staff (IDS)",
+          "Eastern Naval Command (ENC)"
+        ],
+        "correct": 1,
+        "explanation": "Exercise Surya Kiran XX concluded at Saljhandi, Nepal (Dec 8, 2026), while India's only operational Tri-Service Theatre Command, the Andaman and Nicobar Command (ANC), executed Ex Dweep Shakti 2026.",
+        "topicId": "bilateral-exercises",
+        "exam": "NDA"
+      },
+      {
+        "question": "Marking the 55th Indian Navy Day (Dec 4, 2026) under the theme 'Surakshit Sagar, Samriddh Bharat', MoD also signed a ₹650 crore Buy (Indian) contract with HAL on Dec 9 to install upgraded EO/IR systems on 32 Dornier aircraft of which force?",
+        "options": [
+          "Indian Navy",
+          "Indian Coast Guard (ICG)",
+          "Indian Air Force",
+          "National Security Guard"
+        ],
+        "correct": 1,
+        "explanation": "MoD signed a ₹650 crore Buy (Indian) contract with HAL on Dec 9, 2026 for EO/IR upgrades across 32 Indian Coast Guard (ICG) Dornier aircraft, complementing DAC's ₹1.10L Cr AoN (98% domestic).",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "Who was named TIME magazine's '2026 Person of the Year' in December 2026, and who assumed charge as Chairman of DRDO on December 2, 2026?",
+        "options": [
+          "Jensen Huang; Dr. Samir V. Kamat",
+          "Dario Amodei (Anthropic CEO); Dr. Jagannath Nayak",
+          "Demis Hassabis; Dr. G. Satheesh Reddy",
+          "Sam Altman; Dr. Tessy Thomas"
+        ],
+        "correct": 1,
+        "explanation": "TIME named Anthropic CEO Dario Amodei the 2026 Person of the Year, while Dr. Jagannath Nayak assumed charge as Chairman of DRDO on December 2, 2026.",
+        "topicId": "ca-awards",
+        "exam": "NDA"
+      },
+      {
+        "question": "On December 10, 2026, PM Narendra Modi visited Prague to elevate ties to a Strategic Partnership (7 bilateral pacts) with the Czech Republic, while India handed over the 2027 Kimberley Process Chair to which country?",
+        "options": [
+          "Nigeria",
+          "Ghana",
+          "Kenya",
+          "Botswana"
+        ],
+        "correct": 1,
+        "explanation": "PM Modi elevated India–Czech Republic relations to a Strategic Partnership in Prague (Dec 10), while India handed over the 2027 Kimberley Process Chairmanship to Ghana at Bharat Mandapam, New Delhi.",
+        "topicId": "ca-relations",
+        "exam": "NDA"
+      },
+      {
+        "question": "In December 2026 chess and sports governance developments, who defeated D. Gukesh (7.5–5.5) in Geneva to win the 2026 FIDE World Chess Championship, and who was elected unopposed as IOA President on Dec 5?",
+        "options": [
+          "Nodirbek Abdusattorov; Abhinav Bindra",
+          "Javokhir Sindarov (Uzbekistan); Gagan Narang",
+          "Alireza Firouzja; Rajyavardhan Singh Rathore",
+          "Arjun Erigaisi; P.T. Usha"
+        ],
+        "correct": 1,
+        "explanation": "Uzbekistan's Javokhir Sindarov defeated D. Gukesh 7.5–5.5 to become the 19th World Chess Champion, while Olympic medallist Gagan Narang was elected unopposed as IOA President on December 5, 2026.",
+        "topicId": "ca-sports",
+        "exam": "NDA"
       }
     ]
   },
@@ -142820,8 +143769,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "afcat-ca-cycle-master-2026",
     "exam": "AFCAT",
     "subject": "Current Affairs",
-    "title": "AFCAT Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Nov 2026)",
-    "duration": 35,
+    "title": "AFCAT Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 2026)",
+    "duration": 40,
     "rules": {
       "correctMarks": 3,
       "incorrectMarks": -1
@@ -143279,6 +144228,71 @@ const CBT_EXAMS_DATABASE = [
         ],
         "correct": 1,
         "explanation": "At Syed Modi 2026 in Lucknow, India's Tanvi Sharma finished runner-up in Women's Singles (to Supanida Katethong) and Treesa Jolly & Gayatri Gopichand finished runners-up in Women's Doubles.",
+        "topicId": "ca-sports",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "The 20th edition of the bilateral military exercise 'Surya Kiran' (Nov 25–Dec 8, 2026) was held in Saljhandi, Nepal between India and Nepal, while which Tri-Service Theatre Command executed 'Ex Dweep Shakti 2026' on Dec 2?",
+        "options": [
+          "Strategic Forces Command (SFC)",
+          "Andaman and Nicobar Command (ANC)",
+          "Integrated Defence Staff (IDS)",
+          "Eastern Naval Command (ENC)"
+        ],
+        "correct": 1,
+        "explanation": "Exercise Surya Kiran XX concluded at Saljhandi, Nepal (Dec 8, 2026), while India's only operational Tri-Service Theatre Command, the Andaman and Nicobar Command (ANC), executed Ex Dweep Shakti 2026.",
+        "topicId": "bilateral-exercises",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Marking the 55th Indian Navy Day (Dec 4, 2026) under the theme 'Surakshit Sagar, Samriddh Bharat', MoD also signed a ₹650 crore Buy (Indian) contract with HAL on Dec 9 to install upgraded EO/IR systems on 32 Dornier aircraft of which force?",
+        "options": [
+          "Indian Navy",
+          "Indian Coast Guard (ICG)",
+          "Indian Air Force",
+          "National Security Guard"
+        ],
+        "correct": 1,
+        "explanation": "MoD signed a ₹650 crore Buy (Indian) contract with HAL on Dec 9, 2026 for EO/IR upgrades across 32 Indian Coast Guard (ICG) Dornier aircraft, complementing DAC's ₹1.10L Cr AoN (98% domestic).",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Who was named TIME magazine's '2026 Person of the Year' in December 2026, and who assumed charge as Chairman of DRDO on December 2, 2026?",
+        "options": [
+          "Jensen Huang; Dr. Samir V. Kamat",
+          "Dario Amodei (Anthropic CEO); Dr. Jagannath Nayak",
+          "Demis Hassabis; Dr. G. Satheesh Reddy",
+          "Sam Altman; Dr. Tessy Thomas"
+        ],
+        "correct": 1,
+        "explanation": "TIME named Anthropic CEO Dario Amodei the 2026 Person of the Year, while Dr. Jagannath Nayak assumed charge as Chairman of DRDO on December 2, 2026.",
+        "topicId": "ca-awards",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "On December 10, 2026, PM Narendra Modi visited Prague to elevate ties to a Strategic Partnership (7 bilateral pacts) with the Czech Republic, while India handed over the 2027 Kimberley Process Chair to which country?",
+        "options": [
+          "Nigeria",
+          "Ghana",
+          "Kenya",
+          "Botswana"
+        ],
+        "correct": 1,
+        "explanation": "PM Modi elevated India–Czech Republic relations to a Strategic Partnership in Prague (Dec 10), while India handed over the 2027 Kimberley Process Chairmanship to Ghana at Bharat Mandapam, New Delhi.",
+        "topicId": "ca-relations",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "In December 2026 chess and sports governance developments, who defeated D. Gukesh (7.5–5.5) in Geneva to win the 2026 FIDE World Chess Championship, and who was elected unopposed as IOA President on Dec 5?",
+        "options": [
+          "Nodirbek Abdusattorov; Abhinav Bindra",
+          "Javokhir Sindarov (Uzbekistan); Gagan Narang",
+          "Alireza Firouzja; Rajyavardhan Singh Rathore",
+          "Arjun Erigaisi; P.T. Usha"
+        ],
+        "correct": 1,
+        "explanation": "Uzbekistan's Javokhir Sindarov defeated D. Gukesh 7.5–5.5 to become the 19th World Chess Champion, while Olympic medallist Gagan Narang was elected unopposed as IOA President on December 5, 2026.",
         "topicId": "ca-sports",
         "exam": "AFCAT"
       }
