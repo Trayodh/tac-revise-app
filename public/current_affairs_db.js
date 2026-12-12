@@ -29763,6 +29763,319 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1797087627362-1",
+      "topic": "Defence & Security",
+      "subtopic": "Defence Technology & Industry",
+      "text": "Noida-based defencetech startup Raphe mPhibr raises Rs 200 crore in Series C funding at a valuation of $2.25 billion, becoming India's first defencetech unicorn and 144th unicorn overall.",
+      "publicationDate": "2026-12-12",
+      "originalSource": "Instagram / Industry Reports",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Raphe mPhibr achieves a valuation of $2.25 billion, entering the elite unicorn club.",
+        "Represents India's first dedicated defence-technology startup to cross the billion-dollar valuation mark.",
+        "Specializes in advanced unmanned aerial systems (UAS), drone swarming architecture, and heavy-lift tactical drone platforms.",
+        "Aligns closely with the Atmanirbhar Bharat and iDEX (Innovations for Defence Excellence) initiatives to foster private innovation in military hardware."
+      ],
+      "quickSummary": "Noida-based drone and autonomous systems manufacturer Raphe mPhibr has successfully raised Rs 200 crore in its Series C funding round, pushing its valuation to $2.25 billion. This milestone makes Raphe mPhibr India's first defencetech unicorn. The startup designs and manufactures cutting-edge tactical drones and AI-enabled software for the Indian Armed Forces, reflecting the rising maturity of India's private defence industrial base.",
+      "detailedAnalysis": "The ascent of Raphe mPhibr to unicorn status marks a watershed moment in India's defence manufacturing ecosystem. Historically, Indian defence procurement was dominated by public sector undertakings (PSUs) and Ordnance Factories. However, policy reforms under the Ministry of Defence—such as the creation of iDEX, Defence Investor Cell, and simplified industrial licensing—have catalyzed private capital into military R&D. Raphe mPhibr's specialized focus on AI-driven swarm drones, heavy-lift logistical cargo drones for high-altitude deployment (such as the Siachen Glacier), and secure ground control stations has positioned it as a critical tech partner for the Indian military. This valuation milestone demonstrates that venture capital and private equity are increasingly recognizing the commercial and strategic viability of indigenous defence technology in an era marked by asymmetric warfare and autonomous systems.",
+      "backgroundContext": "The Government of India has aggressively pushed for indigenous military self-reliance through negative import lists, corporatization of the Ordnance Factory Board, and dedicated funds like DISC (Defence India Startup Challenges) under iDEX. Private firms have stepped in to bridge critical capability gaps in tactical reconnaissance and logistics.",
+      "strategicImportance": "As modern warfare shifts toward drone dominance, electronic warfare, and autonomous platforms, cultivating domestic unicorns in the defencetech sector ensures strategic autonomy, reduces reliance on foreign military technology, and positions India as a net exporter of defense hardware to friendly foreign nations.",
+      "staticGkConnection": "Key initiatives supporting private defence manufacturing include iDEX (Innovations for Defence Excellence, launched in 2018 under DDP, MoD), Technology Development Fund (TDF) managed by DRDO, and the Make-I & Make-II categories of the Defence Acquisition Procedure (DAP 2020).",
+      "stakeholders": [
+        "Raphe mPhibr",
+        "Ministry of Defence (MoD)",
+        "Indian Armed Forces",
+        "Department of Defence Production (DDP)"
+      ],
+      "relatedTopics": [
+        "Unmanned Aerial Vehicles (UAVs)",
+        "iDEX Initiative",
+        "Atmanirbhar Bharat in Defence",
+        "Defence Acquisition Procedure 2020"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 92,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Name India's first defencetech unicorn that recently crossed a $2.25 billion valuation.",
+          "What is the significance of the iDEX initiative in India's defence manufacturing landscape?"
+        ],
+        "interviewQuestions": [
+          "How does the emergence of private unicorns in the defence sector change India's military preparedness?",
+          "What are the major challenges faced by private sector startups in India's defence procurement ecosystem?"
+        ],
+        "ssbDiscussionTopics": [
+          "Public vs. Private Sector in Indian Defence Manufacturing: Striking the Right Balance.",
+          "The Role of AI and Drones in Future Warfare: Preparing the Indian Armed Forces."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which Noida-based drone manufacturer recently became India's first defencetech unicorn by reaching a valuation of $2.25 billion?",
+          "options": [
+            "Garuda Aerospace",
+            "Raphe mPhibr",
+            "IdeaForge",
+            "Anadrone Systems"
+          ],
+          "correct": 1,
+          "explanation": "Noida-based drone maker Raphe mPhibr raised Rs 200 crore in its Series C funding round, pushing its valuation to $2.25 billion and making it India's first defencetech unicorn."
+        },
+        {
+          "question": "The iDEX (Innovations for Defence Excellence) initiative, which fosters startups in military tech, functions under which Ministry?",
+          "options": [
+            "Ministry of Science and Technology",
+            "Ministry of Commerce and Industry",
+            "Ministry of Defence",
+            "Ministry of Electronics and Information Technology"
+          ],
+          "correct": 2,
+          "explanation": "iDEX is the flagship initiative of the Department of Defence Production, Ministry of Defence, aimed at fostering innovation and technology development in defence by engaging MSMEs, startups, and individual innovators."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "december-2026-auto-1797087627362-2",
+      "topic": "Polity & Governance",
+      "subtopic": "Constitutional Bodies & Electoral Reforms",
+      "text": "The Supreme Court schedules hearings for January 19, 2027, on petitions challenging the constitutional validity of the 2023 Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act.",
+      "publicationDate": "2026-12-08",
+      "originalSource": "Business Standard",
+      "relatedOfficialDocuments": "Chief Election Commissioner and Other Election Commissioners Act, 2023",
+      "upscHighlights": [
+        "Supreme Court bench to examine petitions challenging the 2023 law governing EC appointments.",
+        "The 2023 Act replaced the Chief Justice of India (CJI) with a Union Cabinet Minister on the selection committee.",
+        "Raises fundamental constitutional questions regarding the independence of the Election Commission of India (Article 324).",
+        "Triggers intense debate on the separation of powers and executive oversight over independent constitutional regulators."
+      ],
+      "quickSummary": "The Supreme Court has scheduled a hearing for January 19, 2027, before a five-judge Constitution bench to examine petitions challenging the 2023 Act governing the appointment of the Chief Election Commissioner (CEC) and Election Commissioners (ECs). The controversial law removed the Chief Justice of India from the selection panel, replacing him with a Union Cabinet Minister nominated by the Prime Minister, prompting legal challenges over institutional neutrality.",
+      "detailedAnalysis": "The appointment mechanism of the Election Commission of India has been a subject of intense judicial and legislative scrutiny. In the landmark *Anoop Baranwal v. Union of India* (2023) judgment, a Constitution bench of the Supreme Court ruled that appointments to the poll panel should be made by the President on the advice of a committee comprising the Prime Minister, the Leader of the Opposition in the Lok Sabha, and the Chief Justice of India, pending parliamentary legislation. Shortly after, Parliament enacted the Chief Election Commissioner and Other Election Commissioners Act, 2023, which substituted the CJI with a Union Cabinet Minister. Critics and petitioners argue that this alters the balance of the selection panel in favor of the executive (giving the ruling government a permanent 2:1 majority), thereby potentially compromising the independence of Article 324 institutions. The upcoming January 2027 hearings will test the limits of parliamentary sovereignty vis-à-vis judicial interpretations of basic constitutional structures ensuring free and fair elections.",
+      "backgroundContext": "Article 324 of the Constitution vests the superintendence, direction, and control of elections in the Election Commission. Historically, appointments were made solely by the President on Prime Ministerial advice without statutory guidelines until the 2023 legislation.",
+      "strategicImportance": "The integrity, perception of neutrality, and institutional autonomy of the Election Commission are vital for maintaining India's democratic credentials and ensuring free and fair elections, which directly impact national stability and governance.",
+      "staticGkConnection": "Article 324 of the Indian Constitution; composition of the Election Commission (Chief Election Commissioner and such number of other Election Commissioners as the President may fix); tenure of 6 years or up to 65 years of age.",
+      "stakeholders": [
+        "Supreme Court of India",
+        "Election Commission of India (ECI)",
+        "Union Ministry of Law and Justice",
+        "Parliament of India"
+      ],
+      "relatedTopics": [
+        "Article 324",
+        "Independence of Judiciary",
+        "Separation of Powers",
+        "Electoral Reforms in India"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which constitutional article deals with the superintendence, direction, and control of elections in India?",
+          "What was the key change introduced by the Chief Election Commissioner Act, 2023, regarding the selection committee?"
+        ],
+        "interviewQuestions": [
+          "Do you think the exclusion of the CJI from the ECI selection panel affects the independence of the poll body?",
+          "How can the independence of constitutional bodies be balanced with parliamentary democracy?"
+        ],
+        "ssbDiscussionTopics": [
+          "Independence of Regulators in India: Democracy and Institutional Autonomy.",
+          "Electoral Reforms: Ensuring Free and Fair Elections."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Under which Article of the Indian Constitution is the Election Commission established?",
+          "options": [
+            "Article 315",
+            "Article 324",
+            "Article 338",
+            "Article 356"
+          ],
+          "correct": 1,
+          "explanation": "Article 324 of the Indian Constitution provides that the superintendence, direction, and control of the preparation of the electoral rolls for, and the conduct of, all elections to Parliament and to the Legislature of every State shall be vested in an Election Commission."
+        },
+        {
+          "question": "The 2023 Act governing the appointment of Election Commissioners replaced which official on the selection committee with a Union Cabinet Minister?",
+          "options": [
+            "The Attorney General of India",
+            "The Comptroller and Auditor General",
+            "The Chief Justice of India",
+            "The Speaker of the Lok Sabha"
+          ],
+          "correct": 2,
+          "explanation": "The Chief Election Commissioner and Other Election Commissioners Act, 2023, replaced the Chief Justice of India on the selection panel with a Union Cabinet Minister nominated by the Prime Minister."
+        }
+      ],
+      "topicColor": "#4f46e5"
+    },
+    {
+      "id": "december-2026-auto-1797087627362-3",
+      "topic": "Science & Technology",
+      "subtopic": "Space Technology & Governance",
+      "text": "The Ministry of Science and Technology highlights the exponential growth of India's private space sector, with ISRO Chairman S. Somanath and astronaut Shubhanshu Shukla emphasizing opportunities for over 450 startups and MSMEs.",
+      "publicationDate": "2026-12-12",
+      "originalSource": "Press Information Bureau (PIB) / Livemint",
+      "relatedOfficialDocuments": "Indian Space Policy 2023",
+      "upscHighlights": [
+        "India's space economy expands rapidly with active participation from over 450 private startups and MSMEs.",
+        "ISRO emphasizes a collaborative paradigm where ISRO focuses on deep space exploration, interplanetary missions, and human spaceflight (Gaganyaan).",
+        "Private sector entities are spearheading commercial launch vehicles (e.g., Skyroot's Vikram-1), satellite manufacturing, and space-based applications.",
+        "Aligns with IN-SPACe (Indian National Space Promotion and Authorization Centre) mandates to commercialize space assets."
+      ],
+      "quickSummary": "Highlighting India's expanding space sovereignty, leadership from ISRO and astronaut Shubhanshu Shukla noted that the country's space boom is no longer confined to ISRO alone. With over 450 active space startups and MSMEs contributing to launch vehicles, satellite constellations, and payload manufacturing, India is rapidly cementing its position as a major commercial hub in the global space economy under the impetus of the Indian Space Policy 2023.",
+      "detailedAnalysis": "The paradigm shift in India's space sector from a tightly state-controlled establishment to an open, commercial ecosystem is gathering immense momentum. Following the operationalization of IN-SPACe as a single-window nodal agency and NSIL (NewSpace India Limited) as the commercial arm, private sector participation has moved beyond mere sub-contracting to end-to-end mission execution. Startups are building orbital rockets (such as Skyroot Aerospace's Vikram series), developing small satellite launch vehicles (SSLVs), and offering high-resolution geospatial analytics. This commercial democratization not only optimizes national R&D expenditure but also captures a larger share of the multi-billion-dollar global space market, ensuring Indian technological self-reliance and geopolitical influence in outer space governance.",
+      "backgroundContext": "The historic reforms initiated in 2020 opened the space sector to private enterprise, culminating in the formal notification of the Indian Space Policy 2023, which clearly demarcates roles between IN-SPACe, ISRO, NSIL, and private industrial participants.",
+      "strategicImportance": "Commercial space capabilities have dual-use applications. A robust private space ecosystem ensures resilient satellite communication, rapid replacement of orbital assets during contingencies, and enhanced space situational awareness (SSA) vital for national defense.",
+      "staticGkConnection": "Establishment of IN-SPACe (Ahmedabad, Gujarat); ISRO founded on August 15, 1969; headquarters in Bengaluru; first Indian in space: Rakesh Sharma (1984 aboard Soyuz T-11).",
+      "stakeholders": [
+        "ISRO",
+        "IN-SPACe",
+        "NSIL",
+        "Private Space Startups and MSMEs",
+        "Department of Space (DoS)"
+      ],
+      "relatedTopics": [
+        "Indian Space Policy 2023",
+        "IN-SPACe",
+        "Gaganyaan Mission",
+        "Commercial Space Launch Vehicles"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 90,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the role of IN-SPACe in India's space sector?",
+          "Name the nodal commercial arm of the Department of Space responsible for commercializing ISRO spin-offs."
+        ],
+        "interviewQuestions": [
+          "How does the privatization of the space sector enhance India's technological and economic standing globally?",
+          "What are the security implications of commercializing satellite communication and remote sensing?"
+        ],
+        "ssbDiscussionTopics": [
+          "From ISRO to Space Startups: The Commercialization of Outer Space.",
+          "Space Diplomacy and India's Leadership in the Global South."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which autonomous agency under the Department of Space acts as a single-window nodal agency for authorizing private space activities in India?",
+          "options": [
+            "ISRO",
+            "DRDO",
+            "IN-SPACe",
+            "NSIL"
+          ],
+          "correct": 2,
+          "explanation": "IN-SPACe (Indian National Space Promotion and Authorization Centre) was created as an independent nodal agency under the Department of Space to allow, promote, and handhold private sector activities in space."
+        },
+        {
+          "question": "What is the primary commercial arm of the Department of Space, Government of India?",
+          "options": [
+            "Antrix Corporation Limited",
+            "NewSpace India Limited (NSIL)",
+            "Skyroot Aerospace",
+            "Pixxel Space"
+          ],
+          "correct": 1,
+          "explanation": "NewSpace India Limited (NSIL), incorporated in 2019, serves as the commercial arm of ISRO, undertaking commercial launch services, satellite building, and technology transfer."
+        }
+      ],
+      "topicColor": "#d97706"
+    },
+    {
+      "id": "december-2026-auto-1797087627362-4",
+      "topic": "Environment & Ecology",
+      "subtopic": "Climate Change & Ecology",
+      "text": "A comprehensive report released in December 2026 highlights that India's workforce is increasingly vulnerable to escalating climate risks, prompting calls for robust institutional climate adaptation frameworks.",
+      "publicationDate": "2026-12-11",
+      "originalSource": "India Today / Environmental Policy Reports",
+      "relatedOfficialDocuments": "National Action Plan on Climate Change (NAPCC)",
+      "upscHighlights": [
+        "New assessment reveals Indian workforce is inadequately equipped to deal with rising occupational health hazards from climate risk.",
+        "Outdoor laborers in agriculture, construction, and manufacturing face severe productivity losses due to extreme heatwaves and erratic weather.",
+        "Highlights the urgent need for climate-resilient labor policies, green jobs skilling, and occupational safety standards.",
+        "Intersects with India's net-zero commitments by 2070 and the National Adaptation Fund on Climate Change."
+      ],
+      "quickSummary": "A major assessment report published in December 2026 has warned that India's vast workforce remains inadequately equipped to withstand escalating climate risks, notably extreme heatwaves, unseasonal precipitation, and intensifying tropical cyclones. The findings underscore significant threats to labor productivity across agriculture, construction, and informal sectors, urging policymakers to integrate climate risk mitigation into national employment and skilling frameworks.",
+      "detailedAnalysis": "Climate change in South Asia is increasingly manifesting as an economic and human development crisis rather than an exclusively environmental challenge. As global temperatures rise, outdoor workers across India face severe occupational health hazards, including heat stress, dehydration, and vector-borne diseases, directly impairing productivity and livelihood security. The report emphasizes that traditional labor protection frameworks are insufficient for extreme climate volatility. Preparing India's demographic dividend for a warming world requires targeted investments in climate-resilient infrastructure, green job retraining, early warning systems for unorganized sector workers, and strict regulatory enforcement of workplace safety standards during extreme weather events.",
+      "backgroundContext": "India is one of the most vulnerable nations to climate change globally, with large populations dependent on climate-sensitive sectors like agriculture and unorganized labor. The National Action Plan on Climate Change (NAPCC) oversees national adaptation strategies.",
+      "strategicImportance": "Protecting workforce productivity and health against climate shocks is vital for sustaining India's economic growth trajectory, demographic dividend, and social stability.",
+      "staticGkConnection": "National Action Plan on Climate Change (NAPCC, launched in 2008 with 8 national missions); India's Panchamrit targets announced at COP26 (net-zero emissions by 2070).",
+      "stakeholders": [
+        "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+        "Ministry of Labour and Employment",
+        "International Labour Organization (ILO)",
+        "State Disaster Management Authorities"
+      ],
+      "relatedTopics": [
+        "Climate Adaptation in India",
+        "Heatwaves and Labour Productivity",
+        "National Action Plan on Climate Change",
+        "Green Jobs"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 84,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What are the core pillars of India's climate action commitments under the Paris Agreement?",
+          "How do extreme heatwaves impact India's macroeconomic productivity?"
+        ],
+        "interviewQuestions": [
+          "What measures should the government take to protect unorganized sector workers from extreme climate events?",
+          "How can India balance rapid industrialization with climate resilience?"
+        ],
+        "ssbDiscussionTopics": [
+          "Climate Change as a National Security and Humanitarian Crisis in India.",
+          "Building Climate-Resilient Livelihoods for the Informal Workforce."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which of the following is NOT one of the core missions under India's National Action Plan on Climate Change (NAPCC)?",
+          "options": [
+            "National Mission for Enhanced Energy Efficiency",
+            "National Solar Mission",
+            "National Mission on Sustainable Agriculture",
+            "National Mission on Artificial Intelligence"
+          ],
+          "correct": 3,
+          "explanation": "The National Mission on Artificial Intelligence is not part of the 8 core missions of the NAPCC. The NAPCC includes missions on solar energy, enhanced energy efficiency, sustainable habitat, water, sustaining Himalayan ecosystem, green India, sustainable agriculture, and strategic knowledge for climate change."
+        },
+        {
+          "question": "India has committed to achieving net-zero carbon emissions by which target year?",
+          "options": [
+            "2030",
+            "2050",
+            "2070",
+            "2050"
+          ],
+          "correct": 2,
+          "explanation": "At the COP26 climate summit in Glasgow, Prime Minister Narendra Modi announced India's target of achieving net-zero emissions by the year 2070."
+        }
+      ],
+      "topicColor": "#059669"
+    },
+    {
       "id": "dec-2026-001",
       "topic": "Indian Navy Day & Maritime Security",
       "publicationDate": "2026-12-04",
