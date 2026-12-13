@@ -29763,6 +29763,95 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1797132353922-1",
+      "topic": "Defence & Security",
+      "subtopic": "Military Appointments & Postings",
+      "text": "Lieutenant General Subhasis Das formally assumes charge as the Director General Financial Planning (DGFP) of the Indian Army, overseeing crucial fiscal management, resource allocation, and budgetary strategies for modernization.",
+      "publicationDate": "2026-12-12",
+      "originalSource": "Livemint / SSBCrack",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Appointed as Director General Financial Planning (DGFP) of the Indian Army in December 2026.",
+        "Tasked with managing the capital and revenue budgetary allocations for military modernization and operational readiness.",
+        "Plays a pivotal role in aligning the Army's fiscal planning with Atmanirbhar Bharat defence procurement goals.",
+        "Crucial for questions related to higher defence organization and financial administration in the Indian Armed Forces."
+      ],
+      "quickSummary": "Lieutenant General Subhasis Das has taken over as the new Director General Financial Planning (DGFP) of the Indian Army. In this critical role, he will direct the financial roadmap, capital acquisition budgeting, and resource utilization strategies essential for the ongoing transformation and capability enhancement of the Indian Army.",
+      "detailedAnalysis": "The appointment of Lt Gen Subhasis Das as Director General Financial Planning comes at a juncture when the Indian Armed Forces are undergoing massive capital modernization, transitioning towards jointness, and emphasizing indigenous manufacturing under Atmanirbhar Bharat. The DGFP directorate is responsible for formulating the Army's financial budget, prioritizing procurements between revenue and capital heads, and ensuring optimum utilization of allocated funds. With rising geopolitical tensions and technological shifts in warfare, effective financial planning is indispensable to sustain long-term capability building without fiscal slippages.",
+      "backgroundContext": "The DGFP branch functions directly under the Army Headquarters, liaising closely with the Ministry of Defence (MoD) and the Ministry of Finance to steer the defence budget efficiently.",
+      "strategicImportance": "Ensures that financial resources are optimally channelized toward critical capability gaps, emergency procurements, and indigenous technology absorption.",
+      "staticGkConnection": "The financial budget of the Armed Forces is a component of the Union Budget under 'Defence Services', presented annually by the Ministry of Finance in consultation with the MoD.",
+      "stakeholders": [
+        "Indian Army",
+        "Ministry of Defence (MoD)",
+        "Ministry of Finance",
+        "Lt Gen Subhasis Das"
+      ],
+      "relatedTopics": [
+        "Defence Budget",
+        "Capital Acquisition",
+        "Atmanirbhar Bharat in Defence",
+        "Higher Defence Organisation"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 75,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Who assumed charge as the Director General Financial Planning (DGFP) of the Indian Army in December 2026?",
+          "What are the primary responsibilities of the Director General Financial Planning in the Indian Army?"
+        ],
+        "interviewQuestions": [
+          "Why is financial planning critical for the modern Indian Armed Forces amidst rapid technological evolution?",
+          "How does the DGFP branch balance revenue expenditure with capital modernization budgets?"
+        ],
+        "ssbDiscussionTopics": [
+          "Resource allocation and fiscal constraints in India's defence preparedness.",
+          "Balancing indigenous R&D investments with emergency foreign military procurements."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Who assumed charge as the Director General Financial Planning (DGFP) of the Indian Army in December 2026?",
+          "options": [
+            "Lt Gen Suresh Bhambhu",
+            "Lt Gen Subhasis Das",
+            "Lt Gen Dhiraj Seth",
+            "Lt Gen MS Sodhi"
+          ],
+          "correct": 1,
+          "explanation": "Lieutenant General Subhasis Das took over as the Indian Army's Director General Financial Planning in December 2026."
+        },
+        {
+          "question": "What is the primary mandate of the Director General Financial Planning (DGFP) within the Indian Army Headquarters?",
+          "options": [
+            "Formulating foreign military alliances and treaties",
+            "Directing combat operations along international borders",
+            "Overseeing fiscal management, budgetary allocation, and capital acquisition planning",
+            "Managing military intelligence and satellite communications"
+          ],
+          "correct": 2,
+          "explanation": "The DGFP branch is tasked with fiscal management, formulating budgetary strategies, and overseeing resource allocation for capital modernization."
+        },
+        {
+          "question": "The defence budget in India is allocated under which primary constitutional and administrative umbrella?",
+          "options": [
+            "Demands for Grants of the Ministry of Defence as part of the Union Budget",
+            "Direct allocations by the National Security Council",
+            "Sovereign Defense Fund managed solely by the Chief of Defence Staff",
+            "Special Parliamentary cess for military modernization"
+          ],
+          "correct": 0,
+          "explanation": "Defence expenditure is allocated through the Demands for Grants of the Ministry of Defence presented during the Union Budget in Parliament."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
       "id": "december-2026-auto-1797087627362-1",
       "topic": "Defence & Security",
       "subtopic": "Defence Technology & Industry",
