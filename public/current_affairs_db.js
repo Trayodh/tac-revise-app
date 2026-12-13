@@ -29763,6 +29763,242 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1797169524364-1",
+      "topic": "Defence & Security",
+      "subtopic": "Military Innovation & Indigenous R&D",
+      "text": "Defence Minister Rajnath Singh and Uttar Pradesh Chief Minister Yogi Adityanath jointly inaugurated the National Military Drone Technology Centre at IIT Kanpur, backed by an initial seed defense fund of ₹500 crore.",
+      "publicationDate": "2026-12-10",
+      "originalSource": "PIB",
+      "relatedOfficialDocuments": "National Military Drone Technology Centre Inauguration Notification",
+      "upscHighlights": [
+        "Inaugurated at IIT Kanpur with a seed corpus of ₹500 crore for military drone R&D.",
+        "Aims to bridge academia, industry, and the Armed Forces for indigenous Unmanned Aerial Systems (UAS).",
+        "Aligns directly with Atmanirbhar Bharat and the 'Make in India' defense manufacturing initiative.",
+        "Complements recent private sector investments like Anadrone Systems' target drone plant in Nellore."
+      ],
+      "quickSummary": "Defence Minister Rajnath Singh and UP Chief Minister Yogi Adityanath inaugurated the National Military Drone Technology Centre at IIT Kanpur on December 10, 2026. Equipped with an initial seed defense fund of ₹500 crore, the center aims to foster advanced research, co-development, and indigenous production of military-grade drones and counter-drone technologies.",
+      "detailedAnalysis": "The establishment of the National Military Drone Technology Centre at IIT Kanpur represents a strategic institutional push to harness India's premier academic research capability for defense applications. As modern warfare increasingly relies on cost-effective, asymmetric unmanned aerial systems (UAS)—highlighted by recent global conflicts—India's defense establishment is rapidly pivoting toward domestic tech ecosystems. By combining ₹500 crore in initial funding with IIT Kanpur's robust engineering infrastructure, the center will incubate startups, accelerate prototype testing, and reduce reliance on foreign military hardware.",
+      "backgroundContext": "The initiative builds on successive policy measures by the Ministry of Defence to incentivize domestic defense manufacturing, including positive indigenization lists and innovation-focused schemes like iDEX (Innovations for Defence Excellence).",
+      "strategicImportance": "Drones are vital force multipliers for surveillance, target acquisition, loitering munitions, and logistics in high-altitude and rugged border regions like Ladakh and Arunachal Pradesh. Indigenous design capabilities ensure secure supply chains free from foreign end-user restrictions.",
+      "staticGkConnection": "IIT Kanpur is one of India's Institutes of National Importance under the Institutes of Technology Act, 1961. The Ministry of Defence oversees DRDO and defense production units under the Department of Defence Production.",
+      "stakeholders": [
+        "Ministry of Defence",
+        "Government of Uttar Pradesh",
+        "IIT Kanpur",
+        "Indian Armed Forces",
+        "Domestic Defence Startups"
+      ],
+      "relatedTopics": [
+        "Atmanirbhar Bharat",
+        "Unmanned Aerial Vehicles",
+        "Defence Acquisition Council",
+        "iDEX"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Where was the National Military Drone Technology Centre inaugurated, and what was its initial seed fund?",
+          "How does the IIT Kanpur drone center contribute to Atmanirbhar Bharat in defense?"
+        ],
+        "interviewQuestions": [
+          "In light of recent global conflicts, how critical are Unmanned Aerial Systems for India's tactical and strategic border defense?",
+          "What role do premier academic institutions like IITs play in shaping India's defense technology self-reliance?"
+        ],
+        "ssbDiscussionTopics": [
+          "Indigenization of Defence Technology: Challenges and Opportunities",
+          "The Role of Academic-Military Partnerships in Future Warfare"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The National Military Drone Technology Centre, recently inaugurated with a ₹500 crore initial seed fund, is established at which institution?",
+          "options": [
+            "IIT Delhi",
+            "IIT Bombay",
+            "IIT Kanpur",
+            "IISc Bengaluru"
+          ],
+          "correct": 2,
+          "explanation": "The National Military Drone Technology Centre was inaugurated by the Defence Minister and UP Chief Minister at IIT Kanpur with an initial defense seed fund of ₹500 crore."
+        },
+        {
+          "question": "Consider the following statements regarding India's defense indigenization efforts:\n1. The National Military Drone Technology Centre aims to boost indigenous Unmanned Aerial Systems (UAS).\n2. iDEX stands for Innovations for Defence Excellence.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. The drone technology center focuses on indigenous UAS development, and iDEX is the flagship Ministry of Defence initiative promoting innovation in defense."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "december-2026-auto-1797169524364-2",
+      "topic": "International Relations",
+      "subtopic": "Bilateral Strategic & Economic Pacts",
+      "text": "Prime Minister Narendra Modi's high-stakes diplomatic visit to Ottawa led to the unveiling of the India-Canada Comprehensive Economic Partnership Agreement (CEPA) framework, targeting $50 billion in bilateral trade alongside five new education, skills, and mobility initiatives.",
+      "publicationDate": "2026-12-12",
+      "originalSource": "PIB / External Affairs Ministry",
+      "relatedOfficialDocuments": "India-Canada Joint Statement 2026",
+      "upscHighlights": [
+        "Bilateral talks focused on advancing the India-Canada CEPA to achieve a $50 billion trade target.",
+        "Unveiled five major cooperation initiatives covering education, skill development, and professional mobility.",
+        "Marks a strategic diplomatic reset following Canada's designation of India as a 'trusted partner'.",
+        "Significantly enhances economic and geopolitical stability across the Indo-Pacific and North American corridors."
+      ],
+      "quickSummary": "Prime Minister Narendra Modi's diplomatic visit to Ottawa in December 2026 marked a major geopolitical reset, highlighted by negotiations on the Comprehensive Economic Partnership Agreement (CEPA) targeting $50 billion in bilateral trade. Both nations also unveiled five crucial education, skill development, and workforce mobility initiatives, cementing their renewed partnership.",
+      "detailedAnalysis": "The diplomatic engagement between India and Canada has undergone a significant positive transformation, underscored by Canada's recent foreign policy framework recognizing India as a 'trusted partner'. During the high-stakes summit in Ottawa, discussions centered heavily on the Comprehensive Economic Partnership Agreement (CEPA). The economic targets—aiming for $50 billion in bilateral trade—reflect mutual recognition of complementarity in energy, technology, agriculture, and critical minerals. Furthermore, the mobility and education pacts address the vital people-to-people ties that form the backbone of the diaspora connection.",
+      "backgroundContext": "This visit follows a diplomatic recalibration between New Delhi and Ottawa, moving past previous friction points toward structured economic and strategic cooperation.",
+      "strategicImportance": "Canada is a vital G7 economy rich in critical minerals, agricultural exports, and advanced technology. Strengthening economic and strategic ties with Ottawa enhances India's diplomatic footprint in North America and diversifies supply chain partnerships.",
+      "staticGkConnection": "Canada is the second-largest country in the world by total area, shares the world's longest land border with the US, and its capital is Ottawa. Canada is a member of the G7, NATO, and the Commonwealth.",
+      "stakeholders": [
+        "Ministry of External Affairs (India)",
+        "Global Affairs Canada",
+        "Prime Minister Narendra Modi",
+        "Canadian Government Leadership",
+        "Business and Academic Delegations"
+      ],
+      "relatedTopics": [
+        "India-Canada Relations",
+        "Comprehensive Economic Partnership Agreement (CEPA)",
+        "Indo-Pacific Strategy",
+        "G7 Diplomacy"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the bilateral trade target set under the India-Canada economic framework discussed in December 2026?",
+          "Name the major economic agreement framework centered during the Prime Minister's visit to Ottawa."
+        ],
+        "interviewQuestions": [
+          "How do recent diplomatic developments between India and Canada signal a shift in India's North American foreign policy?",
+          "What are the strategic advantages of pursuing a CEPA with advanced economies like Canada?"
+        ],
+        "ssbDiscussionTopics": [
+          "Economic Diplomacy and Diaspora Influence in Modern Foreign Policy",
+          "Strengthening India's G7 Engagement through Bilateral Partnerships"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "During Prime Minister Narendra Modi's December 2026 visit to Ottawa, which trade agreement framework took center stage with a target of $50 billion?",
+          "options": [
+            "India-Canada Free Trade Agreement (FTA)",
+            "Comprehensive Economic Partnership Agreement (CEPA)",
+            "North American Trade Accord",
+            "Trans-Pacific Partnership (TPP)"
+          ],
+          "correct": 1,
+          "explanation": "The India-Canada Comprehensive Economic Partnership Agreement (CEPA) took center stage during the talks in Ottawa, aiming for a $50 billion bilateral trade target."
+        },
+        {
+          "question": "Consider the following statements regarding India-Canada relations:\n1. Canada recently designated India as a 'trusted partner' in its foreign policy framework.\n2. The recent talks in Ottawa also introduced new education and mobility initiatives.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. Canada designated India a trusted partner, and the visit successfully unveiled five education, skills, and mobility initiatives."
+        }
+      ],
+      "topicColor": "#7c3aed"
+    },
+    {
+      "id": "december-2026-auto-1797169524364-3",
+      "topic": "Environment & Ecology",
+      "subtopic": "Climate Change & Atmospheric Science",
+      "text": "A landmark scientific study published in *Nature* in December 2026 reveals that greenhouse gas emissions have officially overtaken aerosols as the primary driver of moist heat variability across India during the summer monsoon.",
+      "publicationDate": "2026-12-08",
+      "originalSource": "Nature Journal / Scientific Reports",
+      "relatedOfficialDocuments": "Nature Research Publication Dec 2026",
+      "upscHighlights": [
+        "Greenhouse gases (GHGs) have surpassed anthropogenic aerosols in driving Indian summer monsoon moist heat variability.",
+        "Published in the prestigious journal *Nature* in December 2026.",
+        "Highlights a critical shift in regional climate physics affecting humidity, heat stress, and monsoon dynamics.",
+        "Emphasizes the urgent need for revised climate adaptation frameworks for vulnerable tropical workforces."
+      ],
+      "quickSummary": "A significant scientific study published in *Nature* in December 2026 concluded that greenhouse gases have now overtaken aerosols as the dominant driver of moist heat variability in India during the summer monsoon. Historically, particulate aerosols played a masking or competing role in modulating solar radiation and regional temperatures; however, accelerating GHG concentrations are now dictating extreme heat and humidity patterns across the subcontinent.",
+      "detailedAnalysis": "The interaction between anthropogenic aerosols (which scatter and absorb sunlight, historically exerting a cooling or dampening effect on surface warming) and greenhouse gases (which trap outgoing longwave radiation) has long defined South Asian climate models. The latest findings in *Nature* indicate a pivotal tipping point: GHG-driven warming has intensified atmospheric moisture capacity, leading to heightened wet-bulb temperatures and erratic monsoon moist heat extremes. This shift has profound implications for public health, agricultural productivity, labor capacity, and disaster management across India.",
+      "backgroundContext": "Understanding aerosol-GHG interactions is crucial for improving Indian Monsoon predictions and formulating accurate long-term climate action plans under India's net-zero commitments.",
+      "strategicImportance": "As moist heat stress directly impacts human productivity and military operational readiness in tropical zones, granular climatic data is essential for designing resilient infrastructure and occupational health guidelines.",
+      "staticGkConnection": "The Indian Summer Monsoon is driven by differential heating of the Asian landmass and the Indian Ocean, modulated by the Intertropical Convergence Zone (ITCZ) and regional topography. *Nature* is a weekly peer-reviewed international scientific journal founded in 1869.",
+      "stakeholders": [
+        "Ministry of Earth Sciences",
+        "IMD (Indian Meteorological Department)",
+        "International Climate Research Institutes",
+        "IPCC"
+      ],
+      "relatedTopics": [
+        "Indian Summer Monsoon",
+        "Greenhouse Gases vs Aerosols",
+        "Climate Change Adaptation",
+        "Wet-Bulb Temperature"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "According to the December 2026 *Nature* study, which factor has overtaken aerosols in driving Indian summer monsoon moist heat variability?",
+          "What are the implications of rising greenhouse gases on monsoon moist heat in India?"
+        ],
+        "interviewQuestions": [
+          "How do changing monsoon dynamics and extreme moist heat pose challenges to India's economic growth and public health?",
+          "Why is distinguishing between the climatic impacts of aerosols and greenhouse gases critical for climate modeling?"
+        ],
+        "ssbDiscussionTopics": [
+          "Climate Change Mitigation vs Adaptation in South Asia",
+          "Scientific Research and Policy Making in Tackling Global Warming"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "According to a study published in the journal *Nature* in December 2026, which factor has overtaken aerosols in driving moist heat variability during the Indian summer monsoon?",
+          "options": [
+            "Oceanic El Niño oscillations",
+            "Greenhouse gases",
+            "Stratospheric ozone depletion",
+            "Cloud albedo feedback"
+          ],
+          "correct": 1,
+          "explanation": "The *Nature* study established that greenhouse gases have overtaken aerosols as the primary driver of moist heat variability during the Indian summer monsoon."
+        },
+        {
+          "question": "What is the primary role of anthropogenic aerosols in regional climate systems historically studied in South Asia?",
+          "options": [
+            "Trapping outgoing longwave radiation identically to carbon dioxide",
+            "Reflecting and scattering solar radiation, exerting a competing or cooling effect on surface warming",
+            "Accelerating stratospheric polar vortex breakdown",
+            "Directly generating greenhouse gas emissions through chemical reactions"
+          ],
+          "correct": 1,
+          "explanation": "Aerosols reflect and scatter incoming solar radiation, historically acting to mask or offset part of the greenhouse gas-induced surface warming."
+        }
+      ],
+      "topicColor": "#059669"
+    },
+    {
       "id": "december-2026-auto-1797132353922-1",
       "topic": "Defence & Security",
       "subtopic": "Military Appointments & Postings",
