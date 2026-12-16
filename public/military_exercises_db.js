@@ -1374,6 +1374,111 @@ let MILITARY_EXERCISES_LIVE = {
     {
       "tier": 1,
       "year": 2026,
+      "date": "December 12–13, 2026",
+      "exercise_name": "AK-203 'Sher' (100% Indigenous) & IIT Kanpur Military Drone Hub",
+      "edition": "Aatmanirbhar Defence Production Milestones",
+      "type": "Procurement",
+      "participant_nations": [
+        "India",
+        "Russia (IRRPL JV)"
+      ],
+      "exercise_domain": [
+        "Army",
+        "Air",
+        "Tri-Service",
+        "Drone Tech"
+      ],
+      "location": "Korwa (Amethi, UP) & IIT Kanpur (Uttar Pradesh)",
+      "strategic_significance": "On Dec 12, RM Rajnath Singh received the first 100% indigenous batch of 7.62×39mm AK-203 'Sher' assault rifles at IRRPL Korwa (~100 MSMEs); on Dec 13, RM & UP CM launched the ₹500 crore National Military Drone Technology Hub (NMDTH) at IIT Kanpur.",
+      "exam_importance": "Top-tier CDS/NDA/AFCAT question on infantry modernization ('Sher' AK-203) and military UAS testing.",
+      "units_and_hardware": {
+        "India": [
+          "IRRPL Korwa (100% Indigenous AK-203 'Sher')",
+          "National Military Drone Technology Hub (IIT Kanpur — ₹500 Cr)",
+          "Raphe mPhibr ($2.25B Unicorn)"
+        ]
+      }
+    },
+    {
+      "tier": 1,
+      "year": 2026,
+      "date": "December 14, 2026",
+      "exercise_name": "DRDO–IAF Joint SOP & HAL LUH (>19,600 ft) Leh Trials",
+      "edition": "Mid-December 2026 R&D & High-Altitude Flight Validation",
+      "type": "Trials & R&D",
+      "participant_nations": [
+        "India"
+      ],
+      "exercise_domain": [
+        "Air",
+        "Army",
+        "Aerospace"
+      ],
+      "location": "Leh (Ladakh) & New Delhi",
+      "strategic_significance": "DRDO and the Indian Air Force signed a Joint SOP on Dec 14 via DIA-CoEs to accelerate futuristic aerospace R&D, while HAL's Light Utility Helicopter (LUH) validated high-altitude payload and autorotation trials above 19,600 ft in Leh.",
+      "exam_importance": "High-yield AFCAT/CDS question on indigenous rotary-wing mountain warfare capability (LUH >19,600 ft).",
+      "units_and_hardware": {
+        "India": [
+          "HAL Light Utility Helicopter (LUH)",
+          "DRDO DIA-CoEs & IAF Directorate of Aerospace Design"
+        ]
+      }
+    },
+    {
+      "tier": 1,
+      "year": 2026,
+      "date": "December 13–17, 2026",
+      "exercise_name": "JMSDF Chief Admiral Saito Akira Official Visit to India",
+      "edition": "Bilateral Maritime Security Engagement",
+      "type": "Naval Diplomacy",
+      "participant_nations": [
+        "India",
+        "Japan"
+      ],
+      "exercise_domain": [
+        "Navy",
+        "Maritime Security"
+      ],
+      "location": "New Delhi / India",
+      "strategic_significance": "Chief of Staff of the Japan Maritime Self-Defense Force (JMSDF), Admiral Saito Akira, visited India (Dec 13–17, 2026) to expand bilateral Indo-Pacific maritime interoperability and naval defence cooperation.",
+      "exam_importance": "Key Bilateral Naval Diplomacy & Quad/JIMEX engagement note for CDS/AFCAT.",
+      "units_and_hardware": {
+        "India": [
+          "Indian Navy (CNS Admiral Krishna Swaminathan)"
+        ],
+        "Japan": [
+          "Japan Maritime Self-Defense Force (Adm. Saito Akira)"
+        ]
+      }
+    },
+    {
+      "tier": 1,
+      "year": 2026,
+      "date": "December 16, 2026",
+      "exercise_name": "55th Vijay Diwas Commemoration (1971 Indo-Pak War Victory)",
+      "edition": "55th Anniversary (1971–2026)",
+      "type": "Tri-Service Commemoration",
+      "participant_nations": [
+        "India"
+      ],
+      "exercise_domain": [
+        "Army",
+        "Navy",
+        "Air",
+        "Tri-Service"
+      ],
+      "location": "National War Memorial, New Delhi & All Commands",
+      "strategic_significance": "Marks 55 years since December 16, 1971, when Indian Armed Forces & Mukti Bahini secured the unconditional surrender of Pakistan's Eastern Command in Dhaka, liberating Bangladesh.",
+      "exam_importance": "Essential CDS/NDA Armed Forces History distinction: Dec 16 Vijay Diwas (1971) vs Jul 26 Kargil Vijay Diwas (1999) vs Dec 4 Navy Day (Operation Trident).",
+      "units_and_hardware": {
+        "India": [
+          "Indian Army, Indian Navy & Indian Air Force Tri-Service Homage"
+        ]
+      }
+    },
+    {
+      "tier": 1,
+      "year": 2026,
       "date": "November 25 – December 8, 2026",
       "exercise_name": "Surya Kiran",
       "edition": "20th (XX) Edition",

@@ -3,13 +3,31 @@
 // =============================================================================
 window.CA_META = {
   "examCycle": "CDS 1/NDA 1 2027 & AFCAT 1 2027",
-  "lastRefreshed": "December 12, 2026",
+  "lastRefreshed": "December 16, 2026",
   "coverageFrom": "August 2026",
   "coverageTo": "April 2027",
   "cycleNote": "CDS/NDA Cycle: Sep 2026 — Apr 2027 | AFCAT Cycle: Aug 2026 — Jan 2027"
 };
 
 window.CA_VISITS_DATA = [
+  {
+    "visit": "PM Narendra Modi at 21st G20 Leaders' Summit (Miami, USA) & 1st ACITI Summit",
+    "period": "December 13–15, 2026",
+    "purpose": "Attended the 21st G20 Summit at Trump National Doral, Miami hosted by US President Donald Trump ('Doral Declaration'); held bilaterals with US President Trump & Chinese President Xi Jinping.",
+    "deals": "Proposed 3 Global South frameworks — G20 DEEP (deregulation), G20 FAIR (credit ratings), G20 FAST (remittances) — under 'Growth that Delivers for People', and hosted the 1st Australia-Canada-India Technology & Innovation (ACITI) Summit."
+  },
+  {
+    "visit": "PM Narendra Modi's Official Visit to Ottawa, Canada (PM Mark Carney)",
+    "period": "December 11–12, 2026",
+    "purpose": "Held summit talks with Canadian PM Mark Carney immediately following Canada's foreign policy reset naming India a 'trusted partner'.",
+    "deals": "Concluded political declaration for an India–Canada Comprehensive Economic Partnership Agreement (CEPA) targeting $50 billion bilateral trade and signed 21 pacts across clean energy, critical minerals, education, skills & mobility."
+  },
+  {
+    "visit": "JMSDF Chief Admiral Saito Akira Official Visit to India",
+    "period": "December 13–17, 2026",
+    "purpose": "Chief of Staff of the Japan Maritime Self-Defense Force held high-level bilateral maritime security and Indo-Pacific naval interoperability talks in India.",
+    "deals": "Strengthened India–Japan naval cooperation, maritime domain awareness (MDA), and bilateral exercises alongside RM Rajnath Singh's launch of NMDTH (IIT Kanpur) & AK-203 'Sher' handover (Amethi)."
+  },
   {
     "visit": "PM Narendra Modi's State Visit to Prague, Czech Republic (Strategic Partnership)",
     "period": "December 10, 2026",
@@ -85,6 +103,22 @@ window.CA_VISITS_DATA = [
 ];
 
 window.CA_AWARDS_DATA = [
+  {
+    "awardName": "7th National Water Awards (2025) — Best State Winners",
+    "categoryOfWork": "Water Resource Management, Jal Jeevan Mission & Jal Sanchay",
+    "workName": "Announced Dec 14, 2026 (69 total winners): 1st in Water Resource Management (Uttar Pradesh), Jal Jeevan Mission (Tamil Nadu), Jal Sanchay Jan Bhagidari (Andhra Pradesh)",
+    "recipient": "Uttar Pradesh, Tamil Nadu & Andhra Pradesh",
+    "recipientCountry": "India",
+    "givingCountry": "Ministry of Jal Shakti (President's Ceremony Dec 28, 2026)"
+  },
+  {
+    "awardName": "National Energy Conservation Awards (NECA) 2026",
+    "categoryOfWork": "State Energy Performance & Efficiency (Group 1)",
+    "workName": "Secured First Prize in State Energy Performance (Group 1) conferred by VP C.P. Radhakrishnan on National Energy Conservation Day",
+    "recipient": "Odisha",
+    "recipientCountry": "India",
+    "givingCountry": "Bureau of Energy Efficiency (BEE), Ministry of Power (Dec 14, 2026)"
+  },
   {
     "awardName": "TIME Person of the Year 2026",
     "categoryOfWork": "Artificial Intelligence & Global Technology Leadership",
@@ -232,6 +266,12 @@ window.CA_AWARDS_DATA = [
 ];
 
 window.CA_FTA_DATA = [
+  {
+    "partner": "Canada (India–Canada CEPA Framework)",
+    "status": "Framework Concluded (Ottawa, Dec 11–12, 2026)",
+    "timeline": "Signed Dec 11–12, 2026 during PM Modi–PM Mark Carney Summit",
+    "keyHighlights": "Targets $50 billion bilateral trade alongside 21 pacts covering clean energy, critical minerals, education, skills, and labour mobility following Canada naming India a 'trusted partner'."
+  },
   {
     "deal": "India–New Zealand Free Trade Agreement (FTA)",
     "status": "Announced / Implementation Rules Rolling Out (Oct–Nov 2026)",
@@ -702,10 +742,42 @@ window.CA_DATES_DATA = [
     "name": "Human Rights Day & Nobel Prize Ceremony Day",
     "theme": "Making Humanity Together (Building Our Shared Humanity)",
     "significance": "Marks UNGA adoption of the Universal Declaration of Human Rights (UDHR, 1948) and Alfred Nobel's death anniversary (1896), when Nobel Prizes are presented in Oslo (Peace) and Stockholm."
+  },
+  {
+    "date": "Dec 14",
+    "name": "National Energy Conservation Day",
+    "theme": "Bureau of Energy Efficiency (NECA 2026)",
+    "significance": "Observed by Ministry of Power / BEE (statutory body under Energy Conservation Act 2001); Odisha won 1st Prize in State Energy Performance (Group 1)."
+  },
+  {
+    "date": "Dec 15",
+    "name": "Sanchar Lekha Diwas (52nd IP&TAFS Foundation Day)",
+    "theme": "Introspect, Integrate, Inspire",
+    "significance": "Marked 52nd Foundation Year of IP&TAFS at Vigyan Bhawan highlighting SAMPANN digital telecom pension governance."
+  },
+  {
+    "date": "Dec 16",
+    "name": "55th Vijay Diwas (1971 Indo-Pak War Victory)",
+    "theme": "55 Years of Tri-Service Valour & Victory",
+    "significance": "Honours India's decisive military victory in the 1971 War leading to Pakistan's surrender in Dhaka and the birth of Bangladesh."
   }
 ];
 
 window.CA_SPORTS_DATA = [
+  {
+    "event": "8th Khelo India Youth Games (KIYG) 2026",
+    "winner": "Hosted across 6 Telangana cities (5,914 athletes, 29 sports incl. demo Karra Samu); Maharashtra & Haryana leading early medal tally",
+    "country": "India",
+    "placeHeld": "Hyderabad & 5 Telangana Cities (Telangana)",
+    "period": "December 11–22, 2026"
+  },
+  {
+    "event": "Odisha Masters 2026 (BWF World Tour Super 100)",
+    "winner": "Men's Singles: Eogene Ewe (Malaysia, def. India's Pranay Shettigar); Women's Singles: Yataweemin Ketklieng (Thailand); Malaysia won 4 of 5 titles",
+    "country": "Malaysia / Thailand (India Runner-up in MS)",
+    "placeHeld": "Jawaharlal Nehru Indoor Stadium, Cuttack, Odisha",
+    "period": "December 8–13, 2026"
+  },
   {
     "event": "FIDE World Chess Championship 2026 (Final Result)",
     "winner": "Javokhir Sindarov (Uzbekistan, 21) defeated defending champion D. Gukesh (India) 7.5–5.5 (after Game 13) to become the 19th Undisputed World Chess Champion",

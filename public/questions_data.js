@@ -139700,8 +139700,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "cds-ca-dec2026",
     "exam": "CDS",
     "subject": "Current Affairs",
-    "title": "CDS High-Yield Current Affairs (Dec 1–12, 2026 Sitrep)",
-    "duration": 25,
+    "title": "CDS High-Yield Current Affairs (Dec 1–16, 2026 Sitrep)",
+    "duration": 30,
     "rules": {
       "correctMarks": 0.83,
       "incorrectMarks": -0.27
@@ -139966,6 +139966,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "All three are correct: World AIDS Day ('Ending AIDS starts with access') & BSF Raising Day (Dec 1, 1965); National Pollution Control Day (Dec 2, Bhopal MIC tragedy); Human Rights Day (Dec 10, 'Making Humanity Together').",
         "topicId": "ca-dates",
         "exam": "CDS"
+      },
+      {
+        "question": "On December 12, 2026, Defence Minister Rajnath Singh received the first batch of 100% indigenous AK-203 assault rifles — named 'Sher' — at Korwa, Amethi (UP), followed on December 13 by inaugurating the ₹500 crore National Military Drone Technology Hub (NMDTH) at which institute?",
+        "options": [
+          "IIT Madras",
+          "IIT Kanpur",
+          "IIT Delhi",
+          "IISc Bengaluru"
+        ],
+        "correct": 1,
+        "explanation": "RM Rajnath Singh received the 100% indigenous AK-203 'Sher' rifles at IRRPL Korwa (Amethi) on Dec 12, 2026 and co-inaugurated the ₹500 crore National Military Drone Technology Hub (NMDTH) at IIT Kanpur on Dec 13, 2026.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "Which of the following mid-December 2026 Indian Armed Forces & DRDO developments are accurate?\n1. HAL's Light Utility Helicopter (LUH) completed high-altitude trials above 19,600 feet in Leh.\n2. DRDO and the Indian Air Force signed a Joint SOP on Dec 14 via DIA-CoEs to accelerate futuristic aerial R&D.\n3. Noida-based drone firm Raphe mPhibr became India's first defencetech unicorn ($2.25B valuation), while Lt Gen Subhasis Das took charge as Army DGFP.\nSelect the correct answer:",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three statements are accurate: HAL LUH tested above 19,600 ft in Leh, DRDO–IAF signed a Joint SOP (Dec 14), Raphe mPhibr hit $2.25B valuation, and Lt Gen Subhasis Das took charge as DGFP (Dec 12) alongside Dec 16's 55th Vijay Diwas.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "At the 21st G20 Leaders' Summit in Miami, USA (December 14–15, 2026, resulting in the 'Doral Declaration'), which three practical frameworks did PM Narendra Modi propose alongside hosting the 1st ACITI Summit and sealing a $50B India–Canada CEPA framework in Ottawa?",
+        "options": [
+          "G20 LiFE, G20 ISA, and G20 CDRI",
+          "G20 DEEP, G20 FAIR, and G20 FAST",
+          "G20 BBNJ, G20 UPI, and G20 MAHASAGAR",
+          "G20 QUAD, G20 GREEN, and G20 SWIFT"
+        ],
+        "correct": 1,
+        "explanation": "At G20 Miami (Dec 14–15, 2026), PM Modi proposed G20 DEEP (deregulation), G20 FAIR (credit ratings), and G20 FAST (remittances) under 'Growth that Delivers for People', hosted the 1st Australia–Canada–India (ACITI) Summit, and earlier concluded a $50B India–Canada CEPA framework (21 pacts) in Ottawa.",
+        "topicId": "ca-summits",
+        "exam": "CDS"
+      },
+      {
+        "question": "In the 7th National Water Awards (2025) announced on December 14, 2026 (69 winners) and National Energy Conservation Awards (NECA) 2026 presented the same day, which state won 1st Prize in NECA State Group 1, and which three states won First Place across the Best State sub-categories of the 7th National Water Awards?",
+        "options": [
+          "Gujarat (NECA); Maharashtra, Kerala, Rajasthan (Water Awards)",
+          "Odisha (NECA); Uttar Pradesh (WRM), Tamil Nadu (JJM), and Andhra Pradesh (JSJB)",
+          "Tamil Nadu (NECA); Madhya Pradesh, Odisha, Gujarat (Water Awards)",
+          "Haryana (NECA); Bihar, Punjab, Assam (Water Awards)"
+        ],
+        "correct": 1,
+        "explanation": "Odisha won 1st Prize in State Energy Performance (Group 1) at NECA 2026 (Dec 14), while Uttar Pradesh (Water Resource Management), Tamil Nadu (Jal Jeevan Mission), and Andhra Pradesh (Jal Sanchay Jan Bhagidari) won 1st Place in the 7th National Water Awards.",
+        "topicId": "ca-awards",
+        "exam": "CDS"
+      },
+      {
+        "question": "Which state is hosting the 8th Khelo India Youth Games (KIYG) 2026 (December 11–22, 2026, featuring ~5,914 athletes across 29 sports including demonstration martial art 'Karra Samu'), while Cuttack hosted the Odisha Masters 2026 (Dec 8–13)?",
+        "options": [
+          "Maharashtra",
+          "Telangana",
+          "Haryana",
+          "Karnataka"
+        ],
+        "correct": 1,
+        "explanation": "Telangana is hosting the 8th Khelo India Youth Games (Dec 11–22, 2026) across Hyderabad and five other districts, showcasing traditional stick-fighting 'Karra Samu' alongside Sailing, while Odisha Masters 2026 saw Eogene Ewe defeat India's Pranay Shettigar.",
+        "topicId": "ca-sports",
+        "exam": "CDS"
       }
     ]
   },
@@ -139973,8 +140038,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "nda-ca-dec2026",
     "exam": "NDA",
     "subject": "Current Affairs",
-    "title": "NDA High-Yield Current Affairs (Dec 1–12, 2026 Sitrep)",
-    "duration": 25,
+    "title": "NDA High-Yield Current Affairs (Dec 1–16, 2026 Sitrep)",
+    "duration": 30,
     "rules": {
       "correctMarks": 4,
       "incorrectMarks": -1.33
@@ -140239,6 +140304,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "All three are correct: World AIDS Day ('Ending AIDS starts with access') & BSF Raising Day (Dec 1, 1965); National Pollution Control Day (Dec 2, Bhopal MIC tragedy); Human Rights Day (Dec 10, 'Making Humanity Together').",
         "topicId": "ca-dates",
         "exam": "NDA"
+      },
+      {
+        "question": "On December 12, 2026, Defence Minister Rajnath Singh received the first batch of 100% indigenous AK-203 assault rifles — named 'Sher' — at Korwa, Amethi (UP), followed on December 13 by inaugurating the ₹500 crore National Military Drone Technology Hub (NMDTH) at which institute?",
+        "options": [
+          "IIT Madras",
+          "IIT Kanpur",
+          "IIT Delhi",
+          "IISc Bengaluru"
+        ],
+        "correct": 1,
+        "explanation": "RM Rajnath Singh received the 100% indigenous AK-203 'Sher' rifles at IRRPL Korwa (Amethi) on Dec 12, 2026 and co-inaugurated the ₹500 crore National Military Drone Technology Hub (NMDTH) at IIT Kanpur on Dec 13, 2026.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "Which of the following mid-December 2026 Indian Armed Forces & DRDO developments are accurate?\n1. HAL's Light Utility Helicopter (LUH) completed high-altitude trials above 19,600 feet in Leh.\n2. DRDO and the Indian Air Force signed a Joint SOP on Dec 14 via DIA-CoEs to accelerate futuristic aerial R&D.\n3. Noida-based drone firm Raphe mPhibr became India's first defencetech unicorn ($2.25B valuation), while Lt Gen Subhasis Das took charge as Army DGFP.\nSelect the correct answer:",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three statements are accurate: HAL LUH tested above 19,600 ft in Leh, DRDO–IAF signed a Joint SOP (Dec 14), Raphe mPhibr hit $2.25B valuation, and Lt Gen Subhasis Das took charge as DGFP (Dec 12) alongside Dec 16's 55th Vijay Diwas.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "At the 21st G20 Leaders' Summit in Miami, USA (December 14–15, 2026, resulting in the 'Doral Declaration'), which three practical frameworks did PM Narendra Modi propose alongside hosting the 1st ACITI Summit and sealing a $50B India–Canada CEPA framework in Ottawa?",
+        "options": [
+          "G20 LiFE, G20 ISA, and G20 CDRI",
+          "G20 DEEP, G20 FAIR, and G20 FAST",
+          "G20 BBNJ, G20 UPI, and G20 MAHASAGAR",
+          "G20 QUAD, G20 GREEN, and G20 SWIFT"
+        ],
+        "correct": 1,
+        "explanation": "At G20 Miami (Dec 14–15, 2026), PM Modi proposed G20 DEEP (deregulation), G20 FAIR (credit ratings), and G20 FAST (remittances) under 'Growth that Delivers for People', hosted the 1st Australia–Canada–India (ACITI) Summit, and earlier concluded a $50B India–Canada CEPA framework (21 pacts) in Ottawa.",
+        "topicId": "ca-summits",
+        "exam": "NDA"
+      },
+      {
+        "question": "In the 7th National Water Awards (2025) announced on December 14, 2026 (69 winners) and National Energy Conservation Awards (NECA) 2026 presented the same day, which state won 1st Prize in NECA State Group 1, and which three states won First Place across the Best State sub-categories of the 7th National Water Awards?",
+        "options": [
+          "Gujarat (NECA); Maharashtra, Kerala, Rajasthan (Water Awards)",
+          "Odisha (NECA); Uttar Pradesh (WRM), Tamil Nadu (JJM), and Andhra Pradesh (JSJB)",
+          "Tamil Nadu (NECA); Madhya Pradesh, Odisha, Gujarat (Water Awards)",
+          "Haryana (NECA); Bihar, Punjab, Assam (Water Awards)"
+        ],
+        "correct": 1,
+        "explanation": "Odisha won 1st Prize in State Energy Performance (Group 1) at NECA 2026 (Dec 14), while Uttar Pradesh (Water Resource Management), Tamil Nadu (Jal Jeevan Mission), and Andhra Pradesh (Jal Sanchay Jan Bhagidari) won 1st Place in the 7th National Water Awards.",
+        "topicId": "ca-awards",
+        "exam": "NDA"
+      },
+      {
+        "question": "Which state is hosting the 8th Khelo India Youth Games (KIYG) 2026 (December 11–22, 2026, featuring ~5,914 athletes across 29 sports including demonstration martial art 'Karra Samu'), while Cuttack hosted the Odisha Masters 2026 (Dec 8–13)?",
+        "options": [
+          "Maharashtra",
+          "Telangana",
+          "Haryana",
+          "Karnataka"
+        ],
+        "correct": 1,
+        "explanation": "Telangana is hosting the 8th Khelo India Youth Games (Dec 11–22, 2026) across Hyderabad and five other districts, showcasing traditional stick-fighting 'Karra Samu' alongside Sailing, while Odisha Masters 2026 saw Eogene Ewe defeat India's Pranay Shettigar.",
+        "topicId": "ca-sports",
+        "exam": "NDA"
       }
     ]
   },
@@ -140246,8 +140376,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "afcat-ca-dec2026",
     "exam": "AFCAT",
     "subject": "Current Affairs",
-    "title": "AFCAT High-Yield Current Affairs (Dec 1–12, 2026 Sitrep)",
-    "duration": 25,
+    "title": "AFCAT High-Yield Current Affairs (Dec 1–16, 2026 Sitrep)",
+    "duration": 30,
     "rules": {
       "correctMarks": 3,
       "incorrectMarks": -1
@@ -140511,6 +140641,71 @@ const CBT_EXAMS_DATABASE = [
         "correct": 3,
         "explanation": "All three are correct: World AIDS Day ('Ending AIDS starts with access') & BSF Raising Day (Dec 1, 1965); National Pollution Control Day (Dec 2, Bhopal MIC tragedy); Human Rights Day (Dec 10, 'Making Humanity Together').",
         "topicId": "ca-dates",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "On December 12, 2026, Defence Minister Rajnath Singh received the first batch of 100% indigenous AK-203 assault rifles — named 'Sher' — at Korwa, Amethi (UP), followed on December 13 by inaugurating the ₹500 crore National Military Drone Technology Hub (NMDTH) at which institute?",
+        "options": [
+          "IIT Madras",
+          "IIT Kanpur",
+          "IIT Delhi",
+          "IISc Bengaluru"
+        ],
+        "correct": 1,
+        "explanation": "RM Rajnath Singh received the 100% indigenous AK-203 'Sher' rifles at IRRPL Korwa (Amethi) on Dec 12, 2026 and co-inaugurated the ₹500 crore National Military Drone Technology Hub (NMDTH) at IIT Kanpur on Dec 13, 2026.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which of the following mid-December 2026 Indian Armed Forces & DRDO developments are accurate?\n1. HAL's Light Utility Helicopter (LUH) completed high-altitude trials above 19,600 feet in Leh.\n2. DRDO and the Indian Air Force signed a Joint SOP on Dec 14 via DIA-CoEs to accelerate futuristic aerial R&D.\n3. Noida-based drone firm Raphe mPhibr became India's first defencetech unicorn ($2.25B valuation), while Lt Gen Subhasis Das took charge as Army DGFP.\nSelect the correct answer:",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three statements are accurate: HAL LUH tested above 19,600 ft in Leh, DRDO–IAF signed a Joint SOP (Dec 14), Raphe mPhibr hit $2.25B valuation, and Lt Gen Subhasis Das took charge as DGFP (Dec 12) alongside Dec 16's 55th Vijay Diwas.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "At the 21st G20 Leaders' Summit in Miami, USA (December 14–15, 2026, resulting in the 'Doral Declaration'), which three practical frameworks did PM Narendra Modi propose alongside hosting the 1st ACITI Summit and sealing a $50B India–Canada CEPA framework in Ottawa?",
+        "options": [
+          "G20 LiFE, G20 ISA, and G20 CDRI",
+          "G20 DEEP, G20 FAIR, and G20 FAST",
+          "G20 BBNJ, G20 UPI, and G20 MAHASAGAR",
+          "G20 QUAD, G20 GREEN, and G20 SWIFT"
+        ],
+        "correct": 1,
+        "explanation": "At G20 Miami (Dec 14–15, 2026), PM Modi proposed G20 DEEP (deregulation), G20 FAIR (credit ratings), and G20 FAST (remittances) under 'Growth that Delivers for People', hosted the 1st Australia–Canada–India (ACITI) Summit, and earlier concluded a $50B India–Canada CEPA framework (21 pacts) in Ottawa.",
+        "topicId": "ca-summits",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "In the 7th National Water Awards (2025) announced on December 14, 2026 (69 winners) and National Energy Conservation Awards (NECA) 2026 presented the same day, which state won 1st Prize in NECA State Group 1, and which three states won First Place across the Best State sub-categories of the 7th National Water Awards?",
+        "options": [
+          "Gujarat (NECA); Maharashtra, Kerala, Rajasthan (Water Awards)",
+          "Odisha (NECA); Uttar Pradesh (WRM), Tamil Nadu (JJM), and Andhra Pradesh (JSJB)",
+          "Tamil Nadu (NECA); Madhya Pradesh, Odisha, Gujarat (Water Awards)",
+          "Haryana (NECA); Bihar, Punjab, Assam (Water Awards)"
+        ],
+        "correct": 1,
+        "explanation": "Odisha won 1st Prize in State Energy Performance (Group 1) at NECA 2026 (Dec 14), while Uttar Pradesh (Water Resource Management), Tamil Nadu (Jal Jeevan Mission), and Andhra Pradesh (Jal Sanchay Jan Bhagidari) won 1st Place in the 7th National Water Awards.",
+        "topicId": "ca-awards",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which state is hosting the 8th Khelo India Youth Games (KIYG) 2026 (December 11–22, 2026, featuring ~5,914 athletes across 29 sports including demonstration martial art 'Karra Samu'), while Cuttack hosted the Odisha Masters 2026 (Dec 8–13)?",
+        "options": [
+          "Maharashtra",
+          "Telangana",
+          "Haryana",
+          "Karnataka"
+        ],
+        "correct": 1,
+        "explanation": "Telangana is hosting the 8th Khelo India Youth Games (Dec 11–22, 2026) across Hyderabad and five other districts, showcasing traditional stick-fighting 'Karra Samu' alongside Sailing, while Odisha Masters 2026 saw Eogene Ewe defeat India's Pranay Shettigar.",
+        "topicId": "ca-sports",
         "exam": "AFCAT"
       }
     ]
@@ -142703,8 +142898,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "cds-ca-cycle-master-2026",
     "exam": "CDS",
     "subject": "Current Affairs",
-    "title": "CDS Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 2026)",
-    "duration": 40,
+    "title": "CDS Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 16, 2026)",
+    "duration": 45,
     "rules": {
       "correctMarks": 0.83,
       "incorrectMarks": -0.27
@@ -143229,6 +143424,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "Uzbekistan's Javokhir Sindarov defeated D. Gukesh 7.5–5.5 to become the 19th World Chess Champion, while Olympic medallist Gagan Narang was elected unopposed as IOA President on December 5, 2026.",
         "topicId": "ca-sports",
         "exam": "CDS"
+      },
+      {
+        "question": "On December 12–13, 2026, Defence Minister Rajnath Singh received the first 100% indigenous AK-203 assault rifles — named 'Sher' — at Korwa (Amethi) and launched a ₹500 crore National Military Drone Technology Hub (NMDTH) at which IIT?",
+        "options": [
+          "IIT Delhi",
+          "IIT Kanpur",
+          "IIT Madras",
+          "IIT Roorkee"
+        ],
+        "correct": 1,
+        "explanation": "IRRPL Korwa (Amethi) delivered the first 100% indigenous AK-203 'Sher' rifles (Dec 12) before the launch of the ₹500 crore National Military Drone Technology Hub at IIT Kanpur (Dec 13).",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "Which indigenous rotorcraft completed intensive high-altitude trials above 19,600 feet in Leh in mid-December 2026 alongside DRDO–IAF's Joint SOP (Dec 14) and Admiral Saito Akira's JMSDF visit to India?",
+        "options": [
+          "LCH Prachand",
+          "HAL Light Utility Helicopter (LUH)",
+          "ALH Dhruv Mk-IV Rudra",
+          "IMRH"
+        ],
+        "correct": 1,
+        "explanation": "HAL's Light Utility Helicopter (LUH) successfully completed high-altitude trials above 19,600 feet in Leh validating payload and power-off autorotation safety.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "Before attending the 21st G20 Summit in Miami (Doral Declaration, Dec 14–15) and hosting the 1st ACITI Summit, PM Narendra Modi visited Ottawa (Dec 11–12, 2026) with Canadian PM Mark Carney to conclude a CEPA framework targeting how much bilateral trade?",
+        "options": [
+          "$25 billion",
+          "$50 billion",
+          "$75 billion",
+          "$100 billion"
+        ],
+        "correct": 1,
+        "explanation": "During PM Modi's Ottawa visit (Dec 11–12, 2026), India and Canada unveiled a CEPA framework targeting $50 billion in bilateral trade alongside 21 agreements.",
+        "topicId": "ca-relations",
+        "exam": "CDS"
+      },
+      {
+        "question": "At the 2026 National Energy Conservation Awards (Dec 14) and 7th National Water Awards (Dec 14), which state won First Prize in NECA State Group 1, and which state won First Place for Jal Jeevan Mission respectively?",
+        "options": [
+          "Maharashtra; Karnataka",
+          "Odisha (NECA Group 1); Tamil Nadu (JJM, alongside UP in WRM & AP in JSJB)",
+          "Gujarat; Rajasthan",
+          "Kerala; Haryana"
+        ],
+        "correct": 1,
+        "explanation": "Odisha won 1st Prize in NECA 2026 State Group 1, while Tamil Nadu won 1st in Jal Jeevan Mission, Uttar Pradesh in Water Resource Management, and Andhra Pradesh in Jal Sanchay Jan Bhagidari.",
+        "topicId": "ca-awards",
+        "exam": "CDS"
+      },
+      {
+        "question": "Which state is hosting the 8th Khelo India Youth Games (Dec 11–22, 2026) across six cities featuring the traditional martial art 'Karra Samu', while Sanchar Lekha Diwas (Dec 15) marked the 52nd Foundation Year of IP&TAFS?",
+        "options": [
+          "Odisha",
+          "Telangana",
+          "Gujarat",
+          "Bihar"
+        ],
+        "correct": 1,
+        "explanation": "Telangana is hosting the 8th Khelo India Youth Games across Hyderabad, Khammam, Karimnagar, Hanumakonda, Mahabubnagar, and Nizamabad (Dec 11–22, 2026).",
+        "topicId": "ca-sports",
+        "exam": "CDS"
       }
     ]
   },
@@ -143236,8 +143496,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "nda-ca-cycle-master-2026",
     "exam": "NDA",
     "subject": "Current Affairs",
-    "title": "NDA Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 2026)",
-    "duration": 40,
+    "title": "NDA Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 16, 2026)",
+    "duration": 45,
     "rules": {
       "correctMarks": 4,
       "incorrectMarks": -1.33
@@ -143762,6 +144022,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "Uzbekistan's Javokhir Sindarov defeated D. Gukesh 7.5–5.5 to become the 19th World Chess Champion, while Olympic medallist Gagan Narang was elected unopposed as IOA President on December 5, 2026.",
         "topicId": "ca-sports",
         "exam": "NDA"
+      },
+      {
+        "question": "On December 12–13, 2026, Defence Minister Rajnath Singh received the first 100% indigenous AK-203 assault rifles — named 'Sher' — at Korwa (Amethi) and launched a ₹500 crore National Military Drone Technology Hub (NMDTH) at which IIT?",
+        "options": [
+          "IIT Delhi",
+          "IIT Kanpur",
+          "IIT Madras",
+          "IIT Roorkee"
+        ],
+        "correct": 1,
+        "explanation": "IRRPL Korwa (Amethi) delivered the first 100% indigenous AK-203 'Sher' rifles (Dec 12) before the launch of the ₹500 crore National Military Drone Technology Hub at IIT Kanpur (Dec 13).",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "Which indigenous rotorcraft completed intensive high-altitude trials above 19,600 feet in Leh in mid-December 2026 alongside DRDO–IAF's Joint SOP (Dec 14) and Admiral Saito Akira's JMSDF visit to India?",
+        "options": [
+          "LCH Prachand",
+          "HAL Light Utility Helicopter (LUH)",
+          "ALH Dhruv Mk-IV Rudra",
+          "IMRH"
+        ],
+        "correct": 1,
+        "explanation": "HAL's Light Utility Helicopter (LUH) successfully completed high-altitude trials above 19,600 feet in Leh validating payload and power-off autorotation safety.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "Before attending the 21st G20 Summit in Miami (Doral Declaration, Dec 14–15) and hosting the 1st ACITI Summit, PM Narendra Modi visited Ottawa (Dec 11–12, 2026) with Canadian PM Mark Carney to conclude a CEPA framework targeting how much bilateral trade?",
+        "options": [
+          "$25 billion",
+          "$50 billion",
+          "$75 billion",
+          "$100 billion"
+        ],
+        "correct": 1,
+        "explanation": "During PM Modi's Ottawa visit (Dec 11–12, 2026), India and Canada unveiled a CEPA framework targeting $50 billion in bilateral trade alongside 21 agreements.",
+        "topicId": "ca-relations",
+        "exam": "NDA"
+      },
+      {
+        "question": "At the 2026 National Energy Conservation Awards (Dec 14) and 7th National Water Awards (Dec 14), which state won First Prize in NECA State Group 1, and which state won First Place for Jal Jeevan Mission respectively?",
+        "options": [
+          "Maharashtra; Karnataka",
+          "Odisha (NECA Group 1); Tamil Nadu (JJM, alongside UP in WRM & AP in JSJB)",
+          "Gujarat; Rajasthan",
+          "Kerala; Haryana"
+        ],
+        "correct": 1,
+        "explanation": "Odisha won 1st Prize in NECA 2026 State Group 1, while Tamil Nadu won 1st in Jal Jeevan Mission, Uttar Pradesh in Water Resource Management, and Andhra Pradesh in Jal Sanchay Jan Bhagidari.",
+        "topicId": "ca-awards",
+        "exam": "NDA"
+      },
+      {
+        "question": "Which state is hosting the 8th Khelo India Youth Games (Dec 11–22, 2026) across six cities featuring the traditional martial art 'Karra Samu', while Sanchar Lekha Diwas (Dec 15) marked the 52nd Foundation Year of IP&TAFS?",
+        "options": [
+          "Odisha",
+          "Telangana",
+          "Gujarat",
+          "Bihar"
+        ],
+        "correct": 1,
+        "explanation": "Telangana is hosting the 8th Khelo India Youth Games across Hyderabad, Khammam, Karimnagar, Hanumakonda, Mahabubnagar, and Nizamabad (Dec 11–22, 2026).",
+        "topicId": "ca-sports",
+        "exam": "NDA"
       }
     ]
   },
@@ -143769,8 +144094,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "afcat-ca-cycle-master-2026",
     "exam": "AFCAT",
     "subject": "Current Affairs",
-    "title": "AFCAT Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 2026)",
-    "duration": 40,
+    "title": "AFCAT Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 16, 2026)",
+    "duration": 45,
     "rules": {
       "correctMarks": 3,
       "incorrectMarks": -1
@@ -144293,6 +144618,71 @@ const CBT_EXAMS_DATABASE = [
         ],
         "correct": 1,
         "explanation": "Uzbekistan's Javokhir Sindarov defeated D. Gukesh 7.5–5.5 to become the 19th World Chess Champion, while Olympic medallist Gagan Narang was elected unopposed as IOA President on December 5, 2026.",
+        "topicId": "ca-sports",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "On December 12–13, 2026, Defence Minister Rajnath Singh received the first 100% indigenous AK-203 assault rifles — named 'Sher' — at Korwa (Amethi) and launched a ₹500 crore National Military Drone Technology Hub (NMDTH) at which IIT?",
+        "options": [
+          "IIT Delhi",
+          "IIT Kanpur",
+          "IIT Madras",
+          "IIT Roorkee"
+        ],
+        "correct": 1,
+        "explanation": "IRRPL Korwa (Amethi) delivered the first 100% indigenous AK-203 'Sher' rifles (Dec 12) before the launch of the ₹500 crore National Military Drone Technology Hub at IIT Kanpur (Dec 13).",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which indigenous rotorcraft completed intensive high-altitude trials above 19,600 feet in Leh in mid-December 2026 alongside DRDO–IAF's Joint SOP (Dec 14) and Admiral Saito Akira's JMSDF visit to India?",
+        "options": [
+          "LCH Prachand",
+          "HAL Light Utility Helicopter (LUH)",
+          "ALH Dhruv Mk-IV Rudra",
+          "IMRH"
+        ],
+        "correct": 1,
+        "explanation": "HAL's Light Utility Helicopter (LUH) successfully completed high-altitude trials above 19,600 feet in Leh validating payload and power-off autorotation safety.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Before attending the 21st G20 Summit in Miami (Doral Declaration, Dec 14–15) and hosting the 1st ACITI Summit, PM Narendra Modi visited Ottawa (Dec 11–12, 2026) with Canadian PM Mark Carney to conclude a CEPA framework targeting how much bilateral trade?",
+        "options": [
+          "$25 billion",
+          "$50 billion",
+          "$75 billion",
+          "$100 billion"
+        ],
+        "correct": 1,
+        "explanation": "During PM Modi's Ottawa visit (Dec 11–12, 2026), India and Canada unveiled a CEPA framework targeting $50 billion in bilateral trade alongside 21 agreements.",
+        "topicId": "ca-relations",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "At the 2026 National Energy Conservation Awards (Dec 14) and 7th National Water Awards (Dec 14), which state won First Prize in NECA State Group 1, and which state won First Place for Jal Jeevan Mission respectively?",
+        "options": [
+          "Maharashtra; Karnataka",
+          "Odisha (NECA Group 1); Tamil Nadu (JJM, alongside UP in WRM & AP in JSJB)",
+          "Gujarat; Rajasthan",
+          "Kerala; Haryana"
+        ],
+        "correct": 1,
+        "explanation": "Odisha won 1st Prize in NECA 2026 State Group 1, while Tamil Nadu won 1st in Jal Jeevan Mission, Uttar Pradesh in Water Resource Management, and Andhra Pradesh in Jal Sanchay Jan Bhagidari.",
+        "topicId": "ca-awards",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which state is hosting the 8th Khelo India Youth Games (Dec 11–22, 2026) across six cities featuring the traditional martial art 'Karra Samu', while Sanchar Lekha Diwas (Dec 15) marked the 52nd Foundation Year of IP&TAFS?",
+        "options": [
+          "Odisha",
+          "Telangana",
+          "Gujarat",
+          "Bihar"
+        ],
+        "correct": 1,
+        "explanation": "Telangana is hosting the 8th Khelo India Youth Games across Hyderabad, Khammam, Karimnagar, Hanumakonda, Mahabubnagar, and Nizamabad (Dec 11–22, 2026).",
         "topicId": "ca-sports",
         "exam": "AFCAT"
       }

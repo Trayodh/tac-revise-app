@@ -29763,642 +29763,264 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
-      "id": "december-2026-auto-1797169524364-1",
-      "topic": "Defence & Security",
-      "subtopic": "Military Innovation & Indigenous R&D",
-      "text": "Defence Minister Rajnath Singh and Uttar Pradesh Chief Minister Yogi Adityanath jointly inaugurated the National Military Drone Technology Centre at IIT Kanpur, backed by an initial seed defense fund of ₹500 crore.",
-      "publicationDate": "2026-12-10",
-      "originalSource": "PIB",
-      "relatedOfficialDocuments": "National Military Drone Technology Centre Inauguration Notification",
+      "id": "dec-2026-013",
+      "topic": "Defence Indigenisation, Drone Tech & Vijay Diwas",
+      "publicationDate": "2026-12-16",
+      "originalSource": "PIB / MoD / DRDO / HAL",
+      "relatedOfficialDocuments": "55th Vijay Diwas (Dec 16), AK-203 'Sher' Handover (Dec 12), IIT Kanpur NMDTH (Dec 13), DRDO–IAF Joint SOP (Dec 14) & HAL LUH Leh Trials",
+      "text": "India commemorated the **55th Vijay Diwas** (**Dec 16, 2026**), following a landmark defence-tech week: RM Rajnath Singh received the first **100% indigenous AK-203 'Sher'** assault rifles in **Korwa, Amethi** (Dec 12), inaugurated the **₹500 Cr National Military Drone Technology Hub (NMDTH)** at **IIT Kanpur** (Dec 13), **DRDO–IAF signed a Joint SOP** (Dec 14), **HAL LUH** completed **19,600+ ft Leh trials**, **Lt Gen Subhasis Das** took charge as **DGFP**, **Raphe mPhibr** became India's 1st defencetech unicorn (**$2.25B**), and **JMSDF Chief Adm. Saito Akira** visited India (Dec 13–17).",
+      "details": {
+        "winner": "IRRPL Amethi, IIT Kanpur NMDTH, DRDO–IAF, HAL LUH & Raphe mPhibr",
+        "award": "100% Indigenous AK-203 'Sher', IIT Kanpur NMDTH & 55th Vijay Diwas",
+        "nationality": "India / Japan (JMSDF Visit)",
+        "summary": "100% indigenous AK-203 'Sher' batch handed over via ~100 MSMEs; ₹500 Cr IIT Kanpur Drone Hub integrates Forces, DRDO & startups; 55th Vijay Diwas marks 1971 Indo-Pak War victory & liberation of Bangladesh."
+      },
       "upscHighlights": [
-        "Inaugurated at IIT Kanpur with a seed corpus of ₹500 crore for military drone R&D.",
-        "Aims to bridge academia, industry, and the Armed Forces for indigenous Unmanned Aerial Systems (UAS).",
-        "Aligns directly with Atmanirbhar Bharat and the 'Make in India' defense manufacturing initiative.",
-        "Complements recent private sector investments like Anadrone Systems' target drone plant in Nellore."
+        "55th Vijay Diwas (Dec 16, 2026): Marks the **55th anniversary** of India's decisive 1971 victory over Pakistan (unconditional surrender of Lt Gen A.A.K. Niazi's Eastern Command in Dhaka & creation of Bangladesh).",
+        "100% Indigenous AK-203 'Sher' (Dec 12) & IIT Kanpur NMDTH (Dec 13): **Indo-Russian Rifles Pvt. Ltd. (IRRPL, Korwa, Amethi)** delivered the first 100% indigenous AK-203 rifles (*'Sher'*); RM Rajnath Singh & UP CM Yogi Adityanath launched the **₹500 crore National Military Drone Technology Hub** at IIT Kanpur.",
+        "HAL LUH, DRDO–IAF SOP, DGFP & Unicorn: **HAL Light Utility Helicopter (LUH)** validated operations **above 19,600 feet** in Leh; **DRDO & IAF** signed a Joint SOP (Dec 14) via DIA-CoEs; **Lt Gen Subhasis Das** took charge as Indian Army **DGFP** (Dec 12); Noida's **Raphe mPhibr** raised ₹200 Cr Series C at **$2.25B valuation** (India's 1st defencetech unicorn, 144th overall); **JMSDF Chief Adm. Saito Akira** visited India (Dec 13–17)."
       ],
-      "quickSummary": "Defence Minister Rajnath Singh and UP Chief Minister Yogi Adityanath inaugurated the National Military Drone Technology Centre at IIT Kanpur on December 10, 2026. Equipped with an initial seed defense fund of ₹500 crore, the center aims to foster advanced research, co-development, and indigenous production of military-grade drones and counter-drone technologies.",
-      "detailedAnalysis": "The establishment of the National Military Drone Technology Centre at IIT Kanpur represents a strategic institutional push to harness India's premier academic research capability for defense applications. As modern warfare increasingly relies on cost-effective, asymmetric unmanned aerial systems (UAS)—highlighted by recent global conflicts—India's defense establishment is rapidly pivoting toward domestic tech ecosystems. By combining ₹500 crore in initial funding with IIT Kanpur's robust engineering infrastructure, the center will incubate startups, accelerate prototype testing, and reduce reliance on foreign military hardware.",
-      "backgroundContext": "The initiative builds on successive policy measures by the Ministry of Defence to incentivize domestic defense manufacturing, including positive indigenization lists and innovation-focused schemes like iDEX (Innovations for Defence Excellence).",
-      "strategicImportance": "Drones are vital force multipliers for surveillance, target acquisition, loitering munitions, and logistics in high-altitude and rugged border regions like Ladakh and Arunachal Pradesh. Indigenous design capabilities ensure secure supply chains free from foreign end-user restrictions.",
-      "staticGkConnection": "IIT Kanpur is one of India's Institutes of National Importance under the Institutes of Technology Act, 1961. The Ministry of Defence oversees DRDO and defense production units under the Department of Defence Production.",
+      "institutionalContext": "Distinguish Vijay Diwas (Dec 16 — 1971 War Victory) from Kargil Vijay Diwas (July 26 — 1999 Operation Vijay).",
+      "strategicImportance": "Guaranteed CDS/NDA/AFCAT Defence Indigenisation, Appointments & Armed Forces History question.",
+      "quickSummary": "India marked the <mark class=\"exam-target\">55th Vijay Diwas (Dec 16)</mark> alongside the 100% indigenous <mark class=\"exam-target\">AK-203 'Sher'</mark> handover at Korwa (Dec 12), <mark class=\"exam-target\">₹500 Cr IIT Kanpur Drone Hub</mark> (Dec 13), DRDO–IAF Joint SOP (Dec 14), HAL LUH >19,600 ft Leh trials & Raphe mPhibr becoming India's 1st defencetech unicorn.",
+      "detailedAnalysis": "Note **IRRPL Korwa (Amethi, UP)**: an India–Russia joint venture producing **7.62×39mm AK-203 'Sher'** assault rifles to replace older INSAS rifles; achieved **100% indigenous content** within 3 years through nearly 100 Indian MSMEs.",
+      "backgroundContext": "On Dec 13–14, DRDO also recovered an atmospheric/weather-test payload & parachute safely in Shivpuri, Madhya Pradesh.",
       "stakeholders": [
-        "Ministry of Defence",
-        "Government of Uttar Pradesh",
-        "IIT Kanpur",
-        "Indian Armed Forces",
-        "Domestic Defence Startups"
+        "Ministry of Defence & IRRPL Amethi",
+        "IIT Kanpur, DRDO & IAF",
+        "HAL, Indian Army (DGFP), JMSDF & Raphe mPhibr"
       ],
       "relatedTopics": [
-        "Atmanirbhar Bharat",
-        "Unmanned Aerial Vehicles",
-        "Defence Acquisition Council",
-        "iDEX"
+        "55th Vijay Diwas (Dec 16, 1971)",
+        "AK-203 'Sher' (Korwa, Amethi) & IIT Kanpur NMDTH",
+        "HAL LUH (19,600 ft Leh) & Raphe mPhibr Unicorn"
       ],
       "examRelevanceMatrix": {
         "NDA": "High",
         "CDS": "High",
         "AFCAT": "High",
-        "CAPF": "Medium"
+        "CAPF": "High",
+        "UPSC": "Medium"
       },
-      "examImportanceScore": 88,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "Where was the National Military Drone Technology Centre inaugurated, and what was its initial seed fund?",
-          "How does the IIT Kanpur drone center contribute to Atmanirbhar Bharat in defense?"
+      "mcq": {
+        "question": "What indigenous name was given to the first batch of 100% indigenous AK-203 assault rifles handed over to RM Rajnath Singh at Korwa, Amethi (Dec 12, 2026), right before the launch of the ₹500 crore National Military Drone Technology Hub at which institute (Dec 13)?",
+        "options": [
+          "Prachand; IIT Madras",
+          "Sher; IIT Kanpur",
+          "Zorawar; IIT Bombay",
+          "Ugram; IIT Delhi"
         ],
-        "interviewQuestions": [
-          "In light of recent global conflicts, how critical are Unmanned Aerial Systems for India's tactical and strategic border defense?",
-          "What role do premier academic institutions like IITs play in shaping India's defense technology self-reliance?"
-        ],
-        "ssbDiscussionTopics": [
-          "Indigenization of Defence Technology: Challenges and Opportunities",
-          "The Role of Academic-Military Partnerships in Future Warfare"
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "The National Military Drone Technology Centre, recently inaugurated with a ₹500 crore initial seed fund, is established at which institution?",
-          "options": [
-            "IIT Delhi",
-            "IIT Bombay",
-            "IIT Kanpur",
-            "IISc Bengaluru"
-          ],
-          "correct": 2,
-          "explanation": "The National Military Drone Technology Centre was inaugurated by the Defence Minister and UP Chief Minister at IIT Kanpur with an initial defense seed fund of ₹500 crore."
-        },
-        {
-          "question": "Consider the following statements regarding India's defense indigenization efforts:\n1. The National Military Drone Technology Centre aims to boost indigenous Unmanned Aerial Systems (UAS).\n2. iDEX stands for Innovations for Defence Excellence.\nWhich of the statements given above is/are correct?",
-          "options": [
-            "1 only",
-            "2 only",
-            "Both 1 and 2",
-            "Neither 1 nor 2"
-          ],
-          "correct": 2,
-          "explanation": "Both statements are correct. The drone technology center focuses on indigenous UAS development, and iDEX is the flagship Ministry of Defence initiative promoting innovation in defense."
-        }
-      ],
-      "topicColor": "#dc2626"
+        "correct": 1,
+        "explanation": "RM Rajnath Singh received the first batch of 100% indigenous AK-203 'Sher' assault rifles at IRRPL Korwa (Amethi) on Dec 12, 2026, and inaugurated the ₹500 crore National Military Drone Technology Hub (NMDTH) at IIT Kanpur on Dec 13, 2026."
+      }
     },
     {
-      "id": "december-2026-auto-1797169524364-2",
-      "topic": "International Relations",
-      "subtopic": "Bilateral Strategic & Economic Pacts",
-      "text": "Prime Minister Narendra Modi's high-stakes diplomatic visit to Ottawa led to the unveiling of the India-Canada Comprehensive Economic Partnership Agreement (CEPA) framework, targeting $50 billion in bilateral trade alongside five new education, skills, and mobility initiatives.",
-      "publicationDate": "2026-12-12",
-      "originalSource": "PIB / External Affairs Ministry",
-      "relatedOfficialDocuments": "India-Canada Joint Statement 2026",
+      "id": "dec-2026-014",
+      "topic": "International Summits & Trade Diplomacy",
+      "publicationDate": "2026-12-15",
+      "originalSource": "MEA / PIB / White House",
+      "relatedOfficialDocuments": "21st G20 Leaders' Summit Miami (Dec 14–15 — Doral Declaration), ACITI Summit & PM Modi Visit to Ottawa, Canada (Dec 11–12)",
+      "text": "At the **21st G20 Leaders' Summit in Miami, USA** (**Dec 14–15, 2026** — *'Doral Declaration'*), PM **Narendra Modi** proposed **G20 DEEP, G20 FAIR & G20 FAST** (*'Growth that Delivers for People'*) and hosted the **1st ACITI Leaders' Summit**, immediately following his **Ottawa visit (Dec 11–12)** unveiling an **India–Canada CEPA framework ($50B target)** and **21 bilateral agreements** with PM **Mark Carney**.",
+      "details": {
+        "winner": "India, USA (G20 2026 Host), Canada & Australia (ACITI)",
+        "award": "21st G20 Miami Summit (Doral Declaration) & India–Canada CEPA Framework",
+        "nationality": "International / Multilateral",
+        "summary": "US hosted 21st G20 at Trump National Doral, Miami; PM Modi held bilaterals with Trump & Xi Jinping and unveiled ACITI + G20 DEEP/FAIR/FAST; Ottawa visit concluded India-Canada CEPA negotiations targeting $50B trade."
+      },
       "upscHighlights": [
-        "Bilateral talks focused on advancing the India-Canada CEPA to achieve a $50 billion trade target.",
-        "Unveiled five major cooperation initiatives covering education, skill development, and professional mobility.",
-        "Marks a strategic diplomatic reset following Canada's designation of India as a 'trusted partner'.",
-        "Significantly enhances economic and geopolitical stability across the Indo-Pacific and North American corridors."
+        "21st G20 Leaders' Summit (Miami, Dec 14–15, 2026): Hosted by US President **Donald Trump** at Trump National Doral on theme *'Growth and Deregulation'* (yielding the **Doral Declaration**, notable for excluding traditional climate-change language and lacking full unanimous member sign-off).",
+        "India's Three G20 Initiatives: **G20 DEEP** (Deregulation Exchange for Enterprise and Prosperity), **G20 FAIR** (Fair and Accountable International Ratings), and **G20 FAST** (Fast, Affordable and Secure Transfers Initiative for remittances), anchored by *'Growth that Delivers for People'*.",
+        "ACITI & India–Canada CEPA (Dec 11–12, Ottawa): In **Ottawa**, PM Modi and Canadian PM **Mark Carney** unveiled an **India–Canada CEPA framework targeting $50 billion bilateral trade** with **21 pacts**; in Miami, PM Modi hosted the **1st ACITI (Australia–Canada–India Technology and Innovation Partnership)** Summit."
       ],
-      "quickSummary": "Prime Minister Narendra Modi's diplomatic visit to Ottawa in December 2026 marked a major geopolitical reset, highlighted by negotiations on the Comprehensive Economic Partnership Agreement (CEPA) targeting $50 billion in bilateral trade. Both nations also unveiled five crucial education, skill development, and workforce mobility initiatives, cementing their renewed partnership.",
-      "detailedAnalysis": "The diplomatic engagement between India and Canada has undergone a significant positive transformation, underscored by Canada's recent foreign policy framework recognizing India as a 'trusted partner'. During the high-stakes summit in Ottawa, discussions centered heavily on the Comprehensive Economic Partnership Agreement (CEPA). The economic targets—aiming for $50 billion in bilateral trade—reflect mutual recognition of complementarity in energy, technology, agriculture, and critical minerals. Furthermore, the mobility and education pacts address the vital people-to-people ties that form the backbone of the diaspora connection.",
-      "backgroundContext": "This visit follows a diplomatic recalibration between New Delhi and Ottawa, moving past previous friction points toward structured economic and strategic cooperation.",
-      "strategicImportance": "Canada is a vital G7 economy rich in critical minerals, agricultural exports, and advanced technology. Strengthening economic and strategic ties with Ottawa enhances India's diplomatic footprint in North America and diversifies supply chain partnerships.",
-      "staticGkConnection": "Canada is the second-largest country in the world by total area, shares the world's longest land border with the US, and its capital is Ottawa. Canada is a member of the G7, NATO, and the Commonwealth.",
+      "institutionalContext": "Completes PM Modi's landmark mid-December 2026 diplomatic leg across Prague (Czech Republic, Dec 10), Ottawa (Canada, Dec 11–12), and Miami (USA G20, Dec 14–15).",
+      "strategicImportance": "Guaranteed UPSC Prelims, CDS, and CAPF International Relations, Summits & FTAs question.",
+      "quickSummary": "PM Modi attended the <mark class=\"exam-target\">21st G20 Summit in Miami</mark> (Dec 14–15, <mark class=\"exam-target\">Doral Declaration</mark>) proposing G20 DEEP, FAIR & FAST and hosting the 1st <mark class=\"exam-target\">ACITI Summit</mark>, right after sealing a <mark class=\"exam-target\">$50B India–Canada CEPA framework</mark> (21 pacts) in Ottawa (Dec 11–12).",
+      "detailedAnalysis": "Memorise the 3 acronyms proposed by PM Modi at G20 Miami: **DEEP** (Deregulation Exchange), **FAIR** (Credit Ratings transparency), **FAST** (Cross-border remittances) — plus trilateral **ACITI** = **A**ustralia–**C**anada–**I**ndia Technology & Innovation Partnership.",
+      "backgroundContext": "President Donald Trump also remarked in Miami that the US and India are 'very close' to a broader bilateral trade framework.",
       "stakeholders": [
-        "Ministry of External Affairs (India)",
-        "Global Affairs Canada",
-        "Prime Minister Narendra Modi",
-        "Canadian Government Leadership",
-        "Business and Academic Delegations"
+        "Ministry of External Affairs",
+        "G20 Miami Presidency (USA)",
+        "Governments of Canada & Australia"
       ],
       "relatedTopics": [
-        "India-Canada Relations",
-        "Comprehensive Economic Partnership Agreement (CEPA)",
-        "Indo-Pacific Strategy",
-        "G7 Diplomacy"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "High",
-        "AFCAT": "High",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 85,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What is the bilateral trade target set under the India-Canada economic framework discussed in December 2026?",
-          "Name the major economic agreement framework centered during the Prime Minister's visit to Ottawa."
-        ],
-        "interviewQuestions": [
-          "How do recent diplomatic developments between India and Canada signal a shift in India's North American foreign policy?",
-          "What are the strategic advantages of pursuing a CEPA with advanced economies like Canada?"
-        ],
-        "ssbDiscussionTopics": [
-          "Economic Diplomacy and Diaspora Influence in Modern Foreign Policy",
-          "Strengthening India's G7 Engagement through Bilateral Partnerships"
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "During Prime Minister Narendra Modi's December 2026 visit to Ottawa, which trade agreement framework took center stage with a target of $50 billion?",
-          "options": [
-            "India-Canada Free Trade Agreement (FTA)",
-            "Comprehensive Economic Partnership Agreement (CEPA)",
-            "North American Trade Accord",
-            "Trans-Pacific Partnership (TPP)"
-          ],
-          "correct": 1,
-          "explanation": "The India-Canada Comprehensive Economic Partnership Agreement (CEPA) took center stage during the talks in Ottawa, aiming for a $50 billion bilateral trade target."
-        },
-        {
-          "question": "Consider the following statements regarding India-Canada relations:\n1. Canada recently designated India as a 'trusted partner' in its foreign policy framework.\n2. The recent talks in Ottawa also introduced new education and mobility initiatives.\nWhich of the statements given above is/are correct?",
-          "options": [
-            "1 only",
-            "2 only",
-            "Both 1 and 2",
-            "Neither 1 nor 2"
-          ],
-          "correct": 2,
-          "explanation": "Both statements are correct. Canada designated India a trusted partner, and the visit successfully unveiled five education, skills, and mobility initiatives."
-        }
-      ],
-      "topicColor": "#7c3aed"
-    },
-    {
-      "id": "december-2026-auto-1797169524364-3",
-      "topic": "Environment & Ecology",
-      "subtopic": "Climate Change & Atmospheric Science",
-      "text": "A landmark scientific study published in *Nature* in December 2026 reveals that greenhouse gas emissions have officially overtaken aerosols as the primary driver of moist heat variability across India during the summer monsoon.",
-      "publicationDate": "2026-12-08",
-      "originalSource": "Nature Journal / Scientific Reports",
-      "relatedOfficialDocuments": "Nature Research Publication Dec 2026",
-      "upscHighlights": [
-        "Greenhouse gases (GHGs) have surpassed anthropogenic aerosols in driving Indian summer monsoon moist heat variability.",
-        "Published in the prestigious journal *Nature* in December 2026.",
-        "Highlights a critical shift in regional climate physics affecting humidity, heat stress, and monsoon dynamics.",
-        "Emphasizes the urgent need for revised climate adaptation frameworks for vulnerable tropical workforces."
-      ],
-      "quickSummary": "A significant scientific study published in *Nature* in December 2026 concluded that greenhouse gases have now overtaken aerosols as the dominant driver of moist heat variability in India during the summer monsoon. Historically, particulate aerosols played a masking or competing role in modulating solar radiation and regional temperatures; however, accelerating GHG concentrations are now dictating extreme heat and humidity patterns across the subcontinent.",
-      "detailedAnalysis": "The interaction between anthropogenic aerosols (which scatter and absorb sunlight, historically exerting a cooling or dampening effect on surface warming) and greenhouse gases (which trap outgoing longwave radiation) has long defined South Asian climate models. The latest findings in *Nature* indicate a pivotal tipping point: GHG-driven warming has intensified atmospheric moisture capacity, leading to heightened wet-bulb temperatures and erratic monsoon moist heat extremes. This shift has profound implications for public health, agricultural productivity, labor capacity, and disaster management across India.",
-      "backgroundContext": "Understanding aerosol-GHG interactions is crucial for improving Indian Monsoon predictions and formulating accurate long-term climate action plans under India's net-zero commitments.",
-      "strategicImportance": "As moist heat stress directly impacts human productivity and military operational readiness in tropical zones, granular climatic data is essential for designing resilient infrastructure and occupational health guidelines.",
-      "staticGkConnection": "The Indian Summer Monsoon is driven by differential heating of the Asian landmass and the Indian Ocean, modulated by the Intertropical Convergence Zone (ITCZ) and regional topography. *Nature* is a weekly peer-reviewed international scientific journal founded in 1869.",
-      "stakeholders": [
-        "Ministry of Earth Sciences",
-        "IMD (Indian Meteorological Department)",
-        "International Climate Research Institutes",
-        "IPCC"
-      ],
-      "relatedTopics": [
-        "Indian Summer Monsoon",
-        "Greenhouse Gases vs Aerosols",
-        "Climate Change Adaptation",
-        "Wet-Bulb Temperature"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 82,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "According to the December 2026 *Nature* study, which factor has overtaken aerosols in driving Indian summer monsoon moist heat variability?",
-          "What are the implications of rising greenhouse gases on monsoon moist heat in India?"
-        ],
-        "interviewQuestions": [
-          "How do changing monsoon dynamics and extreme moist heat pose challenges to India's economic growth and public health?",
-          "Why is distinguishing between the climatic impacts of aerosols and greenhouse gases critical for climate modeling?"
-        ],
-        "ssbDiscussionTopics": [
-          "Climate Change Mitigation vs Adaptation in South Asia",
-          "Scientific Research and Policy Making in Tackling Global Warming"
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "According to a study published in the journal *Nature* in December 2026, which factor has overtaken aerosols in driving moist heat variability during the Indian summer monsoon?",
-          "options": [
-            "Oceanic El Niño oscillations",
-            "Greenhouse gases",
-            "Stratospheric ozone depletion",
-            "Cloud albedo feedback"
-          ],
-          "correct": 1,
-          "explanation": "The *Nature* study established that greenhouse gases have overtaken aerosols as the primary driver of moist heat variability during the Indian summer monsoon."
-        },
-        {
-          "question": "What is the primary role of anthropogenic aerosols in regional climate systems historically studied in South Asia?",
-          "options": [
-            "Trapping outgoing longwave radiation identically to carbon dioxide",
-            "Reflecting and scattering solar radiation, exerting a competing or cooling effect on surface warming",
-            "Accelerating stratospheric polar vortex breakdown",
-            "Directly generating greenhouse gas emissions through chemical reactions"
-          ],
-          "correct": 1,
-          "explanation": "Aerosols reflect and scatter incoming solar radiation, historically acting to mask or offset part of the greenhouse gas-induced surface warming."
-        }
-      ],
-      "topicColor": "#059669"
-    },
-    {
-      "id": "december-2026-auto-1797132353922-1",
-      "topic": "Defence & Security",
-      "subtopic": "Military Appointments & Postings",
-      "text": "Lieutenant General Subhasis Das formally assumes charge as the Director General Financial Planning (DGFP) of the Indian Army, overseeing crucial fiscal management, resource allocation, and budgetary strategies for modernization.",
-      "publicationDate": "2026-12-12",
-      "originalSource": "Livemint / SSBCrack",
-      "relatedOfficialDocuments": "",
-      "upscHighlights": [
-        "Appointed as Director General Financial Planning (DGFP) of the Indian Army in December 2026.",
-        "Tasked with managing the capital and revenue budgetary allocations for military modernization and operational readiness.",
-        "Plays a pivotal role in aligning the Army's fiscal planning with Atmanirbhar Bharat defence procurement goals.",
-        "Crucial for questions related to higher defence organization and financial administration in the Indian Armed Forces."
-      ],
-      "quickSummary": "Lieutenant General Subhasis Das has taken over as the new Director General Financial Planning (DGFP) of the Indian Army. In this critical role, he will direct the financial roadmap, capital acquisition budgeting, and resource utilization strategies essential for the ongoing transformation and capability enhancement of the Indian Army.",
-      "detailedAnalysis": "The appointment of Lt Gen Subhasis Das as Director General Financial Planning comes at a juncture when the Indian Armed Forces are undergoing massive capital modernization, transitioning towards jointness, and emphasizing indigenous manufacturing under Atmanirbhar Bharat. The DGFP directorate is responsible for formulating the Army's financial budget, prioritizing procurements between revenue and capital heads, and ensuring optimum utilization of allocated funds. With rising geopolitical tensions and technological shifts in warfare, effective financial planning is indispensable to sustain long-term capability building without fiscal slippages.",
-      "backgroundContext": "The DGFP branch functions directly under the Army Headquarters, liaising closely with the Ministry of Defence (MoD) and the Ministry of Finance to steer the defence budget efficiently.",
-      "strategicImportance": "Ensures that financial resources are optimally channelized toward critical capability gaps, emergency procurements, and indigenous technology absorption.",
-      "staticGkConnection": "The financial budget of the Armed Forces is a component of the Union Budget under 'Defence Services', presented annually by the Ministry of Finance in consultation with the MoD.",
-      "stakeholders": [
-        "Indian Army",
-        "Ministry of Defence (MoD)",
-        "Ministry of Finance",
-        "Lt Gen Subhasis Das"
-      ],
-      "relatedTopics": [
-        "Defence Budget",
-        "Capital Acquisition",
-        "Atmanirbhar Bharat in Defence",
-        "Higher Defence Organisation"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 75,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "Who assumed charge as the Director General Financial Planning (DGFP) of the Indian Army in December 2026?",
-          "What are the primary responsibilities of the Director General Financial Planning in the Indian Army?"
-        ],
-        "interviewQuestions": [
-          "Why is financial planning critical for the modern Indian Armed Forces amidst rapid technological evolution?",
-          "How does the DGFP branch balance revenue expenditure with capital modernization budgets?"
-        ],
-        "ssbDiscussionTopics": [
-          "Resource allocation and fiscal constraints in India's defence preparedness.",
-          "Balancing indigenous R&D investments with emergency foreign military procurements."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Who assumed charge as the Director General Financial Planning (DGFP) of the Indian Army in December 2026?",
-          "options": [
-            "Lt Gen Suresh Bhambhu",
-            "Lt Gen Subhasis Das",
-            "Lt Gen Dhiraj Seth",
-            "Lt Gen MS Sodhi"
-          ],
-          "correct": 1,
-          "explanation": "Lieutenant General Subhasis Das took over as the Indian Army's Director General Financial Planning in December 2026."
-        },
-        {
-          "question": "What is the primary mandate of the Director General Financial Planning (DGFP) within the Indian Army Headquarters?",
-          "options": [
-            "Formulating foreign military alliances and treaties",
-            "Directing combat operations along international borders",
-            "Overseeing fiscal management, budgetary allocation, and capital acquisition planning",
-            "Managing military intelligence and satellite communications"
-          ],
-          "correct": 2,
-          "explanation": "The DGFP branch is tasked with fiscal management, formulating budgetary strategies, and overseeing resource allocation for capital modernization."
-        },
-        {
-          "question": "The defence budget in India is allocated under which primary constitutional and administrative umbrella?",
-          "options": [
-            "Demands for Grants of the Ministry of Defence as part of the Union Budget",
-            "Direct allocations by the National Security Council",
-            "Sovereign Defense Fund managed solely by the Chief of Defence Staff",
-            "Special Parliamentary cess for military modernization"
-          ],
-          "correct": 0,
-          "explanation": "Defence expenditure is allocated through the Demands for Grants of the Ministry of Defence presented during the Union Budget in Parliament."
-        }
-      ],
-      "topicColor": "#dc2626"
-    },
-    {
-      "id": "december-2026-auto-1797087627362-1",
-      "topic": "Defence & Security",
-      "subtopic": "Defence Technology & Industry",
-      "text": "Noida-based defencetech startup Raphe mPhibr raises Rs 200 crore in Series C funding at a valuation of $2.25 billion, becoming India's first defencetech unicorn and 144th unicorn overall.",
-      "publicationDate": "2026-12-12",
-      "originalSource": "Instagram / Industry Reports",
-      "relatedOfficialDocuments": "",
-      "upscHighlights": [
-        "Raphe mPhibr achieves a valuation of $2.25 billion, entering the elite unicorn club.",
-        "Represents India's first dedicated defence-technology startup to cross the billion-dollar valuation mark.",
-        "Specializes in advanced unmanned aerial systems (UAS), drone swarming architecture, and heavy-lift tactical drone platforms.",
-        "Aligns closely with the Atmanirbhar Bharat and iDEX (Innovations for Defence Excellence) initiatives to foster private innovation in military hardware."
-      ],
-      "quickSummary": "Noida-based drone and autonomous systems manufacturer Raphe mPhibr has successfully raised Rs 200 crore in its Series C funding round, pushing its valuation to $2.25 billion. This milestone makes Raphe mPhibr India's first defencetech unicorn. The startup designs and manufactures cutting-edge tactical drones and AI-enabled software for the Indian Armed Forces, reflecting the rising maturity of India's private defence industrial base.",
-      "detailedAnalysis": "The ascent of Raphe mPhibr to unicorn status marks a watershed moment in India's defence manufacturing ecosystem. Historically, Indian defence procurement was dominated by public sector undertakings (PSUs) and Ordnance Factories. However, policy reforms under the Ministry of Defence—such as the creation of iDEX, Defence Investor Cell, and simplified industrial licensing—have catalyzed private capital into military R&D. Raphe mPhibr's specialized focus on AI-driven swarm drones, heavy-lift logistical cargo drones for high-altitude deployment (such as the Siachen Glacier), and secure ground control stations has positioned it as a critical tech partner for the Indian military. This valuation milestone demonstrates that venture capital and private equity are increasingly recognizing the commercial and strategic viability of indigenous defence technology in an era marked by asymmetric warfare and autonomous systems.",
-      "backgroundContext": "The Government of India has aggressively pushed for indigenous military self-reliance through negative import lists, corporatization of the Ordnance Factory Board, and dedicated funds like DISC (Defence India Startup Challenges) under iDEX. Private firms have stepped in to bridge critical capability gaps in tactical reconnaissance and logistics.",
-      "strategicImportance": "As modern warfare shifts toward drone dominance, electronic warfare, and autonomous platforms, cultivating domestic unicorns in the defencetech sector ensures strategic autonomy, reduces reliance on foreign military technology, and positions India as a net exporter of defense hardware to friendly foreign nations.",
-      "staticGkConnection": "Key initiatives supporting private defence manufacturing include iDEX (Innovations for Defence Excellence, launched in 2018 under DDP, MoD), Technology Development Fund (TDF) managed by DRDO, and the Make-I & Make-II categories of the Defence Acquisition Procedure (DAP 2020).",
-      "stakeholders": [
-        "Raphe mPhibr",
-        "Ministry of Defence (MoD)",
-        "Indian Armed Forces",
-        "Department of Defence Production (DDP)"
-      ],
-      "relatedTopics": [
-        "Unmanned Aerial Vehicles (UAVs)",
-        "iDEX Initiative",
-        "Atmanirbhar Bharat in Defence",
-        "Defence Acquisition Procedure 2020"
+        "21st G20 Summit Miami (Doral Declaration)",
+        "G20 DEEP, FAIR & FAST Initiatives",
+        "India–Canada CEPA ($50B) & ACITI Trilateral"
       ],
       "examRelevanceMatrix": {
         "NDA": "High",
         "CDS": "High",
         "AFCAT": "High",
-        "CAPF": "High"
+        "CAPF": "High",
+        "UPSC": "High"
       },
-      "examImportanceScore": 92,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "Name India's first defencetech unicorn that recently crossed a $2.25 billion valuation.",
-          "What is the significance of the iDEX initiative in India's defence manufacturing landscape?"
+      "mcq": {
+        "question": "At the 21st G20 Leaders' Summit in Miami, USA (December 14–15, 2026, concluding with the 'Doral Declaration'), which three practical frameworks did PM Narendra Modi propose alongside hosting the 1st ACITI Leaders' Summit?",
+        "options": [
+          "G20 LiFE, G20 CDRI, and G20 ISA",
+          "G20 DEEP, G20 FAIR, and G20 FAST",
+          "G20 BBNJ, G20 MAHASAGAR, and G20 UPI",
+          "G20 SWIFT, G20 GREEN, and G20 QUAD"
         ],
-        "interviewQuestions": [
-          "How does the emergence of private unicorns in the defence sector change India's military preparedness?",
-          "What are the major challenges faced by private sector startups in India's defence procurement ecosystem?"
-        ],
-        "ssbDiscussionTopics": [
-          "Public vs. Private Sector in Indian Defence Manufacturing: Striking the Right Balance.",
-          "The Role of AI and Drones in Future Warfare: Preparing the Indian Armed Forces."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Which Noida-based drone manufacturer recently became India's first defencetech unicorn by reaching a valuation of $2.25 billion?",
-          "options": [
-            "Garuda Aerospace",
-            "Raphe mPhibr",
-            "IdeaForge",
-            "Anadrone Systems"
-          ],
-          "correct": 1,
-          "explanation": "Noida-based drone maker Raphe mPhibr raised Rs 200 crore in its Series C funding round, pushing its valuation to $2.25 billion and making it India's first defencetech unicorn."
-        },
-        {
-          "question": "The iDEX (Innovations for Defence Excellence) initiative, which fosters startups in military tech, functions under which Ministry?",
-          "options": [
-            "Ministry of Science and Technology",
-            "Ministry of Commerce and Industry",
-            "Ministry of Defence",
-            "Ministry of Electronics and Information Technology"
-          ],
-          "correct": 2,
-          "explanation": "iDEX is the flagship initiative of the Department of Defence Production, Ministry of Defence, aimed at fostering innovation and technology development in defence by engaging MSMEs, startups, and individual innovators."
-        }
-      ],
-      "topicColor": "#dc2626"
+        "correct": 1,
+        "explanation": "At the 21st G20 Summit in Miami (Dec 14–15, 2026), PM Modi proposed G20 DEEP (deregulation), G20 FAIR (credit ratings), and G20 FAST (remittances), while also hosting the 1st Australia-Canada-India (ACITI) Summit."
+      }
     },
     {
-      "id": "december-2026-auto-1797087627362-2",
-      "topic": "Polity & Governance",
-      "subtopic": "Constitutional Bodies & Electoral Reforms",
-      "text": "The Supreme Court schedules hearings for January 19, 2027, on petitions challenging the constitutional validity of the 2023 Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act.",
-      "publicationDate": "2026-12-08",
-      "originalSource": "Business Standard",
-      "relatedOfficialDocuments": "Chief Election Commissioner and Other Election Commissioners Act, 2023",
+      "id": "dec-2026-015",
+      "topic": "National Awards & Governance Observances",
+      "publicationDate": "2026-12-15",
+      "originalSource": "PIB / Ministry of Power / Jal Shakti / DoT",
+      "relatedOfficialDocuments": "National Energy Conservation Awards (NECA) 2026 (Dec 14), 7th National Water Awards 2025 (Dec 14) & Sanchar Lekha Diwas 2026 (Dec 15)",
+      "text": "On **National Energy Conservation Day (Dec 14, 2026)**, VP **C.P. Radhakrishnan** presented **NECA 2026** (**Odisha** topped State Group 1); the Ministry of Jal Shakti announced **69 winners** for the **7th National Water Awards (2025)** (**Uttar Pradesh, Tamil Nadu & Andhra Pradesh** winning Best State categories); and DoT marked **Sanchar Lekha Diwas (Dec 15)** (*'Introspect, Integrate, Inspire'*).",
+      "details": {
+        "winner": "Odisha (NECA 2026); UP, Tamil Nadu & Andhra Pradesh (7th National Water Awards)",
+        "award": "NECA 2026, 7th National Water Awards & Sanchar Lekha Diwas (52nd IP&TAFS)",
+        "nationality": "India",
+        "summary": "Odisha won 1st Prize in NECA 2026 State Energy Performance (Group 1); 7th NWA conferred Dec 28 by President Murmu; IP&TAFS celebrated 52nd Foundation Year highlighting SAMPANN digital pension portal."
+      },
       "upscHighlights": [
-        "Supreme Court bench to examine petitions challenging the 2023 law governing EC appointments.",
-        "The 2023 Act replaced the Chief Justice of India (CJI) with a Union Cabinet Minister on the selection committee.",
-        "Raises fundamental constitutional questions regarding the independence of the Election Commission of India (Article 324).",
-        "Triggers intense debate on the separation of powers and executive oversight over independent constitutional regulators."
+        "National Energy Conservation Day & Awards (NECA) 2026 (Dec 14): Observed by **BEE (Bureau of Energy Efficiency, Ministry of Power)**; VP **C.P. Radhakrishnan** conferred NECA 2026 with **Odisha** winning 1st Prize in State Energy Performance (Group 1).",
+        "7th National Water Awards (2025 — Announced Dec 14): Ministry of Jal Shakti announced **69 winners** (Presidential presentation Dec 28) — **1st Place Best States:** **Uttar Pradesh** (Water Resource Management), **Tamil Nadu** (Jal Jeevan Mission), and **Andhra Pradesh** (Jal Sanchay Jan Bhagidari).",
+        "Sanchar Lekha Diwas 2026 (Dec 15, Vigyan Bhawan): Marks the **52nd Foundation Year** of **IP&TAFS** (Indian Posts & Telecommunications Accounts and Finance Service) under theme ***'Introspect, Integrate, Inspire'***, spotlighting telecom pension platform **SAMPANN**."
       ],
-      "quickSummary": "The Supreme Court has scheduled a hearing for January 19, 2027, before a five-judge Constitution bench to examine petitions challenging the 2023 Act governing the appointment of the Chief Election Commissioner (CEC) and Election Commissioners (ECs). The controversial law removed the Chief Justice of India from the selection panel, replacing him with a Union Cabinet Minister nominated by the Prime Minister, prompting legal challenges over institutional neutrality.",
-      "detailedAnalysis": "The appointment mechanism of the Election Commission of India has been a subject of intense judicial and legislative scrutiny. In the landmark *Anoop Baranwal v. Union of India* (2023) judgment, a Constitution bench of the Supreme Court ruled that appointments to the poll panel should be made by the President on the advice of a committee comprising the Prime Minister, the Leader of the Opposition in the Lok Sabha, and the Chief Justice of India, pending parliamentary legislation. Shortly after, Parliament enacted the Chief Election Commissioner and Other Election Commissioners Act, 2023, which substituted the CJI with a Union Cabinet Minister. Critics and petitioners argue that this alters the balance of the selection panel in favor of the executive (giving the ruling government a permanent 2:1 majority), thereby potentially compromising the independence of Article 324 institutions. The upcoming January 2027 hearings will test the limits of parliamentary sovereignty vis-à-vis judicial interpretations of basic constitutional structures ensuring free and fair elections.",
-      "backgroundContext": "Article 324 of the Constitution vests the superintendence, direction, and control of elections in the Election Commission. Historically, appointments were made solely by the President on Prime Ministerial advice without statutory guidelines until the 2023 legislation.",
-      "strategicImportance": "The integrity, perception of neutrality, and institutional autonomy of the Election Commission are vital for maintaining India's democratic credentials and ensuring free and fair elections, which directly impact national stability and governance.",
-      "staticGkConnection": "Article 324 of the Indian Constitution; composition of the Election Commission (Chief Election Commissioner and such number of other Election Commissioners as the President may fix); tenure of 6 years or up to 65 years of age.",
+      "institutionalContext": "Bureau of Energy Efficiency (BEE) is a statutory body created under the Energy Conservation Act, 2001.",
+      "strategicImportance": "High-yield National Awards, State Rankings & Statutory Bodies question for CDS, CAPF, and UPSC.",
+      "quickSummary": "On Dec 14, <mark class=\"exam-target\">Odisha</mark> won State 1st Prize at <mark class=\"exam-target\">NECA 2026</mark> and the 69 winners of the <mark class=\"exam-target\">7th National Water Awards</mark> were named (1st: <mark class=\"exam-target\">UP, Tamil Nadu & Andhra Pradesh</mark>); Dec 15 marked <mark class=\"exam-target\">Sanchar Lekha Diwas 2026</mark>.",
+      "detailedAnalysis": "Note the 3 Best State sub-categories of the 7th National Water Awards (2025): Water Resource Management (**1st UP**, 2nd Haryana, 3rd Gujarat); Jal Jeevan Mission (**1st Tamil Nadu**, 2nd Lakshadweep, 3rd Haryana); Jal Sanchay Jan Bhagidari (**1st Andhra Pradesh**, 2nd Chhattisgarh, 3rd MP).",
+      "backgroundContext": "President Droupadi Murmu is scheduled to formally present the 7th National Water Awards on December 28, 2026 at Vigyan Bhawan.",
       "stakeholders": [
-        "Supreme Court of India",
-        "Election Commission of India (ECI)",
-        "Union Ministry of Law and Justice",
-        "Parliament of India"
+        "Bureau of Energy Efficiency (Ministry of Power)",
+        "Ministry of Jal Shakti",
+        "Department of Telecommunications (IP&TAFS)"
       ],
       "relatedTopics": [
-        "Article 324",
-        "Independence of Judiciary",
-        "Separation of Powers",
-        "Electoral Reforms in India"
+        "National Energy Conservation Awards (BEE / Act 2001)",
+        "7th National Water Awards 2025",
+        "Sanchar Lekha Diwas (52nd IP&TAFS / SAMPANN)"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "In the 7th National Water Awards (2025) announced on December 14, 2026 by the Ministry of Jal Shakti (69 winners), which three states secured First Place across the three Best State sub-categories (Water Resource Management, Jal Jeevan Mission, and Jal Sanchay Jan Bhagidari respectively)?",
+        "options": [
+          "Maharashtra, Kerala, and Rajasthan",
+          "Uttar Pradesh, Tamil Nadu, and Andhra Pradesh",
+          "Madhya Pradesh, Odisha, and Gujarat",
+          "Haryana, Karnataka, and Chhattisgarh"
+        ],
+        "correct": 1,
+        "explanation": "In the 7th National Water Awards (2025), Uttar Pradesh topped Water Resource Management, Tamil Nadu topped Jal Jeevan Mission, and Andhra Pradesh topped Jal Sanchay Jan Bhagidari."
+      }
+    },
+    {
+      "id": "dec-2026-016",
+      "topic": "Polity, Space Startups & Governance",
+      "publicationDate": "2026-12-15",
+      "originalSource": "PIB / ASSOCHAM / Parliament",
+      "relatedOfficialDocuments": "Presidential Assent to 107th Constitutional Amendment & Delimitation Acts, Winter Session (Dec 21–30) & ~450 Private Space Startups",
+      "text": "Following state ratification, Presidential assent transformed the **107th Constitutional Amendment Act** & **Delimitation Act** into law ahead of Parliament's **Winter Session (Dec 21–30, 2026)**, **Delhi Cabinet** launched an **e-Cabinet** and revised circle rates, and ISRO astronaut Gp Capt **Shubhanshu Shukla** highlighted India's **~450 private space startups** at ASSOCHAM.",
+      "details": {
+        "winner": "Parliament of India, Delhi Cabinet & Indian Private Space Sector (~450 Startups)",
+        "award": "107th Constitutional Amendment Assent & ASSOCHAM 106th Foundation Day",
+        "nationality": "India",
+        "summary": "Winter Session scheduled Dec 21–30 (7 working days); Gp Capt Shubhanshu Shukla highlighted Upstream, Midstream & Downstream opportunities across ~450 private space startups."
+      },
+      "upscHighlights": [
+        "Constitutional Amendment Assent & Winter Session: The **107th Constitutional Amendment Act** (132nd Amendment Bill), Delimitation Act & UT Laws (Amendment) Act received Presidential assent enabling 50% seat expansion & women's reservation; **Winter Session** set for **Dec 21–30, 2026**.",
+        "ASSOCHAM 106th Foundation Day (Dec 11–12): Gaganyatri Gp Capt **Shubhanshu Shukla** noted India's private space sector has expanded to **~450 startups** spanning **Upstream** (launchers), **Midstream** (satellites), and **Downstream** (earth-observation/commercial data), steered under IN-SPACe & **ISRO Chairman Dr. V. Narayanan**.",
+        "Delhi Governance Reform (Dec 15): Delhi Cabinet approved an **e-Cabinet** workflow and an interim **circle rate revision** (+20% across A–G categories, +10% in H) for the first time in over a decade."
+      ],
+      "institutionalContext": "Under Article 85(1) of the Constitution, the gap between two sessions of Parliament cannot exceed 6 months.",
+      "strategicImportance": "Key Polity (Parliamentary Sessions & Constitutional Amendments) + Space Economy update.",
+      "quickSummary": "Presidential assent enacted the <mark class=\"exam-target\">107th Constitutional Amendment & Delimitation Acts</mark> ahead of the <mark class=\"exam-target\">Dec 21–30 Winter Session</mark>; Gp Capt <mark class=\"exam-target\">Shubhanshu Shukla</mark> spotlighted <mark class=\"exam-target\">~450 private space startups</mark>; and Delhi approved an e-Cabinet (Dec 15).",
+      "detailedAnalysis": "Note the statutory space triad in India: **ISRO** (R&D/missions, Chairman Dr. V. Narayanan), **NSIL** (commercial arm under DoS), and **IN-SPACe** (single-window autonomous regulator & promoter for the ~450 private startups).",
+      "backgroundContext": "The Supreme Court also listed petitions challenging the 2023 Chief Election Commissioner and Other Election Commissioners Appointment Act for hearing on January 19, 2027.",
+      "stakeholders": [
+        "Parliament of India & President",
+        "IN-SPACe / ISRO & ASSOCHAM",
+        "Delhi Government"
+      ],
+      "relatedTopics": [
+        "Article 85 & Winter Session 2026",
+        "India's Private Space Sector (~450 Startups, IN-SPACe)",
+        "2023 CEC Appointment Act (SC Hearing)"
       ],
       "examRelevanceMatrix": {
         "NDA": "Medium",
         "CDS": "High",
         "AFCAT": "Medium",
-        "CAPF": "High"
+        "CAPF": "High",
+        "UPSC": "High"
       },
-      "examImportanceScore": 88,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "Which constitutional article deals with the superintendence, direction, and control of elections in India?",
-          "What was the key change introduced by the Chief Election Commissioner Act, 2023, regarding the selection committee?"
+      "mcq": {
+        "question": "Which Indian astronaut (Gaganyatri) recently addressed ASSOCHAM's 106th Foundation Day highlighting the expansion of India's private space ecosystem to approximately 450 startups across Upstream, Midstream, and Downstream segments?",
+        "options": [
+          "Wg Cdr Rakesh Sharma",
+          "Group Captain Shubhanshu Shukla",
+          "Group Captain Prasanth Nair",
+          "Group Captain Ajit Krishnan"
         ],
-        "interviewQuestions": [
-          "Do you think the exclusion of the CJI from the ECI selection panel affects the independence of the poll body?",
-          "How can the independence of constitutional bodies be balanced with parliamentary democracy?"
-        ],
-        "ssbDiscussionTopics": [
-          "Independence of Regulators in India: Democracy and Institutional Autonomy.",
-          "Electoral Reforms: Ensuring Free and Fair Elections."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Under which Article of the Indian Constitution is the Election Commission established?",
-          "options": [
-            "Article 315",
-            "Article 324",
-            "Article 338",
-            "Article 356"
-          ],
-          "correct": 1,
-          "explanation": "Article 324 of the Indian Constitution provides that the superintendence, direction, and control of the preparation of the electoral rolls for, and the conduct of, all elections to Parliament and to the Legislature of every State shall be vested in an Election Commission."
-        },
-        {
-          "question": "The 2023 Act governing the appointment of Election Commissioners replaced which official on the selection committee with a Union Cabinet Minister?",
-          "options": [
-            "The Attorney General of India",
-            "The Comptroller and Auditor General",
-            "The Chief Justice of India",
-            "The Speaker of the Lok Sabha"
-          ],
-          "correct": 2,
-          "explanation": "The Chief Election Commissioner and Other Election Commissioners Act, 2023, replaced the Chief Justice of India on the selection panel with a Union Cabinet Minister nominated by the Prime Minister."
-        }
-      ],
-      "topicColor": "#4f46e5"
+        "correct": 1,
+        "explanation": "ISRO astronaut Group Captain Shubhanshu Shukla highlighted India's ~450 private space startups across Upstream, Midstream, and Downstream segments at ASSOCHAM's 106th Foundation Day (Dec 11–12, 2026)."
+      }
     },
     {
-      "id": "december-2026-auto-1797087627362-3",
-      "topic": "Science & Technology",
-      "subtopic": "Space Technology & Governance",
-      "text": "The Ministry of Science and Technology highlights the exponential growth of India's private space sector, with ISRO Chairman S. Somanath and astronaut Shubhanshu Shukla emphasizing opportunities for over 450 startups and MSMEs.",
-      "publicationDate": "2026-12-12",
-      "originalSource": "Press Information Bureau (PIB) / Livemint",
-      "relatedOfficialDocuments": "Indian Space Policy 2023",
+      "id": "dec-2026-017",
+      "topic": "Sports — KIYG 2026 & Odisha Masters",
+      "publicationDate": "2026-12-16",
+      "originalSource": "PIB / BWF / AICF / BCCI",
+      "relatedOfficialDocuments": "8th Khelo India Youth Games 2026 (Telangana, Dec 11–22) & Odisha Masters 2026 (Cuttack, Dec 8–13)",
+      "text": "The **8th Khelo India Youth Games (KIYG) 2026** kicked off across **six Telangana cities** (**Dec 11–22**, inaugurated at LB Stadium Hyderabad with ~5,914 athletes across 29 sports), while the **Odisha Masters 2026** (BWF Super 100, **Dec 8–13**, Cuttack) saw Malaysia win **4 of 5 titles** and India's **Pranay Shettigar** finish Men's Singles runner-up.",
+      "details": {
+        "winner": "Telangana (8th KIYG Host — Maharashtra & Haryana Early Leaders); Eogene Ewe & Yataweemin Ketklieng (Odisha Masters)",
+        "award": "8th Khelo India Youth Games 2026 & Odisha Masters 2026 (BWF Super 100)",
+        "nationality": "India / Malaysia / Thailand",
+        "summary": "KIYG 2026 spans 27 competitive + 2 demo sports (Sailing & Karra Samu); Eogene Ewe def. Pranay Shettigar in Odisha Masters MS final; Sri Lanka won 1st ODI vs India in Visakhapatnam (Dec 13)."
+      },
       "upscHighlights": [
-        "India's space economy expands rapidly with active participation from over 450 private startups and MSMEs.",
-        "ISRO emphasizes a collaborative paradigm where ISRO focuses on deep space exploration, interplanetary missions, and human spaceflight (Gaganyaan).",
-        "Private sector entities are spearheading commercial launch vehicles (e.g., Skyroot's Vikram-1), satellite manufacturing, and space-based applications.",
-        "Aligns with IN-SPACe (Indian National Space Promotion and Authorization Centre) mandates to commercialize space assets."
+        "8th Khelo India Youth Games (Dec 11–22, 2026 — Telangana): Inaugurated Dec 11 at **Lal Bahadur Shastri Stadium, Hyderabad** by Sports Minister Dr. Mansukh Mandaviya & CM A. Revanth Reddy across 6 cities (~5,914 athletes, 27 competitive + 2 demo sports including **Karra Samu**; Maharashtra & Haryana leading early tally).",
+        "Odisha Masters 2026 (BWF Super 100, Cuttack, Dec 8–13): Held at JN Indoor Stadium; **Eogene Ewe** (Malaysia) defeated India's **Pranay Shettigar** in Men's Singles; **Yataweemin Ketklieng** (Thailand) won Women's Singles; Malaysia claimed 4 titles (MS, MD, WD, XD).",
+        "Domestic Cricket & Chess: Sri Lanka defeated India in the 1st ODI at Visakhapatnam (Dec 13; 2nd ODI Dec 16 in Bengaluru); the **52nd National Women's Chess Championship** concluded in Telangana (Dec 10)."
       ],
-      "quickSummary": "Highlighting India's expanding space sovereignty, leadership from ISRO and astronaut Shubhanshu Shukla noted that the country's space boom is no longer confined to ISRO alone. With over 450 active space startups and MSMEs contributing to launch vehicles, satellite constellations, and payload manufacturing, India is rapidly cementing its position as a major commercial hub in the global space economy under the impetus of the Indian Space Policy 2023.",
-      "detailedAnalysis": "The paradigm shift in India's space sector from a tightly state-controlled establishment to an open, commercial ecosystem is gathering immense momentum. Following the operationalization of IN-SPACe as a single-window nodal agency and NSIL (NewSpace India Limited) as the commercial arm, private sector participation has moved beyond mere sub-contracting to end-to-end mission execution. Startups are building orbital rockets (such as Skyroot Aerospace's Vikram series), developing small satellite launch vehicles (SSLVs), and offering high-resolution geospatial analytics. This commercial democratization not only optimizes national R&D expenditure but also captures a larger share of the multi-billion-dollar global space market, ensuring Indian technological self-reliance and geopolitical influence in outer space governance.",
-      "backgroundContext": "The historic reforms initiated in 2020 opened the space sector to private enterprise, culminating in the formal notification of the Indian Space Policy 2023, which clearly demarcates roles between IN-SPACe, ISRO, NSIL, and private industrial participants.",
-      "strategicImportance": "Commercial space capabilities have dual-use applications. A robust private space ecosystem ensures resilient satellite communication, rapid replacement of orbital assets during contingencies, and enhanced space situational awareness (SSA) vital for national defense.",
-      "staticGkConnection": "Establishment of IN-SPACe (Ahmedabad, Gujarat); ISRO founded on August 15, 1969; headquarters in Bengaluru; first Indian in space: Rakesh Sharma (1984 aboard Soyuz T-11).",
+      "institutionalContext": "Khelo India Youth Games rotates annually across states (Bihar 2025 -> Telangana 2026) under MYAS to scout grassroots Olympic/Asian Games talent.",
+      "strategicImportance": "High-yield Sports Host Cities, Martial Arts (Karra Samu) & BWF Tour question for AFCAT, CDS, and NDA.",
+      "quickSummary": "Telangana is hosting the <mark class=\"exam-target\">8th Khelo India Youth Games 2026</mark> (Dec 11–22, featuring demo sport <mark class=\"exam-target\">Karra Samu</mark>), while <mark class=\"exam-target\">Odisha Masters 2026</mark> (Cuttack, Dec 13) saw India's <mark class=\"exam-target\">Pranay Shettigar</mark> finish MS runner-up to Eogene Ewe.",
+      "detailedAnalysis": "Exam GK link on **Karra Samu**: traditional stick-fighting / martial art of Telangana & Andhra Pradesh showcased as a demonstration sport at the 8th KIYG 2026 alongside Sailing.",
+      "backgroundContext": "Followed by the 88th Senior National Badminton Championships opening in Bhubaneswar on December 17, 2026.",
       "stakeholders": [
-        "ISRO",
-        "IN-SPACe",
-        "NSIL",
-        "Private Space Startups and MSMEs",
-        "Department of Space (DoS)"
+        "Ministry of Youth Affairs & Sports",
+        "Sports Authority of Telangana",
+        "Badminton Association of India (BAI) & BWF"
       ],
       "relatedTopics": [
-        "Indian Space Policy 2023",
-        "IN-SPACe",
-        "Gaganyaan Mission",
-        "Commercial Space Launch Vehicles"
+        "8th Khelo India Youth Games (Telangana 2026)",
+        "Odisha Masters 2026 (Cuttack)",
+        "Traditional Martial Arts (Karra Samu)"
       ],
       "examRelevanceMatrix": {
         "NDA": "High",
         "CDS": "High",
         "AFCAT": "High",
-        "CAPF": "High"
+        "CAPF": "Medium",
+        "UPSC": "Medium"
       },
-      "examImportanceScore": 90,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What is the role of IN-SPACe in India's space sector?",
-          "Name the nodal commercial arm of the Department of Space responsible for commercializing ISRO spin-offs."
+      "mcq": {
+        "question": "Which state is hosting the 8th Khelo India Youth Games (KIYG) 2026 (December 11–22, featuring ~5,914 athletes across 29 sports including demonstration sport 'Karra Samu'), while the Odisha Masters 2026 (BWF Super 100) concluded in Cuttack on Dec 13?",
+        "options": [
+          "Maharashtra",
+          "Telangana",
+          "Haryana",
+          "Odisha"
         ],
-        "interviewQuestions": [
-          "How does the privatization of the space sector enhance India's technological and economic standing globally?",
-          "What are the security implications of commercializing satellite communication and remote sensing?"
-        ],
-        "ssbDiscussionTopics": [
-          "From ISRO to Space Startups: The Commercialization of Outer Space.",
-          "Space Diplomacy and India's Leadership in the Global South."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Which autonomous agency under the Department of Space acts as a single-window nodal agency for authorizing private space activities in India?",
-          "options": [
-            "ISRO",
-            "DRDO",
-            "IN-SPACe",
-            "NSIL"
-          ],
-          "correct": 2,
-          "explanation": "IN-SPACe (Indian National Space Promotion and Authorization Centre) was created as an independent nodal agency under the Department of Space to allow, promote, and handhold private sector activities in space."
-        },
-        {
-          "question": "What is the primary commercial arm of the Department of Space, Government of India?",
-          "options": [
-            "Antrix Corporation Limited",
-            "NewSpace India Limited (NSIL)",
-            "Skyroot Aerospace",
-            "Pixxel Space"
-          ],
-          "correct": 1,
-          "explanation": "NewSpace India Limited (NSIL), incorporated in 2019, serves as the commercial arm of ISRO, undertaking commercial launch services, satellite building, and technology transfer."
-        }
-      ],
-      "topicColor": "#d97706"
-    },
-    {
-      "id": "december-2026-auto-1797087627362-4",
-      "topic": "Environment & Ecology",
-      "subtopic": "Climate Change & Ecology",
-      "text": "A comprehensive report released in December 2026 highlights that India's workforce is increasingly vulnerable to escalating climate risks, prompting calls for robust institutional climate adaptation frameworks.",
-      "publicationDate": "2026-12-11",
-      "originalSource": "India Today / Environmental Policy Reports",
-      "relatedOfficialDocuments": "National Action Plan on Climate Change (NAPCC)",
-      "upscHighlights": [
-        "New assessment reveals Indian workforce is inadequately equipped to deal with rising occupational health hazards from climate risk.",
-        "Outdoor laborers in agriculture, construction, and manufacturing face severe productivity losses due to extreme heatwaves and erratic weather.",
-        "Highlights the urgent need for climate-resilient labor policies, green jobs skilling, and occupational safety standards.",
-        "Intersects with India's net-zero commitments by 2070 and the National Adaptation Fund on Climate Change."
-      ],
-      "quickSummary": "A major assessment report published in December 2026 has warned that India's vast workforce remains inadequately equipped to withstand escalating climate risks, notably extreme heatwaves, unseasonal precipitation, and intensifying tropical cyclones. The findings underscore significant threats to labor productivity across agriculture, construction, and informal sectors, urging policymakers to integrate climate risk mitigation into national employment and skilling frameworks.",
-      "detailedAnalysis": "Climate change in South Asia is increasingly manifesting as an economic and human development crisis rather than an exclusively environmental challenge. As global temperatures rise, outdoor workers across India face severe occupational health hazards, including heat stress, dehydration, and vector-borne diseases, directly impairing productivity and livelihood security. The report emphasizes that traditional labor protection frameworks are insufficient for extreme climate volatility. Preparing India's demographic dividend for a warming world requires targeted investments in climate-resilient infrastructure, green job retraining, early warning systems for unorganized sector workers, and strict regulatory enforcement of workplace safety standards during extreme weather events.",
-      "backgroundContext": "India is one of the most vulnerable nations to climate change globally, with large populations dependent on climate-sensitive sectors like agriculture and unorganized labor. The National Action Plan on Climate Change (NAPCC) oversees national adaptation strategies.",
-      "strategicImportance": "Protecting workforce productivity and health against climate shocks is vital for sustaining India's economic growth trajectory, demographic dividend, and social stability.",
-      "staticGkConnection": "National Action Plan on Climate Change (NAPCC, launched in 2008 with 8 national missions); India's Panchamrit targets announced at COP26 (net-zero emissions by 2070).",
-      "stakeholders": [
-        "Ministry of Environment, Forest and Climate Change (MoEFCC)",
-        "Ministry of Labour and Employment",
-        "International Labour Organization (ILO)",
-        "State Disaster Management Authorities"
-      ],
-      "relatedTopics": [
-        "Climate Adaptation in India",
-        "Heatwaves and Labour Productivity",
-        "National Action Plan on Climate Change",
-        "Green Jobs"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 84,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What are the core pillars of India's climate action commitments under the Paris Agreement?",
-          "How do extreme heatwaves impact India's macroeconomic productivity?"
-        ],
-        "interviewQuestions": [
-          "What measures should the government take to protect unorganized sector workers from extreme climate events?",
-          "How can India balance rapid industrialization with climate resilience?"
-        ],
-        "ssbDiscussionTopics": [
-          "Climate Change as a National Security and Humanitarian Crisis in India.",
-          "Building Climate-Resilient Livelihoods for the Informal Workforce."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Which of the following is NOT one of the core missions under India's National Action Plan on Climate Change (NAPCC)?",
-          "options": [
-            "National Mission for Enhanced Energy Efficiency",
-            "National Solar Mission",
-            "National Mission on Sustainable Agriculture",
-            "National Mission on Artificial Intelligence"
-          ],
-          "correct": 3,
-          "explanation": "The National Mission on Artificial Intelligence is not part of the 8 core missions of the NAPCC. The NAPCC includes missions on solar energy, enhanced energy efficiency, sustainable habitat, water, sustaining Himalayan ecosystem, green India, sustainable agriculture, and strategic knowledge for climate change."
-        },
-        {
-          "question": "India has committed to achieving net-zero carbon emissions by which target year?",
-          "options": [
-            "2030",
-            "2050",
-            "2070",
-            "2050"
-          ],
-          "correct": 2,
-          "explanation": "At the COP26 climate summit in Glasgow, Prime Minister Narendra Modi announced India's target of achieving net-zero emissions by the year 2070."
-        }
-      ],
-      "topicColor": "#059669"
+        "correct": 1,
+        "explanation": "Telangana is hosting the 8th Khelo India Youth Games (Dec 11–22, 2026) across Hyderabad, Khammam, Karimnagar, Hanumakonda, Mahabubnagar, and Nizamabad."
+      }
     },
     {
       "id": "dec-2026-001",
@@ -31026,6 +30648,240 @@ window.CURRENT_AFFAIRS_DB = {
     },
     {
       "id": "dec-2026-auto-01",
+      "topic": "Environment & Ecology",
+      "subtopic": "Climate Change & Atmospheric Science",
+      "text": "A landmark scientific study published in *Nature* in December 2026 reveals that greenhouse gas emissions have officially overtaken aerosols as the primary driver of moist heat variability across India during the summer monsoon.",
+      "publicationDate": "2026-12-08",
+      "originalSource": "Nature Journal / Scientific Reports",
+      "relatedOfficialDocuments": "Nature Research Publication Dec 2026",
+      "upscHighlights": [
+        "Greenhouse gases (GHGs) have surpassed anthropogenic aerosols in driving Indian summer monsoon moist heat variability.",
+        "Published in the prestigious journal *Nature* in December 2026.",
+        "Highlights a critical shift in regional climate physics affecting humidity, heat stress, and monsoon dynamics.",
+        "Emphasizes the urgent need for revised climate adaptation frameworks for vulnerable tropical workforces."
+      ],
+      "quickSummary": "A significant scientific study published in *Nature* in December 2026 concluded that greenhouse gases have now overtaken aerosols as the dominant driver of moist heat variability in India during the summer monsoon. Historically, particulate aerosols played a masking or competing role in modulating solar radiation and regional temperatures; however, accelerating GHG concentrations are now dictating extreme heat and humidity patterns across the subcontinent.",
+      "detailedAnalysis": "The interaction between anthropogenic aerosols (which scatter and absorb sunlight, historically exerting a cooling or dampening effect on surface warming) and greenhouse gases (which trap outgoing longwave radiation) has long defined South Asian climate models. The latest findings in *Nature* indicate a pivotal tipping point: GHG-driven warming has intensified atmospheric moisture capacity, leading to heightened wet-bulb temperatures and erratic monsoon moist heat extremes. This shift has profound implications for public health, agricultural productivity, labor capacity, and disaster management across India.",
+      "backgroundContext": "Understanding aerosol-GHG interactions is crucial for improving Indian Monsoon predictions and formulating accurate long-term climate action plans under India's net-zero commitments.",
+      "strategicImportance": "As moist heat stress directly impacts human productivity and military operational readiness in tropical zones, granular climatic data is essential for designing resilient infrastructure and occupational health guidelines.",
+      "staticGkConnection": "The Indian Summer Monsoon is driven by differential heating of the Asian landmass and the Indian Ocean, modulated by the Intertropical Convergence Zone (ITCZ) and regional topography. *Nature* is a weekly peer-reviewed international scientific journal founded in 1869.",
+      "stakeholders": [
+        "Ministry of Earth Sciences",
+        "IMD (Indian Meteorological Department)",
+        "International Climate Research Institutes",
+        "IPCC"
+      ],
+      "relatedTopics": [
+        "Indian Summer Monsoon",
+        "Greenhouse Gases vs Aerosols",
+        "Climate Change Adaptation",
+        "Wet-Bulb Temperature"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "According to the December 2026 *Nature* study, which factor has overtaken aerosols in driving Indian summer monsoon moist heat variability?",
+          "What are the implications of rising greenhouse gases on monsoon moist heat in India?"
+        ],
+        "interviewQuestions": [
+          "How do changing monsoon dynamics and extreme moist heat pose challenges to India's economic growth and public health?",
+          "Why is distinguishing between the climatic impacts of aerosols and greenhouse gases critical for climate modeling?"
+        ],
+        "ssbDiscussionTopics": [
+          "Climate Change Mitigation vs Adaptation in South Asia",
+          "Scientific Research and Policy Making in Tackling Global Warming"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "According to a study published in the journal *Nature* in December 2026, which factor has overtaken aerosols in driving moist heat variability during the Indian summer monsoon?",
+          "options": [
+            "Oceanic El Niño oscillations",
+            "Greenhouse gases",
+            "Stratospheric ozone depletion",
+            "Cloud albedo feedback"
+          ],
+          "correct": 1,
+          "explanation": "The *Nature* study established that greenhouse gases have overtaken aerosols as the primary driver of moist heat variability during the Indian summer monsoon."
+        },
+        {
+          "question": "What is the primary role of anthropogenic aerosols in regional climate systems historically studied in South Asia?",
+          "options": [
+            "Trapping outgoing longwave radiation identically to carbon dioxide",
+            "Reflecting and scattering solar radiation, exerting a competing or cooling effect on surface warming",
+            "Accelerating stratospheric polar vortex breakdown",
+            "Directly generating greenhouse gas emissions through chemical reactions"
+          ],
+          "correct": 1,
+          "explanation": "Aerosols reflect and scatter incoming solar radiation, historically acting to mask or offset part of the greenhouse gas-induced surface warming."
+        }
+      ],
+      "topicColor": "#059669"
+    },
+    {
+      "id": "dec-2026-auto-02",
+      "topic": "Polity & Governance",
+      "subtopic": "Constitutional Bodies & Electoral Reforms",
+      "text": "The Supreme Court schedules hearings for January 19, 2027, on petitions challenging the constitutional validity of the 2023 Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act.",
+      "publicationDate": "2026-12-08",
+      "originalSource": "Business Standard",
+      "relatedOfficialDocuments": "Chief Election Commissioner and Other Election Commissioners Act, 2023",
+      "upscHighlights": [
+        "Supreme Court bench to examine petitions challenging the 2023 law governing EC appointments.",
+        "The 2023 Act replaced the Chief Justice of India (CJI) with a Union Cabinet Minister on the selection committee.",
+        "Raises fundamental constitutional questions regarding the independence of the Election Commission of India (Article 324).",
+        "Triggers intense debate on the separation of powers and executive oversight over independent constitutional regulators."
+      ],
+      "quickSummary": "The Supreme Court has scheduled a hearing for January 19, 2027, before a five-judge Constitution bench to examine petitions challenging the 2023 Act governing the appointment of the Chief Election Commissioner (CEC) and Election Commissioners (ECs). The controversial law removed the Chief Justice of India from the selection panel, replacing him with a Union Cabinet Minister nominated by the Prime Minister, prompting legal challenges over institutional neutrality.",
+      "detailedAnalysis": "The appointment mechanism of the Election Commission of India has been a subject of intense judicial and legislative scrutiny. In the landmark *Anoop Baranwal v. Union of India* (2023) judgment, a Constitution bench of the Supreme Court ruled that appointments to the poll panel should be made by the President on the advice of a committee comprising the Prime Minister, the Leader of the Opposition in the Lok Sabha, and the Chief Justice of India, pending parliamentary legislation. Shortly after, Parliament enacted the Chief Election Commissioner and Other Election Commissioners Act, 2023, which substituted the CJI with a Union Cabinet Minister. Critics and petitioners argue that this alters the balance of the selection panel in favor of the executive (giving the ruling government a permanent 2:1 majority), thereby potentially compromising the independence of Article 324 institutions. The upcoming January 2027 hearings will test the limits of parliamentary sovereignty vis-à-vis judicial interpretations of basic constitutional structures ensuring free and fair elections.",
+      "backgroundContext": "Article 324 of the Constitution vests the superintendence, direction, and control of elections in the Election Commission. Historically, appointments were made solely by the President on Prime Ministerial advice without statutory guidelines until the 2023 legislation.",
+      "strategicImportance": "The integrity, perception of neutrality, and institutional autonomy of the Election Commission are vital for maintaining India's democratic credentials and ensuring free and fair elections, which directly impact national stability and governance.",
+      "staticGkConnection": "Article 324 of the Indian Constitution; composition of the Election Commission (Chief Election Commissioner and such number of other Election Commissioners as the President may fix); tenure of 6 years or up to 65 years of age.",
+      "stakeholders": [
+        "Supreme Court of India",
+        "Election Commission of India (ECI)",
+        "Union Ministry of Law and Justice",
+        "Parliament of India"
+      ],
+      "relatedTopics": [
+        "Article 324",
+        "Independence of Judiciary",
+        "Separation of Powers",
+        "Electoral Reforms in India"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which constitutional article deals with the superintendence, direction, and control of elections in India?",
+          "What was the key change introduced by the Chief Election Commissioner Act, 2023, regarding the selection committee?"
+        ],
+        "interviewQuestions": [
+          "Do you think the exclusion of the CJI from the ECI selection panel affects the independence of the poll body?",
+          "How can the independence of constitutional bodies be balanced with parliamentary democracy?"
+        ],
+        "ssbDiscussionTopics": [
+          "Independence of Regulators in India: Democracy and Institutional Autonomy.",
+          "Electoral Reforms: Ensuring Free and Fair Elections."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Under which Article of the Indian Constitution is the Election Commission established?",
+          "options": [
+            "Article 315",
+            "Article 324",
+            "Article 338",
+            "Article 356"
+          ],
+          "correct": 1,
+          "explanation": "Article 324 of the Indian Constitution provides that the superintendence, direction, and control of the preparation of the electoral rolls for, and the conduct of, all elections to Parliament and to the Legislature of every State shall be vested in an Election Commission."
+        },
+        {
+          "question": "The 2023 Act governing the appointment of Election Commissioners replaced which official on the selection committee with a Union Cabinet Minister?",
+          "options": [
+            "The Attorney General of India",
+            "The Comptroller and Auditor General",
+            "The Chief Justice of India",
+            "The Speaker of the Lok Sabha"
+          ],
+          "correct": 2,
+          "explanation": "The Chief Election Commissioner and Other Election Commissioners Act, 2023, replaced the Chief Justice of India on the selection panel with a Union Cabinet Minister nominated by the Prime Minister."
+        }
+      ],
+      "topicColor": "#4f46e5"
+    },
+    {
+      "id": "dec-2026-auto-03",
+      "topic": "Environment & Ecology",
+      "subtopic": "Climate Change & Ecology",
+      "text": "A comprehensive report released in December 2026 highlights that India's workforce is increasingly vulnerable to escalating climate risks, prompting calls for robust institutional climate adaptation frameworks.",
+      "publicationDate": "2026-12-11",
+      "originalSource": "India Today / Environmental Policy Reports",
+      "relatedOfficialDocuments": "National Action Plan on Climate Change (NAPCC)",
+      "upscHighlights": [
+        "New assessment reveals Indian workforce is inadequately equipped to deal with rising occupational health hazards from climate risk.",
+        "Outdoor laborers in agriculture, construction, and manufacturing face severe productivity losses due to extreme heatwaves and erratic weather.",
+        "Highlights the urgent need for climate-resilient labor policies, green jobs skilling, and occupational safety standards.",
+        "Intersects with India's net-zero commitments by 2070 and the National Adaptation Fund on Climate Change."
+      ],
+      "quickSummary": "A major assessment report published in December 2026 has warned that India's vast workforce remains inadequately equipped to withstand escalating climate risks, notably extreme heatwaves, unseasonal precipitation, and intensifying tropical cyclones. The findings underscore significant threats to labor productivity across agriculture, construction, and informal sectors, urging policymakers to integrate climate risk mitigation into national employment and skilling frameworks.",
+      "detailedAnalysis": "Climate change in South Asia is increasingly manifesting as an economic and human development crisis rather than an exclusively environmental challenge. As global temperatures rise, outdoor workers across India face severe occupational health hazards, including heat stress, dehydration, and vector-borne diseases, directly impairing productivity and livelihood security. The report emphasizes that traditional labor protection frameworks are insufficient for extreme climate volatility. Preparing India's demographic dividend for a warming world requires targeted investments in climate-resilient infrastructure, green job retraining, early warning systems for unorganized sector workers, and strict regulatory enforcement of workplace safety standards during extreme weather events.",
+      "backgroundContext": "India is one of the most vulnerable nations to climate change globally, with large populations dependent on climate-sensitive sectors like agriculture and unorganized labor. The National Action Plan on Climate Change (NAPCC) oversees national adaptation strategies.",
+      "strategicImportance": "Protecting workforce productivity and health against climate shocks is vital for sustaining India's economic growth trajectory, demographic dividend, and social stability.",
+      "staticGkConnection": "National Action Plan on Climate Change (NAPCC, launched in 2008 with 8 national missions); India's Panchamrit targets announced at COP26 (net-zero emissions by 2070).",
+      "stakeholders": [
+        "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+        "Ministry of Labour and Employment",
+        "International Labour Organization (ILO)",
+        "State Disaster Management Authorities"
+      ],
+      "relatedTopics": [
+        "Climate Adaptation in India",
+        "Heatwaves and Labour Productivity",
+        "National Action Plan on Climate Change",
+        "Green Jobs"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 84,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What are the core pillars of India's climate action commitments under the Paris Agreement?",
+          "How do extreme heatwaves impact India's macroeconomic productivity?"
+        ],
+        "interviewQuestions": [
+          "What measures should the government take to protect unorganized sector workers from extreme climate events?",
+          "How can India balance rapid industrialization with climate resilience?"
+        ],
+        "ssbDiscussionTopics": [
+          "Climate Change as a National Security and Humanitarian Crisis in India.",
+          "Building Climate-Resilient Livelihoods for the Informal Workforce."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which of the following is NOT one of the core missions under India's National Action Plan on Climate Change (NAPCC)?",
+          "options": [
+            "National Mission for Enhanced Energy Efficiency",
+            "National Solar Mission",
+            "National Mission on Sustainable Agriculture",
+            "National Mission on Artificial Intelligence"
+          ],
+          "correct": 3,
+          "explanation": "The National Mission on Artificial Intelligence is not part of the 8 core missions of the NAPCC. The NAPCC includes missions on solar energy, enhanced energy efficiency, sustainable habitat, water, sustaining Himalayan ecosystem, green India, sustainable agriculture, and strategic knowledge for climate change."
+        },
+        {
+          "question": "India has committed to achieving net-zero carbon emissions by which target year?",
+          "options": [
+            "2030",
+            "2050",
+            "2070",
+            "2050"
+          ],
+          "correct": 2,
+          "explanation": "At the COP26 climate summit in Glasgow, Prime Minister Narendra Modi announced India's target of achieving net-zero emissions by the year 2070."
+        }
+      ],
+      "topicColor": "#059669"
+    },
+    {
+      "id": "dec-2026-auto-04",
       "topic": "International Relations",
       "subtopic": "Bilateral Strategic Policy",
       "text": "Canada unveils its first major foreign policy framework in over two decades, officially designating India as a 'trusted partner' ahead of the Prime Minister's anticipated diplomatic visit.",
@@ -31102,7 +30958,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#7c3aed"
     },
     {
-      "id": "dec-2026-auto-02",
+      "id": "dec-2026-auto-05",
       "topic": "Defence & Security",
       "subtopic": "Defence Manufacturing & Industrial Corridors",
       "text": "Anadrone Systems breaks ground on a landmark ₹275 crore high-speed target drone manufacturing plant in Nellore, Andhra Pradesh, bolstering Atmanirbhar Bharat in unmanned aerial systems.",
@@ -31179,7 +31035,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-03",
+      "id": "dec-2026-auto-06",
       "topic": "Sports",
       "subtopic": "National Sports Federations & Olympic Preparations",
       "text": "Dr. RP Singh assumes office as the newly elected President of Hockey India, defeating his opponent in a landslide vote, succeeding Dilip Tirkey with an explicit strategic focus on expanding hockey's grassroots footprint and securing podium finishes at the LA 2028 Olympics.",
@@ -31269,7 +31125,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#0d9488"
     },
     {
-      "id": "dec-2026-auto-04",
+      "id": "dec-2026-auto-07",
       "topic": "Defence & Security",
       "subtopic": "Military History & Commemorations",
       "text": "The Indian Armed Forces observed Armed Forces Flag Day 2026, honouring the supreme sacrifices of soldiers, sailors, and airmen while generating nationwide solidarity and welfare contributions for veterans and their families.",
@@ -31346,7 +31202,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-05",
+      "id": "dec-2026-auto-08",
       "topic": "Polity & Governance",
       "subtopic": "Parliamentary Delimitation & Electoral Reforms",
       "text": "Parliament passes the historic Delimitation Bill 2026, setting the stage for expanding the strength of Parliament, redrawing electoral constituencies, and implementing long-awaited legislative reforms.",
@@ -31435,7 +31291,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#4f46e5"
     },
     {
-      "id": "dec-2026-auto-06",
+      "id": "dec-2026-auto-09",
       "topic": "Defence & Security",
       "subtopic": "Military Leadership & Infrastructure",
       "text": "Chief of Defence Staff (CDS) General NS Raja Subramani is allocated the first-ever designated official residence for the CDS in Lutyens' Delhi, marking a major institutional step in consolidating the apex military command structure.",
@@ -31511,7 +31367,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-07",
+      "id": "dec-2026-auto-10",
       "topic": "Defence & Security",
       "subtopic": "Women in Armed Forces",
       "text": "Wing Commander Khushboo Gupta makes history as the first woman officer in the Indian Air Force to command a frontline operational helicopter unit.",
@@ -31586,7 +31442,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-08",
+      "id": "dec-2026-auto-11",
       "topic": "Economy & Finance",
       "subtopic": "Monetary Policy & Inflation",
       "text": "Reserve Bank of India delivers a sharper-than-expected 50 basis points repo rate hike to 6.0%, signalling an aggressive stance against rising inflation risks.",
@@ -31662,7 +31518,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#0891b2"
     },
     {
-      "id": "dec-2026-auto-09",
+      "id": "dec-2026-auto-12",
       "topic": "Environment & Ecology",
       "subtopic": "Marine Biodiversity & Conservation",
       "text": "Zoological Survey of India (ZSI) scientists discover a new coral species in the Lakshadweep archipelago, marking a major milestone in Indian marine biodiversity research.",
@@ -31738,7 +31594,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#059669"
     },
     {
-      "id": "dec-2026-auto-10",
+      "id": "dec-2026-auto-13",
       "topic": "Defence & Security",
       "subtopic": "Military Heritage & Leadership",
       "text": "Lt Gen MS Sodhi (Retd), the oldest living legend of the Indian Army's Corps of Signals, marked his centenarian milestone, celebrating a lifetime of pioneering contributions to military telecommunications.",
@@ -31801,7 +31657,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-11",
+      "id": "dec-2026-auto-14",
       "topic": "Awards & Appointments",
       "subtopic": "Key Institutional Appointments",
       "text": "Ashok Kumar Lahiri is appointed as the Vice Chairperson of NITI Aayog, receiving best wishes from the Prime Minister for steering national developmental goals.",
@@ -31890,7 +31746,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#6d28d9"
     },
     {
-      "id": "dec-2026-auto-12",
+      "id": "dec-2026-auto-15",
       "topic": "Awards & Appointments",
       "subtopic": "Scientific Leadership Appointments",
       "text": "Jagannath Nayak takes charge as the new DRDO Chief, outlining critical priorities for indigenous defence R&D, missile technology modernization, and private sector collaboration.",
@@ -31979,7 +31835,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#6d28d9"
     },
     {
-      "id": "dec-2026-auto-13",
+      "id": "dec-2026-auto-16",
       "topic": "Science & Technology",
       "subtopic": "Space Technology & Private Sector",
       "text": "Skyroot Aerospace prepares to launch its first private orbital mission 'Vikram-1', hailed by leadership as a historic frontier for India's space privatization journey.",
@@ -32068,7 +31924,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#d97706"
     },
     {
-      "id": "dec-2026-auto-14",
+      "id": "dec-2026-auto-17",
       "topic": "Defence & Security",
       "subtopic": "Judicial Rulings & Armed Forces",
       "text": "Delhi High Court rules that women cannot be denied vacant armed forces seats specifically reserved for male candidates, strengthening gender inclusivity in military recruitment.",
@@ -32146,7 +32002,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-15",
+      "id": "dec-2026-auto-18",
       "topic": "Defence & Security",
       "subtopic": "Naval Operations & Military Heritage",
       "text": "The Indian Navy marked Navy Day 2026 with the observance of Operation Trident Legacy, holding wreath-laying ceremonies at the National War Memorial led by the CDS and service chiefs, and reaffirming its commitment to maritime security.",
@@ -32224,7 +32080,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-16",
+      "id": "dec-2026-auto-19",
       "topic": "Defence & Security",
       "subtopic": "Bilateral Military Diplomacy",
       "text": "Indian Army Chief and Royal Bhutan Army Chief of Operations (COO) hold high-level bilateral discussions in New Delhi, focusing on further deepening long-standing defence cooperation, strategic coordination, and regional security along the Himalayan borders.",
@@ -32300,7 +32156,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-17",
+      "id": "dec-2026-auto-20",
       "topic": "Defence & Security",
       "subtopic": "Defence Exhibitions & International Cooperation",
       "text": "Defence Minister invites senior military leadership from friendly foreign nations and global defence industry representatives to Aero India 2027, emphasizing co-development, co-production, and robust partnerships.",
@@ -32379,7 +32235,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-18",
+      "id": "dec-2026-auto-21",
       "topic": "Science & Technology",
       "subtopic": "Space Navigation & ISRO",
       "text": "ISRO's indigenous navigation system 'NavIC' achieves full operational status following the successful deployment and integration of the NVS-03 navigation satellite, bolstering India's independent satellite navigation capabilities.",
@@ -32469,7 +32325,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#d97706"
     },
     {
-      "id": "dec-2026-auto-19",
+      "id": "dec-2026-auto-22",
       "topic": "Defence & Security",
       "subtopic": "Bilateral Military Exercises",
       "text": "The 5th meeting of the India-Tanzania Joint Defence Cooperation Committee (JDCC) was successfully held in Jaipur, boosting bilateral defense-industrial and strategic cooperation.",
@@ -32544,7 +32400,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-20",
+      "id": "dec-2026-auto-23",
       "topic": "Defence & Security",
       "subtopic": "Military Appointments",
       "text": "Lieutenant General Suresh Bhambhu formally takes command of the Indian Army's strategically vital Konark Corps (X Corps) as its 29th General Officer Commanding (GOC).",
@@ -32618,7 +32474,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-21",
+      "id": "dec-2026-auto-24",
       "topic": "Science & Technology",
       "subtopic": "Space Exploration & ISRO",
       "text": "NASA officially invites the Indian Space Research Organisation (ISRO) to join its ambitious international Moon Base program, marking a major milestone in bilateral space cooperation.",
@@ -32693,7 +32549,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#d97706"
     },
     {
-      "id": "dec-2026-auto-22",
+      "id": "dec-2026-auto-25",
       "topic": "Defence & Security",
       "text": "Andaman and Nicobar Command (ANC) executes comprehensive multi-domain joint warfighting exercises during 'Ex Dweep Shakti 2026', showcasing integrated tri-service operational readiness.",
       "publicationDate": "2026-12-02",
@@ -32781,7 +32637,7 @@ window.CURRENT_AFFAIRS_DB = {
       ]
     },
     {
-      "id": "dec-2026-auto-23",
+      "id": "dec-2026-auto-26",
       "topic": "Defence & Security",
       "text": "Defence Acquisition Council (DAC) clears major defence acquisition proposals worth Rs 1.10 lakh crore to boost indigenous military capabilities and modernization.",
       "publicationDate": "2026-12-02",
@@ -32859,7 +32715,7 @@ window.CURRENT_AFFAIRS_DB = {
       ]
     },
     {
-      "id": "dec-2026-auto-24",
+      "id": "dec-2026-auto-27",
       "topic": "Defence & Security",
       "text": "Raksha Mantri and Chief Minister of Uttar Pradesh jointly inaugurate the ‘Nausena Shaurya Vatika’ in Lucknow, celebrating naval heritage and inspiring youth.",
       "publicationDate": "2026-12-01",
@@ -32931,7 +32787,7 @@ window.CURRENT_AFFAIRS_DB = {
       ]
     },
     {
-      "id": "dec-2026-auto-25",
+      "id": "dec-2026-auto-28",
       "topic": "Science & Technology",
       "text": "ISRO successfully completes the Integrated Air Drop Test (IADT-02) as a vital milestone for the indigenous Gaganyaan Human Spaceflight Mission.",
       "publicationDate": "2026-11-30",
@@ -33003,7 +32859,7 @@ window.CURRENT_AFFAIRS_DB = {
       ]
     },
     {
-      "id": "dec-2026-auto-26",
+      "id": "dec-2026-auto-29",
       "topic": "Economy & Banking",
       "text": "India's Q2 GDP growth surges to 7.9%, surpassing RBI forecasts, driven robustly by manufacturing, construction, and export sectors.",
       "publicationDate": "2026-11-30",

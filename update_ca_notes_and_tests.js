@@ -237,35 +237,33 @@ const CAPSULE_DEC_2026 = `
 <div class="revision-card" style="background: rgba(20,20,30,0.4); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px; margin-bottom: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.25);">
   <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:12px; margin-bottom:16px;">
     <h3 style="color: #4ade80; margin:0; font-weight: 700; font-size:1.3rem;">Tactical Sitrep: December 2026 Master Current Affairs Capsule</h3>
-    <span style="background:rgba(34,197,94,0.15); color:#4ade80; border:1px solid #4ade80; border-radius:4px; padding:3px 8px; font-size:0.75rem; font-weight:600;">LATEST SITREP — DEC 12, 2026</span>
+    <span style="background:rgba(34,197,94,0.15); color:#4ade80; border:1px solid #4ade80; border-radius:4px; padding:3px 8px; font-size:0.75rem; font-weight:600;">LATEST SITREP — DEC 16, 2026</span>
   </div>
 
   <p style="color:#e2e8f0; line-height:1.6;">
-    December 2026 (updated through <strong>December 12, 2026</strong>) covers the <strong>55th Indian Navy Day</strong> (Dec 4 at Kochi — theme <em>'Surakshit Sagar, Samriddh Bharat'</em> &amp; <strong>Operation Urja Suraksha</strong>), <strong>DAC ₹1.10 lakh crore AoN</strong> (98% indigenous, Dec 2), <strong>MoD–HAL ₹650 crore ICG Dornier EO/IR upgrade</strong> (Dec 9), <strong>Dr. Jagannath Nayak</strong> assuming charge as <strong>DRDO Chairman</strong> (Dec 2), <strong>Wg Cdr Khushboo Gupta</strong> becoming the 1st woman IAF officer to command an operational flying unit (Dec 8), <strong>20th Exercise Surya Kiran</strong> (Saljhandi, Nepal) &amp; ANC's <strong>Ex Dweep Shakti 2026</strong>, <strong>Constitution (132nd Amendment) Bill, 2026</strong> clearing 14-state ratification (Dec 10), <strong>64th RBI MPC</strong> (+50 bps to <strong>6.00%</strong>), <strong>PM Modi's Prague visit</strong> (Strategic Partnership + 7 pacts, Dec 10), <strong>Kimberley Process 2027 Chair</strong> handover to Ghana, <strong>UN High Seas Treaty (BBNJ)</strong> ratification, <strong>Gaganyaan IADT-02 &amp; NavIC NVS-03</strong>, <strong>Dario Amodei</strong> (TIME Person of the Year 2026), <strong>Javokhir Sindarov defeating D. Gukesh (7.5–5.5)</strong> in the World Chess Championship, and <strong>Gagan Narang</strong> (IOA) &amp; <strong>Dr. R.P. Singh</strong> (Hockey India) elections.
+    December 2026 (updated through <strong>December 16, 2026</strong>) covers the <strong>55th Vijay Diwas (Dec 16)</strong>, <strong>100% indigenous AK-203 'Sher' handover (Korwa, Amethi, Dec 12)</strong>, <strong>₹500 Cr National Military Drone Technology Hub at IIT Kanpur (Dec 13)</strong>, <strong>DRDO–IAF Joint SOP (Dec 14)</strong>, <strong>HAL LUH >19,600 ft Leh trials</strong>, <strong>Raphe mPhibr ($2.25B unicorn)</strong>, <strong>JMSDF Chief Adm. Saito Akira visit</strong>, the <strong>21st G20 Miami Summit (Doral Declaration — G20 DEEP, FAIR, FAST &amp; ACITI)</strong>, <strong>PM Modi's Ottawa visit ($50B India–Canada CEPA &amp; 21 pacts)</strong>, the <strong>55th Indian Navy Day (Dec 4, Kochi)</strong> &amp; <strong>Operation Urja Suraksha</strong>, <strong>DAC ₹1.10L Cr AoN</strong> &amp; <strong>MoD–HAL ₹650 Cr ICG Dornier upgrade</strong>, <strong>Dr. Jagannath Nayak</strong> (DRDO) &amp; <strong>Wg Cdr Khushboo Gupta</strong> (IAF), <strong>20th Ex Surya Kiran</strong> &amp; <strong>Ex Dweep Shakti 2026</strong>, <strong>107th Constitutional Amendment / Delimitation</strong> assent, <strong>64th RBI MPC (6.00%)</strong>, <strong>NECA 2026 (Odisha)</strong>, <strong>7th National Water Awards (UP, TN, AP)</strong>, <strong>Sanchar Lekha Diwas (Dec 15)</strong>, <strong>TIME Person of the Year Dario Amodei</strong>, <strong>Javokhir Sindarov def. D. Gukesh (7.5–5.5)</strong>, <strong>Gagan Narang (IOA)</strong>, <strong>8th KIYG Telangana</strong> &amp; <strong>Odisha Masters 2026</strong>.
   </p>
 
   <h4 style="color:#4ade80; margin-top:20px; margin-bottom:12px; font-size:1.1rem;">1. Defence, Armed Forces Leadership &amp; Exercises</h4>
   <ul style="color:#e2e8f0; line-height:1.7;">
-    <li><strong>55th Indian Navy Day (Dec 4, 2026 — Ernakulam Wharf, Kochi):</strong> Observed at Southern Naval Command on the theme <em><strong>'Surakshit Sagar, Samriddh Bharat'</strong></em> (Safe Seas, Prosperous India) with CNS <strong>Admiral Krishna Swaminathan</strong>; honours 1971 <em>Operation Trident</em> and spotlighted <strong>Operation Urja Suraksha</strong> (~20 warships escorting energy cargo in the Western Arabian Sea &amp; Strait of Hormuz). Earlier on Dec 1, RM &amp; UP CM inaugurated <em>Nausena Shaurya Vatika</em> in Lucknow.</li>
-    <li><strong>DAC ₹1.10 Lakh Crore AoN (Dec 2) &amp; MoD–HAL ₹650 Crore Contract (Dec 9):</strong> DAC cleared ₹1.10 lakh crore capital proposals (~98% indigenous); MoD signed a ₹650 crore <em>Buy (Indian)</em> contract with HAL for upgraded <strong>EO/IR systems on 32 Indian Coast Guard Dornier</strong> aircraft. RM also addressed <strong>Raksha Expo Hyderabad (Dec 7)</strong> &amp; <strong>Aero India 2027 Ambassadors' Round Table</strong> (93 nations; production ₹1.78L Cr, exports ₹38,424 Cr), while <strong>31st COAS Gen. Dhiraj Seth</strong> reviewed <strong>Inno-Yoddha 2026-27 (Dec 11)</strong>.</li>
-    <li><strong>Apex Appointments &amp; Historic Firsts:</strong> <strong>Dr. Jagannath Nayak</strong> assumed charge as <strong>DRDO Chairman</strong> (Dec 2); <strong>Wing Commander Khushboo Gupta</strong> became the 1st woman IAF officer to command an operational flying unit (frontline helicopter unit, Dec 8); <strong>Lt Gen Suresh Bhambhu</strong> became 29th GOC Konark Corps (X Corps, Dec 1); <strong>Delhi HC (Dec 4)</strong> ruled women cannot be denied vacant armed forces seats meant for male candidates; <strong>CDS Gen. N.S. Raja Subramani</strong> received the first designated CDS residence.</li>
-    <li><strong>Exercises &amp; Military Diplomacy:</strong> <strong>20th Exercise Surya Kiran</strong> (Nov 25–Dec 8, Saljhandi, Nepal — India &amp; Nepal); <strong>Ex Dweep Shakti 2026</strong> (Dec 2, Tri-Service Andaman &amp; Nicobar Command); <strong>5th India–Tanzania JDCC</strong> (Dec 3, Jaipur); Royal Bhutan Army COO visit (Dec 4).</li>
+    <li><strong>55th Vijay Diwas (Dec 16, 2026), AK-203 'Sher' (Dec 12) &amp; IIT Kanpur NMDTH (Dec 13):</strong> India observed the 55th anniversary of its decisive 1971 Indo-Pak War victory; RM Rajnath Singh received the first <strong>100% indigenous AK-203 'Sher'</strong> rifles at IRRPL Korwa (Amethi, ~100 MSMEs) and co-inaugurated the <strong>₹500 crore National Military Drone Technology Hub (NMDTH)</strong> at IIT Kanpur.</li>
+    <li><strong>DRDO–IAF Joint SOP (Dec 14), HAL LUH Leh Trials &amp; Naval Diplomacy:</strong> DRDO and IAF signed a Joint SOP via DIA-CoEs to accelerate aerial R&amp;D; <strong>HAL Light Utility Helicopter (LUH)</strong> validated trials above <strong>19,600 feet in Leh</strong>; Noida's <strong>Raphe mPhibr</strong> became India's 1st defencetech unicorn ($2.25B); <strong>Lt Gen Subhasis Das</strong> became Indian Army <strong>DGFP</strong> (Dec 12); and <strong>JMSDF Chief Adm. Saito Akira</strong> visited India (Dec 13–17).</li>
+    <li><strong>55th Indian Navy Day (Dec 4, Kochi) &amp; Procurement Milestones:</strong> Observed on theme <em><strong>'Surakshit Sagar, Samriddh Bharat'</strong></em> spotlighting <strong>Operation Urja Suraksha</strong> (~20 warships escorting Western Arabian Sea energy cargo); DAC cleared <strong>₹1.10 lakh crore</strong> (~98% domestic, Dec 2); MoD signed <strong>₹650 crore HAL deal</strong> for EO/IR upgrades on 32 ICG Dorniers (Dec 9); COAS Gen. Dhiraj Seth reviewed Inno-Yoddha (Dec 11).</li>
+    <li><strong>Apex Appointments, Women Leadership &amp; Exercises:</strong> <strong>Dr. Jagannath Nayak</strong> assumed charge as <strong>DRDO Chairman</strong> (Dec 2); <strong>Wing Commander Khushboo Gupta</strong> became 1st woman IAF officer to command an operational flying unit (Dec 8); <strong>20th Exercise Surya Kiran</strong> (Saljhandi, Nepal) &amp; <strong>Ex Dweep Shakti 2026</strong> (ANC) concluded.</li>
   </ul>
 
-  <h4 style="color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;">2. Polity, Economy, Diplomacy &amp; Environment</h4>
+  <h4 style="color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;">2. International Summits, FTAs, Polity &amp; Governance Awards</h4>
   <ul style="color:#e2e8f0; line-height:1.7;">
-    <li><strong>Constitution (132nd Amendment) Bill, 2026 (Delimitation Bill):</strong> Passed Dec 3 and crossed the mandatory <strong>14-of-28 state legislature ratification threshold</strong> under <strong>Article 368(2)</strong> on Dec 10; proposes <strong>850 Lok Sabha seats</strong>, ~50% State Assembly expansion, 33% women's reservation, and an inter-state seat-share freeze until <strong>2051</strong>.</li>
-    <li><strong>64th RBI MPC (Dec 2–4, 2026) &amp; NITI Aayog:</strong> RBI Governor <strong>Sanjay Malhotra</strong> hiked the repo rate by <strong>+50 bps (5.50% &rarr; 6.00%)</strong> under <em>'calibrated tightening'</em> and lifted FY27 GDP growth forecast to <strong>7.5%</strong> (Q2 GDP <strong>7.9%</strong>). NITI Aayog Vice Chair <strong>Dr. Ashok Kumar Lahiri</strong> released the 10th <em>Trade Watch Quarterly</em> (Dec 10) and launched the <strong>Quantum Risk Assessment Framework</strong> (Dec 11).</li>
-    <li><strong>Diplomacy &amp; Global Forums:</strong> <strong>PM Modi visited Prague, Czech Republic (Dec 10)</strong> elevating ties to a <strong>Strategic Partnership</strong> (7 bilateral pacts); <strong>Canada</strong> designated India a <em>'trusted partner'</em> (Dec 10); India handed the <strong>2027 Kimberley Process Chair to Ghana</strong> at Bharat Mandapam; MHA's <strong>I4C</strong> raided APK-fraud rings across 8 states (49 arrests).</li>
-    <li><strong>Environment &amp; Marine Ecology:</strong> Union Cabinet approved ratification of the <strong>UN High Seas Treaty (BBNJ Agreement)</strong> under UNCLOS; <strong>Zoological Survey of India (ZSI)</strong> discovered a new coral species in <strong>Lakshadweep</strong> (Dec 8).</li>
+    <li><strong>21st G20 Miami Summit (Dec 14–15) &amp; PM Modi's Ottawa Visit (Dec 11–12):</strong> At Trump National Doral in Miami (<em>Doral Declaration</em>), PM Modi proposed <strong>G20 DEEP, G20 FAIR &amp; G20 FAST</strong> (<em>'Growth that Delivers for People'</em>) and hosted the <strong>1st ACITI Summit</strong> (Australia–Canada–India); earlier in Ottawa, PM Modi &amp; Canadian PM <strong>Mark Carney</strong> sealed a <strong>$50B India–Canada CEPA framework</strong> &amp; 21 pacts (following Prague Strategic Partnership, Dec 10, &amp; Ghana 2027 Kimberley Process handover).</li>
+    <li><strong>Presidential Assent, Winter Session &amp; Economic Governance:</strong> Following 14-state ratification (Dec 10), the <strong>107th Constitutional Amendment Act / Delimitation Act</strong> received Presidential assent (850 LS seats, 33% women's quota, freeze till 2051); Winter Session set for <strong>Dec 21–30</strong>; Delhi approved an <strong>e-Cabinet</strong> (Dec 15); <strong>64th RBI MPC</strong> raised repo rate <strong>+50 bps to 6.00%</strong> (FY27 GDP 7.5%); NITI Aayog Vice Chair <strong>Dr. Ashok Kumar Lahiri</strong> launched the <strong>Quantum Risk Assessment Framework</strong> (Dec 11).</li>
+    <li><strong>National Water Awards, NECA 2026 &amp; Environment:</strong> <strong>Odisha</strong> won 1st Prize in State Energy Performance (Group 1) at <strong>NECA 2026</strong> (Dec 14); <strong>7th National Water Awards (2025)</strong> 1st Place Best States: <strong>Uttar Pradesh</strong> (WRM), <strong>Tamil Nadu</strong> (JJM) &amp; <strong>Andhra Pradesh</strong> (JSJB); Union Cabinet approved ratification of the <strong>UN High Seas Treaty (BBNJ)</strong> &amp; ZSI discovered a new Lakshadweep coral.</li>
   </ul>
 
-  <h4 style="color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;">3. Space, Awards, Sports &amp; Important Days (Dec 1–10)</h4>
+  <h4 style="color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;">3. Space, Awards, Sports &amp; Complete Important Days (Dec 1–16)</h4>
   <ul style="color:#e2e8f0; line-height:1.7;">
-    <li><strong>Space &amp; Aerospace:</strong> ISRO completed <strong>Gaganyaan IADT-02</strong> parachute drop test, brought <strong>NavIC</strong> to full operational status with <strong>NVS-03</strong> (Dec 4), received a <strong>NASA Moon Base</strong> invite, and announced <strong>Mission Antariksh</strong> (underwater simulator). <strong>Anadrone Systems</strong> broke ground on a ₹275 Cr target drone plant in <strong>Nellore, AP</strong> (Dec 10).</li>
-    <li><strong>Awards &amp; Dec 10 Nobel Ceremonies:</strong> <strong>TIME</strong> named Anthropic CEO <strong>Dario Amodei</strong> the <strong>2026 Person of the Year</strong>; 2026 Nobel Laureates were formally honoured on <strong>December 10</strong> in Oslo (Peace: <em>Navanethem 'Navi' Pillay</em>) and Stockholm (Physics: <em>Francis Halzen</em>; Chemistry: <em>Henri Kagan &amp; Kenso Soai</em>; Medicine: <em>Karl Deisseroth, Peter Hegemann &amp; Georg Nagel</em>; Literature: <em>Anne Carson</em>; Economics: <em>Robert Hall &amp; Michael Woodford</em>).</li>
-    <li><strong>Sports &amp; Governance:</strong> Uzbekistan's <strong>Javokhir Sindarov</strong> defeated <strong>D. Gukesh</strong> (<strong>7.5–5.5</strong> after Game 13 in Geneva) to become the 19th World Chess Champion; <strong>Gagan Narang</strong> was elected unopposed <strong>IOA President</strong> (Dec 5, succeeding P.T. Usha); <strong>Dr. R.P. Singh</strong> was elected <strong>Hockey India President</strong> (Dec 5, succeeding Dilip Tirkey); <strong>Guwahati Masters 2026</strong> (Super 100, Dec 1–6) won by <strong>Isharani Baruah</strong> (WS) &amp; <strong>Arnaud Merklé</strong> (MS).</li>
-    <li><strong>Important Days:</strong> <strong>Dec 1</strong> World AIDS Day (<em>'Ending AIDS starts with access'</em>) &amp; BSF Raising Day (1965); <strong>Dec 2</strong> National Pollution Control Day (1984 Bhopal tragedy); <strong>Dec 4</strong> 55th Navy Day (<em>'Surakshit Sagar, Samriddh Bharat'</em>); <strong>Dec 5</strong> World Soil Day; <strong>Dec 7</strong> Armed Forces Flag Day; <strong>Dec 10</strong> Human Rights Day (<em>'Making Humanity Together'</em>).</li>
+    <li><strong>Space &amp; Aerospace:</strong> Gp Capt <strong>Shubhanshu Shukla</strong> highlighted <strong>~450 private space startups</strong> (Upstream/Midstream/Downstream) at ASSOCHAM (Dec 11–12); ISRO completed <strong>Gaganyaan IADT-02</strong> &amp; brought <strong>NavIC (NVS-03)</strong> to full operational status; Anadrone launched a ₹275 Cr Nellore drone plant.</li>
+    <li><strong>Awards &amp; Sports:</strong> <strong>TIME</strong> named Anthropic CEO <strong>Dario Amodei</strong> 2026 Person of the Year; Dec 10 Nobel Ceremonies in Oslo &amp; Stockholm; <strong>Javokhir Sindarov</strong> defeated <strong>D. Gukesh</strong> (<strong>7.5–5.5</strong>) in World Chess Championship; <strong>Gagan Narang</strong> elected IOA President &amp; <strong>Dr. R.P. Singh</strong> Hockey India President (Dec 5); <strong>8th Khelo India Youth Games 2026</strong> underway in <strong>Telangana</strong> (Dec 11–22, demo sport <em>Karra Samu</em>); <strong>Odisha Masters 2026</strong> (Cuttack, Dec 13 — Malaysia 4 titles, India's Pranay Shettigar MS runner-up).</li>
+    <li><strong>Important Days (Dec 1–16):</strong> <strong>Dec 1</strong> World AIDS Day (<em>'Ending AIDS starts with access'</em>) &amp; BSF Raising Day (1965); <strong>Dec 2</strong> National Pollution Control Day; <strong>Dec 4</strong> 55th Navy Day (<em>'Surakshit Sagar, Samriddh Bharat'</em>); <strong>Dec 5</strong> World Soil Day; <strong>Dec 7</strong> Armed Forces Flag Day; <strong>Dec 10</strong> Human Rights Day (<em>'Making Humanity Together'</em>); <strong>Dec 14</strong> National Energy Conservation Day; <strong>Dec 15</strong> Sanchar Lekha Diwas (52nd IP&amp;TAFS, <em>'Introspect, Integrate, Inspire'</em>); <strong>Dec 16</strong> 55th Vijay Diwas.</li>
   </ul>
 </div>
 `.trim();
@@ -348,7 +346,7 @@ vm.createContext(sylCtx);
 vm.runInContext(fs.readFileSync('syllabus_data.js', 'utf8'), sylCtx);
 const officialSyl = sylCtx.window.OFFICIAL_SYLLABUS_DATA;
 
-officialSyl['ca-december-2026-capsule'] = "1. Sub-topics: 55th Indian Navy Day (Dec 4, Kochi — 'Surakshit Sagar, Samriddh Bharat' & Operation Urja Suraksha); DAC ₹1.10L Cr AoN (98% domestic) & MoD-HAL ₹650 Cr 32 ICG Dornier EO/IR Upgrade (Dec 9); Dr. Jagannath Nayak DRDO Chairman (Dec 2) & Wg Cdr Khushboo Gupta 1st Woman IAF Operational Flying Unit Command (Dec 8); Armed Forces Flag Day (Dec 7), Raksha Expo Hyderabad, Inno-Yoddha 2026-27 & COAS Gen. Dhiraj Seth; 20th Exercise Surya Kiran (Saljhandi, Nepal) & ANC Ex Dweep Shakti 2026; Constitution (132nd Amendment) Bill 2026 / Delimitation (14/28 states, 850 LS seats, freeze till 2051); 64th RBI MPC (+50 bps to 6.00%, 7.5% FY27 GDP) & NITI Aayog Vice Chair Dr. Ashok Kumar Lahiri (Quantum Risk Framework); PM Modi Prague Visit (Strategic Partnership, 7 pacts), Canada 'Trusted Partner' & Kimberley Process 2027 Handover to Ghana; UN High Seas Treaty (BBNJ) Ratification & ZSI Lakshadweep Coral; Gaganyaan IADT-02, NavIC NVS-03, NASA Moon Base & Anadrone Nellore; TIME Person of the Year 2026 Dario Amodei & Dec 10 Nobel Ceremonies; World Chess Championship 2026 (Javokhir Sindarov def. D. Gukesh 7.5-5.5), Gagan Narang (IOA President), Dr. R.P. Singh (Hockey India) & Guwahati Masters 2026; Dec 1-10 Important Days. 2. Standard: UPSC CDS/NDA/AFCAT High-Yield Sitrep (Updated Dec 12, 2026). 3. Exams: CDS, NDA, AFCAT, CAPF.";
+officialSyl['ca-december-2026-capsule'] = "1. Sub-topics: 55th Vijay Diwas (Dec 16, 1971 War Victory); 100% Indigenous AK-203 'Sher' Handover (Korwa, Amethi, Dec 12) & ₹500 Cr National Military Drone Technology Hub at IIT Kanpur (Dec 13); DRDO-IAF Joint SOP (Dec 14), HAL LUH >19,600 ft Leh Trials, Lt Gen Subhasis Das (DGFP), Raphe mPhibr ($2.25B Unicorn) & JMSDF Chief Adm. Saito Akira Visit (Dec 13-17); 21st G20 Miami Summit (Doral Declaration — G20 DEEP, FAIR, FAST & ACITI) & PM Modi Ottawa Visit ($50B India-Canada CEPA & 21 Pacts); 55th Indian Navy Day (Dec 4, Kochi — 'Surakshit Sagar, Samriddh Bharat' & Op Urja Suraksha), DAC ₹1.10L Cr AoN & HAL ₹650 Cr ICG Dornier Upgrade; Dr. Jagannath Nayak (DRDO), Wg Cdr Khushboo Gupta (IAF) & 20th Ex Surya Kiran (Saljhandi); 107th Constitutional Amendment / Delimitation Assent & Dec 21-30 Winter Session; 64th RBI MPC (6.00%) & NITI Aayog Quantum Risk Framework; NECA 2026 (Odisha), 7th National Water Awards (UP, TN, AP) & Sanchar Lekha Diwas (Dec 15); UN BBNJ High Seas Treaty & ~450 Private Space Startups (Gp Capt Shubhanshu Shukla); TIME Dario Amodei & Dec 10 Nobel Ceremonies; World Chess Championship (Sindarov def. Gukesh 7.5-5.5), Gagan Narang (IOA), 8th KIYG Telangana & Odisha Masters 2026; Dec 1-16 Important Days. 2. Standard: UPSC CDS/NDA/AFCAT High-Yield Sitrep (Updated Dec 16, 2026). 3. Exams: CDS, NDA, AFCAT, CAPF.";
 officialSyl['ca-november-2026-capsule'] = "1. Sub-topics: 5th Sea Vigil-26 Coastal Defence Exercise; 12th Mitra Shakti 2026 (Maduru Oya, Sri Lanka); 6th Harimau Shakti 2026 (Ipoh, Malaysia — UAS/C-UAS/MUM-T); Inaugural India-Myanmar Rahat Mitra HADR (Chennai) & INS Sahyadri at Malabar 2026; MoD ₹53,866.50 Cr 8 NGCs (5 GRSE, 3 GSL), ₹1,976.40 Cr Barak Upgrade (IAI) & Draft DAP 2026; President Murmu INA Ezhimala POP (Nov 28) & RM 151st NDA POP / 15th DIAT Pune Convocation (Nov 29); DRDO LRLACM (1,000+ km) & Pralay Tests; Poorvi Prahar & Antariksha Abhyas 2026; Vajra Prahar, Garud Shakti, VINBAX, AUSTRAHIND & 3rd MAHASAGAR; UNFCCC COP31 Antalya & CCPI 2027 (India 28th); PM Modi Manila (ASEAN/EAS) & Nepal PM Balendra Shah Visit; India-New Zealand FTA & 26th RBI Governor Sanjay Malhotra ($685B MSME AI); 77th Constitution Day (Nov 26) & 53rd CJI Justice Surya Kant; National Milk Day & Gopal Ratna Awards 2026 (Patna); Janjatiya Gaurav Divas (151st Birsa Munda Jayanti), National Press Day & World Toilet Day (SSGB); 57th IFFI Goa Golden Peacock ('Aquí' by Tiago Guedes), 75th Miss Universe 2026 (Jennifer Barreto) & Indira Gandhi Peace Prize (Graça Machel); World Chess Championship 2026 (D. Gukesh vs J. Sindarov), Syed Modi Super 300 & 100th Fit India Cycle; Cyclone Akvan & ADB Chief Economist Karthik Muralidharan. 2. Standard: UPSC CDS/NDA/AFCAT High-Yield Sitrep (Updated Nov 29, 2026). 3. Exams: CDS, NDA, AFCAT, CAPF.";
 officialSyl['ca-october-2026-capsule'] = "1. Sub-topics: 4th SSBN S4* launch & Project 77 SSNs, India-China LAC Patrolling Agreement (Depsang & Demchok), Tata-Airbus C-295 FAL Vadodara, 31 MQ-9B Predators, Swavlamban 3.0 & ADITI 3.0, Nobel Prizes 2026, 5 New Classical Languages (11 total), 51st CJI Justice Sanjiv Khanna, 16th Finance Commission, Ayushman Vay Vandana 70+ card, Cyclone Dana, CBD COP16 Cali Fund. 2. Standard: UPSC CDS/NDA/AFCAT High-Yield Sitrep. 3. Exams: CDS, NDA, AFCAT, CAPF.";
 officialSyl['ca-september-2026-capsule'] = "1. Sub-topics: Exercise Tarang Shakti 2026, 160 SAT-SAAW Glide Bombs, Exercise Yudh Abhyas & SkyStriker, Exercise Varuna & SLINEX, ISRO EOS-05 & TRISHNA Mission, 45th Chess Olympiad Double Gold (Budapest), 20th Asian Games Kabaddi Gold. 2. Standard: UPSC CDS/NDA/AFCAT High-Yield Sitrep. 3. Exams: CDS, NDA, AFCAT, CAPF.";
@@ -427,27 +425,27 @@ aiNotes.push(
   { id: 'ca-august-2026-capsule', title: 'August 2026 Master Current Affairs Capsule', subject: 'current-affairs', notes: CAPSULE_AUG_2026 }
 );
 
-// Update thematic ca-* chapters in AI_GENERATED_NOTES with Dec 12, 2026 sitrep callouts
+// Update thematic ca-* chapters in AI_GENERATED_NOTES with Dec 16, 2026 sitrep callouts
 const THEMATIC_UPDATES = {
-  'ca-schemes': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–DEC 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>Constitution (132nd Amendment) Bill, 2026 (Dec 10) &amp; 64th RBI MPC:</strong> Delimitation Bill crossed the <strong>14/28 state ratification</strong> mark under Article 368(2) (850 LS seats, 33% women's quota, freeze till 2051); RBI MPC (Governor Sanjay Malhotra) hiked repo rate <strong>+50 bps to 6.00%</strong>.</li><li><strong>Janjatiya Gaurav Pakhwada &amp; SSGB Campaign (Nov 19–Dec 10):</strong> Saturated PM-JANMAN &amp; DAJGUA; DDWS ran <em>Swachh Shauchalay – Garimamay Bhavishya</em> through Human Rights Day (Dec 10).</li><li><strong>PM-Vidyalaxmi (₹3,600 Cr) &amp; Ayushman Vay Vandana (70+):</strong> Collateral-free higher education loans across 860 QHEIs and ₹5 lakh/year free AB PM-JAY health cover for all 70+ seniors.</li></ul></div>`,
-  'ca-relations': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–DEC 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>PM Modi Visits Prague, Czech Republic (Dec 10) &amp; Canada Reset:</strong> Elevated India–Czech ties to a <strong>Strategic Partnership</strong> (7 bilateral pacts); Canada named India a <em>'trusted partner'</em>; India handed the <strong>2027 Kimberley Process Chair</strong> to Ghana in New Delhi.</li><li><strong>20th Ex Surya Kiran (Saljhandi, Nepal) &amp; 5th India–Tanzania JDCC:</strong> Concluded Dec 8 in Nepal; preceded by PM Modi in Manila (ASEAN/EAS) and Nepal PM Balendra Shah's New Delhi visit.</li><li><strong>India–New Zealand FTA &amp; LAC Patrolling Agreement:</strong> India–NZ FTA operational; pre-April 2020 patrolling restored at Depsang &amp; Demchok.</li></ul></div>`,
-  'ca-summits': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–DEC 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>Kimberley Process Plenary (New Delhi) &amp; UN High Seas Treaty (BBNJ):</strong> India handed over the 2027 Kimberley Process Chair to <strong>Ghana</strong> at Bharat Mandapam; Union Cabinet approved formal ratification of the <strong>UN BBNJ Agreement</strong> under UNCLOS.</li><li><strong>UNFCCC COP31 Antalya (Nov 9–22) &amp; CCPI 2027:</strong> India championed Big Cat Conservation and ranked <strong>28th in CCPI 2027</strong>.</li><li><strong>Aero India 2027 Ambassadors' Round Table (93 Countries) &amp; 7th ISA Assembly:</strong> Hosted ahead of Aero India 2027; Ashish Khanna elected 3rd ISA Director General.</li></ul></div>`,
-  'ca-awards': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–DEC 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>TIME Person of the Year 2026 &amp; Dec 10 Nobel Ceremonies:</strong> TIME named Anthropic CEO <strong>Dario Amodei</strong> 2026 Person of the Year; Stockholm &amp; Oslo formally honoured 2026 Nobel Laureates (Halzen, Kagan/Soai, Deisseroth/Hegemann/Nagel, Anne Carson, Navi Pillay, Hall/Woodford).</li><li><strong>57th IFFI Goa, Miss Universe 2026 &amp; Indira Gandhi Peace Prize:</strong> Golden Peacock to <em><strong>Aquí</strong></em> (Tiago Guedes); <strong>Jennifer Barreto</strong> won Miss Universe 2026; <strong>Graça Machel</strong> selected for Indira Gandhi Peace Prize.</li><li><strong>Sports &amp; Governance (Dec 2026):</strong> <strong>Javokhir Sindarov</strong> defeated <strong>D. Gukesh</strong> (7.5–5.5) in World Chess Championship; <strong>Gagan Narang</strong> elected IOA President (Dec 5); <strong>Dr. R.P. Singh</strong> elected Hockey India President (Dec 5).</li></ul></div>`,
-  'ca-science-tech-space': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–DEC 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>Gaganyaan IADT-02, NavIC NVS-03 &amp; NASA Moon Base Invite (Dec 2026):</strong> ISRO completed Gaganyaan <strong>IADT-02</strong> parachute drop test, declared <strong>NavIC</strong> fully operational with NVS-03, announced <em>Mission Antariksh</em> simulator, and received NASA Moon Base invitation.</li><li><strong>NITI Aayog Quantum Risk Framework (Dec 11) &amp; ZSI Lakshadweep Coral:</strong> Released by Vice Chair <strong>Dr. Ashok Kumar Lahiri</strong>; ZSI identified a new coral species in Lakshadweep (Dec 8).</li><li><strong>DRDO LRLACM, Proba-3 &amp; Anadrone Nellore Plant:</strong> Maiden 1,000+ km LRLACM test at Chandipur; Anadrone launched ₹275 Cr target drone facility in Nellore, AP (Dec 10).</li></ul></div>`,
-  'ca-defense-acquisitions': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–DEC 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>55th Navy Day (Dec 4), DAC ₹1.10L Cr AoN &amp; HAL ₹650 Cr ICG Dorniers (Dec 9):</strong> Navy Day at Kochi showcased <em>Operation Urja Suraksha</em> (~20 warships); DAC cleared ₹1.10L Cr (98% domestic); MoD signed ₹650 Cr <em>Buy (Indian)</em> HAL deal for EO/IR upgrades on 32 ICG Dorniers.</li><li><strong>DRDO Chairman Dr. Jagannath Nayak &amp; Wg Cdr Khushboo Gupta (Dec 2026):</strong> Dr. Nayak took charge at DRDO (Dec 2); Wg Cdr Khushboo Gupta became 1st woman IAF officer to command an operational flying unit (Dec 8); <strong>31st COAS Gen. Dhiraj Seth</strong> reviewed Inno-Yoddha (Dec 11).</li><li><strong>8 NGCs (₹53,866.50 Cr), Barak Upgrade &amp; Surya Kiran XX:</strong> GRSE/GSL NGC contracts; 20th Ex Surya Kiran (Saljhandi) &amp; ANC Ex Dweep Shakti 2026.</li></ul></div>`
+  'ca-schemes': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–DEC 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>107th Constitutional Amendment / Delimitation Assent, Winter Session (Dec 21–30) &amp; 64th RBI MPC:</strong> Delimitation &amp; Women's Quota Amendment (850 LS seats, freeze till 2051) received Presidential assent; Delhi launched an <strong>e-Cabinet</strong> (Dec 15); 64th RBI MPC (Sanjay Malhotra) hiked repo rate <strong>+50 bps to 6.00%</strong>.</li><li><strong>7th National Water Awards (Dec 14) &amp; Sanchar Lekha Diwas (Dec 15):</strong> Best States (1st) — <strong>UP</strong> (Water Resource Mgmt), <strong>Tamil Nadu</strong> (JJM), <strong>Andhra Pradesh</strong> (JSJB); <strong>Odisha</strong> topped NECA 2026 (State Group 1); IP&amp;TAFS marked 52nd Foundation Year highlighting <em>SAMPANN</em>.</li><li><strong>Janjatiya Gaurav Pakhwada, PM-Vidyalaxmi (₹3,600 Cr) &amp; Ayushman Vay Vandana (70+):</strong> Saturated PM-JANMAN/DAJGUA; collateral-free student loans across 860 QHEIs; ₹5L/year free cover for 70+ seniors.</li></ul></div>`,
+  'ca-relations': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–DEC 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>PM Modi in Ottawa (Dec 11–12) &amp; 21st G20 Miami (Dec 14–15):</strong> Signed a <strong>$50B India–Canada CEPA framework</strong> &amp; 21 pacts with PM Mark Carney in Ottawa; hosted <strong>1st ACITI Summit</strong> (Australia–Canada–India) and held bilaterals with US President Trump &amp; Chinese President Xi Jinping in Miami.</li><li><strong>PM Modi Prague Visit (Dec 10), JMSDF Visit (Dec 13–17) &amp; Kimberley Process 2027:</strong> Czech Strategic Partnership (7 pacts); JMSDF Chief Adm. Saito Akira visited India; KP 2027 Chair handed over to Ghana in New Delhi.</li><li><strong>20th Ex Surya Kiran (Saljhandi), India–NZ FTA &amp; LAC Patrolling:</strong> Concluded Dec 8 in Nepal; India–NZ FTA operational; pre-April 2020 patrolling restored at Depsang &amp; Demchok.</li></ul></div>`,
+  'ca-summits': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–DEC 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>21st G20 Leaders' Summit in Miami (Dec 14–15 — Doral Declaration):</strong> Hosted by US President Donald Trump; PM Modi proposed <strong>G20 DEEP</strong> (deregulation), <strong>G20 FAIR</strong> (credit ratings) &amp; <strong>G20 FAST</strong> (remittances) under <em>'Growth that Delivers for People'</em> alongside the 1st ACITI Summit.</li><li><strong>Kimberley Process Plenary (New Delhi) &amp; UN High Seas Treaty (BBNJ):</strong> Handed 2027 KP Chair to <strong>Ghana</strong>; Union Cabinet approved formal ratification of UN BBNJ Agreement under UNCLOS.</li><li><strong>UNFCCC COP31 Antalya (Nov 9–22) &amp; CCPI 2027:</strong> India championed Big Cat Conservation and ranked <strong>28th in CCPI 2027</strong>.</li></ul></div>`,
+  'ca-awards': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–DEC 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>NECA 2026 &amp; 7th National Water Awards (Dec 14, 2026):</strong> <strong>Odisha</strong> won State Group 1 at National Energy Conservation Awards 2026 (VP C.P. Radhakrishnan); 69 winners announced for 7th National Water Awards (1st: <strong>UP, Tamil Nadu &amp; Andhra Pradesh</strong>).</li><li><strong>TIME Person of the Year 2026 &amp; Dec 10 Nobel Ceremonies:</strong> TIME named Anthropic CEO <strong>Dario Amodei</strong> 2026 Person of the Year; Stockholm &amp; Oslo honoured 2026 Nobel Laureates (Halzen, Kagan/Soai, Deisseroth/Hegemann/Nagel, Anne Carson, Navi Pillay, Hall/Woodford).</li><li><strong>Sports &amp; Governance (Dec 2026):</strong> <strong>Javokhir Sindarov</strong> defeated <strong>D. Gukesh</strong> (7.5–5.5); <strong>Gagan Narang</strong> (IOA President) &amp; <strong>Dr. R.P. Singh</strong> (Hockey India President); <strong>8th KIYG Telangana</strong> (Dec 11–22) &amp; <strong>Odisha Masters</strong> (Dec 13, Eogene Ewe / Pranay Shettigar MS runner-up).</li></ul></div>`,
+  'ca-science-tech-space': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–DEC 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>~450 Private Space Startups &amp; Gaganyaan IADT-02 / NavIC NVS-03:</strong> Gp Capt <strong>Shubhanshu Shukla</strong> spotlighted ~450 startups across Upstream/Midstream/Downstream (ASSOCHAM, Dec 11–12); ISRO completed <strong>IADT-02</strong> &amp; declared <strong>NavIC</strong> fully operational with NVS-03.</li><li><strong>IIT Kanpur Military Drone Hub (₹500 Cr, Dec 13) &amp; DRDO–IAF Joint SOP (Dec 14):</strong> Launched by RM Rajnath Singh &amp; UP CM; DRDO–IAF aligned DIA-CoEs for aerial tech; Noida's <strong>Raphe mPhibr</strong> became India's 1st defencetech unicorn ($2.25B).</li><li><strong>NITI Aayog Quantum Risk Framework (Dec 11) &amp; ZSI Lakshadweep Coral:</strong> Released by Vice Chair <strong>Dr. Ashok Kumar Lahiri</strong>; ZSI discovered a new Lakshadweep coral species (Dec 8).</li></ul></div>`,
+  'ca-defense-acquisitions': `<div class="msc-checkpoint" style="margin-top:16px; margin-bottom:16px; border-left:4px solid #4ade80; background:rgba(74,222,128,0.08); padding:14px 16px; border-radius:0 8px 8px 0;"><strong style="color:#4ade80;">📡 OCT–DEC 2026 TACTICAL UPDATE:</strong><ul style="margin-top:8px; color:var(--text-secondary); padding-left:20px;"><li><strong>55th Vijay Diwas (Dec 16), AK-203 'Sher' (Dec 12) &amp; IIT Kanpur NMDTH (Dec 13):</strong> First 100% indigenous <strong>AK-203 'Sher'</strong> batch delivered at Korwa, Amethi; ₹500 Cr National Military Drone Tech Hub launched at IIT Kanpur; <strong>HAL LUH</strong> completed >19,600 ft Leh trials; <strong>DRDO–IAF Joint SOP</strong> (Dec 14); <strong>Lt Gen Subhasis Das</strong> appointed Army DGFP.</li><li><strong>55th Navy Day (Dec 4), DAC ₹1.10L Cr AoN &amp; HAL ₹650 Cr ICG Dorniers (Dec 9):</strong> Op Urja Suraksha (~20 warships); DAC ₹1.10L Cr (98% domestic); MoD–HAL ₹650 Cr EO/IR deal for 32 ICG Dorniers.</li><li><strong>DRDO Chairman Dr. Jagannath Nayak, Wg Cdr Khushboo Gupta &amp; Surya Kiran XX:</strong> Dr. Nayak heads DRDO (Dec 2); Wg Cdr Khushboo Gupta commands operational flying unit (Dec 8); 20th Ex Surya Kiran &amp; Ex Dweep Shakti 2026.</li></ul></div>`
 };
 
 aiNotes.forEach(item => {
   if (THEMATIC_UPDATES[item.id]) {
-    // Strip any old tactical update banner before prepending the refreshed Dec 12 banner
+    // Strip any old tactical update banner before prepending the refreshed Dec 16 banner
     item.notes = item.notes.replace(/<div class="msc-checkpoint"[\s\S]*?(?:OCT–NOV|OCT–DEC) 2026 TACTICAL UPDATE:[\s\S]*?<\/div>\s*/g, '');
     item.notes = THEMATIC_UPDATES[item.id] + '\n' + item.notes;
   }
 });
 
-const aiOut = `// AI_GENERATED_NOTES — Master Synthesized Compendium for Jayastra\n// Canonical Knowledge Base for Defence Examinations Revision\n// Updated through December 12, 2026\n\nconst AI_GENERATED_NOTES = ${JSON.stringify(aiNotes, null, 2)};\n`;
+const aiOut = `// AI_GENERATED_NOTES — Master Synthesized Compendium for Jayastra\n// Canonical Knowledge Base for Defence Examinations Revision\n// Updated through December 16, 2026\n\nconst AI_GENERATED_NOTES = ${JSON.stringify(aiNotes, null, 2)};\n`;
 fs.writeFileSync('ai_generated_notes.js', aiOut, 'utf8');
-console.log('Updated ai_generated_notes.js with 5 Monthly Capsules & Dec 12, 2026 tactical banners');
+console.log('Updated ai_generated_notes.js with 5 Monthly Capsules & Dec 16, 2026 tactical banners');
 
 // 6. Update questions_data.js with late-October and November 1–7, 2026 MCQs
 const qCtx = {};
@@ -1080,10 +1078,45 @@ const DEC_2026_QUESTIONS = [
     correct: 3,
     explanation: "All three are correct: World AIDS Day ('Ending AIDS starts with access') & BSF Raising Day (Dec 1, 1965); National Pollution Control Day (Dec 2, Bhopal MIC tragedy); Human Rights Day (Dec 10, 'Making Humanity Together').",
     topicId: "ca-dates"
+  },
+  {
+    question: "On December 12, 2026, Defence Minister Rajnath Singh received the first batch of 100% indigenous AK-203 assault rifles — named 'Sher' — at Korwa, Amethi (UP), followed on December 13 by inaugurating the ₹500 crore National Military Drone Technology Hub (NMDTH) at which institute?",
+    options: ["IIT Madras", "IIT Kanpur", "IIT Delhi", "IISc Bengaluru"],
+    correct: 1,
+    explanation: "RM Rajnath Singh received the 100% indigenous AK-203 'Sher' rifles at IRRPL Korwa (Amethi) on Dec 12, 2026 and co-inaugurated the ₹500 crore National Military Drone Technology Hub (NMDTH) at IIT Kanpur on Dec 13, 2026.",
+    topicId: "ca-defense-acquisitions"
+  },
+  {
+    question: "Which of the following mid-December 2026 Indian Armed Forces & DRDO developments are accurate?\n1. HAL's Light Utility Helicopter (LUH) completed high-altitude trials above 19,600 feet in Leh.\n2. DRDO and the Indian Air Force signed a Joint SOP on Dec 14 via DIA-CoEs to accelerate futuristic aerial R&D.\n3. Noida-based drone firm Raphe mPhibr became India's first defencetech unicorn ($2.25B valuation), while Lt Gen Subhasis Das took charge as Army DGFP.\nSelect the correct answer:",
+    options: ["1 and 2 only", "2 and 3 only", "1 and 3 only", "1, 2 and 3"],
+    correct: 3,
+    explanation: "All three statements are accurate: HAL LUH tested above 19,600 ft in Leh, DRDO–IAF signed a Joint SOP (Dec 14), Raphe mPhibr hit $2.25B valuation, and Lt Gen Subhasis Das took charge as DGFP (Dec 12) alongside Dec 16's 55th Vijay Diwas.",
+    topicId: "ca-defense-acquisitions"
+  },
+  {
+    question: "At the 21st G20 Leaders' Summit in Miami, USA (December 14–15, 2026, resulting in the 'Doral Declaration'), which three practical frameworks did PM Narendra Modi propose alongside hosting the 1st ACITI Summit and sealing a $50B India–Canada CEPA framework in Ottawa?",
+    options: ["G20 LiFE, G20 ISA, and G20 CDRI", "G20 DEEP, G20 FAIR, and G20 FAST", "G20 BBNJ, G20 UPI, and G20 MAHASAGAR", "G20 QUAD, G20 GREEN, and G20 SWIFT"],
+    correct: 1,
+    explanation: "At G20 Miami (Dec 14–15, 2026), PM Modi proposed G20 DEEP (deregulation), G20 FAIR (credit ratings), and G20 FAST (remittances) under 'Growth that Delivers for People', hosted the 1st Australia–Canada–India (ACITI) Summit, and earlier concluded a $50B India–Canada CEPA framework (21 pacts) in Ottawa.",
+    topicId: "ca-summits"
+  },
+  {
+    question: "In the 7th National Water Awards (2025) announced on December 14, 2026 (69 winners) and National Energy Conservation Awards (NECA) 2026 presented the same day, which state won 1st Prize in NECA State Group 1, and which three states won First Place across the Best State sub-categories of the 7th National Water Awards?",
+    options: ["Gujarat (NECA); Maharashtra, Kerala, Rajasthan (Water Awards)", "Odisha (NECA); Uttar Pradesh (WRM), Tamil Nadu (JJM), and Andhra Pradesh (JSJB)", "Tamil Nadu (NECA); Madhya Pradesh, Odisha, Gujarat (Water Awards)", "Haryana (NECA); Bihar, Punjab, Assam (Water Awards)"],
+    correct: 1,
+    explanation: "Odisha won 1st Prize in State Energy Performance (Group 1) at NECA 2026 (Dec 14), while Uttar Pradesh (Water Resource Management), Tamil Nadu (Jal Jeevan Mission), and Andhra Pradesh (Jal Sanchay Jan Bhagidari) won 1st Place in the 7th National Water Awards.",
+    topicId: "ca-awards"
+  },
+  {
+    question: "Which state is hosting the 8th Khelo India Youth Games (KIYG) 2026 (December 11–22, 2026, featuring ~5,914 athletes across 29 sports including demonstration martial art 'Karra Samu'), while Cuttack hosted the Odisha Masters 2026 (Dec 8–13)?",
+    options: ["Maharashtra", "Telangana", "Haryana", "Karnataka"],
+    correct: 1,
+    explanation: "Telangana is hosting the 8th Khelo India Youth Games (Dec 11–22, 2026) across Hyderabad and five other districts, showcasing traditional stick-fighting 'Karra Samu' alongside Sailing, while Odisha Masters 2026 saw Eogene Ewe defeat India's Pranay Shettigar.",
+    topicId: "ca-sports"
   }
 ];
 
-// Curated 40-Q Current Cycle Master Test (Aug–Dec 2026: Military Exercises, Defence Tests, Awards, Visits, FTAs & Sports)
+// Curated 45-Q Current Cycle Master Test (Aug–Dec 16, 2026: Military Exercises, Defence Tests, Awards, Visits, FTAs & Sports)
 const CURRENT_CYCLE_MASTER_QUESTIONS = [
   // Military Exercises & Defence Tests (12 Qs)
   {
@@ -1375,6 +1408,43 @@ const CURRENT_CYCLE_MASTER_QUESTIONS = [
     correct: 1,
     explanation: "Uzbekistan's Javokhir Sindarov defeated D. Gukesh 7.5–5.5 to become the 19th World Chess Champion, while Olympic medallist Gagan Narang was elected unopposed as IOA President on December 5, 2026.",
     topicId: "ca-sports"
+  },
+
+  // December 12–16, 2026 Cycle Additions (5 Qs -> Total 45 Qs)
+  {
+    question: "On December 12–13, 2026, Defence Minister Rajnath Singh received the first 100% indigenous AK-203 assault rifles — named 'Sher' — at Korwa (Amethi) and launched a ₹500 crore National Military Drone Technology Hub (NMDTH) at which IIT?",
+    options: ["IIT Delhi", "IIT Kanpur", "IIT Madras", "IIT Roorkee"],
+    correct: 1,
+    explanation: "IRRPL Korwa (Amethi) delivered the first 100% indigenous AK-203 'Sher' rifles (Dec 12) before the launch of the ₹500 crore National Military Drone Technology Hub at IIT Kanpur (Dec 13).",
+    topicId: "ca-defense-acquisitions"
+  },
+  {
+    question: "Which indigenous rotorcraft completed intensive high-altitude trials above 19,600 feet in Leh in mid-December 2026 alongside DRDO–IAF's Joint SOP (Dec 14) and Admiral Saito Akira's JMSDF visit to India?",
+    options: ["LCH Prachand", "HAL Light Utility Helicopter (LUH)", "ALH Dhruv Mk-IV Rudra", "IMRH"],
+    correct: 1,
+    explanation: "HAL's Light Utility Helicopter (LUH) successfully completed high-altitude trials above 19,600 feet in Leh validating payload and power-off autorotation safety.",
+    topicId: "ca-defense-acquisitions"
+  },
+  {
+    question: "Before attending the 21st G20 Summit in Miami (Doral Declaration, Dec 14–15) and hosting the 1st ACITI Summit, PM Narendra Modi visited Ottawa (Dec 11–12, 2026) with Canadian PM Mark Carney to conclude a CEPA framework targeting how much bilateral trade?",
+    options: ["$25 billion", "$50 billion", "$75 billion", "$100 billion"],
+    correct: 1,
+    explanation: "During PM Modi's Ottawa visit (Dec 11–12, 2026), India and Canada unveiled a CEPA framework targeting $50 billion in bilateral trade alongside 21 agreements.",
+    topicId: "ca-relations"
+  },
+  {
+    question: "At the 2026 National Energy Conservation Awards (Dec 14) and 7th National Water Awards (Dec 14), which state won First Prize in NECA State Group 1, and which state won First Place for Jal Jeevan Mission respectively?",
+    options: ["Maharashtra; Karnataka", "Odisha (NECA Group 1); Tamil Nadu (JJM, alongside UP in WRM & AP in JSJB)", "Gujarat; Rajasthan", "Kerala; Haryana"],
+    correct: 1,
+    explanation: "Odisha won 1st Prize in NECA 2026 State Group 1, while Tamil Nadu won 1st in Jal Jeevan Mission, Uttar Pradesh in Water Resource Management, and Andhra Pradesh in Jal Sanchay Jan Bhagidari.",
+    topicId: "ca-awards"
+  },
+  {
+    question: "Which state is hosting the 8th Khelo India Youth Games (Dec 11–22, 2026) across six cities featuring the traditional martial art 'Karra Samu', while Sanchar Lekha Diwas (Dec 15) marked the 52nd Foundation Year of IP&TAFS?",
+    options: ["Odisha", "Telangana", "Gujarat", "Bihar"],
+    correct: 1,
+    explanation: "Telangana is hosting the 8th Khelo India Youth Games across Hyderabad, Khammam, Karimnagar, Hanumakonda, Mahabubnagar, and Nizamabad (Dec 11–22, 2026).",
+    topicId: "ca-sports"
   }
 ];
 
@@ -1383,8 +1453,8 @@ cbtDb.push(
     id: 'cds-ca-dec2026',
     exam: 'CDS',
     subject: 'Current Affairs',
-    title: 'CDS High-Yield Current Affairs (Dec 1–12, 2026 Sitrep)',
-    duration: 25,
+    title: 'CDS High-Yield Current Affairs (Dec 1–16, 2026 Sitrep)',
+    duration: 30,
     rules: { correctMarks: 0.83, incorrectMarks: -0.27 },
     questions: DEC_2026_QUESTIONS.map(q => ({ ...q, exam: 'CDS' }))
   },
@@ -1392,8 +1462,8 @@ cbtDb.push(
     id: 'nda-ca-dec2026',
     exam: 'NDA',
     subject: 'Current Affairs',
-    title: 'NDA High-Yield Current Affairs (Dec 1–12, 2026 Sitrep)',
-    duration: 25,
+    title: 'NDA High-Yield Current Affairs (Dec 1–16, 2026 Sitrep)',
+    duration: 30,
     rules: { correctMarks: 4.0, incorrectMarks: -1.33 },
     questions: DEC_2026_QUESTIONS.map(q => ({ ...q, exam: 'NDA' }))
   },
@@ -1401,8 +1471,8 @@ cbtDb.push(
     id: 'afcat-ca-dec2026',
     exam: 'AFCAT',
     subject: 'Current Affairs',
-    title: 'AFCAT High-Yield Current Affairs (Dec 1–12, 2026 Sitrep)',
-    duration: 25,
+    title: 'AFCAT High-Yield Current Affairs (Dec 1–16, 2026 Sitrep)',
+    duration: 30,
     rules: { correctMarks: 3.0, incorrectMarks: -1.0 },
     questions: DEC_2026_QUESTIONS.map(q => ({ ...q, exam: 'AFCAT' }))
   },
@@ -1437,8 +1507,8 @@ cbtDb.push(
     id: 'cds-ca-cycle-master-2026',
     exam: 'CDS',
     subject: 'Current Affairs',
-    title: 'CDS Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 2026)',
-    duration: 40,
+    title: 'CDS Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 16, 2026)',
+    duration: 45,
     rules: { correctMarks: 0.83, incorrectMarks: -0.27 },
     questions: CURRENT_CYCLE_MASTER_QUESTIONS.map(q => ({ ...q, exam: 'CDS' }))
   },
@@ -1446,8 +1516,8 @@ cbtDb.push(
     id: 'nda-ca-cycle-master-2026',
     exam: 'NDA',
     subject: 'Current Affairs',
-    title: 'NDA Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 2026)',
-    duration: 40,
+    title: 'NDA Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 16, 2026)',
+    duration: 45,
     rules: { correctMarks: 4.0, incorrectMarks: -1.33 },
     questions: CURRENT_CYCLE_MASTER_QUESTIONS.map(q => ({ ...q, exam: 'NDA' }))
   },
@@ -1455,8 +1525,8 @@ cbtDb.push(
     id: 'afcat-ca-cycle-master-2026',
     exam: 'AFCAT',
     subject: 'Current Affairs',
-    title: 'AFCAT Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 2026)',
-    duration: 40,
+    title: 'AFCAT Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 16, 2026)',
+    duration: 45,
     rules: { correctMarks: 3.0, incorrectMarks: -1.0 },
     questions: CURRENT_CYCLE_MASTER_QUESTIONS.map(q => ({ ...q, exam: 'AFCAT' }))
   }
