@@ -29763,6 +29763,158 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1797453046108-1",
+      "topic": "Economy & Finance",
+      "subtopic": "Macroeconomic Growth & Ratings",
+      "text": "Oxford Economics raised India's GDP growth forecast for 2027 to 6.9%, while projecting further monetary policy tightening by the Reserve Bank of India (RBI) to curb persistent inflationary pressures.",
+      "publicationDate": "2026-12-15",
+      "originalSource": "ThePrint / Oxford Economics",
+      "relatedOfficialDocuments": "Oxford Economics Global Macro Outlook",
+      "upscHighlights": [
+        "Oxford Economics upgraded India's 2027 GDP growth projection to 6.9%.",
+        "Growth momentum is supported by robust domestic demand, capital expenditure, and resilient industrial output.",
+        "Anticipates further policy rate adjustments by the RBI to anchor inflation within the target band.",
+        "Highlights India's position as one of the fastest-growing major global economies amidst external headwinds."
+      ],
+      "quickSummary": "Global forecasting agency Oxford Economics has revised India's growth forecast upward to 6.9% for 2027, citing strong structural domestic drivers. However, the report also signals that the Reserve Bank of India may implement additional rate hikes to manage core inflation and credit growth.",
+      "detailedAnalysis": "India's macroeconomic resilience continues to attract positive revisions from global rating and forecasting agencies. Despite global trade frictions and tightening monetary cycles worldwide, robust capital expenditure by the central and state governments, combined with steady urban and rural consumption, has insulated domestic growth. At the same time, strong domestic demand keeps inflationary pressures elevated, prompting expectations that the RBI will maintain a calibrated tightening stance to preserve macroeconomic stability.",
+      "backgroundContext": "The RBI's Monetary Policy Committee (MPC) recently raised repo rates in response to robust Q2 FY27 growth figures (7.9%), prioritizing inflation control over loose monetary stimulus.",
+      "strategicImportance": "Sustained high growth rates reinforce India's economic diplomacy, enhance investor confidence, and provide fiscal headroom for national defense modernization and infrastructure expansion.",
+      "staticGkConnection": "RBI Governor: Sanjay Malhotra (appointed late 2026). Statutory basis: Reserve Bank of India Act, 1934. Inflation target: 4% (+/- 2%).",
+      "stakeholders": [
+        "Oxford Economics",
+        "Reserve Bank of India (RBI)",
+        "Ministry of Finance",
+        "Institutional Investors"
+      ],
+      "relatedTopics": [
+        "GDP Growth Forecast",
+        "Monetary Policy",
+        "Inflation Targeting",
+        "Oxford Economics"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is Oxford Economics' revised GDP growth forecast for India for 2027?",
+          "Why are global agencies predicting potential further rate hikes by the RBI?"
+        ],
+        "interviewQuestions": [
+          "How does balancing inflation control with economic growth present a dilemma for central banks like the RBI?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's economic trajectory as a stabilizing pillar of the global economy."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which global forecasting agency upgraded India's 2027 GDP growth forecast to 6.9% in December 2026?",
+          "options": [
+            "Goldman Sachs",
+            "Oxford Economics",
+            "Moody's Investors Service",
+            "IMF"
+          ],
+          "correct": 1,
+          "explanation": "Oxford Economics raised India's 2027 growth forecast to 6.9%, pointing to strong domestic economic fundamentals."
+        },
+        {
+          "question": "What primary economic factor prompted expectations of potential further RBI rate adjustments?",
+          "options": [
+            "Falling foreign exchange reserves",
+            "Persistent inflationary pressures driven by robust domestic demand",
+            "Surplus liquidity in agricultural sectors",
+            "Sharp depreciation of the rupee against the Euro"
+          ],
+          "correct": 1,
+          "explanation": "Strong demand and robust growth have kept inflationary pressures elevated, prompting expectations of continued monetary tightening."
+        }
+      ],
+      "topicColor": "#0891b2"
+    },
+    {
+      "id": "december-2026-auto-1797453046108-2",
+      "topic": "Sports",
+      "subtopic": "Olympic Games & International Sports Governance",
+      "text": "Sporting bodies and sports analysts expressed grave concern as hockey and T20 cricket faced uncertainty regarding their inclusion in the initial sports program for the 2032 Brisbane Olympic Games by the International Olympic Committee (IOC).",
+      "publicationDate": "2026-12-15",
+      "originalSource": "The Indian Express / Sportstar",
+      "relatedOfficialDocuments": "IOC Brisbane 2032 Sports Programme Review",
+      "upscHighlights": [
+        "Hockey and cricket face potential omission or review from the core sports lineup for the 2032 Brisbane Olympics.",
+        "Raised widespread national concern in India, given the nation's rich legacy of eight Olympic gold medals in men's field hockey.",
+        "The IOC evaluates sports based on global reach, youth appeal, infrastructural costs, and governance standards.",
+        "Indian sporting legends and federations have appealed for urgent diplomatic and sports-administrative intervention."
+      ],
+      "quickSummary": "Field hockey—India's most storied Olympic discipline with eight gold medals—along with T20 cricket, faces uncertainty over its spot in the initial sports program for the Brisbane 2032 Olympic Games as the IOC reviews its event lineup. This has sparked intense national debate and calls for robust advocacy by Indian sports administrators.",
+      "detailedAnalysis": "The potential exclusion or delayed confirmation of hockey from the 2032 Brisbane Olympics is a significant existential blow to traditional Olympic sports, particularly for India, where hockey holds immense historical and emotional significance. The IOC's review process focuses heavily on commercial viability, gender equity, global television viewership, and host-country preference. While cricket gained inclusion for Los Angeles 2028, its long-term Olympic future remains subject to periodic review, highlighting the fierce competition among global sports federations for coveted Olympic slots.",
+      "backgroundContext": "Field hockey has been a staple of the Olympic Games since 1908 (and uninterrupted since 1928 for India). India's recent resurgence in Olympic hockey (bronze medals in Tokyo 2020 and Paris 2024) has renewed grassroots interest.",
+      "strategicImportance": "Sports diplomacy is a vital element of soft power. Securing traditional disciplines where India excels is crucial for national pride and sports development goals.",
+      "staticGkConnection": "International Olympic Committee (IOC) Headquarters: Lausanne, Switzerland. President: Thomas Bach (or current incumbent). India at Olympics: 8 Gold medals in Men's Hockey.",
+      "stakeholders": [
+        "International Olympic Committee (IOC)",
+        "Hockey India",
+        "Indian Olympic Association (IOA)",
+        "Ministry of Youth Affairs and Sports"
+      ],
+      "relatedTopics": [
+        "Brisbane 2032 Olympics",
+        "Field Hockey",
+        "Olympic Governance",
+        "Sports Diplomacy"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Low",
+        "CDS": "Medium",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 75,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which major traditional sport associated with India's Olympic history faced uncertainty for the 2032 Brisbane Games?",
+          "Where is the headquarters of the International Olympic Committee (IOC) located?"
+        ],
+        "interviewQuestions": [
+          "How can India leverage sports diplomacy to safeguard traditional sports in international multi-discipline events?"
+        ],
+        "ssbDiscussionTopics": [
+          "The changing landscape of Olympic sports and the commercialization of global athletic events."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which historic sport central to India's Olympic medal tally faced uncertainty regarding its inclusion in the initial program for the 2032 Brisbane Olympics?",
+          "options": [
+            "Wrestling",
+            "Field Hockey",
+            "Shooting",
+            "Badminton"
+          ],
+          "correct": 1,
+          "explanation": "Field hockey faced review and uncertainty regarding its spot in the initial sports program for the 2032 Brisbane Olympic Games."
+        },
+        {
+          "question": "Where is the headquarters of the International Olympic Committee (IOC) located?",
+          "options": [
+            "Paris, France",
+            "Lausanne, Switzerland",
+            "Geneva, Switzerland",
+            "New York, USA"
+          ],
+          "correct": 1,
+          "explanation": "The International Olympic Committee (IOC) is headquartered in Lausanne, Switzerland."
+        }
+      ],
+      "topicColor": "#0d9488"
+    },
+    {
       "id": "dec-2026-013",
       "topic": "Defence Indigenisation, Drone Tech & Vijay Diwas",
       "publicationDate": "2026-12-16",
