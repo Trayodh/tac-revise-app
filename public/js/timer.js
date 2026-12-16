@@ -90,9 +90,9 @@ function initCountdownTimer() {
   if (!selector || !display) return;
 
   const exams = {
-    afcat: { name: "AFCAT 1 2027", date: new Date("February 14, 2027 00:00:00").getTime() },
-    nda: { name: "NDA 1 2027", date: new Date("April 11, 2027 00:00:00").getTime() },
-    cds: { name: "CDS 1 2027", date: new Date("April 11, 2027 00:00:00").getTime() }
+    afcat: { name: "AFCAT 1 2027", date: new Date("2027-01-31T10:00:00+05:30").getTime(), dateLabel: "31 Jan 2027" },
+    nda: { name: "NDA 1 2027", date: new Date("2027-04-11T10:00:00+05:30").getTime(), dateLabel: "11 Apr 2027" },
+    cds: { name: "CDS 1 2027", date: new Date("2027-04-11T09:00:00+05:30").getTime(), dateLabel: "11 Apr 2027" }
   };
 
   // Hide native select dropdown
@@ -273,13 +273,45 @@ function initCountdownTimer() {
     }
 
     const targetExam = exams[targetKey] || exams.afcat;
-    const isDefcon2 = targetKey === "afcat" || targetKey === "nda" || targetKey === "cds";
-    const defconText = isDefcon2 ? "DEFCON 2" : "DEFCON 3";
-    const defconSubtitle = isDefcon2 ? "APPLICATION PHASE" : "HIGH READINESS";
-    const defconClass = isDefcon2 ? "metric-card defcon-state-2" : "metric-card defcon-state-3";
+    const distance = targetExam.date - now;
+    const dateEl = document.getElementById("sidebar-countdown-date");
+    if (dateEl && targetExam.dateLabel) {
+      dateEl.textContent = `Exam Date: ${targetExam.dateLabel}`;
+    }
 
-    display.innerText = defconText;
-    display.style.color = "var(--danger)";
+    let defconText, defconSubtitle, defconClass;
+
+    if (distance <= 0) {
+      display.innerText = "MISSION ACTIVE";
+      display.style.color = "var(--danger)";
+      defconText = "DEFCON 1";
+      defconSubtitle = `EXAM DAY • ${targetExam.dateLabel}`;
+      defconClass = "metric-card defcon-state-1";
+    } else {
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      const dStr = days.toString().padStart(2, '0');
+      const hStr = hours.toString().padStart(2, '0');
+      const mStr = minutes.toString().padStart(2, '0');
+      const sStr = seconds.toString().padStart(2, '0');
+
+      display.innerText = `${dStr}d : ${hStr}h : ${mStr}m : ${sStr}s`;
+      display.style.color = "var(--danger)";
+
+      const daysRemaining = distance / (1000 * 60 * 60 * 24);
+      if (daysRemaining <= 30) {
+        defconText = "DEFCON 3";
+        defconSubtitle = `HIGH READINESS • ${targetExam.dateLabel}`;
+        defconClass = "metric-card defcon-state-3";
+      } else {
+        defconText = "DEFCON 2";
+        defconSubtitle = `APPLICATION PHASE • ${targetExam.dateLabel}`;
+        defconClass = "metric-card defcon-state-2";
+      }
+    }
 
     const defconCard = document.getElementById('defcon-card');
     if (defconCard) {
