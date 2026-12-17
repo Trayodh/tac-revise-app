@@ -1374,6 +1374,34 @@ let MILITARY_EXERCISES_LIVE = {
     {
       "tier": 1,
       "year": 2026,
+      "date": "December 17, 2026 (Effective Dec 21, 2026)",
+      "exercise_name": "DFPM-2026 (Delegation of Financial Powers for CFAs in MoD)",
+      "edition": "Replaces 2015 / 2018 Framework",
+      "type": "Defence Governance & Procurement",
+      "participant_nations": [
+        "India"
+      ],
+      "exercise_domain": [
+        "Army",
+        "Navy",
+        "Air",
+        "Tri-Service",
+        "Procurement"
+      ],
+      "location": "Ministry of Defence, New Delhi",
+      "strategic_significance": "Released Dec 17 by RM Rajnath Singh (effective Dec 21): enhances Secretary (DMA) powers up to ₹1,000 crore for ammunition, fuel, naval & aviation stores; brings DGQA & DGNCC under its framework; introduces a dedicated ECHS schedule; raises inherent urgent powers to ₹10 lakh; streamlines >₹1.25 lakh crore revenue-route procurements.",
+      "exam_importance": "Top-tier CDS/NDA/AFCAT Defence Administration question complementing DFPDS & Draft DAP 2026.",
+      "units_and_hardware": {
+        "India": [
+          "Department of Military Affairs (DMA — ₹1,000 Cr CFA)",
+          "DGQA, DGNCC & ECHS",
+          ">₹1.25 Lakh Crore Revenue Procurement Stream"
+        ]
+      }
+    },
+    {
+      "tier": 1,
+      "year": 2026,
       "date": "December 12–13, 2026",
       "exercise_name": "AK-203 'Sher' (100% Indigenous) & IIT Kanpur Military Drone Hub",
       "edition": "Aatmanirbhar Defence Production Milestones",

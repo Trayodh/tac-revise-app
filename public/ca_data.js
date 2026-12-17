@@ -3,7 +3,7 @@
 // =============================================================================
 window.CA_META = {
   "examCycle": "CDS 1/NDA 1 2027 & AFCAT 1 2027",
-  "lastRefreshed": "December 16, 2026",
+  "lastRefreshed": "December 17, 2026",
   "coverageFrom": "August 2026",
   "coverageTo": "April 2027",
   "cycleNote": "CDS/NDA Cycle: Sep 2026 — Apr 2027 | AFCAT Cycle: Aug 2026 — Jan 2027"
@@ -12,9 +12,9 @@ window.CA_META = {
 window.CA_VISITS_DATA = [
   {
     "visit": "PM Narendra Modi at 21st G20 Leaders' Summit (Miami, USA) & 1st ACITI Summit",
-    "period": "December 13–15, 2026",
-    "purpose": "Attended the 21st G20 Summit at Trump National Doral, Miami hosted by US President Donald Trump ('Doral Declaration'); held bilaterals with US President Trump & Chinese President Xi Jinping.",
-    "deals": "Proposed 3 Global South frameworks — G20 DEEP (deregulation), G20 FAIR (credit ratings), G20 FAST (remittances) — under 'Growth that Delivers for People', and hosted the 1st Australia-Canada-India Technology & Innovation (ACITI) Summit."
+    "period": "December 14–16, 2026",
+    "purpose": "Attended the 21st G20 Leaders' Summit at Trump National Doral, Miami hosted by US President Donald Trump ('Growth and Deregulation' — yielding the 'Doral Declaration', sans Brazil's endorsement) before handing the 2027 G20 Presidency to the United Kingdom; held bilaterals with US President Trump & met Xi Jinping.",
+    "deals": "Redefined GDP as 'Growth that Delivers for People'; unveiled G20 DEEP (deregulation), G20 FAIR (credit ratings) & G20 FAST (remittances) + Clean Cooking, Grid Supply Chain, Critical Mineral Recycling Centres, AI Compute Access Partnership & G20 Start-up Innovation Fund; hosted 1st ACITI Summit (Australia–Canada–India) & sealed Interim India–US Trade Pact ($500B target)."
   },
   {
     "visit": "PM Narendra Modi's Official Visit to Ottawa, Canada (PM Mark Carney)",
@@ -266,6 +266,12 @@ window.CA_AWARDS_DATA = [
 ];
 
 window.CA_FTA_DATA = [
+  {
+    "partner": "United States (Interim India–US Bilateral Trade Agreement)",
+    "status": "Joint Statement Signed — Legal Scrubbing & Cabinet Clearance (G20 Miami Sidelines)",
+    "timeline": "December 14–15, 2026 (Signed by Piyush Goyal & USTR Jamieson Greer)",
+    "keyHighlights": "First phase toward a $500B bilateral trade target by 2030: sets a 17% reciprocal US tariff on eligible Indian goods while exempting 1,850+ product categories (~$16B exports: textiles, gems, leather, footwear); shields sensitive dairy, poultry, GM foods, core cereals & millets while boosting basmati, marine, spice & coffee access."
+  },
   {
     "partner": "Canada (India–Canada CEPA Framework)",
     "status": "Framework Concluded (Ottawa, Dec 11–12, 2026)",
@@ -764,6 +770,13 @@ window.CA_DATES_DATA = [
 ];
 
 window.CA_SPORTS_DATA = [
+  {
+    "event": "India vs Sri Lanka ODI Series 2026 (2nd ODI — Bengaluru)",
+    "winner": "India (397/8) beat Sri Lanka (301 all out) by 96 runs to level series 1–1; Captain Rohit Sharma scored 179 (122 balls)",
+    "country": "India / Sri Lanka",
+    "placeHeld": "M. Chinnaswamy Stadium, Bengaluru (1st ODI: Visakhapatnam, Dec 13)",
+    "period": "December 13–16, 2026"
+  },
   {
     "event": "8th Khelo India Youth Games (KIYG) 2026",
     "winner": "Hosted across 6 Telangana cities (5,914 athletes, 29 sports incl. demo Karra Samu); Maharashtra & Haryana leading early medal tally",

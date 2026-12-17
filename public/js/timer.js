@@ -3,7 +3,7 @@
 
 function refreshCurrentAffairs(isNdaOrCds = false) {
   console.log(" Tactical Intelligence Update: Shuffling and resetting current affairs...");
-  
+
   if (isNdaOrCds) {
     console.log(" Post-Exam Prep Cycle: Erasing current affairs prior to the exam month (September 2026) and noting new ones...");
     const oldMonths = ["January 2026", "February 2026", "March 2026", "April 2026", "May 2026", "June 2026", "July 2026", "August 2026"];
@@ -14,13 +14,13 @@ function refreshCurrentAffairs(isNdaOrCds = false) {
         erasedCount++;
       }
     });
-    
+
     // Show a visual alert of the cleanup
     setTimeout(() => {
       alert(" Post-Exam Cycle Initiated!\n\nOutdated current affairs (prior to September 2026) have been erased.\nYour study path is now updated with the next cycle's current affairs.");
     }, 500);
   }
-  
+
   // 1. Fisher-Yates Shuffle current affairs items inside each month
   for (const month in CURRENT_AFFAIRS_DB) {
     const list = CURRENT_AFFAIRS_DB[month];
@@ -31,7 +31,7 @@ function refreshCurrentAffairs(isNdaOrCds = false) {
       }
     }
   }
-  
+
   // 2. Clear any answered styled buttons or correct states if rendered in the DOM
   const pane = document.getElementById("ca-content-pane");
   if (pane) {
@@ -52,7 +52,7 @@ function refreshCurrentAffairs(isNdaOrCds = false) {
   if (caScreen && caScreen.classList.contains("active")) {
     renderCurrentAffairsHub();
   }
-  
+
   // 4. Show a visual feedback toast or system alert
   const toast = document.createElement("div");
   toast.className = "glow panel";
@@ -321,20 +321,54 @@ function initCountdownTimer() {
       defconCard.className = defconClass;
     }
 
-    const topBanner = document.getElementById('afcat-top-banner');
-    if (topBanner) {
-      topBanner.style.display = 'flex';
-      const bannerH = topBanner.offsetHeight;
-      if (bannerH > 0) {
-        const padPx = `${bannerH + 2}px`;
-        const appCont = document.querySelector('.app-container');
-        if (appCont) appCont.style.setProperty('padding-top', padPx, 'important');
-        const landingCont = document.getElementById('landing-page-container');
-        if (landingCont) landingCont.style.setProperty('padding-top', padPx, 'important');
+    if (typeof window.syncExamNotificationBanner === 'function') {
+      window.syncExamNotificationBanner(now);
+    } else {
+      const afcatDeadline = new Date("2026-12-18T23:59:59+05:30").getTime();
+      const ndaCdsDeadline = new Date("2026-12-22T18:00:00+05:30").getTime();
+      const afcatActive = now <= afcatDeadline;
+      const ndaCdsActive = now < ndaCdsDeadline;
+      const topBanner = document.getElementById('afcat-top-banner');
+      const appCont = document.querySelector('.app-container');
+      const landingCont = document.getElementById('landing-page-container');
+
+      if (!afcatActive && !ndaCdsActive) {
+        if (topBanner) topBanner.remove();
+        if (document.body) document.body.classList.remove('has-exam-banner');
+        if (appCont) appCont.style.removeProperty('padding-top');
+        if (landingCont) landingCont.style.removeProperty('padding-top');
+      } else if (topBanner) {
+        const desiredState = `${ndaCdsActive ? '1' : '0'}-${afcatActive ? '1' : '0'}`;
+        if (topBanner.dataset.bannerState !== desiredState) {
+          const textParts = [];
+          const linkParts = [];
+          if (ndaCdsActive) {
+            textParts.push('⚪🟢 <strong>NDA 1 &amp; CDS 1 2027 Notification is OUT!</strong>');
+            linkParts.push('<a href="https://upsconline.nic.in/" target="_blank" rel="noopener noreferrer" style="background: #fbbf24; color: #0f172a; padding: 4px 12px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; text-decoration: none; letter-spacing: 0.5px; white-space: nowrap;">APPLY NDA / CDS &rarr;</a>');
+          }
+          if (afcatActive) {
+            textParts.push('🔵 <strong>AFCAT 1 2027</strong> Form Active');
+            linkParts.push('<a href="https://afcat.cdac.in/AFCAT/" target="_blank" rel="noopener noreferrer" style="background: rgba(255,255,255,0.16); color: #ffffff; border: 1px solid rgba(255,255,255,0.45); padding: 4px 10px; border-radius: 4px; font-size: 0.75rem; font-weight: 700; text-decoration: none; letter-spacing: 0.4px; white-space: nowrap;">AFCAT FORM &rarr;</a>');
+          }
+          topBanner.innerHTML =
+            '<span style="background: #ef4444; color: #fff; font-size: 0.72rem; font-family: var(--font-mono, monospace); padding: 3px 8px; border-radius: 4px; letter-spacing: 1px; text-transform: uppercase; box-shadow: 0 0 8px rgba(239, 68, 68, 0.7);">DEFCON 2 ALERT</span>' +
+            `<span style="font-size: 0.95rem; text-shadow: 1px 1px 2px rgba(0,0,0,0.5);">${textParts.join(' &nbsp;|&nbsp; ')}</span>` +
+            linkParts.join('');
+          topBanner.dataset.bannerState = desiredState;
+        }
+        topBanner.classList.remove('banner-hidden');
+        topBanner.style.display = 'flex';
+        if (document.body) document.body.classList.add('has-exam-banner');
+        const bannerH = topBanner.offsetHeight;
+        if (bannerH > 0) {
+          const padPx = `${bannerH + 2}px`;
+          if (appCont) appCont.style.setProperty('padding-top', padPx, 'important');
+          if (landingCont) landingCont.style.setProperty('padding-top', padPx, 'important');
+        }
       }
+      const staleInnerBanner = document.getElementById('afcat-notification-banner');
+      if (staleInnerBanner) staleInnerBanner.remove();
     }
-    const staleInnerBanner = document.getElementById('afcat-notification-banner');
-    if (staleInnerBanner) staleInnerBanner.remove();
   }
 
   // Update immediately and then run interval
@@ -342,4 +376,4 @@ function initCountdownTimer() {
   setInterval(updateTimer, 1000);
 }
 
-// ==========================================
+// ==========================================

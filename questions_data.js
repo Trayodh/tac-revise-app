@@ -139700,8 +139700,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "cds-ca-dec2026",
     "exam": "CDS",
     "subject": "Current Affairs",
-    "title": "CDS High-Yield Current Affairs (Dec 1–16, 2026 Sitrep)",
-    "duration": 30,
+    "title": "CDS High-Yield Current Affairs (Dec 1–17, 2026 Sitrep & G20)",
+    "duration": 35,
     "rules": {
       "correctMarks": 0.83,
       "incorrectMarks": -0.27
@@ -140031,6 +140031,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "Telangana is hosting the 8th Khelo India Youth Games (Dec 11–22, 2026) across Hyderabad and five other districts, showcasing traditional stick-fighting 'Karra Samu' alongside Sailing, while Odisha Masters 2026 saw Eogene Ewe defeat India's Pranay Shettigar.",
         "topicId": "ca-sports",
         "exam": "CDS"
+      },
+      {
+        "question": "Which country hosted the 21st G20 Leaders' Summit (December 14–16, 2026 — yielding the 'Doral Declaration', notably without Brazil's endorsement), and to which country was the 2027 G20 Presidency formally handed over?",
+        "options": [
+          "South Africa; France",
+          "United States (Miami, Florida); United Kingdom",
+          "United States (New York); Canada",
+          "Brazil; India"
+        ],
+        "correct": 1,
+        "explanation": "The United States hosted the 21st G20 Summit at Trump National Doral in Miami, Florida (Dec 14–16, 2026), handing over the 2027 G20 Presidency to the United Kingdom (2026 Troika: South Africa–USA–UK).",
+        "topicId": "ca-summits",
+        "exam": "CDS"
+      },
+      {
+        "question": "At the 21st G20 Leaders' Summit in Miami, PM Narendra Modi redefined GDP as 'Growth that Delivers for People' and proposed three Global South frameworks — G20 DEEP, G20 FAIR, and G20 FAST. What does 'G20 FAIR' specifically target?",
+        "options": [
+          "Zero-tariff agricultural imports across G20 states",
+          "Fair and Accountable International Ratings (making sovereign credit ratings transparent so developing nations avoid inflated borrowing costs)",
+          "Global Artificial Intelligence Regulation treaties",
+          "Fossil-fuel phase-out financing"
+        ],
+        "correct": 1,
+        "explanation": "G20 FAIR stands for 'Fair and Accountable International Ratings' (credit-rating transparency), paired with G20 DEEP (deregulation exchange) and G20 FAST (fast, affordable cross-border remittances).",
+        "topicId": "ca-summits",
+        "exam": "CDS"
+      },
+      {
+        "question": "Signed by Commerce Minister Piyush Goyal and USTR Jamieson Greer on the G20 Miami sidelines, the Interim India–US Bilateral Trade Agreement targets $500B trade by 2030 and sets what reciprocal tariff rate on eligible Indian goods while exempting 1,850+ product categories (~$16B exports)?",
+        "options": [
+          "10%",
+          "17%",
+          "25%",
+          "5%"
+        ],
+        "correct": 1,
+        "explanation": "The Interim India–US Bilateral Trade Agreement sets a 17% reciprocal US tariff on eligible Indian goods, exempts 1,850+ product categories (~$16B exports), and excludes sensitive dairy, poultry, GM foods, cereals, and millets from concessions.",
+        "topicId": "ca-relations",
+        "exam": "CDS"
+      },
+      {
+        "question": "On December 17, 2026, Defence Minister Rajnath Singh released DFPM-2026 (effective Dec 21, replacing 2015 rules) streamlining >₹1.25 lakh crore revenue procurements. Financial powers of the Secretary, Department of Military Affairs (DMA) were enhanced up to what ceiling, and which two directorates were newly brought under it?",
+        "options": [
+          "₹500 crore; BRO & ICG",
+          "₹1,000 crore; DGQA & DGNCC (plus dedicated ECHS schedule)",
+          "₹2,000 crore; DRDO & HAL",
+          "₹250 crore; MES & CSD"
+        ],
+        "correct": 1,
+        "explanation": "DFPM-2026 raises Secretary (DMA) financial powers up to ₹1,000 crore for ammunition, fuel, and naval/aviation stores, brings DGQA and DGNCC under its scope, and introduces a dedicated ECHS schedule.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "At the M. Chinnaswamy Stadium in Bengaluru on December 16, 2026, India defeated Sri Lanka by 96 runs (397/8 vs 301) to level the ODI series 1–1. Which Indian captain smashed 179 off 122 balls in that victory?",
+        "options": [
+          "Virat Kohli",
+          "Rohit Sharma",
+          "Shubman Gill",
+          "Suryakumar Yadav"
+        ],
+        "correct": 1,
+        "explanation": "Indian captain Rohit Sharma scored 179 off 122 balls in the 2nd ODI at Bengaluru on December 16, 2026 as India beat Sri Lanka by 96 runs.",
+        "topicId": "ca-sports",
+        "exam": "CDS"
       }
     ]
   },
@@ -140038,8 +140103,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "nda-ca-dec2026",
     "exam": "NDA",
     "subject": "Current Affairs",
-    "title": "NDA High-Yield Current Affairs (Dec 1–16, 2026 Sitrep)",
-    "duration": 30,
+    "title": "NDA High-Yield Current Affairs (Dec 1–17, 2026 Sitrep & G20)",
+    "duration": 35,
     "rules": {
       "correctMarks": 4,
       "incorrectMarks": -1.33
@@ -140369,6 +140434,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "Telangana is hosting the 8th Khelo India Youth Games (Dec 11–22, 2026) across Hyderabad and five other districts, showcasing traditional stick-fighting 'Karra Samu' alongside Sailing, while Odisha Masters 2026 saw Eogene Ewe defeat India's Pranay Shettigar.",
         "topicId": "ca-sports",
         "exam": "NDA"
+      },
+      {
+        "question": "Which country hosted the 21st G20 Leaders' Summit (December 14–16, 2026 — yielding the 'Doral Declaration', notably without Brazil's endorsement), and to which country was the 2027 G20 Presidency formally handed over?",
+        "options": [
+          "South Africa; France",
+          "United States (Miami, Florida); United Kingdom",
+          "United States (New York); Canada",
+          "Brazil; India"
+        ],
+        "correct": 1,
+        "explanation": "The United States hosted the 21st G20 Summit at Trump National Doral in Miami, Florida (Dec 14–16, 2026), handing over the 2027 G20 Presidency to the United Kingdom (2026 Troika: South Africa–USA–UK).",
+        "topicId": "ca-summits",
+        "exam": "NDA"
+      },
+      {
+        "question": "At the 21st G20 Leaders' Summit in Miami, PM Narendra Modi redefined GDP as 'Growth that Delivers for People' and proposed three Global South frameworks — G20 DEEP, G20 FAIR, and G20 FAST. What does 'G20 FAIR' specifically target?",
+        "options": [
+          "Zero-tariff agricultural imports across G20 states",
+          "Fair and Accountable International Ratings (making sovereign credit ratings transparent so developing nations avoid inflated borrowing costs)",
+          "Global Artificial Intelligence Regulation treaties",
+          "Fossil-fuel phase-out financing"
+        ],
+        "correct": 1,
+        "explanation": "G20 FAIR stands for 'Fair and Accountable International Ratings' (credit-rating transparency), paired with G20 DEEP (deregulation exchange) and G20 FAST (fast, affordable cross-border remittances).",
+        "topicId": "ca-summits",
+        "exam": "NDA"
+      },
+      {
+        "question": "Signed by Commerce Minister Piyush Goyal and USTR Jamieson Greer on the G20 Miami sidelines, the Interim India–US Bilateral Trade Agreement targets $500B trade by 2030 and sets what reciprocal tariff rate on eligible Indian goods while exempting 1,850+ product categories (~$16B exports)?",
+        "options": [
+          "10%",
+          "17%",
+          "25%",
+          "5%"
+        ],
+        "correct": 1,
+        "explanation": "The Interim India–US Bilateral Trade Agreement sets a 17% reciprocal US tariff on eligible Indian goods, exempts 1,850+ product categories (~$16B exports), and excludes sensitive dairy, poultry, GM foods, cereals, and millets from concessions.",
+        "topicId": "ca-relations",
+        "exam": "NDA"
+      },
+      {
+        "question": "On December 17, 2026, Defence Minister Rajnath Singh released DFPM-2026 (effective Dec 21, replacing 2015 rules) streamlining >₹1.25 lakh crore revenue procurements. Financial powers of the Secretary, Department of Military Affairs (DMA) were enhanced up to what ceiling, and which two directorates were newly brought under it?",
+        "options": [
+          "₹500 crore; BRO & ICG",
+          "₹1,000 crore; DGQA & DGNCC (plus dedicated ECHS schedule)",
+          "₹2,000 crore; DRDO & HAL",
+          "₹250 crore; MES & CSD"
+        ],
+        "correct": 1,
+        "explanation": "DFPM-2026 raises Secretary (DMA) financial powers up to ₹1,000 crore for ammunition, fuel, and naval/aviation stores, brings DGQA and DGNCC under its scope, and introduces a dedicated ECHS schedule.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "At the M. Chinnaswamy Stadium in Bengaluru on December 16, 2026, India defeated Sri Lanka by 96 runs (397/8 vs 301) to level the ODI series 1–1. Which Indian captain smashed 179 off 122 balls in that victory?",
+        "options": [
+          "Virat Kohli",
+          "Rohit Sharma",
+          "Shubman Gill",
+          "Suryakumar Yadav"
+        ],
+        "correct": 1,
+        "explanation": "Indian captain Rohit Sharma scored 179 off 122 balls in the 2nd ODI at Bengaluru on December 16, 2026 as India beat Sri Lanka by 96 runs.",
+        "topicId": "ca-sports",
+        "exam": "NDA"
       }
     ]
   },
@@ -140376,8 +140506,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "afcat-ca-dec2026",
     "exam": "AFCAT",
     "subject": "Current Affairs",
-    "title": "AFCAT High-Yield Current Affairs (Dec 1–16, 2026 Sitrep)",
-    "duration": 30,
+    "title": "AFCAT High-Yield Current Affairs (Dec 1–17, 2026 Sitrep & G20)",
+    "duration": 35,
     "rules": {
       "correctMarks": 3,
       "incorrectMarks": -1
@@ -140705,6 +140835,71 @@ const CBT_EXAMS_DATABASE = [
         ],
         "correct": 1,
         "explanation": "Telangana is hosting the 8th Khelo India Youth Games (Dec 11–22, 2026) across Hyderabad and five other districts, showcasing traditional stick-fighting 'Karra Samu' alongside Sailing, while Odisha Masters 2026 saw Eogene Ewe defeat India's Pranay Shettigar.",
+        "topicId": "ca-sports",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which country hosted the 21st G20 Leaders' Summit (December 14–16, 2026 — yielding the 'Doral Declaration', notably without Brazil's endorsement), and to which country was the 2027 G20 Presidency formally handed over?",
+        "options": [
+          "South Africa; France",
+          "United States (Miami, Florida); United Kingdom",
+          "United States (New York); Canada",
+          "Brazil; India"
+        ],
+        "correct": 1,
+        "explanation": "The United States hosted the 21st G20 Summit at Trump National Doral in Miami, Florida (Dec 14–16, 2026), handing over the 2027 G20 Presidency to the United Kingdom (2026 Troika: South Africa–USA–UK).",
+        "topicId": "ca-summits",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "At the 21st G20 Leaders' Summit in Miami, PM Narendra Modi redefined GDP as 'Growth that Delivers for People' and proposed three Global South frameworks — G20 DEEP, G20 FAIR, and G20 FAST. What does 'G20 FAIR' specifically target?",
+        "options": [
+          "Zero-tariff agricultural imports across G20 states",
+          "Fair and Accountable International Ratings (making sovereign credit ratings transparent so developing nations avoid inflated borrowing costs)",
+          "Global Artificial Intelligence Regulation treaties",
+          "Fossil-fuel phase-out financing"
+        ],
+        "correct": 1,
+        "explanation": "G20 FAIR stands for 'Fair and Accountable International Ratings' (credit-rating transparency), paired with G20 DEEP (deregulation exchange) and G20 FAST (fast, affordable cross-border remittances).",
+        "topicId": "ca-summits",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Signed by Commerce Minister Piyush Goyal and USTR Jamieson Greer on the G20 Miami sidelines, the Interim India–US Bilateral Trade Agreement targets $500B trade by 2030 and sets what reciprocal tariff rate on eligible Indian goods while exempting 1,850+ product categories (~$16B exports)?",
+        "options": [
+          "10%",
+          "17%",
+          "25%",
+          "5%"
+        ],
+        "correct": 1,
+        "explanation": "The Interim India–US Bilateral Trade Agreement sets a 17% reciprocal US tariff on eligible Indian goods, exempts 1,850+ product categories (~$16B exports), and excludes sensitive dairy, poultry, GM foods, cereals, and millets from concessions.",
+        "topicId": "ca-relations",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "On December 17, 2026, Defence Minister Rajnath Singh released DFPM-2026 (effective Dec 21, replacing 2015 rules) streamlining >₹1.25 lakh crore revenue procurements. Financial powers of the Secretary, Department of Military Affairs (DMA) were enhanced up to what ceiling, and which two directorates were newly brought under it?",
+        "options": [
+          "₹500 crore; BRO & ICG",
+          "₹1,000 crore; DGQA & DGNCC (plus dedicated ECHS schedule)",
+          "₹2,000 crore; DRDO & HAL",
+          "₹250 crore; MES & CSD"
+        ],
+        "correct": 1,
+        "explanation": "DFPM-2026 raises Secretary (DMA) financial powers up to ₹1,000 crore for ammunition, fuel, and naval/aviation stores, brings DGQA and DGNCC under its scope, and introduces a dedicated ECHS schedule.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "At the M. Chinnaswamy Stadium in Bengaluru on December 16, 2026, India defeated Sri Lanka by 96 runs (397/8 vs 301) to level the ODI series 1–1. Which Indian captain smashed 179 off 122 balls in that victory?",
+        "options": [
+          "Virat Kohli",
+          "Rohit Sharma",
+          "Shubman Gill",
+          "Suryakumar Yadav"
+        ],
+        "correct": 1,
+        "explanation": "Indian captain Rohit Sharma scored 179 off 122 balls in the 2nd ODI at Bengaluru on December 16, 2026 as India beat Sri Lanka by 96 runs.",
         "topicId": "ca-sports",
         "exam": "AFCAT"
       }
@@ -142898,8 +143093,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "cds-ca-cycle-master-2026",
     "exam": "CDS",
     "subject": "Current Affairs",
-    "title": "CDS Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 16, 2026)",
-    "duration": 45,
+    "title": "CDS Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 17, 2026)",
+    "duration": 50,
     "rules": {
       "correctMarks": 0.83,
       "incorrectMarks": -0.27
@@ -143489,6 +143684,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "Telangana is hosting the 8th Khelo India Youth Games across Hyderabad, Khammam, Karimnagar, Hanumakonda, Mahabubnagar, and Nizamabad (Dec 11–22, 2026).",
         "topicId": "ca-sports",
         "exam": "CDS"
+      },
+      {
+        "question": "At the 21st G20 Leaders' Summit in Miami, USA (Dec 14–16, 2026 — 'Doral Declaration', sans Brazil's endorsement), which country formally received the 2027 G20 Presidency?",
+        "options": [
+          "France",
+          "United Kingdom",
+          "Japan",
+          "Germany"
+        ],
+        "correct": 1,
+        "explanation": "At the conclusion of the 21st G20 Miami Summit, the 2027 G20 Presidency was handed over to the United Kingdom (completing the 2026 Troika: South Africa–USA–UK).",
+        "topicId": "ca-summits",
+        "exam": "CDS"
+      },
+      {
+        "question": "Along with redefining GDP as 'Growth that Delivers for People' at G20 Miami, PM Modi proposed three Global South frameworks — G20 DEEP, G20 FAIR, and G20 FAST — plus an AI Compute Access Partnership. Which partner trio participated in the 1st ACITI Leaders' Summit on the sidelines?",
+        "options": [
+          "Australia, Canada, and India",
+          "Australia, China, and Indonesia",
+          "Argentina, Chile, and India",
+          "Austria, Cyprus, and Israel"
+        ],
+        "correct": 0,
+        "explanation": "PM Modi hosted the inaugural Australia–Canada–India Technology and Innovation (ACITI) Partnership Leaders' Summit on the G20 Miami sidelines, focusing on AI and semiconductors.",
+        "topicId": "ca-summits",
+        "exam": "CDS"
+      },
+      {
+        "question": "Signed on the G20 Miami sidelines by Piyush Goyal and USTR Jamieson Greer toward a $500B trade target by 2030, the Interim India–US Trade Agreement sets a 17% reciprocal US tariff on eligible Indian goods while protecting which domestic Indian sectors from concessions?",
+        "options": [
+          "Textiles, gems, and leather",
+          "Dairy, poultry, GM foods, core cereals, and millets",
+          "Software and semiconductor design",
+          "Spices, tea, and basmati rice"
+        ],
+        "correct": 1,
+        "explanation": "The Interim India–US Trade Agreement shields sensitive Indian dairy, meat, poultry, GM foods, core cereals, millets, fuel ethanol, and tobacco while exempting 1,850+ export categories (~$16B).",
+        "topicId": "ca-relations",
+        "exam": "CDS"
+      },
+      {
+        "question": "Under DFPM-2026 released by RM Rajnath Singh on December 17, 2026 (effective Dec 21, streamlining >₹1.25L Cr revenue procurement), Secretary (DMA) financial powers were enhanced up to what limit alongside bringing DGQA and DGNCC under its fold?",
+        "options": [
+          "₹500 crore",
+          "₹1,000 crore",
+          "₹1,500 crore",
+          "₹250 crore"
+        ],
+        "correct": 1,
+        "explanation": "DFPM-2026 enhances Secretary (DMA) financial powers up to ₹1,000 crore for ammunition, fuel, naval & aviation stores, includes DGQA & DGNCC, and adds an ECHS schedule.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "In the 2nd ODI against Sri Lanka at Bengaluru (December 16, 2026), India scored 397/8 and won by 96 runs behind whose 179 off 122 balls?",
+        "options": [
+          "Virat Kohli",
+          "Rohit Sharma",
+          "KL Rahul",
+          "Rishabh Pant"
+        ],
+        "correct": 1,
+        "explanation": "Captain Rohit Sharma struck 179 off 122 balls as India beat Sri Lanka by 96 runs in the 2nd ODI at Bengaluru on Dec 16, 2026.",
+        "topicId": "ca-sports",
+        "exam": "CDS"
       }
     ]
   },
@@ -143496,8 +143756,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "nda-ca-cycle-master-2026",
     "exam": "NDA",
     "subject": "Current Affairs",
-    "title": "NDA Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 16, 2026)",
-    "duration": 45,
+    "title": "NDA Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 17, 2026)",
+    "duration": 50,
     "rules": {
       "correctMarks": 4,
       "incorrectMarks": -1.33
@@ -144087,6 +144347,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "Telangana is hosting the 8th Khelo India Youth Games across Hyderabad, Khammam, Karimnagar, Hanumakonda, Mahabubnagar, and Nizamabad (Dec 11–22, 2026).",
         "topicId": "ca-sports",
         "exam": "NDA"
+      },
+      {
+        "question": "At the 21st G20 Leaders' Summit in Miami, USA (Dec 14–16, 2026 — 'Doral Declaration', sans Brazil's endorsement), which country formally received the 2027 G20 Presidency?",
+        "options": [
+          "France",
+          "United Kingdom",
+          "Japan",
+          "Germany"
+        ],
+        "correct": 1,
+        "explanation": "At the conclusion of the 21st G20 Miami Summit, the 2027 G20 Presidency was handed over to the United Kingdom (completing the 2026 Troika: South Africa–USA–UK).",
+        "topicId": "ca-summits",
+        "exam": "NDA"
+      },
+      {
+        "question": "Along with redefining GDP as 'Growth that Delivers for People' at G20 Miami, PM Modi proposed three Global South frameworks — G20 DEEP, G20 FAIR, and G20 FAST — plus an AI Compute Access Partnership. Which partner trio participated in the 1st ACITI Leaders' Summit on the sidelines?",
+        "options": [
+          "Australia, Canada, and India",
+          "Australia, China, and Indonesia",
+          "Argentina, Chile, and India",
+          "Austria, Cyprus, and Israel"
+        ],
+        "correct": 0,
+        "explanation": "PM Modi hosted the inaugural Australia–Canada–India Technology and Innovation (ACITI) Partnership Leaders' Summit on the G20 Miami sidelines, focusing on AI and semiconductors.",
+        "topicId": "ca-summits",
+        "exam": "NDA"
+      },
+      {
+        "question": "Signed on the G20 Miami sidelines by Piyush Goyal and USTR Jamieson Greer toward a $500B trade target by 2030, the Interim India–US Trade Agreement sets a 17% reciprocal US tariff on eligible Indian goods while protecting which domestic Indian sectors from concessions?",
+        "options": [
+          "Textiles, gems, and leather",
+          "Dairy, poultry, GM foods, core cereals, and millets",
+          "Software and semiconductor design",
+          "Spices, tea, and basmati rice"
+        ],
+        "correct": 1,
+        "explanation": "The Interim India–US Trade Agreement shields sensitive Indian dairy, meat, poultry, GM foods, core cereals, millets, fuel ethanol, and tobacco while exempting 1,850+ export categories (~$16B).",
+        "topicId": "ca-relations",
+        "exam": "NDA"
+      },
+      {
+        "question": "Under DFPM-2026 released by RM Rajnath Singh on December 17, 2026 (effective Dec 21, streamlining >₹1.25L Cr revenue procurement), Secretary (DMA) financial powers were enhanced up to what limit alongside bringing DGQA and DGNCC under its fold?",
+        "options": [
+          "₹500 crore",
+          "₹1,000 crore",
+          "₹1,500 crore",
+          "₹250 crore"
+        ],
+        "correct": 1,
+        "explanation": "DFPM-2026 enhances Secretary (DMA) financial powers up to ₹1,000 crore for ammunition, fuel, naval & aviation stores, includes DGQA & DGNCC, and adds an ECHS schedule.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "In the 2nd ODI against Sri Lanka at Bengaluru (December 16, 2026), India scored 397/8 and won by 96 runs behind whose 179 off 122 balls?",
+        "options": [
+          "Virat Kohli",
+          "Rohit Sharma",
+          "KL Rahul",
+          "Rishabh Pant"
+        ],
+        "correct": 1,
+        "explanation": "Captain Rohit Sharma struck 179 off 122 balls as India beat Sri Lanka by 96 runs in the 2nd ODI at Bengaluru on Dec 16, 2026.",
+        "topicId": "ca-sports",
+        "exam": "NDA"
       }
     ]
   },
@@ -144094,8 +144419,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "afcat-ca-cycle-master-2026",
     "exam": "AFCAT",
     "subject": "Current Affairs",
-    "title": "AFCAT Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs & Sports (Aug–Dec 16, 2026)",
-    "duration": 45,
+    "title": "AFCAT Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 17, 2026)",
+    "duration": 50,
     "rules": {
       "correctMarks": 3,
       "incorrectMarks": -1
@@ -144683,6 +145008,71 @@ const CBT_EXAMS_DATABASE = [
         ],
         "correct": 1,
         "explanation": "Telangana is hosting the 8th Khelo India Youth Games across Hyderabad, Khammam, Karimnagar, Hanumakonda, Mahabubnagar, and Nizamabad (Dec 11–22, 2026).",
+        "topicId": "ca-sports",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "At the 21st G20 Leaders' Summit in Miami, USA (Dec 14–16, 2026 — 'Doral Declaration', sans Brazil's endorsement), which country formally received the 2027 G20 Presidency?",
+        "options": [
+          "France",
+          "United Kingdom",
+          "Japan",
+          "Germany"
+        ],
+        "correct": 1,
+        "explanation": "At the conclusion of the 21st G20 Miami Summit, the 2027 G20 Presidency was handed over to the United Kingdom (completing the 2026 Troika: South Africa–USA–UK).",
+        "topicId": "ca-summits",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Along with redefining GDP as 'Growth that Delivers for People' at G20 Miami, PM Modi proposed three Global South frameworks — G20 DEEP, G20 FAIR, and G20 FAST — plus an AI Compute Access Partnership. Which partner trio participated in the 1st ACITI Leaders' Summit on the sidelines?",
+        "options": [
+          "Australia, Canada, and India",
+          "Australia, China, and Indonesia",
+          "Argentina, Chile, and India",
+          "Austria, Cyprus, and Israel"
+        ],
+        "correct": 0,
+        "explanation": "PM Modi hosted the inaugural Australia–Canada–India Technology and Innovation (ACITI) Partnership Leaders' Summit on the G20 Miami sidelines, focusing on AI and semiconductors.",
+        "topicId": "ca-summits",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Signed on the G20 Miami sidelines by Piyush Goyal and USTR Jamieson Greer toward a $500B trade target by 2030, the Interim India–US Trade Agreement sets a 17% reciprocal US tariff on eligible Indian goods while protecting which domestic Indian sectors from concessions?",
+        "options": [
+          "Textiles, gems, and leather",
+          "Dairy, poultry, GM foods, core cereals, and millets",
+          "Software and semiconductor design",
+          "Spices, tea, and basmati rice"
+        ],
+        "correct": 1,
+        "explanation": "The Interim India–US Trade Agreement shields sensitive Indian dairy, meat, poultry, GM foods, core cereals, millets, fuel ethanol, and tobacco while exempting 1,850+ export categories (~$16B).",
+        "topicId": "ca-relations",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Under DFPM-2026 released by RM Rajnath Singh on December 17, 2026 (effective Dec 21, streamlining >₹1.25L Cr revenue procurement), Secretary (DMA) financial powers were enhanced up to what limit alongside bringing DGQA and DGNCC under its fold?",
+        "options": [
+          "₹500 crore",
+          "₹1,000 crore",
+          "₹1,500 crore",
+          "₹250 crore"
+        ],
+        "correct": 1,
+        "explanation": "DFPM-2026 enhances Secretary (DMA) financial powers up to ₹1,000 crore for ammunition, fuel, naval & aviation stores, includes DGQA & DGNCC, and adds an ECHS schedule.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "In the 2nd ODI against Sri Lanka at Bengaluru (December 16, 2026), India scored 397/8 and won by 96 runs behind whose 179 off 122 balls?",
+        "options": [
+          "Virat Kohli",
+          "Rohit Sharma",
+          "KL Rahul",
+          "Rishabh Pant"
+        ],
+        "correct": 1,
+        "explanation": "Captain Rohit Sharma struck 179 off 122 balls as India beat Sri Lanka by 96 runs in the 2nd ODI at Bengaluru on Dec 16, 2026.",
         "topicId": "ca-sports",
         "exam": "AFCAT"
       }
