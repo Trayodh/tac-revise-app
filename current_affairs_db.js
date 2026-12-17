@@ -29763,6 +29763,161 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1797528321917-1",
+      "topic": "Defence & Security",
+      "subtopic": "Military Technology & AI",
+      "text": "The Indian Army introduced 'PRATHAM', a sovereign, offline-capable Artificial Intelligence model designed specifically for secure tactical deployment and edge computing in contested environments.",
+      "publicationDate": "2026-12-15",
+      "originalSource": "Elets CIO / Indian Army",
+      "relatedOfficialDocuments": "Army Tactical AI Directive 2026",
+      "upscHighlights": [
+        "PRATHAM is an indigenous, sovereign AI model built to operate completely offline without reliance on cloud infrastructure.",
+        "Designed for tactical edge computing to assist field commanders in battlefield decision-making.",
+        "Ensures absolute data security and operational secrecy by eliminating vulnerability to external cyber intercepts.",
+        "Aligns with the broader Atmanirbhar Bharat initiative in critical military technologies and artificial intelligence."
+      ],
+      "quickSummary": "The Indian Army has deployed 'PRATHAM', a sovereign AI model capable of operating entirely offline. Designed for tactical edge computing, PRATHAM enhances battlefield decision-making and ensures robust data security in sensitive operational zones without depending on cloud connectivity.",
+      "detailedAnalysis": "In modern network-centric warfare, reliance on cloud-based AI solutions introduces vulnerabilities related to latency, bandwidth constraints, and cyber-attacks. PRATHAM addresses these gaps by providing tactical units with standalone processing power. By operating locally on hardware at the edge of the battlefield, it empowers commanders with real-time intelligence synthesis, logistics optimization, and threat assessment while maintaining total information isolation from public networks.",
+      "backgroundContext": "The Indian Armed Forces have accelerated their digital transformation roadmaps, emphasizing indigenous software and hardware solutions to safeguard critical military networks from foreign surveillance and electronic warfare.",
+      "strategicImportance": "Secures tactical communications and enhances autonomous operational capability in high-altitude and remote border regions where satellite connectivity is fragile or compromised.",
+      "staticGkConnection": "Centre for Artificial Intelligence and Robotics (CAIR), a premier DRDO lab specializing in AI and command-and-control systems.",
+      "stakeholders": [
+        "Indian Army",
+        "Ministry of Defence",
+        "DRDO",
+        "Domestic Tech Startups"
+      ],
+      "relatedTopics": [
+        "Artificial Intelligence in Warfare",
+        "Edge Computing",
+        "Atmanirbhar Bharat in Defence",
+        "Tactical Communications"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is PRATHAM in the context of the Indian Army?",
+          "Why is offline-capable AI significant for modern military operations?"
+        ],
+        "interviewQuestions": [
+          "How can artificial intelligence transform tactical decision-making at the borders?",
+          "What are the security challenges of integrating AI into military hardware?"
+        ],
+        "ssbDiscussionTopics": [
+          "Integration of Disruptive Technologies (AI, Quantum, Robotics) in Indian Military Strategy",
+          "Cybersecurity and Data Sovereignty in Defence Preparedness"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "What is 'PRATHAM', recently introduced by the Indian Army?",
+          "options": [
+            "A high-altitude long-endurance surveillance drone",
+            "A sovereign, offline-capable AI model for tactical deployments",
+            "An indigenous anti-tank guided missile system",
+            "A new naval destroyer class under Project 15B"
+          ],
+          "correct": 1,
+          "explanation": "PRATHAM is an indigenous, sovereign AI model deployed by the Indian Army that operates entirely offline to assist in tactical edge computing and secure battlefield decisions."
+        },
+        {
+          "question": "Why is 'edge computing' using offline AI models critical for military forces?",
+          "options": [
+            "It completely removes the need for human soldiers in combat zones",
+            "It eliminates reliance on vulnerable cloud infrastructure and ensures operational data security",
+            "It reduces the financial cost of ammunition procurement",
+            "It replaces satellite communication entirely with underwater acoustic links"
+          ],
+          "correct": 1,
+          "explanation": "Offline edge computing allows military units to process data locally without depending on cloud servers or vulnerable external networks, thereby protecting sensitive operational data from intercepts."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "december-2026-auto-1797528321917-2",
+      "topic": "International Relations",
+      "subtopic": "India-EU Strategic Partnership",
+      "text": "During high-level diplomatic engagements in December 2026, European Union Foreign Policy Chief Kallas called for significantly deeper EU-India defence and security ties to effectively counter rising 'coercive' power politics globally.",
+      "publicationDate": "2026-12-17",
+      "originalSource": "ThePrint / Ministry of External Affairs",
+      "relatedOfficialDocuments": "India-EU Security and Defence Dialogue Framework",
+      "upscHighlights": [
+        "EU Foreign Policy Chief emphasized the convergence of security interests between India and Europe.",
+        "Focuses on countering coercive geopolitical strategies and safeguarding a rules-based international order.",
+        "Builds upon ongoing negotiations for the comprehensive India-EU Free Trade Agreement (FTA).",
+        "Highlights maritime security, Indo-Pacific stability, and defence-industrial co-development as core pillars."
+      ],
+      "quickSummary": "EU Foreign Policy Chief Kallas has advocated for robust defence and security collaboration between the European Union and India. Citing mounting geopolitical challenges and coercive power politics, the partnership seeks to reinforce maritime security, ensure supply chain resilience, and uphold multilateralism across the Indo-Pacific and European theatres.",
+      "detailedAnalysis": "The evolving security architecture in both Europe and the Indo-Pacific has created strong strategic incentives for New Delhi and Brussels to transcend traditional trade-centric engagements. With shared concerns regarding unilateral coercion, supply chain weaponization, and freedom of navigation, both powers are institutionalizing frameworks for joint military exercises, defense technology collaboration, and critical mineral security.",
+      "backgroundContext": "India and the EU re-energized their strategic partnership at the 2020 Summit, subsequently establishing specialized dialogues on maritime security, security and defence, and counter-terrorism.",
+      "strategicImportance": "Diversifies India's strategic partnerships, balances major power friction, and enhances technological cooperation in dual-use sectors.",
+      "staticGkConnection": "The European Union (EU) is an economic and political union of 27 member states headquartered in Brussels, Belgium.",
+      "stakeholders": [
+        "Government of India (MEA, MoD)",
+        "European External Action Service (EEAS)",
+        "European Union Member States"
+      ],
+      "relatedTopics": [
+        "India-EU Free Trade Agreement",
+        "Indo-Pacific Security Architecture",
+        "Rules-Based International Order",
+        "Bilateral Defence Cooperation"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 84,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What are the key drivers behind closer India-EU defence cooperation?",
+          "Name the headquarters of the European Union."
+        ],
+        "interviewQuestions": [
+          "How does the security of the Indo-Pacific connect with European security interests?",
+          "What challenges face the finalization of the India-EU Free Trade Agreement?"
+        ],
+        "ssbDiscussionTopics": [
+          "Multipolar World Order: The Strategic Significance of India-EU Ties",
+          "Economic Security vs. Strategic Autonomy in Indian Foreign Policy"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Who recently called for deeper EU-India defence ties to counter coercive power politics?",
+          "options": [
+            "NATO Secretary General",
+            "EU Foreign Policy Chief Kallas",
+            "President of the European Commission",
+            "High Representative of the African Union"
+          ],
+          "correct": 1,
+          "explanation": "EU Foreign Policy Chief Kallas called for stronger security and defence linkages between the EU and India to counter coercive geopolitical pressures."
+        },
+        {
+          "question": "Which of the following is a primary shared objective between India and the EU in their strategic outlook?",
+          "options": [
+            "Establishing a unified currency union across Eurasia",
+            "Promoting a free, open, and rules-based Indo-Pacific order",
+            "Formulating a joint military command structure",
+            "Abolishing all bilateral visa requirements completely"
+          ],
+          "correct": 1,
+          "explanation": "Both India and the EU strongly advocate for multilateralism, freedom of navigation, and a free, open, and rules-based order in the Indo-Pacific."
+        }
+      ],
+      "topicColor": "#7c3aed"
+    },
+    {
       "id": "dec-2026-019",
       "topic": "Defence Financial Reforms (DFPM-2026) & Cricket",
       "publicationDate": "2026-12-17",
