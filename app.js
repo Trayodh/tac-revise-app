@@ -7082,32 +7082,155 @@ window.downloadCheatSheetImage = async function() {
     const liveWidth = Math.max(Math.ceil(content.scrollWidth), Math.ceil(content.offsetWidth), 320);
     const liveHeight = Math.max(Math.ceil(content.scrollHeight), Math.ceil(content.offsetHeight), 200);
 
-    // On narrow mobile screens, widen the isolated export stage so multi-column cards reflow cleanly
-    // instead of creating an ultra-tall skinny strip that exceeds mobile canvas height/pixel limits.
-    const targetWidth = liveWidth < 720 ? Math.max(liveWidth, 780) : liveWidth;
-    const estimatedHeight = targetWidth > liveWidth
-      ? Math.max(400, Math.ceil(liveHeight * (liveWidth / targetWidth) * 1.15))
-      : liveHeight;
+    // Accurate per-platform detection (avoid penalizing narrow desktop windows with iOS mobile canvas caps)
+    const ua = navigator.userAgent || "";
+    const isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    const isAndroid = /Android/i.test(ua);
+    const isMobileDevice = isIOS || isAndroid || /webOS|BlackBerry|IEMobile|Opera Mini/i.test(ua);
 
-    // Platform-safe canvas limits: prevents silent GPU / iOS WebKit / Android WebView blank backing-store failures
-    const isMobileDevice = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent || "") || (window.innerWidth <= 768);
-    const MAX_CANVAS_DIM = isMobileDevice ? 7600 : 12000;
-    const MAX_CANVAS_AREA = isMobileDevice ? 12000000 : 28000000;
-    const MAX_PREFERRED_SCALE = isMobileDevice ? 2 : 3;
+    // Use a generous, crisp poster width so cards breathe horizontally, text is large & crisp,
+    // and ultra-tall skinny strips become shorter, higher-DPI exports.
+    const targetWidth = isMobileDevice
+      ? Math.max(liveWidth, 1200)
+      : Math.min(Math.max(liveWidth, 1440), 1600);
 
-    const maxSafeScaleByDim = Math.min(MAX_CANVAS_DIM / targetWidth, MAX_CANVAS_DIM / estimatedHeight);
-    const maxSafeScaleByArea = Math.sqrt(MAX_CANVAS_AREA / (targetWidth * estimatedHeight));
-    const maxSafeScale = Math.max(0.5, Math.floor(Math.min(MAX_PREFERRED_SCALE, maxSafeScaleByDim, maxSafeScaleByArea) * 100) / 100);
+    // Measure exact reflowed height at targetWidth so scaling & tiling math is pixel-exact
+    let exactHeight = liveHeight;
+    if (targetWidth !== liveWidth) {
+      const measureHost = document.createElement("div");
+      measureHost.style.cssText = `position:fixed;left:-99999px;top:0;width:${targetWidth}px;min-width:${targetWidth}px;max-width:${targetWidth}px;height:auto;visibility:hidden;pointer-events:none;z-index:-1;box-sizing:border-box;`;
+      const measureClone = content.cloneNode(true);
+      measureClone.removeAttribute("id");
+      measureClone.style.setProperty("width", `${targetWidth}px`, "important");
+      measureClone.style.setProperty("max-width", `${targetWidth}px`, "important");
+      measureClone.style.setProperty("height", "auto", "important");
+      measureClone.style.setProperty("max-height", "none", "important");
+      measureClone.style.setProperty("overflow", "visible", "important");
+      measureClone.style.setProperty("box-sizing", "border-box", "important");
+      measureHost.appendChild(measureClone);
+      document.body.appendChild(measureHost);
+      try {
+        unclipRenderedCheatSheetDom(measureClone);
+        const h = Math.ceil(Math.max(measureClone.scrollHeight, measureClone.getBoundingClientRect().height));
+        if (h > 100) exactHeight = h;
+      } catch (_) {
+        exactHeight = Math.max(400, Math.ceil(liveHeight * (liveWidth / targetWidth) * 1.1));
+      } finally {
+        measureHost.remove();
+      }
+    }
 
-    const scaleCandidates = Array.from(new Set([
-      maxSafeScale,
-      Math.min(maxSafeScale, 2.5),
-      Math.min(maxSafeScale, 2),
-      Math.min(maxSafeScale, 1.5),
-      Math.min(maxSafeScale, 1),
-      Math.min(maxSafeScale, 0.75),
-      0.5
-    ].map(s => Math.round(s * 100) / 100))).filter(s => s >= 0.5).sort((a, b) => b - a);
+    // Platform-accurate GPU canvas limits (avoids unnecessary downscaling on Desktop & Android)
+    const MAX_CANVAS_DIM = isIOS ? 8192 : (isAndroid ? 14000 : 16000);
+    const MAX_CANVAS_AREA = isIOS ? 16000000 : (isAndroid ? 36000000 : 64000000);
+    const MAX_PREFERRED_SCALE = isMobileDevice ? 3 : 4;
+    const MIN_ULTRA_HD_SCALE = isIOS ? 2 : 3;
+
+    const maxSafeScaleByDim = Math.min(MAX_CANVAS_DIM / targetWidth, MAX_CANVAS_DIM / exactHeight);
+    const maxSafeScaleByArea = Math.sqrt(MAX_CANVAS_AREA / (targetWidth * exactHeight));
+    const maxSafeSingleScale = Math.min(MAX_PREFERRED_SCALE, maxSafeScaleByDim, maxSafeScaleByArea);
+
+    // Prefer clean INTEGER scales (4x, 3x, 2x) to eliminate sub-pixel font blurring & pixel tearing on zoom
+    const integerScales = [4, 3, 2].filter(s => s <= maxSafeSingleScale + 0.01);
+    const fallbackScales = [2.5, 2, 1.5, 1]
+      .filter(s => s <= Math.max(maxSafeSingleScale, 1) + 0.01);
+    const scaleCandidates = Array.from(new Set([...integerScales, ...fallbackScales]))
+      .filter(s => s >= 1)
+      .sort((a, b) => b - a);
+    if (scaleCandidates.length === 0) scaleCandidates.push(1);
+
+    // Pure-JS lossless PNG stitcher for ultra-tall cheat sheets so we NEVER have to downscale below 3x (or 2x on iOS)
+    const encodeStripsToLosslessPngBlob = async (stripCanvases) => {
+      if (!stripCanvases.length || typeof CompressionStream === "undefined") return null;
+      const totalW = stripCanvases[0].width;
+      const totalH = stripCanvases.reduce((acc, c) => acc + c.height, 0);
+      if (totalW < 2 || totalH < 2) return null;
+
+      const crcTable = new Uint32Array(256);
+      for (let n = 0; n < 256; n++) {
+        let c = n;
+        for (let k = 0; k < 8; k++) c = (c & 1) ? (0xedb88320 ^ (c >>> 1)) : (c >>> 1);
+        crcTable[n] = c >>> 0;
+      }
+      const crc32 = (bytes) => {
+        let c = 0xffffffff;
+        for (let i = 0; i < bytes.length; i++) c = crcTable[(c ^ bytes[i]) & 0xff] ^ (c >>> 8);
+        return (c ^ 0xffffffff) >>> 0;
+      };
+      const makeChunk = (type, data) => {
+        const out = new Uint8Array(12 + data.length);
+        const dv = new DataView(out.buffer);
+        dv.setUint32(0, data.length, false);
+        for (let i = 0; i < 4; i++) out[4 + i] = type.charCodeAt(i);
+        out.set(data, 8);
+        dv.setUint32(8 + data.length, crc32(out.subarray(4, 8 + data.length)), false);
+        return out;
+      };
+
+      const cs = new CompressionStream("deflate");
+      const writer = cs.writable.getWriter();
+      const reader = cs.readable.getReader();
+      const compressedChunks = [];
+      const readAllPromise = (async () => {
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          compressedChunks.push(value);
+        }
+      })();
+
+      const rowStride = 1 + totalW * 3;
+      for (let sIdx = 0; sIdx < stripCanvases.length; sIdx++) {
+        const sc = stripCanvases[sIdx];
+        const ctx = sc.getContext("2d", { willReadFrequently: true });
+        const imgData = ctx.getImageData(0, 0, totalW, sc.height).data;
+        const sh = sc.height;
+        const raw = new Uint8Array(sh * rowStride);
+        for (let y = 0; y < sh; y++) {
+          const dstRow = y * rowStride;
+          const srcRow = y * totalW * 4;
+          raw[dstRow] = 0; // PNG filter type: None
+          let dst = dstRow + 1;
+          let src = srcRow;
+          for (let x = 0; x < totalW; x++) {
+            raw[dst++] = imgData[src++];
+            raw[dst++] = imgData[src++];
+            raw[dst++] = imgData[src++];
+            src++; // skip alpha (opaque dark canvas)
+          }
+        }
+        await writer.write(raw);
+        // Free GPU backing store immediately after consuming each strip
+        sc.width = 0;
+        sc.height = 0;
+      }
+      await writer.close();
+      await readAllPromise;
+
+      const totalCompLen = compressedChunks.reduce((sum, u) => sum + u.length, 0);
+      const idatPayload = new Uint8Array(totalCompLen);
+      let offset = 0;
+      for (const u of compressedChunks) {
+        idatPayload.set(u, offset);
+        offset += u.length;
+      }
+
+      const sig = new Uint8Array([137, 80, 78, 71, 13, 10, 26, 10]);
+      const ihdr = new Uint8Array(13);
+      const ihdrView = new DataView(ihdr.buffer);
+      ihdrView.setUint32(0, totalW, false);
+      ihdrView.setUint32(4, totalH, false);
+      ihdr[8] = 8; // 8-bit depth
+      ihdr[9] = 2; // Truecolor RGB (lossless)
+      ihdr[10] = 0;
+      ihdr[11] = 0;
+      ihdr[12] = 0;
+
+      return new Blob(
+        [sig, makeChunk("IHDR", ihdr), makeChunk("IDAT", idatPayload), makeChunk("IEND", new Uint8Array(0))],
+        { type: "image/png" }
+      );
+    };
 
     // Snapshot live visual properties using a transient data attribute so html2canvas's
     // pseudo-element cloning never shifts element indices.
@@ -7141,7 +7264,7 @@ window.downloadCheatSheetImage = async function() {
       });
     };
 
-    const captureCanvasAtScale = (scale) => html2canvas(content, {
+    const captureCanvasAtScale = (scale, cropOpts = null) => html2canvas(content, {
       backgroundColor: "#0b1120",
       scale,
       useCORS: true,
@@ -7150,7 +7273,8 @@ window.downloadCheatSheetImage = async function() {
       scrollX: 0,
       scrollY: 0,
       windowWidth: targetWidth,
-      windowHeight: Math.max(estimatedHeight + 400, 1200),
+      windowHeight: Math.max(exactHeight + 400, 1200),
+      ...(cropOpts ? { x: 0, y: cropOpts.y, width: targetWidth, height: cropOpts.height } : {}),
       onclone: (clonedDoc, clonedElement) => {
         const clonedContent = clonedElement || clonedDoc.getElementById("cheat-sheet-content");
         if (!clonedContent) return;
@@ -7201,6 +7325,7 @@ window.downloadCheatSheetImage = async function() {
         clonedContent.style.setProperty("animation", "none", "important");
         clonedContent.style.setProperty("transition", "none", "important");
         clonedContent.style.setProperty("-webkit-font-smoothing", "antialiased", "important");
+        clonedContent.style.setProperty("-moz-osx-font-smoothing", "grayscale", "important");
         clonedContent.style.setProperty("text-rendering", "geometricPrecision", "important");
         clonedContent.scrollTop = 0;
         clonedContent.scrollLeft = 0;
@@ -7253,12 +7378,76 @@ window.downloadCheatSheetImage = async function() {
 
     const baseName = getCheatSheetExportBasename();
     const isCapacitorNative = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
+    const deliverPngBlob = async (pngBlob) => {
+      if (!pngBlob || pngBlob.size <= 0) return false;
+      if (isCapacitorNative) {
+        const dataUrl = await new Promise(res => {
+          const fr = new FileReader();
+          fr.onloadend = () => res(fr.result);
+          fr.onerror = () => res(null);
+          fr.readAsDataURL(pngBlob);
+        });
+        if (dataUrl) triggerDownloadUrl(dataUrl, `${baseName}.png`);
+        else triggerDownloadUrl(URL.createObjectURL(pngBlob), `${baseName}.png`);
+      } else {
+        triggerDownloadUrl(URL.createObjectURL(pngBlob), `${baseName}.png`);
+      }
+      return true;
+    };
+
     let exported = false;
 
     try {
-      for (let i = 0; i < scaleCandidates.length; i++) {
+      // If cheat sheet is very tall so a single canvas can't reach Ultra-HD integer scale (3x desktop/Android, 2x iOS),
+      // capture crisp lossless 3x horizontal tiles and stitch directly into ONE full-resolution PNG!
+      if (maxSafeSingleScale < MIN_ULTRA_HD_SCALE && typeof CompressionStream !== "undefined") {
+        const tiledScale = MIN_ULTRA_HD_SCALE;
+        const maxStripCssH = Math.max(
+          800,
+          Math.min(1400, Math.floor(MAX_CANVAS_AREA / (targetWidth * tiledScale * tiledScale * 1.35)))
+        );
+        const totalStrips = Math.ceil(exactHeight / maxStripCssH);
+        if (totalStrips >= 2 && totalStrips <= 16) {
+          try {
+            const stripCanvases = [];
+            let stripOk = true;
+            for (let s = 0; s < totalStrips; s++) {
+              if (saveBtn) saveBtn.innerHTML = `Rendering Ultra-HD (${s + 1}/${totalStrips})...`;
+              const stripY = s * maxStripCssH;
+              const stripH = Math.min(maxStripCssH, exactHeight - stripY);
+              if (stripH <= 0) break;
+              const sc = await captureCanvasAtScale(tiledScale, { y: stripY, height: stripH });
+              if (!sc || sc.width < 2 || sc.height < 2) {
+                stripOk = false;
+                break;
+              }
+              if (stripCanvases.length > 0 && sc.width !== stripCanvases[0].width) {
+                stripOk = false;
+                sc.width = 0; sc.height = 0;
+                break;
+              }
+              stripCanvases.push(sc);
+            }
+            if (stripOk && stripCanvases.length > 0 && !isCanvasVisiblyBlank(stripCanvases[0])) {
+              if (saveBtn) saveBtn.innerHTML = "Encoding Lossless 4K PNG...";
+              const tiledBlob = await encodeStripsToLosslessPngBlob(stripCanvases);
+              if (tiledBlob && await deliverPngBlob(tiledBlob)) {
+                exported = true;
+              }
+            } else {
+              stripCanvases.forEach(c => { c.width = 0; c.height = 0; });
+            }
+          } catch (tileErr) {
+            console.warn("[CheatSheet Export] Tiled Ultra-HD capture failed; falling back to single-pass:", tileErr);
+          }
+        }
+      }
+
+      // Standard single-pass integer Ultra-HD capture (4x / 3x / 2x lossless PNG)
+      for (let i = 0; !exported && i < scaleCandidates.length; i++) {
         const candidateScale = scaleCandidates[i];
         const hasLowerFallback = i < scaleCandidates.length - 1;
+        if (saveBtn) saveBtn.innerHTML = `Rendering ${candidateScale}x Ultra-HD PNG...`;
         let canvas;
         try {
           canvas = await captureCanvasAtScale(candidateScale);
@@ -7273,7 +7462,7 @@ window.downloadCheatSheetImage = async function() {
         }
 
         // If reflow produced a canvas exceeding safe browser/GPU limits and a lower scale is available, step down
-        if (hasLowerFallback && (canvas.width > MAX_CANVAS_DIM * 1.1 || canvas.height > MAX_CANVAS_DIM * 1.1 || (canvas.width * canvas.height) > MAX_CANVAS_AREA * 1.15)) {
+        if (hasLowerFallback && (canvas.width > MAX_CANVAS_DIM * 1.05 || canvas.height > MAX_CANVAS_DIM * 1.05 || (canvas.width * canvas.height) > MAX_CANVAS_AREA * 1.1)) {
           console.warn(`[CheatSheet Export] Canvas ${canvas.width}x${canvas.height} at ${candidateScale}x exceeds safe limit; stepping down.`);
           canvas.width = 0;
           canvas.height = 0;
@@ -7289,28 +7478,7 @@ window.downloadCheatSheetImage = async function() {
         }
 
         const pngBlob = await canvasToBlobWithType(canvas, "image/png");
-        if (pngBlob && pngBlob.size > 0) {
-          if (isCapacitorNative) {
-            const dataUrl = await new Promise(res => {
-              const fr = new FileReader();
-              fr.onloadend = () => res(fr.result);
-              fr.onerror = () => res(null);
-              fr.readAsDataURL(pngBlob);
-            });
-            if (dataUrl) triggerDownloadUrl(dataUrl, `${baseName}.png`);
-            else triggerDownloadUrl(URL.createObjectURL(pngBlob), `${baseName}.png`);
-          } else {
-            triggerDownloadUrl(URL.createObjectURL(pngBlob), `${baseName}.png`);
-          }
-          canvas.width = 0;
-          canvas.height = 0;
-          exported = true;
-          break;
-        }
-
-        const hqJpegBlob = await canvasToBlobWithType(canvas, "image/jpeg", 0.98);
-        if (hqJpegBlob && hqJpegBlob.size > 0) {
-          triggerDownloadUrl(URL.createObjectURL(hqJpegBlob), `${baseName}.jpg`);
+        if (pngBlob && await deliverPngBlob(pngBlob)) {
           canvas.width = 0;
           canvas.height = 0;
           exported = true;
