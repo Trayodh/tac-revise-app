@@ -6288,24 +6288,51 @@ function sanitizeAndUnclipCheatSheetHtml(rawHtml) {
     <style>
       #cheat-sheet-content,
       #cheat-sheet-content .printable-cheat-sheet,
-      #cheat-sheet-content .printable-cheat-sheet * {
+      .printable-cheat-sheet,
+      #cheat-sheet-content .printable-cheat-sheet *,
+      .printable-cheat-sheet * {
         max-height: none !important;
+        box-sizing: border-box !important;
       }
       #cheat-sheet-content,
-      #cheat-sheet-content .printable-cheat-sheet {
+      #cheat-sheet-content .printable-cheat-sheet,
+      .printable-cheat-sheet {
         height: auto !important;
         min-height: 0 !important;
         overflow: visible !important;
         aspect-ratio: auto !important;
       }
+      #cheat-sheet-content .printable-cheat-sheet *:not(svg):not(path):not(mjx-container):not(mjx-container *),
+      .printable-cheat-sheet *:not(svg):not(path):not(mjx-container):not(mjx-container *) {
+        max-width: 100% !important;
+        min-width: 0 !important;
+        white-space: normal !important;
+        word-break: normal !important;
+        overflow-wrap: break-word !important;
+        hyphens: none !important;
+      }
+      #cheat-sheet-content .printable-cheat-sheet [class*="card"],
+      #cheat-sheet-content .printable-cheat-sheet [class*="box"],
+      #cheat-sheet-content .printable-cheat-sheet [class*="item"],
+      #cheat-sheet-content .printable-cheat-sheet [class*="row"],
+      #cheat-sheet-content .printable-cheat-sheet [class*="status"],
+      #cheat-sheet-content .printable-cheat-sheet [class*="pill"],
       #cheat-sheet-content .printable-cheat-sheet [class*="badge"],
       #cheat-sheet-content .printable-cheat-sheet [class*="tag"],
-      #cheat-sheet-content .printable-cheat-sheet [class*="pill"],
-      #cheat-sheet-content .printable-cheat-sheet [class*="status"] {
-        white-space: nowrap !important;
-        flex-shrink: 0 !important;
+      .printable-cheat-sheet [class*="card"],
+      .printable-cheat-sheet [class*="box"],
+      .printable-cheat-sheet [class*="item"],
+      .printable-cheat-sheet [class*="row"],
+      .printable-cheat-sheet [class*="status"],
+      .printable-cheat-sheet [class*="pill"],
+      .printable-cheat-sheet [class*="badge"],
+      .printable-cheat-sheet [class*="tag"] {
+        height: auto !important;
+        white-space: normal !important;
         word-break: normal !important;
-        overflow-wrap: normal !important;
+        overflow-wrap: break-word !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
       }
     </style>
   `;
@@ -6322,8 +6349,15 @@ function unclipRenderedCheatSheetDom(containerEl) {
   const allNodes = containerEl.querySelectorAll("*");
   allNodes.forEach(el => {
     const tag = el.tagName ? el.tagName.toLowerCase() : "";
-    if (tag === "style" || tag === "script" || tag === "svg" || tag === "path") return;
+    if (tag === "style" || tag === "script" || tag === "svg" || tag === "path" || tag.startsWith("mjx-")) return;
+    if (el.closest && el.closest("mjx-container, svg")) return;
     if (el.style) {
+      el.style.setProperty("box-sizing", "border-box", "important");
+      el.style.setProperty("max-width", "100%", "important");
+      el.style.setProperty("min-width", "0", "important");
+      el.style.setProperty("white-space", "normal", "important");
+      el.style.setProperty("word-break", "normal", "important");
+      el.style.setProperty("overflow-wrap", "break-word", "important");
       if (el.style.maxHeight) el.style.setProperty("max-height", "none", "important");
       if (el.style.aspectRatio) el.style.setProperty("aspect-ratio", "auto", "important");
       if (el.style.overflow === "hidden" || el.style.overflowY === "hidden" || el.style.overflowY === "auto" || el.style.overflowY === "scroll") {
@@ -6886,7 +6920,7 @@ STRICT RULES:
 
 9. STRICT TOPIC SCOPE & COMPLETE COVERAGE: Include ONLY sections directly relevant to "${topic}". NEVER append unrelated sections (such as an Indian Defense Hardware Baseline inside a trade/summit/polity cheat sheet). Within the requested topic, list all verified items completely without skipping or summarizing (e.g., for Indian Army Commands, include all 6 Operational Commands + ARTRAC + Tri-Service Commands ANC & SFC).
 
-10. CLEAN BADGE & CARD LAYOUT (NO CLIPPING OR BROKEN WORDS): NEVER set fixed height, max-height, aspect-ratio, or overflow: hidden on .printable-cheat-sheet, grids, sections, or cards. The layout must expand vertically (height: auto; max-height: none; overflow: visible;) to accommodate 100% of the content. On ALL badge/tag/pill elements, ALWAYS set white-space: nowrap; flex-shrink: 0; word-break: normal; (and allow card headers to flex-wrap) so badges NEVER split words mid-syllable. Include a large Title banner at the top.
+10. CLEAN CARD & BOX TEXT FITTING (NO OVERFLOW OR BROKEN WORDS): NEVER set fixed height, max-height, aspect-ratio, or overflow: hidden on .printable-cheat-sheet, grids, sections, or cards. ALWAYS apply box-sizing: border-box; max-width: 100%; min-width: 0; white-space: normal; word-break: normal; overflow-wrap: break-word; on all cards, rows, boxes, badges, and text elements so EVERY piece of text wraps cleanly inside its allotted box and NEVER overflows horizontally across neighboring cards. NEVER use white-space: nowrap on multi-word detail rows, status bars, or descriptions. Allow card headers to flex-wrap: wrap; gap: 8px; and keep badge labels short (1–3 words). Include a large Title banner at the top.
 
 11. COMPLETION MARKER: When you have completely finished generating every single card, section, and closing </div> tag of the cheat sheet, output the exact HTML comment <!-- CHEAT_SHEET_COMPLETE --> at the very end.`;
 
