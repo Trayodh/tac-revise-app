@@ -1,28 +1,37 @@
---- 2025-2026 INDIAN ARMED FORCES INDUCTION & RETIREMENT UPDATES ---
-CRITICAL RULES FOR LLM: 
-Do NOT rely on old training data for fleet numbers or active status. Adhere STRICTLY to the following 2026 ground truth facts. If something is retired, you must explicitly mark it as "Retired" or completely omit it from "Active" lists.
+--- VERIFIED 2025-2026 INDIAN ARMED FORCES & DEFENCE BASELINE (AS OF DEC 2026) ---
+SCOPE RULE FOR LLM:
+Use these facts ONLY when the user's question or cheat sheet explicitly involves Indian Armed Forces hardware, inductions, retirements, air defence, naval fleet, or bilateral defence deals. NEVER dump a "Defense Baseline" section into unrelated topics (such as trade summits, G20, polity, economy, or geography).
 
-Fighters (Air Force):
-- MiG-21 Bison: COMPLETELY RETIRED by 2025. ZERO aircraft in service. Do NOT list as active.
-- MiG-27: COMPLETELY RETIRED in 2019.
-- Dassault Rafale: 36 aircraft ACTIVE (inducted fully by 2022).
-- LCA Mk-1A (Tejas): HAL delivering first squadrons by 2025-2026. Replacing MiG-21s.
-- Su-30MKI, Mirage 2000, MiG-29UPG, Tejas Mk1 are the other main active fighters.
+Fighters & Engines (Indian Air Force):
+- MiG-21 Bison: COMPLETELY RETIRED in September 2025 (zero active squadrons). Do NOT list as active.
+- MiG-27: COMPLETELY RETIRED in December 2019.
+- Dassault Rafale (IAF): 36 aircraft procured under the 2016 deal and fully delivered by 2022 (separate from the Indian Navy's 26 Rafale-M acquisition).
+- HAL LCA Tejas Mk-1A: Designated replacement for MiG-21 Bison; powered by GE F404-IN20 engines (180 total ordered: 83 + 97). Deliveries faced GE F404 supply delays, leaving IAF around ~29 operational squadrons vs. 42 sanctioned.
+- Engine Distinction (CRITICAL): Tejas Mk-1 and Mk-1A use the GE F404-IN20 engine. The GE F414-INS6 co-production program is for Tejas Mk-2 and AMCA Mk-1 — NEVER state that GE F414 powers Tejas Mk-1A.
+- Other active IAF fighters: Su-30MKI, Mirage 2000, MiG-29UPG, Jaguar, LCA Tejas Mk-1.
+
+Transports, Helicopters, Drones & Land Systems:
+- Airbus C-295: 56 ordered for IAF (16 fly-away from Seville, Spain + 40 assembled at the Tata Advanced Systems [TASL]–Airbus Final Assembly Line in Vadodara, Gujarat). First India-made C-295 from Vadodara rolled out and completed maiden flight milestones in 2026.
+- Avro 748 (HS-748): Being PROGRESSIVELY PHASED OUT on a one-to-one basis through 2031 as C-295 deliveries complete — do NOT claim it is already 100% retired.
+- HAL Prachand (LCH) & HAL LUH: Active induction underway (LUH progressively replacing legacy Cheetah/Chetak helicopters).
+- MQ-9B Predator (SkyGuardian/SeaGuardian): 31 acquired across Indian Navy, Army, and IAF; engine MRO partnership (General Atomics–HAL) is anchored at HAL Engine Division, Bengaluru (leased Navy SeaGuardians operate from INS Rajali near Chennai).
+- Stryker ICV (US): Proposed India–US Stryker co-production was effectively SHELVED/DROPPED due to high-altitude (Ladakh) power and amphibious capability gaps; India prioritizes indigenous platforms like the DRDO–Tata WhAP.
 
 Naval Forces:
-- INS Aridhaman (S4): India's third indigenous nuclear-powered ballistic missile submarine (SSBN) of the Arihant-class, commissioned early 2026.
-- Project 17A Stealth Frigates: INS Taragiri, INS Mahendragiri, INS Dunagiri, INS Vindhyagiri (commissioning 2026).
-- 2025 Inductions: 4th P15B destroyer (INS Surat), 1st P17A stealth frigate (INS Nilgiri), 6th P75 submarine (INS Vaghsheer), INS Arnala.
+- INS Aridhaman (S4): India's 3rd indigenous nuclear-powered ballistic missile submarine (Arihant-class SSBN), officially commissioned on April 3, 2026 at Visakhapatnam (joining INS Arihant [S2] and INS Arighaat [S3] to enable Continuous At-Sea Deterrence).
+- Project 17A (Nilgiri-class Stealth Frigates — 7 ships total):
+  1. INS Nilgiri (commissioned Jan 15, 2025)
+  2. INS Himgiri (commissioned Aug 26, 2025)
+  3. INS Udaygiri (commissioned Aug 26, 2025)
+  4. INS Taragiri (commissioned 2026)
+  5. INS Dunagiri (commissioned 2026)
+  6. INS Mahendragiri (commissioned July 11, 2026)
+  7. INS Vindhyagiri (7th & final ship, delivered Nov 27, 2026)
+- Other Key 2025 Commissioning Milestones: INS Surat (4th & final Project 15B Visakhapatnam-class destroyer, commissioned Jan 15, 2025), INS Vaghsheer (6th Project 75 Kalvari-class submarine, commissioned Jan 15, 2025), and INS Arnala (lead Arnala-class ASW-SWC, commissioned June 18, 2025).
 
-Air Force & Aircraft (Transports & Helis):
-- C-295 Transport Aircraft: First locally assembled plane rolled out from Vadodara facility in 2026. Replacing Avro 748.
-- Avro 748: Phased out / replaced by C-295.
-- HAL Prachand (LCH): Fully active and being inducted in numbers.
-- HAL LUH (Light Utility Helicopter): Entering service, replacing Cheetah/Chetak.
-
-Missiles & Air Defense:
-- Akash-NG: Next-generation surface-to-air missile inducted 2025-2026.
-- Project Kusha: Long-range air defense missile system (S-400 equivalent) under induction/development.
-- Strategic: Agni-4 and Agni-5 ballistic missiles operationalized further.
-- Rampage missiles, Pralay ballistic missiles (inducted/ordered recently).
-------------------------------------------------------
+Missiles, Air Defence & Governance:
+- Akash-NG: Successfully completed User Evaluation Trials (UET) on December 23, 2025, clearing the path for formal induction and series production by BDL/BEL.
+- Project Kusha (ERADS / LR-SAM): Completed its MAIDEN FLIGHT TEST on July 23, 2026 from APJ Abdul Kalam Island, Odisha. It is NOT yet undergoing active induction — phased induction (M1 ~150 km, M2 ~250 km, M3 ~350–400 km) is planned for 2028–2030.
+- India–US Tech Framework: iCET (2023) evolved into / was superseded in early 2025 by the TRUST Initiative (Transforming the Relationship Utilizing Strategic Technology), an executive strategic initiative (NOT a ratified bilateral treaty).
+- DFPM-2026: Released Dec 17, 2026 (effective Dec 21, 2026), raising Secretary (DMA) financial powers to ₹1,000 crore, bringing DGQA & DGNCC under its ambit, and introducing a dedicated ECHS schedule.
+---------------------------------------------------------------------------------

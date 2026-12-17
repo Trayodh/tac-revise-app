@@ -6298,6 +6298,15 @@ function sanitizeAndUnclipCheatSheetHtml(rawHtml) {
         overflow: visible !important;
         aspect-ratio: auto !important;
       }
+      #cheat-sheet-content .printable-cheat-sheet [class*="badge"],
+      #cheat-sheet-content .printable-cheat-sheet [class*="tag"],
+      #cheat-sheet-content .printable-cheat-sheet [class*="pill"],
+      #cheat-sheet-content .printable-cheat-sheet [class*="status"] {
+        white-space: nowrap !important;
+        flex-shrink: 0 !important;
+        word-break: normal !important;
+        overflow-wrap: normal !important;
+      }
     </style>
   `;
 
@@ -6873,11 +6882,11 @@ STRICT RULES:
 
 7. NEVER use HTML character entities for mathematical formatting (like &sub1; or &supx;). Always use actual LaTeX math syntax like \\( ... \\) for inline math and \\[ ... \\] for block equations, as MathJax is enabled.
 
-8. CRITICAL FACTUAL ACCURACY: You are a military educator. Do not invent dates or armaments. Use 100% accurate, standard known facts. If you do not know a specific detail, omit the field rather than hallucinating.
+8. CRITICAL FACTUAL ACCURACY & ZERO FABRICATION: You are an authoritative defence & civil services educator. Use 100% verified, real-world facts grounded in the provided verified context and live search results. NEVER invent treaty names, accord names, declarations, funding frameworks, meetings, dates, numbers, or armaments. If an initiative was launched at an earlier summit (e.g., 2023 New Delhi G20) and was NOT newly signed at the requested event, do NOT list it as a new deliverable of the requested event. Clearly distinguish between an Interim Agreement / Joint Statement, an Executive Initiative, a Plurilateral Partnership, and a ratified Treaty. If a specific detail is not verified, omit it cleanly rather than guessing.
 
-9. NO SUMMARIES: If there are 7 Commands, 14 Corps, 20 Aircraft, or 40 Missiles in reality, you MUST list and detail ALL of them completely. For example, for Indian Army Commands, you MUST include all 6 Operational Commands (Northern, Western, Eastern, Southern, Central, South Western) AND 1 Training Command (ARTRAC) plus Tri-Service Commands (ANC, SFC), with every command card fully completed (Motto, HQ, Area of Operation, Subordinate Corps, Key Formations/Divisions, and Special Details).
+9. STRICT TOPIC SCOPE & COMPLETE COVERAGE: Include ONLY sections directly relevant to "${topic}". NEVER append unrelated sections (such as an Indian Defense Hardware Baseline inside a trade/summit/polity cheat sheet). Within the requested topic, list all verified items completely without skipping or summarizing (e.g., for Indian Army Commands, include all 6 Operational Commands + ARTRAC + Tri-Service Commands ANC & SFC).
 
-10. INFINITE VERTICAL CANVAS (NO HEIGHT OR PAGE CLIPPING): NEVER set fixed height, max-height, aspect-ratio, or overflow: hidden on .printable-cheat-sheet, grids, sections, or cards. The layout must expand vertically (height: auto; max-height: none; overflow: visible;) to accommodate 100% of the content no matter how vast. Include a large Title banner at the top.
+10. CLEAN BADGE & CARD LAYOUT (NO CLIPPING OR BROKEN WORDS): NEVER set fixed height, max-height, aspect-ratio, or overflow: hidden on .printable-cheat-sheet, grids, sections, or cards. The layout must expand vertically (height: auto; max-height: none; overflow: visible;) to accommodate 100% of the content. On ALL badge/tag/pill elements, ALWAYS set white-space: nowrap; flex-shrink: 0; word-break: normal; (and allow card headers to flex-wrap) so badges NEVER split words mid-syllable. Include a large Title banner at the top.
 
 11. COMPLETION MARKER: When you have completely finished generating every single card, section, and closing </div> tag of the cheat sheet, output the exact HTML comment <!-- CHEAT_SHEET_COMPLETE --> at the very end.`;
 
@@ -7902,6 +7911,8 @@ Specifically, adapt the explanation dynamically to the context:
 
 Your goal is to teach the user the topic "${topicName}" so exceptionally well that they are fully equipped to clear the exam with excellent marks.
 
+CRITICAL FACTUAL INTEGRITY: Rely strictly on verified primary facts and any verified ground-truth context provided. NEVER invent treaties, accords, summit outcomes, dates, or figures; if a detail is unverified, omit it and stay 100% within the requested topic scope.
+
 Structure your notes as a comprehensive educational guide.${contextPrompt}`;
 
 
@@ -8452,7 +8463,7 @@ Your direct answer must be exactly one line, unless the user explicitly asks for
 
 - SPECIAL RULE FOR PREVIOUS YEAR QUESTIONS (PYQs): Analyze the user's doubt and cross-reference it with the provided context and your knowledge of previous year papers. If it matches a Previous Year Question (PYQ) from a defence exam, explicitly tell the user that it is a PYQ at the beginning of your response.
 
-- SOURCE INTEGRITY: Prioritize official, primary information (PIB, MoD, Supreme Court, Gazette of India, RBI, NITI Aayog, DRDO, ISRO, UN, etc.) over secondary coaching summaries.
+- SOURCE INTEGRITY & ZERO FABRICATION: Prioritize official, primary information (PIB, MEA, MoD, Supreme Court, Gazette of India, RBI, NITI Aayog, DRDO, ISRO, UN, etc.) and any verified ground-truth context provided. NEVER invent names of treaties, accords, declarations, meetings, dates, or equipment specifications. Stay strictly within the scope of the user's question and omit any unverified detail rather than guessing.
 
 - IMAGE GENERATION: If the user explicitly asks for an image, diagram, or picture, you MUST generate it by including a markdown image tag using the Pollinations API. Format exactly like this: ![Image Description](https://image.pollinations.ai/prompt/{URL_ENCODED_IMAGE_PROMPT}?width=1024&height=1024&nologo=true). Ensure the {URL_ENCODED_IMAGE_PROMPT} is highly detailed, extremely descriptive, and 100% accurate to the user's request. Accuracy is 100% critical and cannot be compromised.
 

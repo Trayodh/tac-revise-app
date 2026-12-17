@@ -18,7 +18,7 @@ const PRESET_SUGGESTIONS = [
 function renderAiConsoleSuggestions() {
   const container = document.getElementById("ai-suggestion-container");
   container.innerHTML = "";
-  
+
   PRESET_SUGGESTIONS.forEach(s => {
     const chip = document.createElement("div");
     chip.className = "suggestion-chip";
@@ -83,14 +83,14 @@ async function triggerAiQuestionGeneration(templateKey, customQueryText = "") {
   const area = document.getElementById("ai-result-area");
   area.style.display = "block";
   area.className = "ai-response-area loading";
-  
+
   const topicName = customQueryText || (templateKey && AI_TOPIC_TEMPLATES[templateKey] ? AI_TOPIC_TEMPLATES[templateKey].topic : "Tactical Topic");
-  
+
   let syllabusContext = "";
   if (templateKey && window.OFFICIAL_SYLLABUS_DATA && window.OFFICIAL_SYLLABUS_DATA[templateKey]) {
     syllabusContext = `\n\nOfficial syllabus context: ${window.OFFICIAL_SYLLABUS_DATA[templateKey]}`;
   }
-  
+
   let pyqContext = "";
   if (templateKey && window.PYQ_TRENDS_DATA && window.PYQ_TRENDS_DATA[templateKey]) {
     pyqContext = `\n\nActual Questions, numerical patterns, and conceptual trends from the last 7 years (2020-2026) of UPSC/AFCAT exams on this topic: ${window.PYQ_TRENDS_DATA[templateKey]}`;
@@ -153,7 +153,7 @@ Do not output any surrounding markdown formatting (no \`\`\`json, no \`\`\`), do
           if (text.startsWith('```json')) text = text.substring(7);
           if (text.startsWith('```')) text = text.substring(3);
           if (text.endsWith('```')) text = text.substring(0, text.length - 3);
-          
+
           generatedData = JSON.parse(text.trim());
           success = true;
           break;
@@ -165,7 +165,7 @@ Do not output any surrounding markdown formatting (no \`\`\`json, no \`\`\`), do
   }
 
   area.className = "ai-response-area";
-  
+
   if (!success || !generatedData || !generatedData.questions || generatedData.questions.length < 10) {
     console.warn("API question generation failed or incomplete, using fallback...");
     if (templateKey && AI_TOPIC_TEMPLATES[templateKey]) {
@@ -199,15 +199,15 @@ Do not output any surrounding markdown formatting (no \`\`\`json, no \`\`\`), do
       Generated <strong>${generatedData.questions.length} twisted revision questions</strong> with detailed step-by-step solutions below.
     </p>
   `;
-  
+
   generatedData.questions.forEach((q, qIdx) => {
     html += `
       <div class="panel" style="margin-bottom:20px; background-color:rgba(0,0,0,0.15);" id="ai-q-${qIdx}">
-        <div style="font-size:0.8rem; font-family:var(--font-mono); color:var(--text-muted); margin-bottom:8px;">Generated Question ${qIdx+1}</div>
+        <div style="font-size:0.8rem; font-family:var(--font-mono); color:var(--text-muted); margin-bottom:8px;">Generated Question ${qIdx + 1}</div>
         <p style="font-weight:600; margin-bottom:16px; font-size:0.95rem;">${q.question}</p>
         <div style="display:flex; flex-direction:column; gap:8px;">
     `;
-    
+
     q.options.forEach((opt, optIdx) => {
       html += `
         <button class="action-btn" onclick="checkAiConsoleQuestion(${qIdx}, ${optIdx}, ${q.correct}, this)" style="text-align:left; width:100%; justify-content:flex-start;">
@@ -215,7 +215,7 @@ Do not output any surrounding markdown formatting (no \`\`\`json, no \`\`\`), do
         </button>
       `;
     });
-    
+
     html += `
         </div>
         <div class="solution-explanation" id="ai-explain-${qIdx}" style="display:none; margin-top:14px;">
@@ -225,7 +225,7 @@ Do not output any surrounding markdown formatting (no \`\`\`json, no \`\`\`), do
       </div>
     `;
   });
-  
+
   area.innerHTML = html;
 }
 
@@ -247,7 +247,7 @@ async function triggerAiSolveDoubt(templateKey, customQueryText = "", contextTex
       <p style="font-size:0.9rem; color:#cbd5e1; margin-top:12px;"> AI is generating explanation...</p>
     </div>
   `;
-   let imagePart = null;
+  let imagePart = null;
   const fileInput = document.getElementById("ai-doubt-image-input");
   if (fileInput && fileInput.files && fileInput.files[0]) {
     const file = fileInput.files[0];
@@ -278,7 +278,7 @@ async function triggerAiSolveDoubt(templateKey, customQueryText = "", contextTex
   if (templateKey && window.OFFICIAL_SYLLABUS_DATA && window.OFFICIAL_SYLLABUS_DATA[templateKey]) {
     syllabusText = `\n\nEnsure you cover the official UPSC/AFCAT syllabus requirements: ${window.OFFICIAL_SYLLABUS_DATA[templateKey]}`;
   }
-  
+
   let pyqText = "";
   if (templateKey && window.PYQ_TRENDS_DATA && window.PYQ_TRENDS_DATA[templateKey]) {
     pyqText = `\n\nTake note of the following actual questions and trends from the last 7 years (2020-2026) of UPSC/AFCAT exams on this topic, and ensure they are addressed in the explanation: ${window.PYQ_TRENDS_DATA[templateKey]}`;
@@ -297,6 +297,7 @@ Specifically, adapt the explanation dynamically to the context:
 
   let prompt = `You are Guru Dronacharya, the legendary ancient tutor and guide, acting as the AI tutor for Indian Defence Examinations (NDA, CDS, AFCAT) and civil services exams. Speak with authority, deep wisdom, and encouraging pedagogical guidance.
 Your goal is to teach the user the topic "${topicName}" so exceptionally well that they are fully equipped to clear the exam with excellent marks.
+CRITICAL FACTUAL INTEGRITY: Rely strictly on verified primary facts and any verified ground-truth context provided. NEVER invent treaties, accords, summit outcomes, dates, or figures; if a detail is unverified, omit it and stay 100% within the requested topic scope.
 Structure your notes as a comprehensive educational guide.${contextPrompt}`;
 
   if (imagePart) {
@@ -383,12 +384,12 @@ Use bold headings, structured layout, and do NOT use any emojis, icons, or picto
 function checkAiConsoleQuestion(qIdx, selectedIdx, correctIdx, btnElement) {
   const container = document.getElementById(`ai-q-${qIdx}`);
   const explanationDiv = document.getElementById(`ai-explain-${qIdx}`);
-  
+
   container.querySelectorAll("button").forEach(btn => {
     btn.disabled = true;
     btn.style.opacity = "0.7";
   });
-  
+
   if (selectedIdx === correctIdx) {
     btnElement.style.borderColor = "var(--accent)";
     btnElement.style.backgroundColor = "rgba(34, 197, 94, 0.1)";
@@ -397,14 +398,14 @@ function checkAiConsoleQuestion(qIdx, selectedIdx, correctIdx, btnElement) {
     btnElement.style.borderColor = "var(--danger)";
     btnElement.style.backgroundColor = "rgba(239, 68, 68, 0.1)";
     btnElement.style.color = "var(--danger)";
-    
+
     const correctBtn = container.querySelectorAll("button")[correctIdx];
     if (correctBtn) {
       correctBtn.style.borderColor = "var(--accent)";
       correctBtn.style.color = "var(--accent)";
     }
   }
-  
+
   explanationDiv.style.display = "block";
 }
 
@@ -412,13 +413,13 @@ function checkAiConsoleQuestion(qIdx, selectedIdx, correctIdx, btnElement) {
 // TELL ME MORE AI FEATURE
 // ==========================================
 
-window.startTellMeMoreAI = async function(contextData) {
-    const area = document.getElementById("ai-result-area");
-    area.style.display = "block";
-    area.className = "ai-response-area loading";
-    
-    // Add Back Button and Header
-    const headerHtml = `
+window.startTellMeMoreAI = async function (contextData) {
+  const area = document.getElementById("ai-result-area");
+  area.style.display = "block";
+  area.className = "ai-response-area loading";
+
+  // Add Back Button and Header
+  const headerHtml = `
       <div style="margin-bottom: 20px;">
         <button onclick="handleTellMeMoreBack()" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); color: var(--text-primary); padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; font-family: var(--font-mono); margin-bottom: 15px; transition: background 0.2s;">
           &larr; Back to Reading
@@ -431,15 +432,15 @@ window.startTellMeMoreAI = async function(contextData) {
         </div>
       </div>
     `;
-    
-    area.innerHTML = headerHtml + `
+
+  area.innerHTML = headerHtml + `
       <div class="panel">
         <h3 style="font-family:var(--font-logo); color: var(--accent);"> AI Explanation: Tell Me More</h3>
         <p style="font-size:0.9rem; color:var(--text-muted); margin-top:12px;"> AI is analyzing context and generating deep explanation...</p>
       </div>
     `;
 
-    const prompt = `Explain the following study material in detail.
+  const prompt = `Explain the following study material in detail.
 Selected Text:
 "${contextData.selectedText}"
 
@@ -472,43 +473,43 @@ Your explanation should include:
 
 If the selected text is incomplete or ambiguous, use the surrounding context to infer the intended meaning rather than explaining it in isolation. Make sure to wrap keywords in double square brackets like [[Keyword]] for recursive learning.`;
 
-    const modelsToTry = ["gemini-3-flash-preview", "gemini-2.5-flash", "gemini-3.1-flash-lite", "gemini-2.0-flash", "gemini-1.5-flash"];
-    let replyText = "";
-    let success = false;
-  
-    for (const model of modelsToTry) {
-      try {
-        const response = await fetch('/api/gemini', {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ model: model, contents: [{ parts: [{text: prompt}] }] })
-        });
-        if (response.ok) {
-          const resData = await response.json();
-          if (resData.candidates && resData.candidates[0] && resData.candidates[0].content && resData.candidates[0].content.parts[0]) {
-            replyText = resData.candidates[0].content.parts[0].text;
-            success = true;
-            break;
-          }
+  const modelsToTry = ["gemini-3-flash-preview", "gemini-2.5-flash", "gemini-3.1-flash-lite", "gemini-2.0-flash", "gemini-1.5-flash"];
+  let replyText = "";
+  let success = false;
+
+  for (const model of modelsToTry) {
+    try {
+      const response = await fetch('/api/gemini', {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ model: model, contents: [{ parts: [{ text: prompt }] }] })
+      });
+      if (response.ok) {
+        const resData = await response.json();
+        if (resData.candidates && resData.candidates[0] && resData.candidates[0].content && resData.candidates[0].content.parts[0]) {
+          replyText = resData.candidates[0].content.parts[0].text;
+          success = true;
+          break;
         }
-      } catch (err) {
-        console.error("Gemini API error:", err);
       }
+    } catch (err) {
+      console.error("Gemini API error:", err);
     }
+  }
 
-    area.className = "ai-response-area";
-    
-    if (success) {
-      let formattedText = replyText
-        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
-        .replace(/\*(.*?)\*/g, '<em>$1</em>')
-        .replace(/`([^`\n]+)`/g, '<code style="background-color:rgba(255,255,255,0.05); padding:2px 4px; border-radius:4px;">$1</code>')
-        .replace(/^#{1,3} (.+)$/gm, '<h4 style="color: var(--accent); margin:16px 0 8px;">$1</h4>')
-        .replace(/\n/g, '<br/>');
+  area.className = "ai-response-area";
 
-      const toolbarHtml = getAiActionToolbarHtml();
+  if (success) {
+    let formattedText = replyText
+      .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+      .replace(/\*(.*?)\*/g, '<em>$1</em>')
+      .replace(/`([^`\n]+)`/g, '<code style="background-color:rgba(255,255,255,0.05); padding:2px 4px; border-radius:4px;">$1</code>')
+      .replace(/^#{1,3} (.+)$/gm, '<h4 style="color: var(--accent); margin:16px 0 8px;">$1</h4>')
+      .replace(/\n/g, '<br/>');
 
-      area.innerHTML = headerHtml + `
+    const toolbarHtml = getAiActionToolbarHtml();
+
+    area.innerHTML = headerHtml + `
         <div class="panel" style="margin-bottom:20px;" id="ai-explanation-content">
           <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border); padding-bottom:12px; margin-bottom:20px;">
             <h3 style="font-family:var(--font-logo); color: var(--accent);"> AI Explanation</h3>
@@ -518,37 +519,37 @@ If the selected text is incomplete or ambiguous, use the surrounding context to 
           ${toolbarHtml}
         </div>
       `;
-      
-      // Store raw text for TTS and Copy
-      area.dataset.rawResponse = replyText;
-      area.dataset.contextDataStr = JSON.stringify(contextData);
 
-      if (window.MathJax && typeof window.MathJax.typeset === 'function') {
-        window.MathJax.typeset();
-      }
-    } else {
-      area.innerHTML = headerHtml + `
+    // Store raw text for TTS and Copy
+    area.dataset.rawResponse = replyText;
+    area.dataset.contextDataStr = JSON.stringify(contextData);
+
+    if (window.MathJax && typeof window.MathJax.typeset === 'function') {
+      window.MathJax.typeset();
+    }
+  } else {
+    area.innerHTML = headerHtml + `
         <div class="panel" style="border:1px solid #ef4444; background:rgba(239, 68, 68, 0.1);">
           <h3 style="color:#ef4444;">Generation Failed</h3>
           <p>Please try again later. The AI service may be temporarily unavailable.</p>
         </div>
       `;
-    }
+  }
 };
 
-window.handleTellMeMoreBack = function() {
-    const lastState = window.tellMeMoreHistoryStack.pop();
-    if (lastState) {
-        switchScreen(lastState.screen);
-        setTimeout(() => {
-            window.scrollTo({ top: lastState.scrollY, behavior: 'smooth' });
-        }, 50);
-    } else {
-        switchScreen('notes');
-    }
+window.handleTellMeMoreBack = function () {
+  const lastState = window.tellMeMoreHistoryStack.pop();
+  if (lastState) {
+    switchScreen(lastState.screen);
+    setTimeout(() => {
+      window.scrollTo({ top: lastState.scrollY, behavior: 'smooth' });
+    }, 50);
+  } else {
+    switchScreen('notes');
+  }
 };
 
-window.getAiActionToolbarHtml = function() {
+window.getAiActionToolbarHtml = function () {
   return `
     <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 25px; padding-top: 15px; border-top: 1px dashed rgba(255,255,255,0.1);">
       <button onclick="aiActionCopy()" class="exam-btn" style="padding: 6px 12px; font-size: 0.8rem; flex-grow: 1;">📋 Copy</button>
@@ -561,14 +562,14 @@ window.getAiActionToolbarHtml = function() {
   `;
 };
 
-window.aiActionCopy = function() {
+window.aiActionCopy = function () {
   const area = document.getElementById("ai-result-area");
   if (area && area.dataset.rawResponse) {
     navigator.clipboard.writeText(area.dataset.rawResponse).then(() => alert('Copied to clipboard!'));
   }
 };
 
-window.aiActionTTS = function() {
+window.aiActionTTS = function () {
   const area = document.getElementById("ai-result-area");
   if (area && area.dataset.rawResponse) {
     if (window.speechSynthesis.speaking) {
@@ -580,7 +581,7 @@ window.aiActionTTS = function() {
   }
 };
 
-window.aiActionSave = function() {
+window.aiActionSave = function () {
   const area = document.getElementById("ai-result-area");
   if (area && area.dataset.rawResponse) {
     let saved = JSON.parse(localStorage.getItem('saved_explanations') || '[]');
@@ -594,7 +595,7 @@ window.aiActionSave = function() {
   }
 };
 
-window.aiActionShare = function() {
+window.aiActionShare = function () {
   const area = document.getElementById("ai-result-area");
   if (area && area.dataset.rawResponse && navigator.share) {
     navigator.share({
@@ -606,17 +607,17 @@ window.aiActionShare = function() {
   }
 };
 
-window.aiActionPDF = function() {
+window.aiActionPDF = function () {
   window.print(); // Simple PDF export via print dialog
 };
 
-window.aiActionRegenerate = function() {
+window.aiActionRegenerate = function () {
   const area = document.getElementById("ai-result-area");
   if (area && area.dataset.contextDataStr) {
     try {
       const data = JSON.parse(area.dataset.contextDataStr);
       window.startTellMeMoreAI(data);
-    } catch(e) {}
+    } catch (e) { }
   }
 };
-
+

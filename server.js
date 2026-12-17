@@ -17,11 +17,12 @@ const runCurrentAffairsEngine = require('./current_affairs_engine');
 const runMilitaryExercisesEngine = require('./military_exercises_engine');
 const { generateAIContent } = require('./ai_provider_proxy');
 const { searchRAG } = require('./rag_retriever');
+const { buildVerifiedGroundingContext } = require('./dronacharya_grounding');
 
 // Cache for daily news to prevent repeated API calls
 let dailyNewsCache = { date: null, data: null };
 let dailyMilitaryExercisesCache = { date: null, data: null };
-global.DOMMatrix = class {};
+global.DOMMatrix = class { };
 const pdfParse = require('pdf-parse');
 
 // Basic in-memory rate limiter (15 requests per minute per IP)
@@ -32,19 +33,19 @@ const MAX_REQUESTS_PER_WINDOW = 200;
 
 // UPSC topic categories aligned with UPSC Civil Services / NDA / CDS syllabus
 const UPSC_TOPIC_CATEGORIES = [
-  { name: 'Polity & Governance',      color: '#4f46e5', queries: ['India parliament', 'supreme court India', 'constitutional amendment India', 'government policy India', 'India election commission', 'India law ministry'] },
-  { name: 'Economy & Finance',        color: '#0891b2', queries: ['RBI India economy', 'India GDP budget', 'GST India', 'stock market India finance', 'India inflation CPI', 'India exports imports trade balance'] },
-  { name: 'Defence & Security',       color: '#dc2626', queries: ['Indian army navy air force', 'defence ministry India', 'military exercise India', 'India nuclear missile', 'India border security', 'India defence procurement'] },
-  { name: 'Military Appointments',    color: '#b45309', queries: ['India army chief appointment', 'COAS CNS CAS India appointed', 'Indian military general admiral marshal appointed', 'India defence secretary chairman chiefs staff'] },
-  { name: 'International Relations',  color: '#7c3aed', queries: ['India foreign policy', 'India bilateral agreement', 'India United Nations', 'India diplomacy', 'India ASEAN SAARC', 'India G20 SCO BRICS'] },
-  { name: 'Environment & Ecology',    color: '#059669', queries: ['climate change India', 'environment pollution India', 'wildlife India', 'India forest conservation', 'India biodiversity COP', 'India renewable energy solar wind'] },
-  { name: 'Science & Technology',     color: '#d97706', queries: ['ISRO space India', 'India technology innovation', 'India AI research', 'India nuclear energy', 'India semiconductor chip', 'India quantum computing'] },
-  { name: 'Social Issues',            color: '#db2777', queries: ['India education scheme', 'India health scheme', 'India poverty scheme', 'India women empowerment', 'India tribal welfare', 'India Ayushman Bharat'] },
-  { name: 'History & Culture',        color: '#92400e', queries: ['India heritage UNESCO', 'India cultural festival', 'India archaeology history', 'India art award', 'India yoga classical arts', 'India museum ancient site'] },
-  { name: 'Geography & Disasters',    color: '#0369a1', queries: ['India disaster cyclone flood', 'India earthquake geography', 'India river dam project', 'India agriculture crop', 'India NDMA disaster management', 'India monsoon drought'] },
-  { name: 'Awards & Appointments',    color: '#6d28d9', queries: ['India appointment minister CEO', 'India award prize', 'India Padma Bharat Ratna', 'India Nobel prize winner'] },
-  { name: 'Sports',                   color: '#0d9488', queries: ['India cricket hockey Olympics', 'India sports championship medal', 'India FIFA athletics', 'India chess tennis badminton'] },
-  { name: 'Important Days & Themes',  color: '#ec4899', queries: ['India important day theme', 'national international day observed', 'India day celebrated theme'] },
+  { name: 'Polity & Governance', color: '#4f46e5', queries: ['India parliament', 'supreme court India', 'constitutional amendment India', 'government policy India', 'India election commission', 'India law ministry'] },
+  { name: 'Economy & Finance', color: '#0891b2', queries: ['RBI India economy', 'India GDP budget', 'GST India', 'stock market India finance', 'India inflation CPI', 'India exports imports trade balance'] },
+  { name: 'Defence & Security', color: '#dc2626', queries: ['Indian army navy air force', 'defence ministry India', 'military exercise India', 'India nuclear missile', 'India border security', 'India defence procurement'] },
+  { name: 'Military Appointments', color: '#b45309', queries: ['India army chief appointment', 'COAS CNS CAS India appointed', 'Indian military general admiral marshal appointed', 'India defence secretary chairman chiefs staff'] },
+  { name: 'International Relations', color: '#7c3aed', queries: ['India foreign policy', 'India bilateral agreement', 'India United Nations', 'India diplomacy', 'India ASEAN SAARC', 'India G20 SCO BRICS'] },
+  { name: 'Environment & Ecology', color: '#059669', queries: ['climate change India', 'environment pollution India', 'wildlife India', 'India forest conservation', 'India biodiversity COP', 'India renewable energy solar wind'] },
+  { name: 'Science & Technology', color: '#d97706', queries: ['ISRO space India', 'India technology innovation', 'India AI research', 'India nuclear energy', 'India semiconductor chip', 'India quantum computing'] },
+  { name: 'Social Issues', color: '#db2777', queries: ['India education scheme', 'India health scheme', 'India poverty scheme', 'India women empowerment', 'India tribal welfare', 'India Ayushman Bharat'] },
+  { name: 'History & Culture', color: '#92400e', queries: ['India heritage UNESCO', 'India cultural festival', 'India archaeology history', 'India art award', 'India yoga classical arts', 'India museum ancient site'] },
+  { name: 'Geography & Disasters', color: '#0369a1', queries: ['India disaster cyclone flood', 'India earthquake geography', 'India river dam project', 'India agriculture crop', 'India NDMA disaster management', 'India monsoon drought'] },
+  { name: 'Awards & Appointments', color: '#6d28d9', queries: ['India appointment minister CEO', 'India award prize', 'India Padma Bharat Ratna', 'India Nobel prize winner'] },
+  { name: 'Sports', color: '#0d9488', queries: ['India cricket hockey Olympics', 'India sports championship medal', 'India FIFA athletics', 'India chess tennis badminton'] },
+  { name: 'Important Days & Themes', color: '#ec4899', queries: ['India important day theme', 'national international day observed', 'India day celebrated theme'] },
 ];
 
 // PIB Ministry RSS feeds — covers most UPSC-relevant ministries
@@ -94,18 +95,18 @@ async function fetchRssFeed(url) {
     let match;
     while ((match = itemRegex.exec(xml)) !== null && items.length < 6) {
       const c = match[1];
-      const titleM  = c.match(/<title>([\s\S]*?)<\/title>/);
-      const descM   = c.match(/<description>([\s\S]*?)<\/description>/) || c.match(/<summary>([\s\S]*?)<\/summary>/);
-      const dateM   = c.match(/<pubDate>([\s\S]*?)<\/pubDate>/);
-      const linkM   = c.match(/<link>([\s\S]*?)<\/link>/) || c.match(/<link\s[^>]*href="([^"]+)"/) ;
-      let title = titleM ? titleM[1].replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1').replace(/<[^>]*>/g,'').trim() : '';
-      let desc  = descM  ? descM[1].replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1').replace(/<[^>]*>/g,'').substring(0,500).trim() : '';
+      const titleM = c.match(/<title>([\s\S]*?)<\/title>/);
+      const descM = c.match(/<description>([\s\S]*?)<\/description>/) || c.match(/<summary>([\s\S]*?)<\/summary>/);
+      const dateM = c.match(/<pubDate>([\s\S]*?)<\/pubDate>/);
+      const linkM = c.match(/<link>([\s\S]*?)<\/link>/) || c.match(/<link\s[^>]*href="([^"]+)"/);
+      let title = titleM ? titleM[1].replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]*>/g, '').trim() : '';
+      let desc = descM ? descM[1].replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]*>/g, '').substring(0, 500).trim() : '';
       let pubDate = dateM ? dateM[1].trim() : '';
-      let link  = linkM ? (linkM[2]||linkM[1]).trim() : '';
+      let link = linkM ? (linkM[2] || linkM[1]).trim() : '';
       if (title && title.length > 10) items.push({ title, description: desc, pubDate, link });
     }
     return items;
-  } catch(_) { return []; }
+  } catch (_) { return []; }
 }
 
 async function fetchAllNewsItems() {
@@ -165,7 +166,7 @@ async function autoUpdateCurrentAffairs() {
   try {
     console.log(`[AUTO-UPDATE] Starting daily current affairs update for ${today} using Gemini 2.5 Engine...`);
     const generatedCards = await runCurrentAffairsEngine();
-    
+
     if (generatedCards) {
       dailyNewsCache = { date: today, data: generatedCards };
       return generatedCards;
@@ -184,7 +185,7 @@ async function autoUpdateMilitaryExercises() {
   try {
     console.log(`[AUTO-UPDATE] Starting daily military exercises update for ${today} using Gemini 2.5 Engine...`);
     const generatedCards = await runMilitaryExercisesEngine();
-    
+
     if (generatedCards) {
       dailyMilitaryExercisesCache = { date: today, data: generatedCards };
       return generatedCards;
@@ -239,7 +240,7 @@ const requestHandler = async (req, res) => {
   // API Route: Comprehensive Daily Current Affairs (PIB + Google News, all UPSC topics)
   if (req.url === '/api/daily-current-affairs' && req.method === 'GET') {
     const today = new Date().toISOString().split('T')[0];
-    
+
     if (dailyNewsCache.date === today && dailyNewsCache.data) {
       console.log(`[PROXY] Serving Daily Current Affairs from cache for ${today}`);
       res.writeHead(200, { 'Content-Type': 'application/json' });
@@ -272,21 +273,21 @@ const requestHandler = async (req, res) => {
         if (!Array.isArray(parsedJson) || parsedJson.length === 0) global.__caLastFailAt = Date.now();
         res.writeHead(200, { 'Content-Type': 'application/json' });
         res.end(JSON.stringify(parsedJson || []));
-      } catch(err) {
+      } catch (err) {
         console.error('[PROXY] Error in daily-current-affairs:', err.message || err);
         if (String(err && err.message) !== 'CA engine timeout') global.__caLastFailAt = Date.now();
         res.writeHead(200, { 'Content-Type': 'application/json' });
         res.end(JSON.stringify(dailyNewsCache.data || []));
       }
     })();
-    
+
     return;
   }
 
   // === NEW ENDPOINT: /api/daily-military-exercises ===
   if (req.method === 'GET' && req.url === '/api/daily-military-exercises') {
     const today = new Date().toISOString().split('T')[0];
-    
+
     if (dailyMilitaryExercisesCache.date === today && dailyMilitaryExercisesCache.data) {
       console.log(`[PROXY] Serving Daily Military Exercises from cache for ${today}`);
       res.writeHead(200, { 'Content-Type': 'application/json' });
@@ -305,7 +306,7 @@ const requestHandler = async (req, res) => {
         const parsedJson = await autoUpdateMilitaryExercises();
         res.writeHead(200, { 'Content-Type': 'application/json' });
         res.end(JSON.stringify(parsedJson));
-      } catch(err) {
+      } catch (err) {
         console.error('[PROXY] Error in daily-military-exercises:', err);
         if (dailyMilitaryExercisesCache.data) {
           console.log('[PROXY] Serving stale cached data due to error.');
@@ -317,7 +318,7 @@ const requestHandler = async (req, res) => {
         }
       }
     })();
-    
+
     return;
   }
 
@@ -330,11 +331,11 @@ const requestHandler = async (req, res) => {
       try {
         const payload = JSON.parse(body);
         const { task, context } = payload;
-        
+
         const GROQ_API_KEY = process.env.GROQ_API_KEY || '';
         const CEREBRAS_API_KEY = process.env.CEREBRAS_API_KEY || '';
         const GEMINI_API_KEY = getGeminiKey();
-        
+
         const systemPrompt = `
 # AI Router System Prompt
 
@@ -440,25 +441,25 @@ For database storage steps, use provider "Supabase" and provide a "key" and "dat
             }
           })
         });
-        
+
         let planData = await planRes.json();
         let planText = planData.candidates?.[0]?.content?.parts?.[0]?.text || '{}';
         let plan = JSON.parse(planText).plan;
-        
+
         console.log("[ORCHESTRATOR] Generated Plan:", plan);
-        
+
         // 2. Execute the plan sequentially
         let accumulatedContext = context || "";
         let finalResult = "";
-        
+
         const SUPABASE_URL = process.env.SUPABASE_URL || 'https://usjzsdvsasjtsyzrvivx.supabase.co';
         const SUPABASE_KEY = process.env.SUPABASE_SERVICE_KEY || process.env.SUPABASE_ANON_KEY || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVzanpzZHZzYXNqdHN5enJ2aXZ4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzkyNTUxMzksImV4cCI6MjA5NDgzMTEzOX0.8wLng1SDAhFPGvk5PQRu8XCqEWClpNPqHgEGpAx1vjk';
-        
+
         for (const step of plan) {
           console.log(`[ORCHESTRATOR] Executing step ${step.step}: ${step.provider} - ${step.action}`);
-          
+
           let stepPrompt = `TASK OBJECTIVE: ${step.action}\n\nACCUMULATED CONTEXT SO FAR:\n${accumulatedContext}`;
-          
+
           if (step.provider === 'Gemini') {
             let res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`, {
               method: 'POST',
@@ -471,7 +472,7 @@ For database storage steps, use provider "Supabase" and provide a "key" and "dat
             let output = data.candidates?.[0]?.content?.parts?.[0]?.text || '';
             accumulatedContext += "\n\n--- Output from Gemini ---\n" + output;
             finalResult = output;
-            
+
           } else if (step.provider === 'Cerebras') {
             let res = await fetch('https://api.cerebras.ai/v1/chat/completions', {
               method: 'POST',
@@ -485,7 +486,7 @@ For database storage steps, use provider "Supabase" and provide a "key" and "dat
             let output = data.choices?.[0]?.message?.content || '';
             accumulatedContext += "\n\n--- Output from Cerebras ---\n" + output;
             finalResult = output;
-            
+
           } else if (step.provider === 'Groq') {
             // Groq has been deprecated; routing to Gemini instead.
             let res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`, {
@@ -499,32 +500,32 @@ For database storage steps, use provider "Supabase" and provide a "key" and "dat
             let output = data.candidates?.[0]?.content?.parts?.[0]?.text || '';
             accumulatedContext += "\n\n--- Output from Gemini (formerly Groq) ---\n" + output;
             finalResult = output;
-            
+
           } else if (step.provider === 'Supabase') {
-             // Store into Supabase dynamically
-             console.log("[ORCHESTRATOR] Storing intermediate artifact to Supabase...");
-             // A simple generic 'artifacts' table insert for intermediate storage
-             let res = await fetch(`${SUPABASE_URL}/rest/v1/artifacts`, {
-               method: 'POST',
-               headers: {
-                 'Content-Type': 'application/json',
-                 'apikey': SUPABASE_KEY,
-                 'Authorization': `Bearer ${SUPABASE_KEY}`
-               },
-               body: JSON.stringify({
-                 action_desc: step.action,
-                 content: finalResult
-               })
-             });
-             if(!res.ok) console.error("[ORCHESTRATOR] Supabase store failed", await res.text());
-             accumulatedContext += "\n\n--- Output stored in Database ---\n";
+            // Store into Supabase dynamically
+            console.log("[ORCHESTRATOR] Storing intermediate artifact to Supabase...");
+            // A simple generic 'artifacts' table insert for intermediate storage
+            let res = await fetch(`${SUPABASE_URL}/rest/v1/artifacts`, {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                'apikey': SUPABASE_KEY,
+                'Authorization': `Bearer ${SUPABASE_KEY}`
+              },
+              body: JSON.stringify({
+                action_desc: step.action,
+                content: finalResult
+              })
+            });
+            if (!res.ok) console.error("[ORCHESTRATOR] Supabase store failed", await res.text());
+            accumulatedContext += "\n\n--- Output stored in Database ---\n";
           }
         }
-        
+
         // Return only the final result requested by the user
         res.writeHead(200, { 'Content-Type': 'application/json' });
         res.end(JSON.stringify({ result: finalResult }));
-        
+
       } catch (err) {
         console.error("[ORCHESTRATOR] Error:", err);
         res.writeHead(500, { 'Content-Type': 'application/json' });
@@ -549,35 +550,48 @@ For database storage steps, use provider "Supabase" and provide a "key" and "dat
         if (actualTarget === 'gemini') {
           const GEMINI_KEY = getGeminiKey();
           if (!GEMINI_KEY) {
-             aiText = (isJsonRequired ? "{}" : "") + "\n\n**[SYSTEM ALERT]** Gemini API key missing from backend! Please add GEMINI_API_KEY to your environment variables.";
+            aiText = (isJsonRequired ? "{}" : "") + "\n\n**[SYSTEM ALERT]** Gemini API key missing from backend! Please add GEMINI_API_KEY to your environment variables.";
           } else {
-             let geminiBody = originalGeminiBody;
-             if (!geminiBody) {
-                 // Construct a Gemini body if one wasn't passed directly
-                 geminiBody = {
-                     contents: [{ parts: [{ text: messages.map(m => m.content).join('\n') }] }]
-                 };
-                 if (isJsonRequired) {
-                     geminiBody.generationConfig = { responseMimeType: "application/json" };
-                 }
-             } else if (geminiBody.stream) {
-                 delete geminiBody.stream;
-             }
-             let requestedModel = payload.model || 'gemini-3.8-flash';
-             if (requestedModel === 'gemini-3.1-pro' || requestedModel === 'gemini-3.6-flash' || requestedModel === 'gemini-1.5-pro' || requestedModel === 'gemini-1.5-flash' || requestedModel === 'gemini-2.0-flash') {
-               requestedModel = 'gemini-3.8-flash';
-             }
-             try {
-                // If the payload specifies messages, extract the system and user prompts
-                // Dronacharya usually sends just one user message. 
-                const userPrompt = messages.map(m => m.role + ': ' + m.content).join('\n');
-                const systemPrompt = ''; // We'll pass empty system prompt since it's merged or in original body
-                
-                aiText = await generateAIContent(systemPrompt, userPrompt, ['gemini', 'cerebras', 'groq']);
-             } catch (proxyErr) {
-                console.error("[PROXY] ai_provider_proxy failed:", proxyErr);
-                throw new Error("All AI Providers failed for /api/chat. " + proxyErr.message);
-             }
+            let geminiBody = originalGeminiBody;
+            if (!geminiBody) {
+              // Construct a Gemini body if one wasn't passed directly
+              geminiBody = {
+                contents: [{ parts: [{ text: messages.map(m => m.content).join('\n') }] }]
+              };
+              if (isJsonRequired) {
+                geminiBody.generationConfig = { responseMimeType: "application/json" };
+              }
+            } else if (geminiBody.stream) {
+              delete geminiBody.stream;
+            }
+            let requestedModel = payload.model || 'gemini-3.8-flash';
+            if (requestedModel === 'gemini-3.1-pro' || requestedModel === 'gemini-3.6-flash' || requestedModel === 'gemini-1.5-pro' || requestedModel === 'gemini-1.5-flash' || requestedModel === 'gemini-2.0-flash') {
+              requestedModel = 'gemini-3.8-flash';
+            }
+            try {
+              // If the payload specifies messages, extract the system and user prompts
+              // Dronacharya usually sends just one user message.
+              let userPrompt = messages.map(m => m.role + ': ' + m.content).join('\n');
+              const systemPrompt = ''; // We'll pass empty system prompt since it's merged or in original body
+              try {
+                const grounding = await buildVerifiedGroundingContext(userPrompt, {
+                  baseDir: __dirname,
+                  isContinuation: Array.isArray(messages) && messages.length > 2,
+                  isJsonMode: Boolean(isJsonRequired),
+                  isPdfPayload: false
+                });
+                if (grounding.injectionText) {
+                  userPrompt += grounding.injectionText;
+                }
+              } catch (gErr) {
+                console.warn("[GROUNDING] /api/chat grounding skipped:", gErr.message);
+              }
+
+              aiText = await generateAIContent(systemPrompt, userPrompt, ['gemini', 'cerebras', 'groq']);
+            } catch (proxyErr) {
+              console.error("[PROXY] ai_provider_proxy failed:", proxyErr);
+              throw new Error("All AI Providers failed for /api/chat. " + proxyErr.message);
+            }
           }
         }
         else if (actualTarget === 'cerebras') {
@@ -646,7 +660,7 @@ For database storage steps, use provider "Supabase" and provide a "key" and "dat
     }
     rlData.count++;
     rateLimitMap.set(clientIp, rlData);
-    
+
     if (rlData.count > MAX_REQUESTS_PER_WINDOW) {
       console.warn(`[PROXY] Rate limit exceeded for IP: ${clientIp}`);
       res.writeHead(429, { 'Content-Type': 'application/json', 'Retry-After': 60 });
@@ -673,7 +687,7 @@ For database storage steps, use provider "Supabase" and provide a "key" and "dat
         console.log(`[PROXY] Received request for Gemini API. Payload size: ${(body.length / 1024).toFixed(2)} KB`);
         const payload = JSON.parse(body);
         let { model, contents, stream, generationConfig, tools, systemInstruction } = payload;
-        
+
         // Map model names from the frontend UI to fast, high-capacity working API endpoints (65,536 maxOutputTokens)
         if (model === 'gemini-3.8-flash' || model === 'gemini-3.6-flash' || model === 'gemini-3.1-pro' || model === 'gemini-1.5-pro' || model === 'gemini-1.5-flash' || model === 'gemini-2.0-flash' || !model) {
           model = 'gemini-2.5-flash';
@@ -684,13 +698,13 @@ For database storage steps, use provider "Supabase" and provide a "key" and "dat
           generationConfig.responseMimeType = generationConfig.response_mime_type;
           delete generationConfig.response_mime_type;
         }
-        
+
         console.log(`[PROXY] Using model: ${model}`);
 
         // Try extracting text from PDF if present
         let pdfPart = null;
         let textPrompt = "";
-        
+
         if (contents && contents[0] && contents[0].parts) {
           contents[0].parts.forEach(part => {
             if (part.inlineData && part.inlineData.mimeType === 'application/pdf') {
@@ -700,7 +714,7 @@ For database storage steps, use provider "Supabase" and provide a "key" and "dat
             }
           });
         }
-        
+
         if (pdfPart) {
           console.log(`[PROXY] PDF input detected. Extracting text using pdf-parse...`);
           try {
@@ -709,10 +723,10 @@ For database storage steps, use provider "Supabase" and provide a "key" and "dat
             await parser.load();
             const pdfRes = await parser.getText();
             const extractedText = pdfRes.text;
-            
+
             if (extractedText && extractedText.trim().length > 20) {
               console.log(`[PROXY] Extracted ${extractedText.length} characters of text. Swapping base64 payload for text payload.`);
-              
+
               const combinedText = `The following is the text content extracted from the exam paper PDF. Solve the questions. Provide the question, options, the correct answer, and a brief one-sentence explanation for each. DO NOT write long explanations so we can fit all questions within the model's output limit.
               
 TEXT CONTENT OF EXAM PAPER:
@@ -731,60 +745,40 @@ ${textPrompt}`;
             console.error(`[PROXY] PDF parsing error:`, pdfErr);
           }
         }
-        
-        if (textPrompt && (!contents || contents.length === 1) && textPrompt.match(/Cheat Sheet["'] for the topic: ["']/) && !textPrompt.includes('CRITICAL KNOWLEDGE UPDATE (2025-2026):')) {
-            const topicMatch = textPrompt.match(/topic: ["']([^"']+)["']/);
-            if (topicMatch && topicMatch[1]) {
-                const topic = topicMatch[1];
-                const isPureFormulaOrScienceTopic = /\b(math|maths|algebra|trigonometry|calculus|geometry|mensuration|arithmetic|statistics|probability|matrix|matrices|determinant|physics|optics|thermodynamics|kinematics|electromagnetism|chemistry|organic|inorganic|periodic table|grammar|vocabulary|idioms|synonyms|antonyms|formula|formulae|equations)\b/i.test(topic) && !/\b(command|army|navy|air force|iaf|missile|exercise|operation|corps|regiment|fleet|brigade|weapon|aircraft|submarine|ship|tank|artillery)\b/i.test(topic);
-                if (!isPureFormulaOrScienceTopic) {
-                    console.log(`[WIKI] Cheat sheet topic detected: ${topic}. Fetching latest Wikipedia context...`);
-                    try {
-                        const axios = require('axios');
-                        const fs = require('fs');
-                        const path = require('path');
-                        
-                        let staticContext = "";
-                        try {
-                            const staticPath = path.join(__dirname, 'context_2026_updates.txt');
-                            if (fs.existsSync(staticPath)) {
-                                staticContext = fs.readFileSync(staticPath, 'utf8');
-                            }
-                        } catch(err) {
-                            console.error("[WIKI] Error reading static context:", err.message);
-                        }
 
-                        const searchUrl = `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(topic)}&utf8=&format=json`;
-                        const searchRes = await axios.get(searchUrl, { headers: { 'User-Agent': 'DefenceExamsApp/1.0 (admin@example.com)' }, timeout: 3500 });
-                        if (searchRes.data && searchRes.data.query && searchRes.data.query.search.length > 0) {
-                            const topResult = searchRes.data.query.search[0].title;
-                            console.log(`[WIKI] Top match: ${topResult}`);
-                            const pageUrl = `https://en.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=false&explaintext=true&titles=${encodeURIComponent(topResult)}&format=json`;
-                            const pageRes = await axios.get(pageUrl, { headers: { 'User-Agent': 'DefenceExamsApp/1.0 (admin@example.com)' }, timeout: 3500 });
-                            const pages = pageRes.data.query.pages;
-                            const pageId = Object.keys(pages)[0];
-                            const extract = pages[pageId].extract;
-                            if (extract) {
-                                const snippet = extract.substring(0, 2500);
-                                const injection = `\n\nCRITICAL KNOWLEDGE UPDATE (2025-2026):\n${staticContext}\n\nThe following is up-to-date Wikipedia context for "${topResult}". Use this to ensure your generated cheat sheet includes the latest active/inducted items and facts. \n\n${snippet}\n\n`;
-                                textPrompt += injection;
-                                if (contents && contents[0] && contents[0].parts) {
-                                    contents[0].parts.forEach(part => {
-                                        if (part.text) {
-                                            part.text += injection;
-                                        }
-                                    });
-                                }
-                                console.log(`[WIKI] Successfully injected ${snippet.length} characters of context.`);
-                            }
-                        }
-                    } catch (e) {
-                        console.error("[WIKI] Error fetching wikipedia context:", e.message);
-                    }
+        let autoEnableGoogleSearch = false;
+        if (textPrompt && (!contents || contents.length === 1) && !pdfPart) {
+          try {
+            const isJsonMode = Boolean(generationConfig && generationConfig.responseMimeType === 'application/json');
+            const grounding = await buildVerifiedGroundingContext(textPrompt, {
+              baseDir: __dirname,
+              isContinuation: Array.isArray(contents) && contents.length > 1,
+              isJsonMode,
+              isPdfPayload: Boolean(pdfPart)
+            });
+
+            if (grounding.injectionText) {
+              textPrompt += grounding.injectionText;
+              if (contents && contents[0] && contents[0].parts) {
+                let appendedToPart = false;
+                for (const part of contents[0].parts) {
+                  if (part.text && !appendedToPart) {
+                    part.text += grounding.injectionText;
+                    appendedToPart = true;
+                  }
                 }
+              }
+              console.log(`[GROUNDING] (${grounding.detectedKind}) "${grounding.detectedQuery}" -> local=${grounding.localMatchesCount}, liveNews=${grounding.liveNewsCount}, defBaseline=${grounding.usedDefenceBaseline}, googleSearch=${grounding.enableGoogleSearch}`);
             }
+
+            if (grounding.enableGoogleSearch && (!tools || (Array.isArray(tools) && tools.length === 0))) {
+              autoEnableGoogleSearch = true;
+            }
+          } catch (gErr) {
+            console.error("[GROUNDING] Error building verified grounding context:", gErr.message);
+          }
         }
-        
+
         const GEMINI_KEY = getGeminiKey();
 
         let apiResponse = null;
@@ -792,10 +786,14 @@ ${textPrompt}`;
 
         const geminiModelsToTry = Array.from(new Set([model, 'gemini-2.5-flash', 'gemini-3-flash-preview', 'gemini-2.5-flash-lite']));
 
+        const effectiveTools = (tools && (!Array.isArray(tools) || tools.length > 0))
+          ? tools
+          : (autoEnableGoogleSearch ? [{ google_search: {} }] : undefined);
+
         const geminiPayload = {
           contents,
           generationConfig,
-          tools,
+          ...(effectiveTools ? { tools: effectiveTools } : {}),
           systemInstruction,
           safetySettings: [
             { category: "HARM_CATEGORY_DANGEROUS_CONTENT", threshold: "BLOCK_NONE" },
@@ -804,7 +802,7 @@ ${textPrompt}`;
             { category: "HARM_CATEGORY_SEXUALLY_EXPLICIT", threshold: "BLOCK_NONE" }
           ]
         };
-        
+
         let lastStatus = 0;
         let finalResponseText = '';
         let fallbackFinishReason = 'STOP';
@@ -818,16 +816,18 @@ ${textPrompt}`;
           }
           let retries = 2;
           let delayMs = 2000;
+          let currentPayload = geminiPayload;
+          let triedWithoutAutoSearch = false;
           while (retries > 0 && !success) {
             try {
-              console.log(`[PROXY] Sending request to Dedicated Gemini API: ${candidateModel}, Stream: ${!!stream}, Retries left: ${retries - 1}`);
+              console.log(`[PROXY] Sending request to Dedicated Gemini API: ${candidateModel}, Stream: ${!!stream}, GoogleSearch: ${Boolean(currentPayload.tools)}, Retries left: ${retries - 1}`);
               apiResponse = await fetch(targetUrl, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(geminiPayload),
+                body: JSON.stringify(currentPayload),
                 signal: AbortSignal.timeout(240000)
               });
-              
+
               if (apiResponse.ok) {
                 if (stream) {
                   success = true;
@@ -844,6 +844,12 @@ ${textPrompt}`;
                     break;
                   }
                 }
+              } else if (apiResponse.status === 400 && autoEnableGoogleSearch && !triedWithoutAutoSearch) {
+                const errText = await apiResponse.text();
+                console.warn(`[PROXY] Gemini (${candidateModel}) returned 400 with auto google_search (${errText.slice(0, 180)}). Retrying without google_search tool...`);
+                triedWithoutAutoSearch = true;
+                const { tools: _droppedTools, ...payloadNoTools } = currentPayload;
+                currentPayload = payloadNoTools;
               } else if (apiResponse.status === 429 || apiResponse.status === 503) {
                 console.warn(`[PROXY] Gemini API Error (${apiResponse.status}) on ${candidateModel}. Waiting ${delayMs}ms...`);
                 lastStatus = apiResponse.status;
@@ -875,9 +881,9 @@ ${textPrompt}`;
           ...(systemInstruction && systemInstruction.parts && systemInstruction.parts[0] ? [{ role: "system", content: systemInstruction.parts[0].text }] : []),
           ...(Array.isArray(contents) && contents.length > 0
             ? contents.map((c, idx) => ({
-                role: c.role === 'model' ? 'assistant' : 'user',
-                content: (idx === 0 && pdfPart ? `Text extracted from PDF:\n\n` : "") + (c.parts || []).map(p => p.text || '').join('\n')
-              }))
+              role: c.role === 'model' ? 'assistant' : 'user',
+              content: (idx === 0 && pdfPart ? `Text extracted from PDF:\n\n` : "") + (c.parts || []).map(p => p.text || '').join('\n')
+            }))
             : [{ role: "user", content: (pdfPart ? `Text extracted from PDF:\n\n` : "") + textPrompt }])
         ];
         const requestedMaxTokens = Math.min(Math.max((generationConfig && generationConfig.maxOutputTokens) || 16384, 8192), 65536);
@@ -896,129 +902,129 @@ ${textPrompt}`;
           }
           return msg;
         });
-        
+
         // --- FALLBACK TO GROQ MODELS FIRST (each has an independent 8k TPM bucket and max_tokens <= 16384) ---
         if (!success && process.env.GROQ_API_KEY && !stream && textPrompt) {
-            const groqCandidateModels = ["qwen/qwen3.8-27b", "openai/gpt-oss-120b", "openai/gpt-oss-20b"];
-            const groqMaxTokens = Math.min(requestedMaxTokens, 16384);
-            for (const groqModel of groqCandidateModels) {
-                if (success) break;
-                console.log(`[PROXY] Falling back to Groq AI (${groqModel}, max_tokens=${groqMaxTokens})...`);
-                try {
-                    const groqBody = {
-                        model: groqModel,
-                        max_tokens: groqMaxTokens,
-                        messages: groqFallbackMessages,
-                        ...(groqModel.includes('gpt-oss') ? { reasoning_effort: 'low' } : {})
-                    };
-                    const groqRes = await fetch('https://api.groq.com/openai/v1/chat/completions', {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${process.env.GROQ_API_KEY}` },
-                        body: JSON.stringify(groqBody),
-                        signal: AbortSignal.timeout(180000)
-                    });
-                    if (groqRes.ok) {
-                        const groqData = await groqRes.json();
-                        finalResponseText = groqData.choices?.[0]?.message?.content || '';
-                        if (groqData.choices?.[0]?.finish_reason === 'length') fallbackFinishReason = 'MAX_TOKENS';
-                        if (finalResponseText && finalResponseText.trim().length > 20) {
-                            success = true;
-                        }
-                    } else {
-                        console.error(`[PROXY] Groq (${groqModel}) API error:`, await groqRes.text());
-                    }
-                } catch (err) {
-                    console.error(`[PROXY] Exception during Groq (${groqModel}) request:`, err.message);
+          const groqCandidateModels = ["qwen/qwen3.8-27b", "openai/gpt-oss-120b", "openai/gpt-oss-20b"];
+          const groqMaxTokens = Math.min(requestedMaxTokens, 16384);
+          for (const groqModel of groqCandidateModels) {
+            if (success) break;
+            console.log(`[PROXY] Falling back to Groq AI (${groqModel}, max_tokens=${groqMaxTokens})...`);
+            try {
+              const groqBody = {
+                model: groqModel,
+                max_tokens: groqMaxTokens,
+                messages: groqFallbackMessages,
+                ...(groqModel.includes('gpt-oss') ? { reasoning_effort: 'low' } : {})
+              };
+              const groqRes = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${process.env.GROQ_API_KEY}` },
+                body: JSON.stringify(groqBody),
+                signal: AbortSignal.timeout(180000)
+              });
+              if (groqRes.ok) {
+                const groqData = await groqRes.json();
+                finalResponseText = groqData.choices?.[0]?.message?.content || '';
+                if (groqData.choices?.[0]?.finish_reason === 'length') fallbackFinishReason = 'MAX_TOKENS';
+                if (finalResponseText && finalResponseText.trim().length > 20) {
+                  success = true;
                 }
+              } else {
+                console.error(`[PROXY] Groq (${groqModel}) API error:`, await groqRes.text());
+              }
+            } catch (err) {
+              console.error(`[PROXY] Exception during Groq (${groqModel}) request:`, err.message);
             }
+          }
         }
 
         // --- FALLBACK TO OPENROUTER ---
         if (!success && process.env.OPENROUTER_API_KEY && !stream && textPrompt) {
-            console.log(`[PROXY] Falling back to OpenRouter (google/gemini-2.5-pro)...`);
-            try {
-                const orRes = await fetch('https://openrouter.ai/api/v1/chat/completions', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${process.env.OPENROUTER_API_KEY}` },
-                    body: JSON.stringify({
-                        model: "google/gemini-2.5-pro",
-                        temperature: 0,
-                        max_tokens: Math.min(requestedMaxTokens, 4096),
-                        messages: fallbackMessages
-                    }),
-                    signal: AbortSignal.timeout(240000)
-                });
-                if (orRes.ok) {
-                    const orData = await orRes.json();
-                    finalResponseText = orData.choices[0].message.content;
-                    if (orData.choices[0].finish_reason === 'length') fallbackFinishReason = 'MAX_TOKENS';
-                    success = true;
-                } else {
-                    console.error('[PROXY] OpenRouter API error:', await orRes.text());
-                }
-            } catch (err) {
-                console.error('[PROXY] Exception during OpenRouter request:', err.message);
+          console.log(`[PROXY] Falling back to OpenRouter (google/gemini-2.5-pro)...`);
+          try {
+            const orRes = await fetch('https://openrouter.ai/api/v1/chat/completions', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${process.env.OPENROUTER_API_KEY}` },
+              body: JSON.stringify({
+                model: "google/gemini-2.5-pro",
+                temperature: 0,
+                max_tokens: Math.min(requestedMaxTokens, 4096),
+                messages: fallbackMessages
+              }),
+              signal: AbortSignal.timeout(240000)
+            });
+            if (orRes.ok) {
+              const orData = await orRes.json();
+              finalResponseText = orData.choices[0].message.content;
+              if (orData.choices[0].finish_reason === 'length') fallbackFinishReason = 'MAX_TOKENS';
+              success = true;
+            } else {
+              console.error('[PROXY] OpenRouter API error:', await orRes.text());
             }
+          } catch (err) {
+            console.error('[PROXY] Exception during OpenRouter request:', err.message);
+          }
         }
 
         // --- FALLBACK TO CEREBRAS ---
         if (!success && process.env.CEREBRAS_API_KEY && !stream && textPrompt) {
-            console.log(`[PROXY] Falling back to Cerebras AI (gpt-oss-120b)...`);
-            try {
-                const cerebrasRes = await fetch('https://api.cerebras.ai/v1/chat/completions', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${process.env.CEREBRAS_API_KEY}` },
-                    body: JSON.stringify({
-                        model: "gpt-oss-120b",
-                        max_completion_tokens: Math.min(requestedMaxTokens, 32768),
-                        messages: fallbackMessages
-                    }),
-                    signal: AbortSignal.timeout(180000)
-                });
-                if (cerebrasRes.ok) {
-                    const cerebrasData = await cerebrasRes.json();
-                    finalResponseText = cerebrasData.choices[0].message.content;
-                    if (cerebrasData.choices[0].finish_reason === 'length') fallbackFinishReason = 'MAX_TOKENS';
-                    success = true;
-                } else {
-                    console.error('[PROXY] Cerebras API error:', await cerebrasRes.text());
-                }
-            } catch (err) {
-                console.error('[PROXY] Exception during Cerebras request:', err.message);
+          console.log(`[PROXY] Falling back to Cerebras AI (gpt-oss-120b)...`);
+          try {
+            const cerebrasRes = await fetch('https://api.cerebras.ai/v1/chat/completions', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${process.env.CEREBRAS_API_KEY}` },
+              body: JSON.stringify({
+                model: "gpt-oss-120b",
+                max_completion_tokens: Math.min(requestedMaxTokens, 32768),
+                messages: fallbackMessages
+              }),
+              signal: AbortSignal.timeout(180000)
+            });
+            if (cerebrasRes.ok) {
+              const cerebrasData = await cerebrasRes.json();
+              finalResponseText = cerebrasData.choices[0].message.content;
+              if (cerebrasData.choices[0].finish_reason === 'length') fallbackFinishReason = 'MAX_TOKENS';
+              success = true;
+            } else {
+              console.error('[PROXY] Cerebras API error:', await cerebrasRes.text());
             }
+          } catch (err) {
+            console.error('[PROXY] Exception during Cerebras request:', err.message);
+          }
         }
 
         if (success) {
           if (finalResponseText) {
-             // Fallback models triggered. We need to mock the Gemini response structure.
-             const data = {
-                 candidates: [ { content: { parts: [ { text: finalResponseText } ] }, finishReason: fallbackFinishReason } ]
-             };
-             res.writeHead(200, { 'Content-Type': 'application/json' });
-             res.end(JSON.stringify(data));
-             return;
+            // Fallback models triggered. We need to mock the Gemini response structure.
+            const data = {
+              candidates: [{ content: { parts: [{ text: finalResponseText }] }, finishReason: fallbackFinishReason }]
+            };
+            res.writeHead(200, { 'Content-Type': 'application/json' });
+            res.end(JSON.stringify(data));
+            return;
           } else if (verifiedGeminiData) {
-             res.writeHead(200, { 'Content-Type': 'application/json' });
-             res.end(JSON.stringify(verifiedGeminiData));
-             return;
+            res.writeHead(200, { 'Content-Type': 'application/json' });
+            res.end(JSON.stringify(verifiedGeminiData));
+            return;
           } else if (apiResponse) {
-              if (stream) {
-                res.writeHead(200, {
-                  'Content-Type': 'text/event-stream',
-                  'Cache-Control': 'no-cache',
-                  'Connection': 'keep-alive'
-                });
-                for await (const chunk of apiResponse.body) {
-                  res.write(chunk);
-                }
-                res.end();
-                return;
-              } else {
-                const data = await apiResponse.json();
-                res.writeHead(200, { 'Content-Type': 'application/json' });
-                res.end(JSON.stringify(data));
-                return;
+            if (stream) {
+              res.writeHead(200, {
+                'Content-Type': 'text/event-stream',
+                'Cache-Control': 'no-cache',
+                'Connection': 'keep-alive'
+              });
+              for await (const chunk of apiResponse.body) {
+                res.write(chunk);
               }
+              res.end();
+              return;
+            } else {
+              const data = await apiResponse.json();
+              res.writeHead(200, { 'Content-Type': 'application/json' });
+              res.end(JSON.stringify(data));
+              return;
+            }
           }
         } else {
           console.warn('[PROXY] All AIs failed. Serving error message.');
@@ -1055,23 +1061,23 @@ ${textPrompt}`;
       try {
         const payload = JSON.parse(body);
         const { topic, text } = payload;
-        
+
         console.log(`[PROXY] Requesting Google Veo 3 video generation for topic: ${topic}`);
-        
+
         // In a real environment, we would call the Veo 3 endpoint:
         // const apiUrl = \`https://generativelanguage.googleapis.com/v1beta/models/veo-3:generateVideo?key=\${GEMINI_API_KEY}\`;
         // Since Veo 3 API might require long-polling, we simulate an async generation process here.
-        
+
         // Wait 2 seconds to simulate processing time
         await new Promise(resolve => setTimeout(resolve, 2000));
-        
+
         // We will return a high-quality placeholder video URL for the demonstration.
         // In production, this would be the URI returned by the Veo 3 API.
         const mockVideoUrl = "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4";
-        
+
         res.writeHead(200, { 'Content-Type': 'application/json' });
-        res.end(JSON.stringify({ 
-          success: true, 
+        res.end(JSON.stringify({
+          success: true,
           videoUrl: mockVideoUrl,
           message: "Video generated successfully by Veo 3."
         }));
@@ -1092,10 +1098,10 @@ ${textPrompt}`;
       try {
         const payload = JSON.parse(body);
         let text = payload.text || '';
-        
+
         // Google TTS limits text length to ~200 chars per request. We'll truncate or take the first part.
-        text = text.substring(0, 200); 
-        
+        text = text.substring(0, 200);
+
         const url = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en-IN&q=${encodeURIComponent(text)}`;
         const ttsRes = await fetch(url, {
           headers: {
@@ -1103,14 +1109,14 @@ ${textPrompt}`;
             'Referer': 'https://translate.google.com/'
           }
         });
-        
+
         if (!ttsRes.ok) {
           throw new Error('TTS upstream failed');
         }
-        
+
         const arrayBuffer = await ttsRes.arrayBuffer();
         const buffer = Buffer.from(arrayBuffer);
-        
+
         res.writeHead(200, {
           'Content-Type': 'audio/mpeg',
           'Content-Length': buffer.length
@@ -1134,9 +1140,9 @@ ${textPrompt}`;
         const payload = JSON.parse(body);
         const query = payload.query || "";
         const GEMINI_KEY = getGeminiKey();
-        
+
         const topK = await searchRAG(query, GEMINI_KEY, 3);
-        
+
         res.writeHead(200, { 'Content-Type': 'application/json' });
         res.end(JSON.stringify({ results: topK }));
       } catch (err) {
@@ -1239,7 +1245,7 @@ ${textPrompt}`;
   console.log(`[STATIC] ${req.method} ${req.url}`);
   let rawReqPath = req.url === '/' ? 'index.html' : decodeURIComponent(req.url.split('?')[0]);
   let filePath = path.join(__dirname, rawReqPath);
-  
+
   // Basic security check: prevent path traversal outside workspace
   if (!filePath.startsWith(__dirname)) {
     res.writeHead(403);
@@ -1264,8 +1270,8 @@ ${textPrompt}`;
 
     const ext = path.extname(filePath).toLowerCase();
     const contentType = MIME_TYPES[ext] || 'application/octet-stream';
-    
-    res.writeHead(200, { 
+
+    res.writeHead(200, {
       'Content-Type': contentType,
       'Cache-Control': 'no-store, no-cache, must-revalidate, proxy-revalidate',
       'Pragma': 'no-cache',
@@ -1332,7 +1338,7 @@ if (require.main === module) {
 
   server.listen(PORT, '0.0.0.0', () => {
     console.log(`Tac-Revise Server running at http://0.0.0.0:${PORT}`);
-    
+
     if (process.env.ENABLE_AUTO_CA_SCRAPE === 'true') {
       // Trigger automated daily current affairs updates only when explicitly enabled
       console.log("[AUTO-UPDATE] Scheduling startup updates (CA at 15s, ME at 45s)...");
@@ -1347,7 +1353,7 @@ if (require.main === module) {
           .then(() => console.log("[AUTO-UPDATE] Startup auto-update ME completed successfully."))
           .catch(err => console.error("[AUTO-UPDATE] Startup auto-update ME failed:", err));
       }, 45000);
-    
+
       setInterval(() => {
         autoUpdateCurrentAffairs()
           .then(() => console.log("[AUTO-UPDATE] Scheduled auto-update CA completed successfully."))
