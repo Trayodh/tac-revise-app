@@ -6918,7 +6918,7 @@ STRICT RULES:
 
 8. CRITICAL FACTUAL ACCURACY & ZERO FABRICATION: You are an authoritative defence & civil services educator. Use 100% verified, real-world facts grounded in the provided verified context and live search results. NEVER invent treaty names, accord names, declarations, funding frameworks, meetings, dates, numbers, or armaments. If an initiative was launched at an earlier summit (e.g., 2023 New Delhi G20) and was NOT newly signed at the requested event, do NOT list it as a new deliverable of the requested event. Clearly distinguish between an Interim Agreement / Joint Statement, an Executive Initiative, a Plurilateral Partnership, and a ratified Treaty. If a specific detail is not verified, omit it cleanly rather than guessing.
 
-9. STRICT TOPIC SCOPE & COMPLETE COVERAGE: Include ONLY sections directly relevant to "${topic}". NEVER append unrelated sections (such as an Indian Defense Hardware Baseline inside a trade/summit/polity cheat sheet). Within the requested topic, list all verified items completely without skipping or summarizing (e.g., for Indian Army Commands, include all 6 Operational Commands + ARTRAC + Tri-Service Commands ANC & SFC).
+9. STRICT TOPIC SCOPE & 100% EXHAUSTIVE COVERAGE (LEAVE NOTHING OUT): Include ONLY sections directly relevant to "${topic}". NEVER append unrelated sections (such as an Indian Defense Hardware Baseline inside a trade/summit/polity cheat sheet). Within "${topic}", you MUST present EVERY SINGLE verified item, declaration, presidency handover, bilateral/multilateral deal, alliance, sideline bilateral meeting, initiative/proposal, signatory, date, and figure from the verified context and live search—LEAVE NOTHING OUT and NEVER skip or merge distinct initiatives (for example, for G20 Miami include the Doral Declaration & 2027 UK Presidency handover, Interim India–US BTA, 1st ACITI Summit, India–Canada CEPA & India–UK/sideline bilaterals, AND every Indian initiative including G20 DEEP, FAIR, FAST, Clean Cooking, Grid Equipment Supply Chain, Critical Mineral Recycling Centres, AI Compute Access, and Start-up Innovation Fund; for Indian Army Commands include all 6 Operational Commands + ARTRAC + ANC & SFC). Distinguish accurately between a "bilateral trade target" vs. "financial commitment" and between "proposed/unveiled" vs. "signed/ratified".
 
 10. CLEAN CARD & BOX TEXT FITTING (NO OVERFLOW OR BROKEN WORDS): NEVER set fixed height, max-height, aspect-ratio, or overflow: hidden on .printable-cheat-sheet, grids, sections, or cards. ALWAYS apply box-sizing: border-box; max-width: 100%; min-width: 0; white-space: normal; word-break: normal; overflow-wrap: break-word; on all cards, rows, boxes, badges, and text elements so EVERY piece of text wraps cleanly inside its allotted box and NEVER overflows horizontally across neighboring cards. NEVER use white-space: nowrap on multi-word detail rows, status bars, or descriptions. Allow card headers to flex-wrap: wrap; gap: 8px; and keep badge labels short (1–3 words). Include a large Title banner at the top.
 
@@ -7264,6 +7264,9 @@ window.downloadCheatSheetImage = async function() {
       });
     };
 
+    let actualClonedHeight = exactHeight;
+    let actualClonedWidth = targetWidth;
+
     const captureCanvasAtScale = (scale, cropOpts = null) => html2canvas(content, {
       backgroundColor: "#0b1120",
       scale,
@@ -7273,8 +7276,8 @@ window.downloadCheatSheetImage = async function() {
       scrollX: 0,
       scrollY: 0,
       windowWidth: targetWidth,
-      windowHeight: Math.max(exactHeight + 400, 1200),
-      ...(cropOpts ? { x: 0, y: cropOpts.y, width: targetWidth, height: cropOpts.height } : {}),
+      windowHeight: Math.max(actualClonedHeight + 600, 1400),
+      ...(cropOpts ? { x: 0, y: cropOpts.y, width: cropOpts.width || actualClonedWidth, height: cropOpts.height } : {}),
       onclone: (clonedDoc, clonedElement) => {
         const clonedContent = clonedElement || clonedDoc.getElementById("cheat-sheet-content");
         if (!clonedContent) return;
@@ -7373,6 +7376,14 @@ window.downloadCheatSheetImage = async function() {
         });
 
         unclipRenderedCheatSheetDom(clonedContent);
+
+        // Record true post-unclip layout dimensions inside html2canvas's own clone so zero bottom pixels are ever clipped
+        try {
+          const measuredH = Math.ceil(Math.max(clonedContent.scrollHeight, clonedContent.offsetHeight, clonedContent.getBoundingClientRect().height));
+          const measuredW = Math.ceil(Math.max(clonedContent.scrollWidth, clonedContent.offsetWidth, targetWidth));
+          if (measuredH > actualClonedHeight) actualClonedHeight = measuredH;
+          if (measuredW > 0) actualClonedWidth = measuredW;
+        } catch (_) {}
       }
     });
 
@@ -7397,50 +7408,61 @@ window.downloadCheatSheetImage = async function() {
 
     let exported = false;
 
+    const runTiledUltraHdExport = async (tiledScale) => {
+      if (typeof CompressionStream === "undefined") return false;
+      const maxStripCssH = Math.max(
+        800,
+        Math.min(1400, Math.floor(MAX_CANVAS_AREA / (targetWidth * tiledScale * tiledScale * 1.35)))
+      );
+      try {
+        const stripCanvases = [];
+        let stripOk = true;
+        let stripY = 0;
+        let stripIndex = 0;
+        const MAX_STRIPS = 32; // Covers up to ~44,000 CSS px tall without ever dropping a single card or footer!
+
+        while (stripY < actualClonedHeight && stripIndex < MAX_STRIPS) {
+          const estTotal = Math.max(1, Math.ceil(actualClonedHeight / maxStripCssH));
+          if (saveBtn) saveBtn.innerHTML = `Rendering Ultra-HD (${stripIndex + 1}/${estTotal})...`;
+          const remainingH = actualClonedHeight - stripY;
+          const stripH = Math.min(maxStripCssH, remainingH);
+          if (stripH <= 0) break;
+
+          const sc = await captureCanvasAtScale(tiledScale, { y: stripY, width: targetWidth, height: stripH });
+          if (!sc || sc.width < 2 || sc.height < 2) {
+            stripOk = false;
+            break;
+          }
+          if (stripCanvases.length > 0 && sc.width !== stripCanvases[0].width) {
+            stripOk = false;
+            sc.width = 0; sc.height = 0;
+            break;
+          }
+          stripCanvases.push(sc);
+          stripY += stripH;
+          stripIndex++;
+        }
+
+        if (stripOk && stripCanvases.length > 0 && !isCanvasVisiblyBlank(stripCanvases[0])) {
+          if (saveBtn) saveBtn.innerHTML = "Encoding Lossless 4K PNG...";
+          const tiledBlob = await encodeStripsToLosslessPngBlob(stripCanvases);
+          if (tiledBlob && await deliverPngBlob(tiledBlob)) {
+            return true;
+          }
+        } else {
+          stripCanvases.forEach(c => { c.width = 0; c.height = 0; });
+        }
+      } catch (tileErr) {
+        console.warn("[CheatSheet Export] Tiled Ultra-HD capture failed; falling back to single-pass:", tileErr);
+      }
+      return false;
+    };
+
     try {
       // If cheat sheet is very tall so a single canvas can't reach Ultra-HD integer scale (3x desktop/Android, 2x iOS),
-      // capture crisp lossless 3x horizontal tiles and stitch directly into ONE full-resolution PNG!
+      // capture crisp lossless horizontal tiles from top to very bottom and stitch into ONE full-resolution PNG!
       if (maxSafeSingleScale < MIN_ULTRA_HD_SCALE && typeof CompressionStream !== "undefined") {
-        const tiledScale = MIN_ULTRA_HD_SCALE;
-        const maxStripCssH = Math.max(
-          800,
-          Math.min(1400, Math.floor(MAX_CANVAS_AREA / (targetWidth * tiledScale * tiledScale * 1.35)))
-        );
-        const totalStrips = Math.ceil(exactHeight / maxStripCssH);
-        if (totalStrips >= 2 && totalStrips <= 16) {
-          try {
-            const stripCanvases = [];
-            let stripOk = true;
-            for (let s = 0; s < totalStrips; s++) {
-              if (saveBtn) saveBtn.innerHTML = `Rendering Ultra-HD (${s + 1}/${totalStrips})...`;
-              const stripY = s * maxStripCssH;
-              const stripH = Math.min(maxStripCssH, exactHeight - stripY);
-              if (stripH <= 0) break;
-              const sc = await captureCanvasAtScale(tiledScale, { y: stripY, height: stripH });
-              if (!sc || sc.width < 2 || sc.height < 2) {
-                stripOk = false;
-                break;
-              }
-              if (stripCanvases.length > 0 && sc.width !== stripCanvases[0].width) {
-                stripOk = false;
-                sc.width = 0; sc.height = 0;
-                break;
-              }
-              stripCanvases.push(sc);
-            }
-            if (stripOk && stripCanvases.length > 0 && !isCanvasVisiblyBlank(stripCanvases[0])) {
-              if (saveBtn) saveBtn.innerHTML = "Encoding Lossless 4K PNG...";
-              const tiledBlob = await encodeStripsToLosslessPngBlob(stripCanvases);
-              if (tiledBlob && await deliverPngBlob(tiledBlob)) {
-                exported = true;
-              }
-            } else {
-              stripCanvases.forEach(c => { c.width = 0; c.height = 0; });
-            }
-          } catch (tileErr) {
-            console.warn("[CheatSheet Export] Tiled Ultra-HD capture failed; falling back to single-pass:", tileErr);
-          }
-        }
+        exported = await runTiledUltraHdExport(MIN_ULTRA_HD_SCALE);
       }
 
       // Standard single-pass integer Ultra-HD capture (4x / 3x / 2x lossless PNG)
@@ -7461,12 +7483,27 @@ window.downloadCheatSheetImage = async function() {
           continue;
         }
 
-        // If reflow produced a canvas exceeding safe browser/GPU limits and a lower scale is available, step down
-        if (hasLowerFallback && (canvas.width > MAX_CANVAS_DIM * 1.05 || canvas.height > MAX_CANVAS_DIM * 1.05 || (canvas.width * canvas.height) > MAX_CANVAS_AREA * 1.1)) {
-          console.warn(`[CheatSheet Export] Canvas ${canvas.width}x${canvas.height} at ${candidateScale}x exceeds safe limit; stepping down.`);
+        // Completeness guard: if actual cloned height grew larger than single-canvas limit or got truncated, switch to lossless tiled export!
+        const expectedMinPxH = Math.floor(actualClonedHeight * candidateScale * 0.94);
+        if (canvas.height < expectedMinPxH && typeof CompressionStream !== "undefined") {
+          console.warn(`[CheatSheet Export] Single-pass canvas truncated (${canvas.height}px < expected ${expectedMinPxH}px); switching to lossless tiled Ultra-HD capture.`);
           canvas.width = 0;
           canvas.height = 0;
+          exported = await runTiledUltraHdExport(MIN_ULTRA_HD_SCALE);
+          if (exported) break;
           continue;
+        }
+
+        // If reflow produced a canvas exceeding safe browser/GPU limits, prefer lossless tiled Ultra-HD before stepping down
+        if (canvas.width > MAX_CANVAS_DIM * 1.05 || canvas.height > MAX_CANVAS_DIM * 1.05 || (canvas.width * canvas.height) > MAX_CANVAS_AREA * 1.1) {
+          console.warn(`[CheatSheet Export] Canvas ${canvas.width}x${canvas.height} at ${candidateScale}x exceeds safe limit.`);
+          canvas.width = 0;
+          canvas.height = 0;
+          if (typeof CompressionStream !== "undefined") {
+            exported = await runTiledUltraHdExport(MIN_ULTRA_HD_SCALE);
+            if (exported) break;
+          }
+          if (hasLowerFallback) continue;
         }
 
         // Verify the rendered canvas actually contains visible non-blank pixels before downloading

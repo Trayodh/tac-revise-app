@@ -189,7 +189,9 @@ function loadLocalKnowledgeIndex(baseDir) {
             `[${monthKey}${item.publicationDate ? ' · ' + item.publicationDate : ''}] ${item.topic || 'Current Affairs'}`,
             item.text.replace(/\*\*/g, ''),
             highlights ? `Highlights: ${highlights.replace(/\*\*/g, '')}` : '',
+            item.institutionalContext ? `Institutional Context: ${item.institutionalContext.replace(/\*\*/g, '')}` : '',
             item.detailedAnalysis ? `Analysis: ${item.detailedAnalysis.replace(/\*\*/g, '')}` : '',
+            item.backgroundContext ? `Background: ${item.backgroundContext.replace(/\*\*/g, '')}` : '',
             item.originalSource ? `Source: ${item.originalSource}` : ''
           ].filter(Boolean);
 
@@ -201,7 +203,7 @@ function loadLocalKnowledgeIndex(baseDir) {
             title: item.topic || monthKey,
             searchBlob,
             tokens: new Set(tokenize(searchBlob)),
-            rendered: rendered.slice(0, 1400)
+            rendered: rendered.slice(0, 3800)
           });
         }
       }
@@ -226,7 +228,7 @@ function loadLocalKnowledgeIndex(baseDir) {
           title: v.visit || 'Official Visit',
           searchBlob,
           tokens: new Set(tokenize(searchBlob)),
-          rendered: rendered.slice(0, 1100)
+          rendered: rendered.slice(0, 2500)
         });
       }
       const ftas = ctx.window.CA_FTA_DATA || [];
@@ -239,7 +241,7 @@ function loadLocalKnowledgeIndex(baseDir) {
           title: f.partner || 'Trade Agreement',
           searchBlob,
           tokens: new Set(tokenize(searchBlob)),
-          rendered: rendered.slice(0, 1100)
+          rendered: rendered.slice(0, 2500)
         });
       }
     }
@@ -408,7 +410,7 @@ async function fetchGoogleNewsSnippets(query) {
       if (seen.has(key)) continue;
       seen.add(key);
       unique.push(item);
-      if (unique.length >= 10) return unique;
+      if (unique.length >= 14) return unique;
     }
   }
   return unique;
@@ -502,7 +504,7 @@ async function buildVerifiedGroundingContext(textPrompt, options = {}) {
   }
 
   // 1. Local curated database search (fast, synchronous, 100% verified app data)
-  const localMatches = searchLocalKnowledge(query, baseDir, 5);
+  const localMatches = searchLocalKnowledge(query, baseDir, 8);
   result.localMatchesCount = localMatches.length;
 
   // 2. Conditional Defence Baseline (ONLY for actual Indian Armed Forces hardware/defence queries!)
@@ -553,7 +555,8 @@ MANDATORY FACTUAL ACCURACY & SCOPE RULES:
 2. STRICT TOPIC RELEVANCE: Answer/generate ONLY content directly relevant to the user's requested topic ("${query}"). NEVER append unrelated sections (for example, do NOT insert an "Indian Defense Baseline" or military inventory section into a trade summit, diplomacy, polity, or economy topic).
 3. ZERO FABRICATION: NEVER invent names of declarations, accords, treaties, joint funding frameworks, foreign ministers' meetings, or dates. If an initiative (e.g., IMEC or Global Biofuels Alliance) was launched at an earlier summit (like 2023 New Delhi G20) and was NOT newly signed/expanded at the requested summit, do NOT falsely list it as a new deliverable of the requested summit.
 4. EXACT TERMINOLOGY & LEGAL STATUS: Clearly distinguish between a "Joint Statement / Interim Agreement pending legal scrubbing", an "Executive Strategic Initiative" (e.g., TRUST / former iCET), a "Plurilateral Partnership" (e.g., Quad, ACITI), and a ratified "Treaty".
-5. OMIT UNVERIFIED CLAIMS: If a detail is not confirmed by verified context or live search, omit it cleanly rather than guessing.`
+5. 100% COMPLETE COVERAGE OF VERIFIED FACTS: Present EVERY SINGLE verified item, declaration, presidency handover, bilateral/multilateral agreement, alliance, sideline meeting, proposal/initiative, signatory, date, and figure relevant to "${query}" from the context below and live search results. Leave NOTHING out and never summarize away verified items.
+6. OMIT ONLY UNVERIFIED SPECULATION: Never guess or fabricate non-existent deals, but NEVER omit any genuinely verified item. Distinguish accurately between a "bilateral trade target" vs. a "financial commitment", and between "proposed/unveiled by India" vs. "formally ratified treaty".`
   );
 
   if (localMatches.length > 0) {
