@@ -6373,27 +6373,125 @@ function getCheatSheetExportBasename() {
 
 function canvasToBlobWithType(canvas, mimeType, quality) {
   return new Promise((resolve) => {
-    if (typeof canvas.toBlob === "function") {
+    const fallbackToDataUrlBlob = () => {
       try {
-        canvas.toBlob((blob) => resolve(blob), mimeType, quality);
+        const dataUrl = canvas.toDataURL(mimeType, quality);
+        if (!dataUrl || dataUrl.length < 100 || dataUrl === "data:,") {
+          resolve(null);
+          return;
+        }
+        const parts = dataUrl.split(",");
+        const mimeMatch = parts[0].match(/:(.*?);/);
+        const resolvedMime = mimeMatch ? mimeMatch[1] : mimeType;
+        const binStr = atob(parts[1]);
+        const len = binStr.length;
+        const bytes = new Uint8Array(len);
+        for (let i = 0; i < len; i++) bytes[i] = binStr.charCodeAt(i);
+        resolve(new Blob([bytes], { type: resolvedMime }));
       } catch (_) {
         resolve(null);
       }
+    };
+
+    if (typeof canvas.toBlob === "function") {
+      let settled = false;
+      const timer = setTimeout(() => {
+        if (!settled) {
+          settled = true;
+          fallbackToDataUrlBlob();
+        }
+      }, 15000);
+      try {
+        canvas.toBlob((blob) => {
+          if (settled) return;
+          settled = true;
+          clearTimeout(timer);
+          if (blob && blob.size > 0) {
+            resolve(blob);
+          } else {
+            fallbackToDataUrlBlob();
+          }
+        }, mimeType, quality);
+      } catch (_) {
+        if (!settled) {
+          settled = true;
+          clearTimeout(timer);
+          fallbackToDataUrlBlob();
+        }
+      }
     } else {
-      resolve(null);
+      fallbackToDataUrlBlob();
     }
   });
+}
+
+function isCanvasVisiblyBlank(canvas) {
+  if (!canvas || canvas.width < 2 || canvas.height < 2) return true;
+  try {
+    const probeW = Math.min(160, canvas.width);
+    const probeH = Math.min(160, canvas.height);
+    const probe = document.createElement("canvas");
+    probe.width = probeW;
+    probe.height = probeH;
+    const pctx = probe.getContext("2d", { willReadFrequently: true });
+    if (!pctx) return false;
+    pctx.drawImage(canvas, 0, 0, probeW, probeH);
+    const data = pctx.getImageData(0, 0, probeW, probeH).data;
+    let nonTransparent = 0;
+    let firstR = -1, firstG = -1, firstB = -1;
+    let variedPixels = 0;
+    for (let i = 0; i < data.length; i += 4) {
+      const r = data[i], g = data[i + 1], b = data[i + 2], a = data[i + 3];
+      if (a > 8) {
+        nonTransparent++;
+        if (firstR === -1) {
+          firstR = r; firstG = g; firstB = b;
+        } else if (Math.abs(r - firstR) + Math.abs(g - firstG) + Math.abs(b - firstB) > 18) {
+          variedPixels++;
+          if (variedPixels >= 12) return false;
+        }
+      }
+    }
+    return nonTransparent === 0 || variedPixels < 12;
+  } catch (_) {
+    return false;
+  }
+}
+
+function stripUnsupportedHtml2CanvasColors(cssText) {
+  if (!cssText || !/(?:color-mix|oklch|oklab|lch|lab|color)\s*\(/i.test(cssText)) return cssText;
+  const fnRe = /\b(?:color-mix|oklch|oklab|lch|lab|color)\s*\(/gi;
+  let result = "";
+  let lastIdx = 0;
+  let match;
+  while ((match = fnRe.exec(cssText)) !== null) {
+    result += cssText.slice(lastIdx, match.index);
+    let depth = 1;
+    let i = fnRe.lastIndex;
+    while (i < cssText.length && depth > 0) {
+      if (cssText[i] === "(") depth++;
+      else if (cssText[i] === ")") depth--;
+      i++;
+    }
+    result += "rgba(56, 189, 248, 0.25)";
+    lastIdx = i;
+    fnRe.lastIndex = i;
+  }
+  result += cssText.slice(lastIdx);
+  return result;
 }
 
 function triggerDownloadUrl(url, filename) {
   const link = document.createElement("a");
   link.href = url;
   link.download = filename;
+  link.rel = "noopener";
+  link.style.display = "none";
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
   if (url.startsWith("blob:")) {
-    setTimeout(() => URL.revokeObjectURL(url), 10000);
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
   }
 }
 
@@ -6924,7 +7022,7 @@ window.downloadCheatSheetImage = async function() {
   const originalBtnHtml = saveBtn ? saveBtn.innerHTML : "";
   if (saveBtn) {
     saveBtn.disabled = true;
-    saveBtn.innerHTML = "Rendering Ultra-HD PNG...";
+    saveBtn.innerHTML = "Rendering HD PNG...";
   }
 
   try {
@@ -6938,88 +7036,172 @@ window.downloadCheatSheetImage = async function() {
       try { await document.fonts.ready; } catch (e) {}
     }
 
-    const fullWidth = Math.max(content.scrollWidth, content.offsetWidth, 600);
-    const fullHeight = Math.max(content.scrollHeight, content.offsetHeight, 400);
+    const liveWidth = Math.max(Math.ceil(content.scrollWidth), Math.ceil(content.offsetWidth), 320);
+    const liveHeight = Math.max(Math.ceil(content.scrollHeight), Math.ceil(content.offsetHeight), 200);
 
-    // Target lossless 4x HiDPI capture bounded by Chromium/Safari max canvas dimensions & pixel budget
-    const MAX_CANVAS_DIM = 16000;
-    const MAX_CANVAS_AREA = 80000000;
-    const maxSafeScaleByDim = Math.min(MAX_CANVAS_DIM / fullWidth, MAX_CANVAS_DIM / fullHeight);
-    const maxSafeScaleByArea = Math.sqrt(MAX_CANVAS_AREA / (fullWidth * fullHeight));
-    const maxSafeScale = Math.max(1, Math.floor(Math.min(4, maxSafeScaleByDim, maxSafeScaleByArea) * 100) / 100);
+    // On narrow mobile screens, widen the isolated export stage so multi-column cards reflow cleanly
+    // instead of creating an ultra-tall skinny strip that exceeds mobile canvas height/pixel limits.
+    const targetWidth = liveWidth < 720 ? Math.max(liveWidth, 780) : liveWidth;
+    const estimatedHeight = targetWidth > liveWidth
+      ? Math.max(400, Math.ceil(liveHeight * (liveWidth / targetWidth) * 1.15))
+      : liveHeight;
+
+    // Platform-safe canvas limits: prevents silent GPU / iOS WebKit / Android WebView blank backing-store failures
+    const isMobileDevice = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent || "") || (window.innerWidth <= 768);
+    const MAX_CANVAS_DIM = isMobileDevice ? 7600 : 12000;
+    const MAX_CANVAS_AREA = isMobileDevice ? 12000000 : 28000000;
+    const MAX_PREFERRED_SCALE = isMobileDevice ? 2 : 3;
+
+    const maxSafeScaleByDim = Math.min(MAX_CANVAS_DIM / targetWidth, MAX_CANVAS_DIM / estimatedHeight);
+    const maxSafeScaleByArea = Math.sqrt(MAX_CANVAS_AREA / (targetWidth * estimatedHeight));
+    const maxSafeScale = Math.max(0.5, Math.floor(Math.min(MAX_PREFERRED_SCALE, maxSafeScaleByDim, maxSafeScaleByArea) * 100) / 100);
 
     const scaleCandidates = Array.from(new Set([
       maxSafeScale,
-      Math.min(maxSafeScale, 3),
       Math.min(maxSafeScale, 2.5),
       Math.min(maxSafeScale, 2),
       Math.min(maxSafeScale, 1.5),
-      1
-    ])).filter(s => s >= 1).sort((a, b) => b - a);
+      Math.min(maxSafeScale, 1),
+      Math.min(maxSafeScale, 0.75),
+      0.5
+    ].map(s => Math.round(s * 100) / 100))).filter(s => s >= 0.5).sort((a, b) => b - a);
 
-    // Pre-measure inline SVGs on live DOM so cloned SVGs keep crisp exact pixel dimensions
-    const svgSizes = Array.from(content.querySelectorAll("svg")).map(svg => {
-      const r = svg.getBoundingClientRect();
-      return { w: Math.round(r.width), h: Math.round(r.height) };
+    // Snapshot live visual properties using a transient data attribute so html2canvas's
+    // pseudo-element cloning never shifts element indices.
+    const liveSnapshots = new Map();
+    const taggedLiveEls = [];
+    let snapCounter = 0;
+    content.querySelectorAll("*").forEach(el => {
+      const tag = el.tagName ? el.tagName.toLowerCase() : "";
+      if (tag === "style" || tag === "script") return;
+      const cs = window.getComputedStyle(el);
+      const opacity = cs ? parseFloat(cs.opacity) : 1;
+      const isTextClip = !!(cs && (cs.backgroundClip === "text" || cs.webkitBackgroundClip === "text"));
+      const hasAnimation = !!(cs && cs.animationName && cs.animationName !== "none");
+      let svgW = 0, svgH = 0;
+      if (tag === "svg") {
+        const r = el.getBoundingClientRect();
+        svgW = Math.round(r.width);
+        svgH = Math.round(r.height);
+      }
+      if (hasAnimation || isTextClip || (svgW > 0 && svgH > 0) || (opacity > 0 && opacity < 1)) {
+        const id = String(++snapCounter);
+        el.setAttribute("data-cs-snap", id);
+        taggedLiveEls.push(el);
+        liveSnapshots.set(id, { opacity, isTextClip, hasAnimation, svgW, svgH });
+      }
     });
+
+    const cleanupLiveTags = () => {
+      taggedLiveEls.forEach(el => {
+        try { el.removeAttribute("data-cs-snap"); } catch (_) {}
+      });
+    };
 
     const captureCanvasAtScale = (scale) => html2canvas(content, {
       backgroundColor: "#0b1120",
       scale,
       useCORS: true,
-      allowTaint: true,
+      allowTaint: false,
       logging: false,
       scrollX: 0,
       scrollY: 0,
-      x: 0,
-      y: 0,
-      width: fullWidth,
-      height: fullHeight,
-      windowWidth: Math.max(document.documentElement.clientWidth || 1280, fullWidth + 80),
-      windowHeight: fullHeight + 300,
-      onclone: (clonedDoc) => {
-        const clonedContent = clonedDoc.getElementById("cheat-sheet-content");
+      windowWidth: targetWidth,
+      windowHeight: Math.max(estimatedHeight + 400, 1200),
+      onclone: (clonedDoc, clonedElement) => {
+        const clonedContent = clonedElement || clonedDoc.getElementById("cheat-sheet-content");
         if (!clonedContent) return;
 
-        // Unclip every ancestor up to <html> so 100vh / overflow:hidden on body & .main-content never clips html2canvas
-        let ancestor = clonedContent;
-        while (ancestor && ancestor !== clonedDoc) {
-          if (ancestor.style) {
-            ancestor.style.setProperty("height", "auto", "important");
-            ancestor.style.setProperty("min-height", "0", "important");
-            ancestor.style.setProperty("max-height", "none", "important");
-            ancestor.style.setProperty("overflow", "visible", "important");
-            ancestor.style.setProperty("overflow-x", "visible", "important");
-            ancestor.style.setProperty("overflow-y", "visible", "important");
-            ancestor.style.setProperty("transform", "none", "important");
-            ancestor.style.setProperty("animation", "none", "important");
-            ancestor.style.setProperty("transition", "none", "important");
-            ancestor.style.setProperty("opacity", "1", "important");
-          }
-          ancestor = ancestor.parentElement;
-        }
+        // Isolate clonedContent directly at (0, 0) inside clonedDoc.body so fixed banners,
+        // sidebar flex layouts, .main-content scroll offsets, and mobile media queries never clip or blank it.
+        const bodyStyles = Array.from(clonedDoc.body.children).filter(
+          child => child !== clonedContent && child.tagName && child.tagName.toLowerCase() === "style"
+        );
+        clonedDoc.body.innerHTML = "";
+        bodyStyles.forEach(st => clonedDoc.body.appendChild(st));
+        clonedDoc.body.appendChild(clonedContent);
 
-        clonedContent.style.setProperty("width", `${fullWidth}px`, "important");
+        [clonedDoc.documentElement, clonedDoc.body].forEach(rootEl => {
+          if (!rootEl || !rootEl.style) return;
+          rootEl.style.setProperty("margin", "0", "important");
+          rootEl.style.setProperty("padding", "0", "important");
+          rootEl.style.setProperty("width", `${targetWidth}px`, "important");
+          rootEl.style.setProperty("min-width", `${targetWidth}px`, "important");
+          rootEl.style.setProperty("max-width", "none", "important");
+          rootEl.style.setProperty("height", "auto", "important");
+          rootEl.style.setProperty("min-height", "0", "important");
+          rootEl.style.setProperty("max-height", "none", "important");
+          rootEl.style.setProperty("overflow", "visible", "important");
+          rootEl.style.setProperty("overflow-x", "visible", "important");
+          rootEl.style.setProperty("overflow-y", "visible", "important");
+          rootEl.style.setProperty("display", "block", "important");
+          rootEl.style.setProperty("position", "static", "important");
+          rootEl.style.setProperty("background", "#0b1120", "important");
+          rootEl.style.setProperty("transform", "none", "important");
+          rootEl.style.setProperty("opacity", "1", "important");
+        });
+
+        clonedContent.style.setProperty("position", "static", "important");
+        clonedContent.style.setProperty("margin", "0", "important");
+        clonedContent.style.setProperty("width", `${targetWidth}px`, "important");
+        clonedContent.style.setProperty("max-width", `${targetWidth}px`, "important");
+        clonedContent.style.setProperty("height", "auto", "important");
+        clonedContent.style.setProperty("min-height", "0", "important");
+        clonedContent.style.setProperty("max-height", "none", "important");
+        clonedContent.style.setProperty("overflow", "visible", "important");
         clonedContent.style.setProperty("box-sizing", "border-box", "important");
         clonedContent.style.setProperty("box-shadow", "none", "important");
+        clonedContent.style.setProperty("border-radius", "0", "important");
+        clonedContent.style.setProperty("opacity", "1", "important");
+        clonedContent.style.setProperty("visibility", "visible", "important");
+        clonedContent.style.setProperty("transform", "none", "important");
+        clonedContent.style.setProperty("animation", "none", "important");
+        clonedContent.style.setProperty("transition", "none", "important");
         clonedContent.style.setProperty("-webkit-font-smoothing", "antialiased", "important");
         clonedContent.style.setProperty("text-rendering", "geometricPrecision", "important");
+        clonedContent.scrollTop = 0;
+        clonedContent.scrollLeft = 0;
+
+        // Sanitize CSS color functions unsupported by html2canvas 1.4.1 (oklch, oklab, color-mix, etc.)
+        clonedDoc.querySelectorAll("style").forEach(st => {
+          if (st.textContent && /(?:color-mix|oklch|oklab|lch|lab|color)\s*\(/i.test(st.textContent)) {
+            st.textContent = stripUnsupportedHtml2CanvasColors(st.textContent);
+          }
+        });
 
         clonedContent.querySelectorAll("*").forEach(el => {
+          const snapId = el.getAttribute("data-cs-snap");
+          const snap = snapId ? liveSnapshots.get(snapId) : null;
           if (el.style) {
+            const rawInlineStyle = el.getAttribute("style");
+            if (rawInlineStyle && /(?:color-mix|oklch|oklab|lch|lab|color)\s*\(/i.test(rawInlineStyle)) {
+              el.setAttribute("style", stripUnsupportedHtml2CanvasColors(rawInlineStyle));
+            }
             el.style.setProperty("backdrop-filter", "none", "important");
             el.style.setProperty("-webkit-backdrop-filter", "none", "important");
             el.style.setProperty("animation", "none", "important");
             el.style.setProperty("transition", "none", "important");
+            if (snap && !Number.isNaN(snap.opacity) && snap.opacity > 0) {
+              el.style.setProperty("opacity", String(snap.opacity), "important");
+            }
+            if (snap && snap.isTextClip) {
+              el.style.setProperty("background-image", "none", "important");
+              el.style.setProperty("background-clip", "border-box", "important");
+              el.style.setProperty("-webkit-background-clip", "border-box", "important");
+              el.style.setProperty("-webkit-text-fill-color", "#38bdf8", "important");
+              el.style.setProperty("color", "#38bdf8", "important");
+            }
           }
-        });
-
-        clonedContent.querySelectorAll("svg").forEach((svg, idx) => {
-          const sz = svgSizes[idx];
-          if (sz && sz.w > 0 && sz.h > 0 && (!svg.getAttribute("width") || !svg.getAttribute("height"))) {
-            svg.setAttribute("width", String(sz.w));
-            svg.setAttribute("height", String(sz.h));
+          if (snap && snap.svgW > 0 && snap.svgH > 0) {
+            if (!el.getAttribute("width") || !el.getAttribute("height")) {
+              el.setAttribute("width", String(snap.svgW));
+              el.setAttribute("height", String(snap.svgH));
+            }
+            if (!el.getAttribute("xmlns")) {
+              el.setAttribute("xmlns", "http://www.w3.org/2000/svg");
+            }
           }
+          if (snapId) el.removeAttribute("data-cs-snap");
         });
 
         unclipRenderedCheatSheetDom(clonedContent);
@@ -7027,43 +7209,87 @@ window.downloadCheatSheetImage = async function() {
     });
 
     const baseName = getCheatSheetExportBasename();
+    const isCapacitorNative = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
     let exported = false;
 
-    for (const candidateScale of scaleCandidates) {
-      let canvas;
-      try {
-        canvas = await captureCanvasAtScale(candidateScale);
-      } catch (scaleErr) {
-        console.warn(`[CheatSheet Export] Capture failed at scale ${candidateScale}x:`, scaleErr);
-        continue;
-      }
+    try {
+      for (let i = 0; i < scaleCandidates.length; i++) {
+        const candidateScale = scaleCandidates[i];
+        const hasLowerFallback = i < scaleCandidates.length - 1;
+        let canvas;
+        try {
+          canvas = await captureCanvasAtScale(candidateScale);
+        } catch (scaleErr) {
+          console.warn(`[CheatSheet Export] Capture failed at scale ${candidateScale}x:`, scaleErr);
+          continue;
+        }
 
-      const pngBlob = await canvasToBlobWithType(canvas, "image/png");
-      if (pngBlob && pngBlob.size > 0) {
-        triggerDownloadUrl(URL.createObjectURL(pngBlob), `${baseName}.png`);
-        exported = true;
-        break;
-      }
+        if (!canvas || canvas.width < 2 || canvas.height < 2) {
+          console.warn(`[CheatSheet Export] Empty canvas dimensions at scale ${candidateScale}x.`);
+          continue;
+        }
 
-      const hqJpegBlob = await canvasToBlobWithType(canvas, "image/jpeg", 0.98);
-      if (hqJpegBlob && hqJpegBlob.size > 0) {
-        triggerDownloadUrl(URL.createObjectURL(hqJpegBlob), `${baseName}.jpg`);
-        exported = true;
-        break;
+        // If reflow produced a canvas exceeding safe browser/GPU limits and a lower scale is available, step down
+        if (hasLowerFallback && (canvas.width > MAX_CANVAS_DIM * 1.1 || canvas.height > MAX_CANVAS_DIM * 1.1 || (canvas.width * canvas.height) > MAX_CANVAS_AREA * 1.15)) {
+          console.warn(`[CheatSheet Export] Canvas ${canvas.width}x${canvas.height} at ${candidateScale}x exceeds safe limit; stepping down.`);
+          canvas.width = 0;
+          canvas.height = 0;
+          continue;
+        }
+
+        // Verify the rendered canvas actually contains visible non-blank pixels before downloading
+        if (isCanvasVisiblyBlank(canvas)) {
+          console.warn(`[CheatSheet Export] Blank canvas detected at scale ${candidateScale}x (${canvas.width}x${canvas.height}); retrying lower scale.`);
+          canvas.width = 0;
+          canvas.height = 0;
+          continue;
+        }
+
+        const pngBlob = await canvasToBlobWithType(canvas, "image/png");
+        if (pngBlob && pngBlob.size > 0) {
+          if (isCapacitorNative) {
+            const dataUrl = await new Promise(res => {
+              const fr = new FileReader();
+              fr.onloadend = () => res(fr.result);
+              fr.onerror = () => res(null);
+              fr.readAsDataURL(pngBlob);
+            });
+            if (dataUrl) triggerDownloadUrl(dataUrl, `${baseName}.png`);
+            else triggerDownloadUrl(URL.createObjectURL(pngBlob), `${baseName}.png`);
+          } else {
+            triggerDownloadUrl(URL.createObjectURL(pngBlob), `${baseName}.png`);
+          }
+          canvas.width = 0;
+          canvas.height = 0;
+          exported = true;
+          break;
+        }
+
+        const hqJpegBlob = await canvasToBlobWithType(canvas, "image/jpeg", 0.98);
+        if (hqJpegBlob && hqJpegBlob.size > 0) {
+          triggerDownloadUrl(URL.createObjectURL(hqJpegBlob), `${baseName}.jpg`);
+          canvas.width = 0;
+          canvas.height = 0;
+          exported = true;
+          break;
+        }
+
+        canvas.width = 0;
+        canvas.height = 0;
       }
+    } finally {
+      cleanupLiveTags();
     }
 
     if (!exported) {
-      const fallbackCanvas = await captureCanvasAtScale(1);
-      const dataUrl = fallbackCanvas.toDataURL("image/png");
-      triggerDownloadUrl(dataUrl, `${baseName}.png`);
+      alert("Could not generate a valid PNG image on this device due to image size limits. Please use 'Save Vector PDF' for an ultra-sharp, lossless copy.");
     }
 
   } catch (err) {
 
     console.error("Error generating image:", err);
 
-    alert("Failed to save image. Please try again.");
+    alert("Failed to save image. Please try again or use 'Save Vector PDF'.");
 
   } finally {
     if (saveBtn) {
