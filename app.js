@@ -6334,6 +6334,24 @@ function sanitizeAndUnclipCheatSheetHtml(rawHtml) {
         max-width: 100% !important;
         min-width: 0 !important;
       }
+      #cheat-sheet-content mjx-assistive-mml,
+      .printable-cheat-sheet mjx-assistive-mml {
+        display: none !important;
+        visibility: hidden !important;
+      }
+      #cheat-sheet-content mjx-container,
+      .printable-cheat-sheet mjx-container {
+        max-width: 100% !important;
+        overflow: visible !important;
+        vertical-align: middle !important;
+      }
+      #cheat-sheet-content mjx-container[display="true"],
+      .printable-cheat-sheet mjx-container[display="true"] {
+        display: block !important;
+        margin: 12px 0 !important;
+        padding: 4px 0 !important;
+        line-height: normal !important;
+      }
     </style>
   `;
 
@@ -6914,7 +6932,7 @@ STRICT RULES:
 
 6. BE 100% EXHAUSTIVE AND COMPREHENSIVE. Do NOT omit any important formulas, commands, formations, dates, or facts. Provide a complete master reference. You MUST ALWAYS list EVERY SINGLE item in the requested category. NEVER summarize or sample just a few (like 3 or 4 out of 7). CRITICAL: NEVER use placeholders like "<!-- list continues -->" or "...". You must output the actual complete HTML code and data for ALL items from first to last.
 
-7. NEVER use HTML character entities for mathematical formatting (like &sub1; or &supx;). Always use actual LaTeX math syntax like \\( ... \\) for inline math and \\[ ... \\] for block equations, as MathJax is enabled.
+7. MATHEMATICAL FORMATTING: Use LaTeX math syntax (\\( ... \\) for inline math and \\[ ... \\] for block equations, as MathJax is enabled) ONLY when the topic genuinely involves mathematics, physics, chemistry, or quantitative formulas (never use HTML character entities like &sub1; or &supx;, and always wrap English words inside formulas with \\text{...}). For non-mathematical topics (current affairs, trade summits, diplomacy, polity, history, geography), do NOT invent decorative pseudo-math equations — present facts using crisp bullets, tables, or structured cards instead.
 
 8. CRITICAL FACTUAL ACCURACY & ZERO FABRICATION: You are an authoritative defence & civil services educator. Use 100% verified, real-world facts grounded in the provided verified context and live search results. NEVER invent treaty names, accord names, declarations, funding frameworks, meetings, dates, numbers, or armaments. If an initiative was launched at an earlier summit (e.g., 2023 New Delhi G20) and was NOT newly signed at the requested event, do NOT list it as a new deliverable of the requested event. Clearly distinguish between an Interim Agreement / Joint Statement, an Executive Initiative, a Plurilateral Partnership, and a ratified Treaty. If a specific detail is not verified, omit it cleanly rather than guessing.
 
@@ -7376,6 +7394,32 @@ window.downloadCheatSheetImage = async function() {
         });
 
         unclipRenderedCheatSheetDom(clonedContent);
+
+        // Remove MathJax's hidden screen-reader MathML layer — html2canvas ignores `clip: rect(1px,...)`
+        // and otherwise renders <mjx-assistive-mml> visibly on top of <mjx-math>, causing double-vision overlapping equations.
+        clonedContent.querySelectorAll("mjx-assistive-mml").forEach(mml => mml.remove());
+
+        // Auto-fit any wide MathJax equation cleanly inside its parent card so it never overflows or overlaps adjacent text
+        clonedContent.querySelectorAll("mjx-container").forEach(mjx => {
+          mjx.style.setProperty("position", "relative", "important");
+          mjx.style.setProperty("overflow", "visible", "important");
+          if (mjx.getAttribute("display") === "true") {
+            mjx.style.setProperty("display", "block", "important");
+            mjx.style.setProperty("margin", "12px 0", "important");
+            mjx.style.setProperty("padding", "4px 0", "important");
+            mjx.style.setProperty("line-height", "normal", "important");
+          }
+          const parent = mjx.parentElement;
+          if (parent) {
+            const parentRect = parent.getBoundingClientRect();
+            const mjxRect = mjx.getBoundingClientRect();
+            const availW = Math.max(80, parentRect.width - 16);
+            if (mjxRect.width > availW && mjxRect.width > 0) {
+              const shrinkPct = Math.max(58, Math.floor((availW / mjxRect.width) * 96));
+              mjx.style.setProperty("font-size", `${shrinkPct}%`, "important");
+            }
+          }
+        });
 
         // Record true post-unclip layout dimensions inside html2canvas's own clone so zero bottom pixels are ever clipped
         try {
