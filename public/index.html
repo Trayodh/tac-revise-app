@@ -10,7 +10,7 @@
   <link rel="apple-touch-icon" href="./icon-192.png">
   <meta name="theme-color" content="#1e293b">
   <link rel="stylesheet" href="index.css?v=1797508252581">
-  <!-- MathJax Configuration + CDN for rendering LaTeX equations -->
+  <!-- MathJax Configuration + CDN for rendering LaTeX equations as crisp self-contained SVG -->
   <script>
     window.MathJax = {
       tex: {
@@ -19,14 +19,18 @@
         processEscapes: true,
         processEnvironments: true
       },
+      svg: {
+        fontCache: 'none'
+      },
       options: {
-        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+        enableMenu: false
       }
     };
   </script>
   <!-- html2canvas for saving cheat sheets as images -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js?v=1797508252581"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js?v=1797508252581" async></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js?v=1797583000000" async></script>
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js?v=1797508252581"></script>
   <!-- Chart.js for Radar Analytics -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js?v=1797508252581"></script>
@@ -2007,7 +2011,7 @@
   <script src="wiki_links.js?v=1797508252581"></script>
   <script src="js/state_manager.js?v=1797508252581"></script>
   <script src="js/motivation_data.js?v=1797508252581"></script>
-  <script src="app.js?v=1797509900000"></script>
+  <script src="app.js?v=1797583500000"></script>
   <script src="auth_logic.js?v=1797508252581"></script>
   <script src="notifications_bundle.js?v=1797508252581"></script>
   <script src="js/tell_me_more.js?v=1797508252581"></script>

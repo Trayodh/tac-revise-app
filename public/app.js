@@ -6267,15 +6267,31 @@ function sanitizeAndUnclipCheatSheetHtml(rawHtml) {
     .replace(/<!--\s*CHEAT_SHEET_COMPLETE\s*-->/gi, "")
     .trim();
 
-  // Strip fixed page/A4 height, max-height, aspect-ratio, and overflow:hidden inside generated <style> blocks
+  // Strip fixed page/A4 height, fixed card heights (>16px), max-height, aspect-ratio, line-clamp,
+  // grid-auto-rows, and ALL overflow clipping (overflow, overflow-x, overflow-y) inside generated <style> blocks
   cleaned = cleaned.replace(/<style[^>]*>([\s\S]*?)<\/style>/gi, (fullMatch, cssContent) => {
     const safeCss = cssContent
-      .replace(/max-height\s*:\s*[^;!}]+;?/gi, "max-height: none;")
-      .replace(/aspect-ratio\s*:\s*[^;!}]+;?/gi, "aspect-ratio: auto;")
-      .replace(/overflow(-y)?\s*:\s*(hidden|auto|scroll)\s*;?/gi, "overflow$1: visible;")
-      .replace(/height\s*:\s*(?:297mm|210mm|1122px|1123px|100vh|100dvh|100%)\s*;?/gi, "height: auto;");
+      .replace(/max-height\s*:\s*[^;!}]+(?:!important)?\s*;?/gi, "max-height: none;")
+      .replace(/aspect-ratio\s*:\s*[^;!}]+(?:!important)?\s*;?/gi, "aspect-ratio: auto;")
+      .replace(/overflow(?:-[xy])?\s*:\s*(?:hidden|auto|scroll|clip)(?:\s+(?:hidden|auto|scroll|clip))?(?:\s*!important)?\s*;?/gi, "overflow: visible;")
+      .replace(/(?:-webkit-)?line-clamp\s*:\s*[^;!}]+(?:!important)?\s*;?/gi, "")
+      .replace(/text-overflow\s*:\s*ellipsis(?:\s*!important)?\s*;?/gi, "text-overflow: clip;")
+      .replace(/grid-auto-rows\s*:\s*[^;!}]+(?:!important)?\s*;?/gi, "grid-auto-rows: auto;")
+      .replace(/(?<![a-z-])height\s*:\s*(?:297mm|210mm|1122px|1123px|100vh|100dvh|100%|\d+(?:\.\d+)?(?:px|rem|em))(?:\s*!important)?\s*;?/gi, (m) => {
+        const pxMatch = m.match(/(\d+(?:\.\d+)?)px/i);
+        if (pxMatch && parseFloat(pxMatch[1]) <= 16) return m; // preserve tiny dividers/dots <= 16px
+        const emMatch = m.match(/(\d+(?:\.\d+)?)(?:rem|em)/i);
+        if (emMatch && parseFloat(emMatch[1]) <= 1.2) return m;
+        return "height: auto;";
+      });
     return `<style>${safeCss}</style>`;
   });
+
+  // Fix stray literal `\%` written outside LaTeX math delimiters (e.g. `Profit\% =`)
+  {
+    const mathSegRe = /(\$\$[\s\S]*?\$\$|\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\)|\$[^$\n]+?\$|<style[^>]*>[\s\S]*?<\/style>)/gi;
+    cleaned = cleaned.split(mathSegRe).map((seg, idx) => (idx % 2 === 1 ? seg : seg.replace(/\\%/g, "%"))).join("");
+  }
 
   // Balance any unclosed <div> tags if continuation limit was reached
   const openDivs = (cleaned.match(/<div\b/gi) || []).length;
@@ -6300,6 +6316,8 @@ function sanitizeAndUnclipCheatSheetHtml(rawHtml) {
         height: auto !important;
         min-height: 0 !important;
         overflow: visible !important;
+        overflow-x: visible !important;
+        overflow-y: visible !important;
         aspect-ratio: auto !important;
       }
       #cheat-sheet-content .printable-cheat-sheet *:not(svg):not(path):not(mjx-container):not(mjx-container *),
@@ -6310,11 +6328,21 @@ function sanitizeAndUnclipCheatSheetHtml(rawHtml) {
         word-break: normal !important;
         overflow-wrap: break-word !important;
         hyphens: none !important;
+        overflow: visible !important;
+        overflow-x: visible !important;
+        overflow-y: visible !important;
+        -webkit-line-clamp: unset !important;
+        line-clamp: unset !important;
+        text-overflow: clip !important;
       }
       #cheat-sheet-content .printable-cheat-sheet [class*="card"],
       #cheat-sheet-content .printable-cheat-sheet [class*="box"],
       #cheat-sheet-content .printable-cheat-sheet [class*="item"],
       #cheat-sheet-content .printable-cheat-sheet [class*="row"],
+      #cheat-sheet-content .printable-cheat-sheet [class*="formula"],
+      #cheat-sheet-content .printable-cheat-sheet [class*="eq"],
+      #cheat-sheet-content .printable-cheat-sheet [class*="block"],
+      #cheat-sheet-content .printable-cheat-sheet [class*="tile"],
       #cheat-sheet-content .printable-cheat-sheet [class*="status"],
       #cheat-sheet-content .printable-cheat-sheet [class*="pill"],
       #cheat-sheet-content .printable-cheat-sheet [class*="badge"],
@@ -6323,11 +6351,17 @@ function sanitizeAndUnclipCheatSheetHtml(rawHtml) {
       .printable-cheat-sheet [class*="box"],
       .printable-cheat-sheet [class*="item"],
       .printable-cheat-sheet [class*="row"],
+      .printable-cheat-sheet [class*="formula"],
+      .printable-cheat-sheet [class*="eq"],
+      .printable-cheat-sheet [class*="block"],
+      .printable-cheat-sheet [class*="tile"],
       .printable-cheat-sheet [class*="status"],
       .printable-cheat-sheet [class*="pill"],
       .printable-cheat-sheet [class*="badge"],
       .printable-cheat-sheet [class*="tag"] {
         height: auto !important;
+        min-height: 0 !important;
+        overflow: visible !important;
         white-space: normal !important;
         word-break: normal !important;
         overflow-wrap: break-word !important;
@@ -6341,9 +6375,19 @@ function sanitizeAndUnclipCheatSheetHtml(rawHtml) {
       }
       #cheat-sheet-content mjx-container,
       .printable-cheat-sheet mjx-container {
+        display: inline-block !important;
         max-width: 100% !important;
         overflow: visible !important;
         vertical-align: middle !important;
+        line-height: normal !important;
+        margin: 0 2px !important;
+      }
+      #cheat-sheet-content mjx-container svg,
+      .printable-cheat-sheet mjx-container svg {
+        display: inline-block !important;
+        vertical-align: middle !important;
+        max-width: 100% !important;
+        overflow: visible !important;
       }
       #cheat-sheet-content mjx-container[display="true"],
       .printable-cheat-sheet mjx-container[display="true"] {
@@ -6360,31 +6404,215 @@ function sanitizeAndUnclipCheatSheetHtml(rawHtml) {
 
 function unclipRenderedCheatSheetDom(containerEl) {
   if (!containerEl) return;
+  const view = containerEl.ownerDocument && containerEl.ownerDocument.defaultView ? containerEl.ownerDocument.defaultView : window;
   containerEl.style.setProperty("height", "auto", "important");
   containerEl.style.setProperty("max-height", "none", "important");
   containerEl.style.setProperty("overflow", "visible", "important");
+  containerEl.style.setProperty("overflow-x", "visible", "important");
+  containerEl.style.setProperty("overflow-y", "visible", "important");
 
   const allNodes = containerEl.querySelectorAll("*");
   allNodes.forEach(el => {
     const tag = el.tagName ? el.tagName.toLowerCase() : "";
     if (tag === "style" || tag === "script" || tag === "svg" || tag === "path" || tag.startsWith("mjx-")) return;
     if (el.closest && el.closest("mjx-container, svg")) return;
-    if (el.style) {
-      el.style.setProperty("box-sizing", "border-box", "important");
-      el.style.setProperty("max-width", "100%", "important");
-      el.style.setProperty("min-width", "0", "important");
-      el.style.setProperty("white-space", "normal", "important");
-      el.style.setProperty("word-break", "normal", "important");
-      el.style.setProperty("overflow-wrap", "break-word", "important");
-      if (el.style.maxHeight) el.style.setProperty("max-height", "none", "important");
-      if (el.style.aspectRatio) el.style.setProperty("aspect-ratio", "auto", "important");
-      if (el.style.overflow === "hidden" || el.style.overflowY === "hidden" || el.style.overflowY === "auto" || el.style.overflowY === "scroll") {
-        el.style.setProperty("overflow", "visible", "important");
-        el.style.setProperty("overflow-y", "visible", "important");
-      }
-      const inlineH = (el.style.height || "").trim();
-      if (inlineH && (inlineH.endsWith("mm") || inlineH.endsWith("cm") || inlineH.endsWith("vh") || inlineH.endsWith("dvh") || parseInt(inlineH, 10) > 120)) {
+    if (!el.style) return;
+
+    const cs = view && typeof view.getComputedStyle === "function" ? view.getComputedStyle(el) : null;
+    el.style.setProperty("box-sizing", "border-box", "important");
+    el.style.setProperty("max-width", "100%", "important");
+    el.style.setProperty("min-width", "0", "important");
+    el.style.setProperty("white-space", "normal", "important");
+    el.style.setProperty("word-break", "normal", "important");
+    el.style.setProperty("overflow-wrap", "break-word", "important");
+    el.style.setProperty("max-height", "none", "important");
+    el.style.setProperty("overflow", "visible", "important");
+    el.style.setProperty("overflow-x", "visible", "important");
+    el.style.setProperty("overflow-y", "visible", "important");
+    el.style.setProperty("-webkit-line-clamp", "unset", "important");
+    el.style.setProperty("text-overflow", "clip", "important");
+
+    if (el.style.aspectRatio || (cs && cs.aspectRatio && cs.aspectRatio !== "auto")) {
+      el.style.setProperty("aspect-ratio", "auto", "important");
+    }
+    if (cs && cs.display === "-webkit-box") {
+      el.style.setProperty("display", "block", "important");
+    }
+
+    // Remove any fixed height on content boxes (>16px tall) so tall MathJax fractions or multi-line formulas are never sliced off
+    const inlineH = (el.style.height || "").trim();
+    const isDecorativeThinBar = (tag === "hr") || (el.childNodes.length === 0 && cs && parseFloat(cs.height) <= 16);
+    if (!isDecorativeThinBar) {
+      if (inlineH && inlineH !== "auto") {
         el.style.setProperty("height", "auto", "important");
+      } else if (cs && cs.height && cs.height !== "auto" && el.scrollHeight > el.clientHeight + 2 && el.clientHeight > 16) {
+        el.style.setProperty("height", "auto", "important");
+        el.style.setProperty("min-height", "0", "important");
+      }
+    }
+
+    // Relax cramped 4+ column grids so every formula card has generous horizontal room without awkward orphan columns
+    if (cs && (cs.display === "grid" || cs.display === "inline-grid")) {
+      el.style.setProperty("grid-auto-rows", "auto", "important");
+      const tracks = (cs.gridTemplateColumns || "").trim().split(/\s+/).filter(t => t && t !== "none");
+      if (tracks.length >= 4) {
+        const minTrackPx = Math.min(...tracks.map(t => parseFloat(t) || 9999));
+        if (minTrackPx < 360) {
+          const childCount = el.children ? el.children.length : 0;
+          if (childCount === 4) {
+            el.style.setProperty("grid-template-columns", "repeat(2, minmax(0, 1fr))", "important");
+          } else {
+            el.style.setProperty("grid-template-columns", "repeat(auto-fit, minmax(360px, 1fr))", "important");
+          }
+        }
+      }
+    }
+
+    // Give cards containing MathJax formulas enough vertical breathing room so fractions never touch borders
+    if ((tag === "div" || tag === "li" || tag === "p") && el.querySelector && el.querySelector(":scope > mjx-container, :scope > p > mjx-container")) {
+      const lh = cs ? parseFloat(cs.lineHeight) : NaN;
+      const fs = cs ? parseFloat(cs.fontSize) : 14;
+      if (!Number.isNaN(lh) && !Number.isNaN(fs) && lh < fs * 1.55) {
+        el.style.setProperty("line-height", "1.65", "important");
+      }
+    }
+  });
+}
+
+function prepareAndFitMathJaxEquations(containerEl, isExportClone = false) {
+  if (!containerEl) return;
+  const view = containerEl.ownerDocument && containerEl.ownerDocument.defaultView ? containerEl.ownerDocument.defaultView : window;
+
+  if (isExportClone) {
+    // Remove MathJax's hidden screen-reader MathML layer — html2canvas renames custom elements
+    // (<mjx-assistive-mml> -> <html2canvascustomelement>) and ignores `clip: rect(1px,...)`,
+    // which otherwise renders duplicate MathML visibly on top of the equation.
+    containerEl.querySelectorAll("mjx-assistive-mml").forEach(mml => mml.remove());
+    containerEl.querySelectorAll("html2canvascustomelement").forEach(ce => {
+      if (!ce.querySelector("svg") && (ce.querySelector("math") || ce.getAttribute("unselectable") === "on")) {
+        ce.remove();
+      }
+    });
+  }
+
+  // Note: html2canvas 1.4.1 renames every custom element (<mjx-container>) to <html2canvascustomelement>
+  // while preserving its class="MathJax" and jax="SVG"/"CHTML" attributes!
+  const mjxSelector = 'mjx-container, html2canvascustomelement.MathJax, html2canvascustomelement[jax]';
+  containerEl.querySelectorAll(mjxSelector).forEach(mjx => {
+    if (!mjx.isConnected) return;
+    const isDisplayBlock = mjx.getAttribute("display") === "true";
+    mjx.style.setProperty("position", "relative", "important");
+    mjx.style.setProperty("overflow", "visible", "important");
+    mjx.style.setProperty("max-width", "100%", "important");
+    mjx.style.setProperty("height", "auto", "important");
+    mjx.style.setProperty("line-height", "normal", "important");
+
+    if (isDisplayBlock) {
+      mjx.style.setProperty("display", "block", "important");
+      mjx.style.setProperty("margin", "10px 0", "important");
+      mjx.style.setProperty("padding", "4px 0", "important");
+    } else {
+      mjx.style.setProperty("display", "inline-block", "important");
+      mjx.style.setProperty("vertical-align", "middle", "important");
+    }
+
+    // Measure nearest block parent's usable inner width
+    let host = mjx.parentElement;
+    while (host && host !== containerEl) {
+      const hcs = view.getComputedStyle(host);
+      if (hcs && hcs.display !== "inline") break;
+      host = host.parentElement;
+    }
+    let availW = 0;
+    if (host) {
+      const hcs = view.getComputedStyle(host);
+      const padL = parseFloat(hcs.paddingLeft) || 0;
+      const padR = parseFloat(hcs.paddingRight) || 0;
+      const hostRect = host.getBoundingClientRect();
+      availW = Math.max(80, Math.floor(hostRect.width - padL - padR - 8));
+    }
+
+    const svg = mjx.querySelector("svg");
+    if (svg) {
+      svg.style.setProperty("display", "inline-block", "important");
+      svg.style.setProperty("vertical-align", "middle", "important");
+      // Clear previous manual sizing before measuring natural SVG bounds
+      const prevStyleW = svg.style.width;
+      const prevStyleH = svg.style.height;
+      if (!isExportClone) {
+        svg.style.removeProperty("width");
+        svg.style.removeProperty("height");
+      }
+      const svgRect = svg.getBoundingClientRect();
+      let finalW = svgRect.width;
+      let finalH = svgRect.height;
+
+      if (finalW > 0 && finalH > 0) {
+        if (availW > 80 && finalW > availW) {
+          const ratio = availW / finalW;
+          finalW = Math.floor(availW);
+          finalH = Math.ceil(finalH * ratio);
+          svg.style.setProperty("width", `${finalW}px`, "important");
+          svg.style.setProperty("height", `${finalH}px`, "important");
+        } else if (isExportClone) {
+          finalW = Math.ceil(finalW);
+          finalH = Math.ceil(finalH);
+          svg.style.setProperty("width", `${finalW}px`, "important");
+          svg.style.setProperty("height", `${finalH}px`, "important");
+        } else if (prevStyleW && prevStyleH) {
+          svg.style.width = prevStyleW;
+          svg.style.height = prevStyleH;
+        }
+
+        if (isExportClone) {
+          // Resolve `currentColor` to concrete RGB ink so standalone SVG rasterization in html2canvas never turns invisible black!
+          const mjxCs = view.getComputedStyle(mjx);
+          const inkColor = (mjxCs && mjxCs.color && mjxCs.color !== "rgba(0, 0, 0, 0)") ? mjxCs.color : "#e2e8f0";
+
+          // Build a clean 4x-resolution self-contained SVG data URI and replace <mjx-container>/<html2canvascustomelement> with an <img>.
+          // html2canvas lays out inline <img> elements natively alongside text with zero line-break or baseline overlap bugs!
+          const svgClone = svg.cloneNode(true);
+          svgClone.setAttribute("xmlns", "http://www.w3.org/2000/svg");
+          svgClone.setAttribute("width", String(Math.max(1, Math.round(finalW * 3))));
+          svgClone.setAttribute("height", String(Math.max(1, Math.round(finalH * 3))));
+          svgClone.setAttribute("fill", inkColor);
+          svgClone.removeAttribute("style");
+          svgClone.querySelectorAll("[fill='currentColor']").forEach(n => n.setAttribute("fill", inkColor));
+          svgClone.querySelectorAll("[stroke='currentColor']").forEach(n => n.setAttribute("stroke", inkColor));
+
+          try {
+            const svgMarkup = new XMLSerializer().serializeToString(svgClone);
+            const dataUri = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svgMarkup);
+            const img = containerEl.ownerDocument.createElement("img");
+            img.src = dataUri;
+            img.alt = "";
+            img.width = finalW;
+            img.height = finalH;
+            if (isDisplayBlock) {
+              img.style.cssText = `display:block !important; width:${finalW}px !important; height:${finalH}px !important; max-width:100% !important; margin:10px auto !important; border:none !important; background:transparent !important;`;
+            } else {
+              img.style.cssText = `display:inline-block !important; width:${finalW}px !important; height:${finalH}px !important; max-width:100% !important; vertical-align:middle !important; margin:0 2px !important; border:none !important; background:transparent !important;`;
+            }
+            mjx.parentNode.replaceChild(img, mjx);
+          } catch (_) {
+            svg.setAttribute("xmlns", "http://www.w3.org/2000/svg");
+            svg.setAttribute("width", String(finalW));
+            svg.setAttribute("height", String(finalH));
+            svg.setAttribute("fill", inkColor);
+            svg.style.setProperty("color", inkColor, "important");
+            svg.style.setProperty("max-width", "100%", "important");
+            svg.style.setProperty("overflow", "visible", "important");
+            svg.querySelectorAll("[fill='currentColor']").forEach(n => n.setAttribute("fill", inkColor));
+            svg.querySelectorAll("[stroke='currentColor']").forEach(n => n.setAttribute("stroke", inkColor));
+          }
+        }
+      }
+    } else if (availW > 80) {
+      // Fallback for CHTML MathJax if SVG script failed to load
+      const mjxRect = mjx.getBoundingClientRect();
+      if (mjxRect.width > availW && mjxRect.width > 0) {
+        const shrinkPct = Math.max(40, Math.floor((availW / mjxRect.width) * 95));
+        mjx.style.setProperty("font-size", `${shrinkPct}%`, "important");
       }
     }
   });
@@ -6416,11 +6644,20 @@ function renderCheatSheetResult(area, htmlContent) {
   const contentEl = document.getElementById("cheat-sheet-content");
   unclipRenderedCheatSheetDom(contentEl);
 
-  // Attempt MathJax rendering if equations are present
+  // Attempt MathJax rendering if equations are present, then auto-fit equations & re-unclip
   if (window.MathJax && typeof window.MathJax.typesetPromise === "function") {
-    window.MathJax.typesetPromise(contentEl ? [contentEl] : undefined).catch(() => {});
+    window.MathJax.typesetPromise(contentEl ? [contentEl] : undefined).then(() => {
+      if (contentEl) {
+        unclipRenderedCheatSheetDom(contentEl);
+        prepareAndFitMathJaxEquations(contentEl, false);
+      }
+    }).catch(() => {});
   } else if (window.MathJax && typeof window.MathJax.typeset === "function") {
     window.MathJax.typeset();
+    if (contentEl) {
+      unclipRenderedCheatSheetDom(contentEl);
+      prepareAndFitMathJaxEquations(contentEl, false);
+    }
   }
 }
 
@@ -6932,13 +7169,13 @@ STRICT RULES:
 
 6. BE 100% EXHAUSTIVE AND COMPREHENSIVE. Do NOT omit any important formulas, commands, formations, dates, or facts. Provide a complete master reference. You MUST ALWAYS list EVERY SINGLE item in the requested category. NEVER summarize or sample just a few (like 3 or 4 out of 7). CRITICAL: NEVER use placeholders like "<!-- list continues -->" or "...". You must output the actual complete HTML code and data for ALL items from first to last.
 
-7. MATHEMATICAL FORMATTING: Use LaTeX math syntax (\\( ... \\) for inline math and \\[ ... \\] for block equations, as MathJax is enabled) ONLY when the topic genuinely involves mathematics, physics, chemistry, or quantitative formulas (never use HTML character entities like &sub1; or &supx;, and always wrap English words inside formulas with \\text{...}). For non-mathematical topics (current affairs, trade summits, diplomacy, polity, history, geography), do NOT invent decorative pseudo-math equations — present facts using crisp bullets, tables, or structured cards instead.
+7. MATHEMATICAL FORMATTING: Use LaTeX math syntax (\\( ... \\) for inline math and \\[ ... \\] for block equations, as MathJax is enabled) ONLY when the topic genuinely involves mathematics, physics, chemistry, or quantitative formulas (never use HTML character entities like &sub1; or &supx;, and always wrap English words inside formulas with \\text{...}). Keep each distinct formula concise or place multiple formulas on separate lines (<br> or separate <p>/<div> rows) rather than cramming multiple long equations into one single unbreakable \\( ... \\) span. NEVER write raw \\% in plain HTML text outside LaTeX delimiters (use plain % outside math mode, and \\% only inside \\( ... \\)). For non-mathematical topics (current affairs, trade summits, diplomacy, polity, history, geography), do NOT invent decorative pseudo-math equations — present facts using crisp bullets, tables, or structured cards instead.
 
 8. CRITICAL FACTUAL ACCURACY & ZERO FABRICATION: You are an authoritative defence & civil services educator. Use 100% verified, real-world facts grounded in the provided verified context and live search results. NEVER invent treaty names, accord names, declarations, funding frameworks, meetings, dates, numbers, or armaments. If an initiative was launched at an earlier summit (e.g., 2023 New Delhi G20) and was NOT newly signed at the requested event, do NOT list it as a new deliverable of the requested event. Clearly distinguish between an Interim Agreement / Joint Statement, an Executive Initiative, a Plurilateral Partnership, and a ratified Treaty. If a specific detail is not verified, omit it cleanly rather than guessing.
 
 9. STRICT TOPIC SCOPE & 100% EXHAUSTIVE COVERAGE (LEAVE NOTHING OUT): Include ONLY sections directly relevant to "${topic}". NEVER append unrelated sections (such as an Indian Defense Hardware Baseline inside a trade/summit/polity cheat sheet). Within "${topic}", you MUST present EVERY SINGLE verified item, declaration, presidency handover, bilateral/multilateral deal, alliance, sideline bilateral meeting, initiative/proposal, signatory, date, and figure from the verified context and live search—LEAVE NOTHING OUT and NEVER skip or merge distinct initiatives (for example, for G20 Miami include the Doral Declaration & 2027 UK Presidency handover, Interim India–US BTA, 1st ACITI Summit, India–Canada CEPA & India–UK/sideline bilaterals, AND every Indian initiative including G20 DEEP, FAIR, FAST, Clean Cooking, Grid Equipment Supply Chain, Critical Mineral Recycling Centres, AI Compute Access, and Start-up Innovation Fund; for Indian Army Commands include all 6 Operational Commands + ARTRAC + ANC & SFC). Distinguish accurately between a "bilateral trade target" vs. "financial commitment" and between "proposed/unveiled" vs. "signed/ratified".
 
-10. CLEAN CARD & BOX TEXT FITTING (NO OVERFLOW OR BROKEN WORDS): NEVER set fixed height, max-height, aspect-ratio, or overflow: hidden on .printable-cheat-sheet, grids, sections, or cards. ALWAYS apply box-sizing: border-box; max-width: 100%; min-width: 0; white-space: normal; word-break: normal; overflow-wrap: break-word; on all cards, rows, boxes, badges, and text elements so EVERY piece of text wraps cleanly inside its allotted box and NEVER overflows horizontally across neighboring cards. NEVER use white-space: nowrap on multi-word detail rows, status bars, or descriptions. Allow card headers to flex-wrap: wrap; gap: 8px; and keep badge labels short (1–3 words). Include a large Title banner at the top.
+10. CLEAN CARD & BOX TEXT FITTING (NO OVERFLOW OR BROKEN WORDS): NEVER set fixed height, max-height, aspect-ratio, overflow: hidden, overflow-x: auto, or line-clamp on .printable-cheat-sheet, grids, sections, cards, or formula boxes. Use at most 2–3 responsive columns (e.g., grid-template-columns: repeat(auto-fit, minmax(360px, 1fr))) so every formula card has ample horizontal width and generous vertical padding (padding: 14px 16px; line-height: 1.7;) and NEVER cramps or slices off equations. ALWAYS apply box-sizing: border-box; max-width: 100%; min-width: 0; white-space: normal; word-break: normal; overflow-wrap: break-word; on all cards, rows, boxes, badges, and text elements so EVERY piece of text wraps cleanly inside its allotted box and NEVER overflows horizontally across neighboring cards. NEVER use white-space: nowrap on multi-word detail rows, status bars, or descriptions. Allow card headers to flex-wrap: wrap; gap: 8px; and keep badge labels short (1–3 words). Include a large Title banner at the top.
 
 11. COMPLETION MARKER: When you have completely finished generating every single card, section, and closing </div> tag of the cheat sheet, output the exact HTML comment <!-- CHEAT_SHEET_COMPLETE --> at the very end.`;
 
@@ -7129,6 +7366,7 @@ window.downloadCheatSheetImage = async function() {
       document.body.appendChild(measureHost);
       try {
         unclipRenderedCheatSheetDom(measureClone);
+        prepareAndFitMathJaxEquations(measureClone, true);
         const h = Math.ceil(Math.max(measureClone.scrollHeight, measureClone.getBoundingClientRect().height));
         if (h > 100) exactHeight = h;
       } catch (_) {
@@ -7394,38 +7632,13 @@ window.downloadCheatSheetImage = async function() {
         });
 
         unclipRenderedCheatSheetDom(clonedContent);
-
-        // Remove MathJax's hidden screen-reader MathML layer — html2canvas ignores `clip: rect(1px,...)`
-        // and otherwise renders <mjx-assistive-mml> visibly on top of <mjx-math>, causing double-vision overlapping equations.
-        clonedContent.querySelectorAll("mjx-assistive-mml").forEach(mml => mml.remove());
-
-        // Auto-fit any wide MathJax equation cleanly inside its parent card so it never overflows or overlaps adjacent text
-        clonedContent.querySelectorAll("mjx-container").forEach(mjx => {
-          mjx.style.setProperty("position", "relative", "important");
-          mjx.style.setProperty("overflow", "visible", "important");
-          if (mjx.getAttribute("display") === "true") {
-            mjx.style.setProperty("display", "block", "important");
-            mjx.style.setProperty("margin", "12px 0", "important");
-            mjx.style.setProperty("padding", "4px 0", "important");
-            mjx.style.setProperty("line-height", "normal", "important");
-          }
-          const parent = mjx.parentElement;
-          if (parent) {
-            const parentRect = parent.getBoundingClientRect();
-            const mjxRect = mjx.getBoundingClientRect();
-            const availW = Math.max(80, parentRect.width - 16);
-            if (mjxRect.width > availW && mjxRect.width > 0) {
-              const shrinkPct = Math.max(58, Math.floor((availW / mjxRect.width) * 96));
-              mjx.style.setProperty("font-size", `${shrinkPct}%`, "important");
-            }
-          }
-        });
+        prepareAndFitMathJaxEquations(clonedContent, true);
 
         // Record true post-unclip layout dimensions inside html2canvas's own clone so zero bottom pixels are ever clipped
         try {
           const measuredH = Math.ceil(Math.max(clonedContent.scrollHeight, clonedContent.offsetHeight, clonedContent.getBoundingClientRect().height));
           const measuredW = Math.ceil(Math.max(clonedContent.scrollWidth, clonedContent.offsetWidth, targetWidth));
-          if (measuredH > actualClonedHeight) actualClonedHeight = measuredH;
+          if (measuredH > 100) actualClonedHeight = measuredH;
           if (measuredW > 0) actualClonedWidth = measuredW;
         } catch (_) {}
       }
