@@ -29763,6 +29763,72 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1797562657223-1",
+      "topic": "Awards & Appointments",
+      "subtopic": "Judicial & Tribunals Appointments",
+      "text": "Former Jharkhand High Court Chief Justice Ravi Ranjan was officially appointed as the chairperson of the National Sports Tribunal, strengthening institutional dispute resolution mechanisms in Indian sports.",
+      "publicationDate": "2026-12-15",
+      "originalSource": "The Tribune",
+      "relatedOfficialDocuments": "Appointments Committee of the Cabinet Notification",
+      "upscHighlights": [
+        "Former Jharkhand HC Chief Justice Ravi Ranjan assumes charge as National Sports Tribunal Chairperson.",
+        "Aims to provide swift, specialized, and transparent adjudication for sports-related disputes.",
+        "Reduces judicial burden on regular courts for sports governance matters.",
+        "Enhances professionalization and legal compliance within Indian sports federations."
+      ],
+      "quickSummary": "Justice Ravi Ranjan, former Chief Justice of the Jharkhand High Court, was appointed as the chairperson of the National Sports Tribunal. This key appointment aims to streamline arbitration, contract disputes, disciplinary actions, and selection controversies within Indian sports administration through specialized judicial oversight.",
+      "detailedAnalysis": "The appointment of a high-ranking retired Chief Justice to head the National Sports Tribunal marks a crucial milestone in streamlining sports governance in India. Historically, sports administration disputes, doping appeals, and selection controversies frequently resulted in protracted litigation in civil courts and High Courts, often disrupting athletes' preparations and administrative stability. A dedicated tribunal led by an experienced jurist ensures that disputes are handled with domain expertise, speed, and judicial rigor, aligning Indian sports administration with international best practices like the Court of Arbitration for Sport (CAS).",
+      "backgroundContext": "Indian sports administration has faced recurring governance challenges, prompting legislative and judicial interventions to establish specialized mechanisms for quick and fair dispute resolution, reducing corruption and administrative deadlocks.",
+      "strategicImportance": "Strengthens institutional governance and legal certainty in the sports sector, which is vital as India bids for major global sporting events like the 2036 Olympics.",
+      "staticGkConnection": "National Sports Governance Code, Article 32 & 226 of the Constitution of India (Writ jurisdictions).",
+      "stakeholders": [
+        "Ministry of Youth Affairs and Sports",
+        "National Sports Tribunal",
+        "Indian Olympic Association (IOA)",
+        "National Sports Federations"
+      ],
+      "relatedTopics": [
+        "Sports Governance",
+        "Judicial Appointments",
+        "National Sports Tribunal",
+        "Arbitration in Sports"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Low",
+        "CDS": "Medium",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 72,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Who was appointed as the chairperson of the National Sports Tribunal in December 2026?",
+          "What is the significance of having a specialized tribunal for sports disputes?"
+        ],
+        "interviewQuestions": [
+          "How does excessive court litigation affect athletes' performance and sports administration in India?",
+          "What structural reforms are needed to clean up sports governance in India?"
+        ],
+        "ssbDiscussionTopics": [
+          "Autonomy of Sports Bodies vs. Government Accountability and Judicial Oversight"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Who was appointed as the chairperson of the National Sports Tribunal in December 2026?",
+          "options": [
+            "Justice Dipak Misra",
+            "Justice Ravi Ranjan",
+            "Justice Hemant Gupta",
+            "Justice S.A. Bobde"
+          ],
+          "correct": 1,
+          "explanation": "Former Jharkhand High Court Chief Justice Ravi Ranjan was appointed as the chairperson of the National Sports Tribunal."
+        }
+      ],
+      "topicColor": "#6d28d9"
+    },
+    {
       "id": "december-2026-auto-1797528321917-1",
       "topic": "Defence & Security",
       "subtopic": "Military Technology & AI",
