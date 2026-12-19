@@ -29763,6 +29763,154 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1797658707199-1",
+      "topic": "Defence & Security",
+      "subtopic": "Inter-Services Jointmanship & Integration",
+      "text": "Lt Gen VMB Krishnan met Vice Admiral Gurcharan Singh in Kolkata in December 2026 to review and reaffirm operational Army-Navy jointmanship, emphasizing integrated theatre command preparations and multi-domain synergy.",
+      "publicationDate": "2026-12-18",
+      "originalSource": "SSBCrack",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "High-level bilateral meeting between senior Indian Army and Indian Navy commanders in Kolkata.",
+        "Focused heavily on advancing institutional jointmanship and theaterisation concepts.",
+        "Aimed at optimizing cross-service logistics, communication, and multi-domain operations.",
+        "Aligns with India's overarching military transformation strategy toward integrated commands."
+      ],
+      "quickSummary": "In December 2026, Lt Gen VMB Krishnan and Vice Admiral Gurcharan Singh held strategic discussions in Kolkata to reinforce Army-Navy jointmanship. The meeting emphasized operational collaboration, joint doctrine alignment, and integrated multi-domain warfighting capabilities vital for modern defence preparedness.",
+      "detailedAnalysis": "The meeting between Lt Gen VMB Krishnan and Vice Admiral Gurcharan Singh represents a crucial step in the Indian Armed Forces' ongoing transition toward integrated theater commands. As modern warfare increasingly demands seamless coordination across land, sea, air, cyber, and space domains, inter-service cooperation between the Army and the Navy is paramount. Discussions centered on bridging operational gaps, standardizing joint standard operating procedures (SOPs), and enhancing amphibious and littoral combat readiness along India's vast coastline and island territories.",
+      "backgroundContext": "The Indian military has been actively pursuing comprehensive structural reforms, moving away from legacy single-service stovepipes toward integrated joint structures under the Chief of Defence Staff (CDS). Regional headquarters, such as those in Kolkata (HQ Eastern Command/Naval Officer-in-Charge areas), play a pivotal role in operationalizing theater-level synergy.",
+      "strategicImportance": "Enhancing Army-Navy jointmanship is critical for securing India's maritime trade routes, projecting power across the Indo-Pacific, and countering multi-front security challenges effectively through unified resource allocation and tactical execution.",
+      "staticGkConnection": "The Andaman & Nicobar Command (ANC) is India's first and currently only tri-service theater command, established in 2001.",
+      "stakeholders": [
+        "Indian Army",
+        "Indian Navy",
+        "Integrated Defence Staff (IDS)"
+      ],
+      "relatedTopics": [
+        "Theaterisation of Armed Forces",
+        "Ex Dweep Shakti",
+        "Chief of Defence Staff"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the strategic significance of Army-Navy jointmanship meetings?",
+          "Why is theaterisation a major reform for the Indian Armed Forces?"
+        ],
+        "interviewQuestions": [
+          "How does inter-service cooperation enhance India's maritime and continental security posture?"
+        ],
+        "ssbDiscussionTopics": [
+          "Integration of the Indian Armed Forces: Challenges and Way Forward."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which of the following is India's first operational tri-service theater command?",
+          "options": [
+            "Strategic Forces Command",
+            "Andaman & Nicobar Command",
+            "Integrated Defence Staff",
+            "Northern Command"
+          ],
+          "correct": 1,
+          "explanation": "The Andaman & Nicobar Command (ANC), set up in October 2001, is India's first and oldest tri-service theater command."
+        },
+        {
+          "question": "The concept of theaterisation in the Indian military aims primarily to achieve which of the following?",
+          "options": [
+            "Complete privatization of defence production",
+            "Integration of resources and joint command under single theater commanders",
+            "Reduction of active-duty personnel strength by 50%",
+            "Abolition of the post of Chief of Defence Staff"
+          ],
+          "correct": 1,
+          "explanation": "Theaterisation aims to integrate the combat resources of the Army, Navy, and Air Force under a single designated commander to fight future wars cohesively."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "december-2026-auto-1797658707199-2",
+      "topic": "Economy & Finance",
+      "subtopic": "Macroeconomic Outlook & Growth Projections",
+      "text": "Brickwork Ratings revised India's FY27 real GDP growth forecast upward to 7.5%, underpinned by robust domestic consumption, sustained capital expenditure, and strong high-frequency economic indicators.",
+      "publicationDate": "2026-12-18",
+      "originalSource": "Economic Times",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Brickwork Ratings projects India's FY27 GDP growth at 7.5%.",
+        "Driven by strong domestic demand, manufacturing vigor, and government capital expenditure.",
+        "Reflects continued economic resilience amidst global monetary tightening.",
+        "Complements strong Q2 FY27 growth figures recorded earlier in the fiscal year."
+      ],
+      "quickSummary": "Rating agency Brickwork Ratings raised India's Gross Domestic Product (GDP) growth projection for FY27 to 7.5%. The upgrade highlights the Indian economy's strong underlying momentum, robust credit growth, and sustained public infrastructure investments acting as shock absorbers against global economic headwinds.",
+      "detailedAnalysis": "Despite global uncertainties, inflationary pressures, and monetary policy tightening by central banks worldwide, the Indian economy continues to outperform major global peers. The upward revision by Brickwork Ratings is supported by robust high-frequency indicators, including strong GST collections, surging manufacturing PMI, credit expansion, and targeted government capital expenditure. This growth trajectory reinforces India's status as the world's fastest-growing major economy.",
+      "backgroundContext": "Rating agencies periodically update national growth forecasts based on quarterly data releases, agricultural performance, industrial output (IIP), and inflationary trends.",
+      "strategicImportance": "Sustained high economic growth provides the fiscal space necessary for massive defence modernization, infrastructure expansion, and social welfare provisioning.",
+      "staticGkConnection": "GDP (Gross Domestic Product) measures the total monetary value of all finished goods and services produced within a country's borders in a specific time period.",
+      "stakeholders": [
+        "Ministry of Finance",
+        "Reserve Bank of India (RBI)",
+        "Brickwork Ratings"
+      ],
+      "relatedTopics": [
+        "RBI Monetary Policy",
+        "Capital Expenditure (CapEx)",
+        "High-Frequency Economic Indicators"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 78,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What are the main growth drivers cited for India's strong economic performance in FY27?",
+          "What is the significance of high-frequency indicators in economic forecasting?"
+        ],
+        "interviewQuestions": [
+          "How does sustained economic growth translate into strategic and national security capabilities for India?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's Economic Resilience in a Volatile Global Economy."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which of the following institutions is primarily responsible for compiling and publishing national GDP data in India?",
+          "options": [
+            "Reserve Bank of India (RBI)",
+            "National Statistical Office (NSO) under Ministry of Statistics and Programme Implementation",
+            "NITI Aayog",
+            "Securities and Exchange Board of India (SEBI)"
+          ],
+          "correct": 1,
+          "explanation": "The National Statistical Office (NSO), operating under the Ministry of Statistics and Programme Implementation (MoSPI), is responsible for calculating and releasing India's GDP data."
+        },
+        {
+          "question": "What does the term 'capital expenditure' (CapEx) primarily refer to in government budgeting?",
+          "options": [
+            "Spending on day-to-day administrative running costs and salaries",
+            "Expenditure that creates long-term physical or financial assets, such as roads, railways, and defence equipment",
+            "Subsidies provided on food and fertilizers",
+            "Interest payments on national debt"
+          ],
+          "correct": 1,
+          "explanation": "Capital expenditure (CapEx) refers to government spending aimed at creating assets, improving infrastructure, and boosting long-term productive capacity."
+        }
+      ],
+      "topicColor": "#0891b2"
+    },
+    {
       "id": "december-2026-auto-1797562657223-1",
       "topic": "Awards & Appointments",
       "subtopic": "Judicial & Tribunals Appointments",
