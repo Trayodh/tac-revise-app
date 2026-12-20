@@ -29763,6 +29763,82 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1797734330730-1",
+      "topic": "Economy & Finance",
+      "subtopic": "Banking Appointments & Financial Institutions",
+      "text": "The Financial Services Institutions Bureau (FSIB) has officially recommended Beena Vaheed for the position of Managing Director and Chief Executive Officer (MD & CEO) of UCO Bank.",
+      "publicationDate": "2026-12-16",
+      "originalSource": "Financial Services Institutions Bureau (FSIB)",
+      "relatedOfficialDocuments": "FSIB Recommendation Notice for Public Sector Bank Leadership",
+      "upscHighlights": [
+        "FSIB recommended Beena Vaheed as the new MD and CEO of UCO Bank.",
+        "FSIB is the nodal personnel selection agency for top-tier executive posts in Public Sector Banks (PSBs) and financial institutions.",
+        "Strengthens gender representation in leadership roles across India's public banking sector.",
+        "The recommendation requires final clearance from the Appointments Committee of the Cabinet (ACC)."
+      ],
+      "quickSummary": "In a significant move reinforcing leadership diversity in public sector banking, the Financial Services Institutions Bureau (FSIB) recommended Beena Vaheed as the Managing Director and Chief Executive Officer of UCO Bank. The appointment underlines the government's continued focus on merit-based professional governance in public sector financial institutions.",
+      "detailedAnalysis": "The FSIB, successor to the Banks Board Bureau (BBB), plays a pivotal role in vetting and recommending candidates for high-level executive positions in Public Sector Banks, public sector insurance companies, and financial institutions. Beena Vaheed's nomination reflects extensive banking experience and adds to the growing pipeline of women leaders managing premier national financial institutions. Final operationalization of this appointment awaits formal clearance by the Appointments Committee of the Cabinet (ACC) headed by the Prime Minister.",
+      "backgroundContext": "The FSIB was constituted by the Central Government to professionalize governance of public sector financial institutions, insulating top-level appointments from bureaucratic delays while ensuring rigorous selection standards.",
+      "strategicImportance": "Competent leadership in Public Sector Banks is critical for maintaining financial stability, driving credit growth, managing Non-Performing Assets (NPAs), and executing national financial inclusion mandates.",
+      "staticGkConnection": "Structure and mandate of the Financial Services Institutions Bureau (FSIB), history of UCO Bank, and the role of the Appointments Committee of the Cabinet (ACC).",
+      "stakeholders": [
+        "Financial Services Institutions Bureau (FSIB)",
+        "UCO Bank",
+        "Ministry of Finance",
+        "Appointments Committee of the Cabinet (ACC)"
+      ],
+      "relatedTopics": [
+        "FSIB Appointments",
+        "UCO Bank MD & CEO",
+        "Public Sector Banking Reforms",
+        "Beena Vaheed"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Low",
+        "CDS": "Medium",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 65,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which organization recommended Beena Vaheed as the MD and CEO of UCO Bank?",
+          "What is the primary mandate of the Financial Services Institutions Bureau (FSIB)?"
+        ],
+        "interviewQuestions": [
+          "What role do Public Sector Banks play in fulfilling India's developmental and financial inclusion objectives?"
+        ],
+        "ssbDiscussionTopics": [
+          "Women empowerment and leadership in India's financial sector."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which agency recommended Beena Vaheed for the post of Managing Director and CEO of UCO Bank?",
+          "options": [
+            "Reserve Bank of India (RBI)",
+            "Financial Services Institutions Bureau (FSIB)",
+            "Securities and Exchange Board of India (SEBI)",
+            "National Bank for Agriculture and Rural Development (NABARD)"
+          ],
+          "correct": 1,
+          "explanation": "The Financial Services Institutions Bureau (FSIB) recommended Beena Vaheed as the MD and CEO of UCO Bank."
+        },
+        {
+          "question": "The Financial Services Institutions Bureau (FSIB) replaced which earlier institution responsible for board-level appointments in public sector banks?",
+          "options": [
+            "Banking Codes and Standards Board of India",
+            "Banks Board Bureau (BBB)",
+            "National Credit Council",
+            "Industrial Development Bank of India"
+          ],
+          "correct": 1,
+          "explanation": "The FSIB replaced the Banks Board Bureau (BBB) to advise the government on top-level appointments in public sector banks and financial institutions."
+        }
+      ],
+      "topicColor": "#0891b2"
+    },
+    {
       "id": "december-2026-auto-1797658707199-1",
       "topic": "Defence & Security",
       "subtopic": "Inter-Services Jointmanship & Integration",
