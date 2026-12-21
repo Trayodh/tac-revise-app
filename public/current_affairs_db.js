@@ -29763,6 +29763,229 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1797833101776-1",
+      "topic": "Science & Technology",
+      "subtopic": "Space Missions & Testing",
+      "text": "ISRO successfully conducted a critical safety system test for the Gaganyaan crew module, validating launch escape systems ahead of the uncrewed G-1 orbital test flight.",
+      "publicationDate": "2026-12-20",
+      "originalSource": "The Tribune",
+      "relatedOfficialDocuments": "Gaganyaan Mission Safety Validation Protocols",
+      "upscHighlights": [
+        "ISRO successfully tested the crew module safety and abort systems.",
+        "Crucial preparatory milestone for the upcoming uncrewed G-1 mission.",
+        "Validates high-altitude escape mechanisms for human spaceflight safety.",
+        "Advances India's domestic human-rated launch vehicle capabilities under Atmanirbhar Bharat."
+      ],
+      "quickSummary": "ISRO successfully completed a key safety system test for the Gaganyaan crew module on December 20, 2026. This test validates the launch abort and escape mechanisms required to protect astronauts during emergencies, marking a vital technical stepping stone toward India's maiden crewed spaceflight programme.",
+      "detailedAnalysis": "The successful execution of the Gaganyaan safety system test reinforces ISRO's methodical approach to human spaceflight safety. Human rating of launch systems demands exhaustive redundancy and abort testing to ensure crew survivability across all phases of atmospheric ascent. As ISRO gears up for the uncrewed G-1 test flight, validating these escape rockets and parachute deployment sequences provides crucial telemetry and operational confidence.",
+      "backgroundContext": "Gaganyaan is India's flagship human spaceflight mission aiming to send a crew into low Earth orbit. Rigorous component testing, uncrewed precursor flights (G-1, G-2), and integrated air-drop tests precede the final manned flight.",
+      "strategicImportance": "Demonstrating indigenous crew escape and life support technologies cements India's status among an elite group of space-faring nations capable of autonomous human space exploration.",
+      "staticGkConnection": "ISRO headquarters: Bengaluru, Karnataka. Chairman: Dr. Jagannath Nayak. First Indian in space: Rakesh Sharma (1984 aboard Soyuz T-11).",
+      "stakeholders": [
+        "ISRO",
+        "Department of Space",
+        "Indian Aerospace Industry"
+      ],
+      "relatedTopics": [
+        "Gaganyaan Mission",
+        "Human Spaceflight",
+        "Launch Escape System",
+        "LVM3"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary objective of ISRO's recent Gaganyaan safety system test?",
+          "Name the heavy-lift launch vehicle designated for the Gaganyaan mission."
+        ],
+        "interviewQuestions": [
+          "How does human spaceflight capability enhance India's strategic standing in global space diplomacy?"
+        ],
+        "ssbDiscussionTopics": [
+          "Space commercialization vs. national space exploration priorities."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which launch vehicle is configured to carry India's Gaganyaan crewed spacecraft into orbit?",
+          "options": [
+            "PSLV-XL",
+            "SSLV-D2",
+            "LVM3 (GSLV Mk III)",
+            "NVS-03"
+          ],
+          "correct": 2,
+          "explanation": "LVM3 (Launch Vehicle Mark-3), formerly known as GSLV Mk III, is India's heaviest operational rocket and is human-rated for the Gaganyaan mission."
+        },
+        {
+          "question": "What was the main purpose of ISRO's recent pre-G-1 milestone test in December 2026?",
+          "options": [
+            "Testing cryogenic upper stage re-ignition",
+            "Validating crew module abort and safety escape systems",
+            "Deploying NavIC backup navigation payloads",
+            "Testing solid rocket boosters for lunar landing"
+          ],
+          "correct": 1,
+          "explanation": "The test focused on validating the crew module's safety and abort systems to ensure astronaut survivability during emergency launch scenarios."
+        }
+      ],
+      "topicColor": "#d97706"
+    },
+    {
+      "id": "december-2026-auto-1797833101776-2",
+      "topic": "Economy & Finance",
+      "subtopic": "Macroeconomic Indicators & Forex",
+      "text": "RBI data revealed that India's foreign exchange reserves rose by $3.45 billion, reaching $702.04 billion, bolstered by robust external sector performance.",
+      "publicationDate": "2026-12-18",
+      "originalSource": "Business Standard",
+      "relatedOfficialDocuments": "RBI Weekly Statistical Supplement",
+      "upscHighlights": [
+        "India's forex reserves crossed the $702 billion threshold.",
+        "Increase of $3.45 billion driven by foreign portfolio inflows and stable trade balances.",
+        "Provides strong external buffer against global macroeconomic volatility.",
+        "Reflects proactive monetary management by the Reserve Bank of India."
+      ],
+      "quickSummary": "According to Reserve Bank of India data released in December 2026, India's foreign exchange reserves expanded by $3.45 billion to touch $702.04 billion. This robust reserve accumulation equips the central bank with formidable firepower to defend the rupee against imported inflationary pressures and global financial shocks.",
+      "detailedAnalysis": "A high foreign exchange reserve buffer is vital for emerging market economies navigating tightening global liquidity and geopolitical trade shifts. The growth in reserves underscores sustained investor confidence, steady remittances, and effective reserve management by the RBI, ensuring macro-financial stability even as domestic policy incorporates calibrated rate adjustments.",
+      "backgroundContext": "Forex reserves comprise foreign currency assets (FCAs), gold, Special Drawing Rights (SDRs), and the reserve position in the IMF. The RBI intervenes in the foreign exchange market to curb excessive volatility.",
+      "strategicImportance": "Adequate forex reserves safeguard sovereign credit ratings, ensure uninterrupted import cover for critical energy and defense supplies, and insulate the domestic economy from external contagion.",
+      "staticGkConnection": "RBI Governor: Sanjay Malhotra. Headquarters: Mumbai. Established: April 1, 1935, under the Reserve Bank of India Act, 1934.",
+      "stakeholders": [
+        "Reserve Bank of India",
+        "Ministry of Finance",
+        "Foreign Institutional Investors"
+      ],
+      "relatedTopics": [
+        "Foreign Exchange Reserves",
+        "RBI Monetary Policy",
+        "Balance of Payments",
+        "Macroeconomic Stability"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What are the four core components of India's foreign exchange reserves as reported by the RBI?"
+        ],
+        "interviewQuestions": [
+          "How do high foreign exchange reserves impact a developing nation's macroeconomic resilience?"
+        ],
+        "ssbDiscussionTopics": [
+          "De-dollarization trends and the global standing of the Indian Rupee."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which of the following is NOT a component of India's foreign exchange reserves maintained by the RBI?",
+          "options": [
+            "Foreign Currency Assets (FCAs)",
+            "Gold reserves",
+            "Special Drawing Rights (SDRs)",
+            "Comptroller and Auditor General Treasury Bonds"
+          ],
+          "correct": 3,
+          "explanation": "CAG Treasury Bonds are not part of forex reserves. The four components are FCAs, Gold, SDRs, and Reserve Position in the IMF."
+        },
+        {
+          "question": "What is the primary purpose of maintaining substantial foreign exchange reserves by a central bank?",
+          "options": [
+            "To finance domestic retail banking operations",
+            "To provide a buffer against external economic shocks and stabilize exchange rate volatility",
+            "To fund state-level infrastructure projects directly",
+            "To replace commercial bank deposits entirely"
+          ],
+          "correct": 1,
+          "explanation": "Forex reserves act as a crucial cushion to manage currency volatility and ensure smooth external trade settlements."
+        }
+      ],
+      "topicColor": "#0891b2"
+    },
+    {
+      "id": "december-2026-auto-1797833101776-3",
+      "topic": "Environment & Ecology",
+      "subtopic": "Marine Ecosystems & Climate Vulnerability",
+      "text": "A comprehensive scientific study published in December 2026 warned that climate change and El Nino phenomena threaten up to 98% of coral reefs in Indian waters with severe degradation.",
+      "publicationDate": "2026-12-17",
+      "originalSource": "Deccan Herald",
+      "relatedOfficialDocuments": "Intergovernmental Panel on Climate Change (IPCC) Marine Biodiversity Reports",
+      "upscHighlights": [
+        "Up to 98% of Indian coral reefs face extreme devastation risks from climate change and El Nino.",
+        "Marine heatwaves accelerate coral bleaching across Lakshadweep and Andaman seas.",
+        "Threatens vital marine biodiversity, coastal fisheries, and natural storm barriers.",
+        "Highlights the urgent need for robust marine conservation and global emission mitigation."
+      ],
+      "quickSummary": "A stark scientific report published in December 2026 revealed that compounding pressures from marine heatwaves, ocean warming, and El Nino cycles could devastate up to 98% of coral reefs in India. This ecological crisis threatens coastal livelihoods, marine biodiversity, and natural coastal defenses in archipelagos like Lakshadweep and the Andaman & Nicobar Islands.",
+      "detailedAnalysis": "Coral reefs are among the most sensitive marine ecosystems, acting as nurseries for marine life and natural breakwaters against tropical storms. Rising sea surface temperatures disrupt symbiotic algae (zooxanthellae) living within corals, leading to widespread bleaching and mortality. The findings emphasize that localized conservation efforts must be paired with aggressive global climate mitigation to prevent irreversible ecosystem collapse.",
+      "backgroundContext": "Recent Indian marine research also led to the discovery of new coral species in Lakshadweep by the Zoological Survey of India (ZSI), underscoring the urgent need to protect these fragile marine habitats before they succumb to warming oceans.",
+      "strategicImportance": "Protecting coral ecosystems is vital for national maritime security, coastal resilience, and sustenance of the blue economy in the Indian Ocean Region.",
+      "staticGkConnection": "Minister of Environment, Forest and Climate Change: Bhupender Yadav. Major Indian coral reef regions: Gulf of Mannar, Gulf of Kutch, Lakshadweep, Andaman and Nicobar Islands.",
+      "stakeholders": [
+        "Ministry of Environment, Forest and Climate Change",
+        "Zoological Survey of India (ZSI)",
+        "National Centre for Sustainable Coastal Management"
+      ],
+      "relatedTopics": [
+        "Coral Bleaching",
+        "El Nino Southern Oscillation",
+        "Marine Biodiversity",
+        "Blue Economy"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 86,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Name the four major coral reef regions found within Indian territorial waters."
+        ],
+        "interviewQuestions": [
+          "What are the primary ecological consequences of marine heatwaves on tropical coral reef ecosystems?"
+        ],
+        "ssbDiscussionTopics": [
+          "Balancing coastal economic development with marine ecosystem preservation."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "What is the primary biological cause of coral bleaching during marine heatwaves and El Nino events?",
+          "options": [
+            "Proliferation of invasive starfish species consuming coral polyps",
+            "Expulsion of symbiotic algae (zooxanthellae) by stressed corals due to elevated sea temperatures",
+            "Excessive freshwater runoff diluting ocean salinity below survivable thresholds",
+            "Overgrowth of deep-sea hydrothermal bacteria"
+          ],
+          "correct": 1,
+          "explanation": "When ocean temperatures spike, corals experience thermal stress and expel the symbiotic algae (zooxanthellae) that provide them with food and color, leading to bleaching."
+        },
+        {
+          "question": "Which of the following Indian island groups is particularly vulnerable to coral degradation due to its coral-atoll formation?",
+          "options": [
+            "Majuli Island",
+            "Lakshadweep Islands",
+            "New Moore Island",
+            "Pamban Island"
+          ],
+          "correct": 1,
+          "explanation": "Lakshadweep is an archipelago consisting of coral atolls, making its marine ecosystem exceptionally sensitive to ocean warming and coral bleaching."
+        }
+      ],
+      "topicColor": "#059669"
+    },
+    {
       "id": "december-2026-auto-1797734330730-1",
       "topic": "Economy & Finance",
       "subtopic": "Banking Appointments & Financial Institutions",
