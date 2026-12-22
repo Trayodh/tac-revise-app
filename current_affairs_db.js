@@ -29763,6 +29763,84 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1797914380764-1",
+      "topic": "Polity & Governance",
+      "subtopic": "Parliamentary Legislation & Amendments",
+      "text": "The Union Government introduced five key legislative bills during Parliament's Winter Session, featuring amendments to Goods and Services Tax (GST) laws and a significantly strengthened National Anti-Doping Act framework to tighten regulatory compliance and sports integrity.",
+      "publicationDate": "2026-12-21",
+      "originalSource": "The Indian Express / PIB",
+      "relatedOfficialDocuments": "Winter Session Legislative Agenda 2026",
+      "upscHighlights": [
+        "Introduction of five major bills in Parliament during the Winter Session 2026.",
+        "Comprehensive amendments proposed to streamline India's Goods and Services Tax (GST) architecture.",
+        "Stricter anti-doping provisions introduced to align national sports standards with global WADA benchmarks.",
+        "Reinforces legislative commitment to clean sports and enhanced tax compliance mechanisms."
+      ],
+      "quickSummary": "During the Winter Session of Parliament commencing in December 2026, the Union Government introduced five crucial bills. These include comprehensive amendments to streamline GST laws and a stricter anti-doping legislative framework designed to fortify India's regulatory ecosystem against sports corruption and doping infractions.",
+      "detailedAnalysis": "The introduction of these legislative measures underscores the government's dual focus on economic consolidation through indirect tax refinement and institutional integrity in sports governance. The proposed anti-doping legislative amendments seek to bridge existing loopholes, granting statutory bodies enhanced investigative powers, rigorous penal deterrence, and seamless operational alignment with the World Anti-Doping Agency (WADA) code. Simultaneously, the GST law amendments target procedural bottlenecks, aiming to improve ease of doing business and reduce litigation.",
+      "backgroundContext": "The Winter Session of Parliament serves as a primary legislative window for passing key structural and fiscal reforms. Strengthening anti-doping laws has become imperative as India positions itself as a global sporting hub aiming to host major international multi-sport events.",
+      "strategicImportance": "Ensures absolute regulatory compliance in international sports standards, safeguarding the reputation of Indian athletes while enhancing revenue collection efficiency and tax transparency domestically.",
+      "staticGkConnection": "Article 107 and 108 of the Constitution of India regarding legislative procedures and ordinary bills; National Anti-Doping Agency (NADA) established under the Societies Registration Act.",
+      "stakeholders": [
+        "Ministry of Parliamentary Affairs",
+        "Ministry of Finance",
+        "Ministry of Youth Affairs and Sports",
+        "National Anti-Doping Agency (NADA)"
+      ],
+      "relatedTopics": [
+        "GST Council",
+        "WADA Compliance",
+        "Parliamentary Winter Session",
+        "Sports Integrity"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What are the primary objectives of the newly introduced legislative bills during the 2026 Winter Session?",
+          "How do the proposed amendments to anti-doping laws strengthen India's sports framework?"
+        ],
+        "interviewQuestions": [
+          "Why is legislative tightening of anti-doping regulations critical for India's sporting ambitions?",
+          "How do frequent GST amendments impact federal fiscal federalism and business compliance?"
+        ],
+        "ssbDiscussionTopics": [
+          "Ethics and Integrity in Professional Sports: The Role of Strict Legislation.",
+          "Balancing Tax Rationalization with Revenue Security in India's Economy."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which of the following key legislative areas were addressed among the bills introduced in Parliament during the December 2026 Winter Session?",
+          "options": [
+            "Space Exploration and Satellite Licensing",
+            "GST Law Amendments and Stricter Anti-Doping Laws",
+            "Nuclear Liability and Deep Sea Mining Code",
+            "Forest Conservation and Wildlife Sanctuary Redemarcation"
+          ],
+          "correct": 1,
+          "explanation": "The government introduced five bills during the Winter Session, prominently featuring amendments to GST laws and a strengthened anti-doping legal framework."
+        },
+        {
+          "question": "The National Anti-Doping Agency (NADA) works in close conjunction with which global organization to maintain sporting integrity?",
+          "options": [
+            "International Olympic Committee (IOC)",
+            "World Anti-Doping Agency (WADA)",
+            "Court of Arbitration for Sport (CAS)",
+            "United Nations Educational, Scientific and Cultural Organization (UNESCO)"
+          ],
+          "correct": 1,
+          "explanation": "NADA aligns its national testing, educational, and penal frameworks directly with the global standards set by the World Anti-Doping Agency (WADA)."
+        }
+      ],
+      "topicColor": "#4f46e5"
+    },
+    {
       "id": "december-2026-auto-1797833101776-1",
       "topic": "Science & Technology",
       "subtopic": "Space Missions & Testing",
