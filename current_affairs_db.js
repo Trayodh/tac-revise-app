@@ -29763,6 +29763,183 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1797964003757-1",
+      "topic": "Science & Technology",
+      "subtopic": "Space Exploration & Astrobiology",
+      "text": "Chandigarh's CSIR-IMTECH, in collaboration with NASA, successfully identified specific microbial strains crucial for supporting life-support systems and biological experiments in ISRO's upcoming Gaganyaan human spaceflight mission.",
+      "publicationDate": "2026-12-22",
+      "originalSource": "The Tribune",
+      "relatedOfficialDocuments": "CSIR-IMTECH & NASA Joint Astrobiology Research Brief",
+      "upscHighlights": [
+        "CSIR-IMTECH (Chandigarh) and NASA collaborated to identify specialized microbial strains",
+        "Aids life-support systems, waste recycling, and bio-regenerative modules for ISRO's Gaganyaan mission",
+        "Highlights international scientific cooperation in human spaceflight and astrobiology",
+        "Crucial for science & tech syllabus covering ISRO space missions and biotechnology"
+      ],
+      "quickSummary": "In a significant boost to India's maiden human spaceflight program, Chandigarh-based CSIR-Institute of Microbial Technology (IMTECH), working alongside NASA, has identified specialized microbes essential for long-duration space missions. These microbial strains play a critical role in closed-loop life-support systems, organic waste management, and nutritional synthesis, providing vital technical backing for ISRO's Gaganyaan astronauts.",
+      "detailedAnalysis": "As ISRO advances toward executing the Gaganyaan human spaceflight mission, biological and environmental life-support systems have taken center stage. The identification of resilient microbial strains by CSIR-IMTECH in coordination with NASA addresses the intricate challenge of sustaining human life in microgravity. These microorganisms are engineered for bioregenerative life-support systems (BLSS), which recycle carbon dioxide, purify wastewater, and convert organic waste into usable nutrients—indispensable technologies for both orbital flights and future interplanetary human missions.",
+      "backgroundContext": "Human spaceflight requires closed ecological systems where resources must be continuously recycled. Microorganisms serve as bio-catalysts for waste degradation and oxygen generation in confined spacecraft environments.",
+      "strategicImportance": "Mastering closed-loop biological life-support systems reduces payload dependency on Earth resupply missions, marking a vital capability milestone for India's long-term human space exploration roadmap, including future space stations.",
+      "staticGkConnection": "CSIR-IMTECH (Institute of Microbial Technology) is a constituent establishment of the Council of Scientific and Industrial Research (CSIR), located in Chandigarh.",
+      "stakeholders": [
+        "ISRO",
+        "CSIR-IMTECH",
+        "NASA",
+        "Department of Space, Government of India"
+      ],
+      "relatedTopics": [
+        "Gaganyaan Mission",
+        "Astrobiology",
+        "Bioregenerative Life Support Systems",
+        "CSIR Laboratories"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the significance of the CSIR-IMTECH and NASA collaboration in the context of the Gaganyaan mission?",
+          "How do microbial strains contribute to space life-support systems?"
+        ],
+        "interviewQuestions": [
+          "How does international scientific collaboration enhance India's indigenous space capabilities?",
+          "What are the primary biological challenges humans face during extended orbital spaceflights?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's Human Spaceflight Program: Strategic and Scientific Implications",
+          "International Space Partnerships: Balancing Cooperation with Technological Self-Reliance"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "CSIR-Institute of Microbial Technology (IMTECH), which collaborated to identify microbes for space life support, is located in:",
+          "options": [
+            "Bengaluru, Karnataka",
+            "Chandigarh",
+            "Hyderabad, Telangana",
+            "Pune, Maharashtra"
+          ],
+          "correct": 1,
+          "explanation": "CSIR-IMTECH is a premier biotechnology research establishment located in Chandigarh."
+        },
+        {
+          "question": "What is the primary utility of specialized microbial strains in closed-loop life-support systems for space missions like Gaganyaan?",
+          "options": [
+            "Generating magnetic shielding against solar radiation",
+            "Recycling organic waste, purifying water, and aiding oxygen generation",
+            "Providing propulsion thrust through microbial combustion",
+            "Acting as primary structural materials for spacecraft hulls"
+          ],
+          "correct": 1,
+          "explanation": "Microbes are utilized in bioregenerative life support systems to process organic waste, recycle water, and assist in gas exchange (oxygen production/carbon dioxide scrubbing)."
+        },
+        {
+          "question": "Consider the following statements regarding India's Gaganyaan mission:\n1. It is India's maiden human spaceflight program aiming to send astronauts into low Earth orbit.\n2. CSIR laboratories and DRDO labs are providing critical technological inputs for crew module life support.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. Gaganyaan is India's flagship human spaceflight mission, heavily supported by indigenous R&D institutions including CSIR and DRDO."
+        }
+      ],
+      "topicColor": "#d97706"
+    },
+    {
+      "id": "december-2026-auto-1797964003757-2",
+      "topic": "International Relations",
+      "subtopic": "Bilateral Defence & Strategic Diplomacy",
+      "text": "External Affairs Minister S. Jaishankar outlined India's evolving foreign policy doctrine in December 2026, emphasizing strategic autonomy, proactive multi-alignment, and the pragmatic pursuit of national interests amidst shifting global power poles.",
+      "publicationDate": "2026-12-22",
+      "originalSource": "Press Information Bureau / Ministry of External Affairs",
+      "relatedOfficialDocuments": "Parliamentary Address on India's Foreign Policy Framework",
+      "upscHighlights": [
+        "EAM S. Jaishankar articulated India's foreign policy stance during Parliament's Winter Session",
+        "Emphasized multi-alignment, 'strategic autonomy', and engaging with all major power centers",
+        "Highlighted India's rise to the top 5 global economies as a factor changing international perception",
+        "Essential for UPSC GS Paper 2 (International Relations and Bilateral Groupings)"
+      ],
+      "quickSummary": "During high-level parliamentary debates in December 2026, External Affairs Minister S. Jaishankar reaffirmed India's foreign policy cornerstone: maintaining complete strategic autonomy while actively engaging across all global power poles. Highlighting India's ascent into the top five global economies, Jaishankar noted that the international community increasingly treats India as an indispensable anchor of stability, economic resilience, and rule-based multilateralism.",
+      "detailedAnalysis": "India's diplomatic strategy has transitioned from non-alignment to multi-alignment, a pragmatic approach where New Delhi maintains simultaneous strategic partnerships with competing global powers—such as the US, Russia, Europe, and the Global South—without entering rigid alliances. EAM Jaishankar's articulation during the Winter Session of Parliament underscores how economic heft and robust domestic manufacturing under Atmanirbhar Bharat have given India greater diplomatic leverage. By positioning itself as a voice for developing nations through platforms like the G20 and Global South summits, India successfully navigates polarization in contemporary geopolitics.",
+      "backgroundContext": "India's foreign policy has traditionally been rooted in the Non-Aligned Movement (NAM). In recent decades, this evolved into multi-alignment, driven by the need to secure critical technologies, energy supplies, and defence partnerships.",
+      "strategicImportance": "Strategic autonomy ensures that India retains complete sovereignty over its foreign policy decisions, vital for safeguarding national security, maritime trade corridors, and geopolitical interests in the Indo-Pacific.",
+      "staticGkConnection": "The Ministry of External Affairs (MEA) is the nodal government body responsible for India's foreign relations, headed by the External Affairs Minister.",
+      "stakeholders": [
+        "Ministry of External Affairs (MEA)",
+        "Parliament of India",
+        "International Diplomatic Missions"
+      ],
+      "relatedTopics": [
+        "Strategic Autonomy",
+        "Multi-alignment",
+        "India's Foreign Policy",
+        "Indo-Pacific Geopolitics"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 86,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Distinguish between non-alignment and multi-alignment in the context of modern Indian foreign policy.",
+          "How has India's economic growth enhanced its diplomatic bargaining power globally?"
+        ],
+        "interviewQuestions": [
+          "How can India balance its strategic partnerships with both Western democracies and traditional partners like Russia?",
+          "What does 'strategic autonomy' mean for a rising global power like India?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's Rise as a Global Security Provider and Anchor of Stability",
+          "Navigating Great Power Rivalries: The Relevance of Multi-alignment"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The concept of 'Multi-alignment' in India's current foreign policy primarily signifies:",
+          "options": [
+            "Strict military alliance with a single superpower bloc",
+            "Complete isolation and neutrality from global affairs",
+            "Engaging simultaneously with multiple global power centers to advance national interests independently",
+            "Relinquishing regional security responsibilities to international bodies"
+          ],
+          "correct": 2,
+          "explanation": "Multi-alignment allows India to maintain constructive, independent partnerships with various global powers (US, Russia, Europe, etc.) without being bound by formal alliance structures."
+        },
+        {
+          "question": "Consider the following statements regarding India's diplomatic outreach:\n1. India champions the interests of the Global South in multilateral forums.\n2. India's foreign policy strictly precludes bilateral trade agreements with Western nations.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct (India actively champions the Global South). Statement 2 is incorrect because India actively pursues comprehensive economic and trade partnerships with Western nations (e.g., US, EU)."
+        },
+        {
+          "question": "Which ministry is principally responsible for formulating and implementing India's external affairs and diplomatic engagements?",
+          "options": [
+            "Ministry of Defence",
+            "Ministry of External Affairs",
+            "Cabinet Secretariat",
+            "National Security Council Secretariat"
+          ],
+          "correct": 1,
+          "explanation": "The Ministry of External Affairs (MEA) is the nodal ministry handling India's foreign relations."
+        }
+      ],
+      "topicColor": "#7c3aed"
+    },
+    {
       "id": "december-2026-auto-1797914380764-1",
       "topic": "Polity & Governance",
       "subtopic": "Parliamentary Legislation & Amendments",
