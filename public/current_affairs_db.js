@@ -29763,6 +29763,239 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1798094150178-1",
+      "topic": "Defence & Security",
+      "subtopic": "Defence Procurement & Indigenous Systems",
+      "text": "Bharat Electronics Limited (BEL) secured a landmark ₹440 crore contract from the Indian Navy to supply two advanced, indigenous 'Shakti' Electronic Warfare (EW) systems designed to boost the combat survivability and electronic surveillance capabilities of frontline naval warships.",
+      "publicationDate": "2026-12-23",
+      "originalSource": "Livemint / MoD",
+      "relatedOfficialDocuments": "BEL-Indian Navy Contract Notification 2026",
+      "upscHighlights": [
+        "BEL bagged a ₹440 crore contract to supply two indigenous Shakti EW systems.",
+        "Systems are designated for frontline warships of the Indian Navy.",
+        "A significant boost to Atmanirbhar Bharat in naval electronic warfare and defense manufacturing.",
+        "Shakti EW system provides comprehensive electronic support and countermeasures against modern anti-ship missiles."
+      ],
+      "quickSummary": "Bharat Electronics Limited (BEL) has signed a ₹440 crore contract with the Indian Navy to manufacture and deliver two state-of-the-art indigenous Shakti Electronic Warfare systems. This procurement underscores India's accelerating push towards self-reliance in cutting-edge naval defense technologies, significantly enhancing electronic surveillance and defensive capabilities of frontline warships against incoming missile threats.",
+      "detailedAnalysis": "The contract awarded to BEL for the Shakti Electronic Warfare (EW) system marks another major milestone in India's naval modernization and indigenization strategy. The Shakti system is an integrated electronic warfare suite designed to provide comprehensive electronic support measures (ESM) and electronic countermeasures (ECM) for defense against modern, complex anti-ship missile threats. Developed indigenously through extensive collaboration between the Defence Research and Development Organisation (DRDO) and defence public sector undertakings like BEL, the system leverages sophisticated digital receiver technology and high-performance signal processors. For India's maritime security architecture, deploying advanced electronic shielding on frontline warships is paramount, especially given the proliferation of advanced anti-access/area-denial (A2/AD) weapon systems in the Indo-Pacific region. This contract further cements BEL's pivotal role as a premier defense electronics integrator under the Atmanirbhar Bharat initiative.",
+      "backgroundContext": "The Shakti EW system project was previously cleared by the Defence Acquisition Council (DAC) under Make-in-India categories to equip Indian Navy capital ships with state-of-the-art indigenous electronic defense suites, reducing reliance on expensive foreign imports.",
+      "strategicImportance": "Enhances the Indian Navy's electronic survivability and situational awareness in contested maritime zones, ensuring robust deterrence and electronic dominance in the Indo-Pacific theatre.",
+      "staticGkConnection": "Bharat Electronics Limited (BEL) is a Navratna Defence Public Sector Undertaking (DPSU) under the Ministry of Defence, established in 1954 in Bengaluru, Karnataka.",
+      "stakeholders": [
+        "Indian Navy",
+        "Bharat Electronics Limited (BEL)",
+        "Ministry of Defence (MoD)",
+        "DRDO"
+      ],
+      "relatedTopics": [
+        "Shakti EW System",
+        "Naval Electronic Warfare",
+        "Atmanirbhar Bharat in Defence",
+        "Indo-Pacific Maritime Security"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 92,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary function of the Shakti Electronic Warfare system supplied to the Indian Navy?",
+          "Which public sector undertaking secured the ₹440 crore contract for the Shakti EW systems?"
+        ],
+        "interviewQuestions": [
+          "How do electronic warfare systems like Shakti contribute to the survivability of modern warships in a multi-domain threat environment?",
+          "Discuss the significance of indigenizing defense electronics under Atmanirbhar Bharat."
+        ],
+        "ssbDiscussionTopics": [
+          "Technological Self-Reliance in Indian Defence: Challenges and Opportunities",
+          "The Evolving Nature of Naval Warfare and Electronic Dominance in the Indo-Pacific"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which defence public sector undertaking recently bagged a ₹440 crore contract from the Indian Navy to supply indigenous 'Shakti' Electronic Warfare systems?",
+          "options": [
+            "Hindustan Aeronautics Limited (HAL)",
+            "Bharat Electronics Limited (BEL)",
+            "Mazagon Dock Shipbuilders Limited",
+            "Bharat Dynamics Limited (BDL)"
+          ],
+          "correct": 1,
+          "explanation": "Bharat Electronics Limited (BEL) secured a ₹440 crore contract from the Indian Navy to supply two indigenous Shakti Electronic Warfare systems for warships."
+        },
+        {
+          "question": "What is the primary operational role of the Shakti Electronic Warfare system inducted by the Indian Navy?",
+          "options": [
+            "Submarine rescue and underwater deep-sea exploration",
+            "Providing electronic support measures and countermeasures against anti-ship missiles",
+            "Long-range ballistic missile tracking and early warning",
+            "Autonomous mine-sweeping in coastal waters"
+          ],
+          "correct": 1,
+          "explanation": "The Shakti system is an advanced integrated electronic warfare suite designed to provide comprehensive electronic support and countermeasures to protect naval warships against incoming anti-ship missiles."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "december-2026-auto-1798094150178-2",
+      "topic": "Science & Technology",
+      "subtopic": "Space Exploration & ISRO Missions",
+      "text": "The Government and ISRO officially confirmed the revised timeline for India's maiden human spaceflight mission, 'Gaganyaan', with the uncrewed G-1 orbital test flight and subsequent crewed mission now slated for 2027/2028, following the successful testing of critical recovery and support systems such as the Crew Module Up-righting System (CMUS).",
+      "publicationDate": "2026-12-23",
+      "originalSource": "PIB / ISRO / The Federal",
+      "relatedOfficialDocuments": "Department of Space Year-End Review 2026",
+      "upscHighlights": [
+        "Gaganyaan human spaceflight mission timeline updated with crewed launch targeted for 2027-2028.",
+        "ISRO successfully developed and tested the Crew Module Up-righting System (CMUS) for the G1 mission.",
+        "Highlights India's rigorous step-by-step approach to human spaceflight safety and crew module water recovery.",
+        "Reinforces indigenous technological capabilities in life-support and orbital re-entry mechanisms."
+      ],
+      "quickSummary": "The Indian Space Research Organisation (ISRO) has advanced key validation milestones for the Gaganyaan human spaceflight program, successfully developing the Crew Module Up-righting System (CMUS) while government updates place the timeline for crewed orbital missions into 2027/2028. This deliberate, safety-first roadmap ensures meticulous testing of escape, recovery, and life-support systems prior to sending Indian astronauts into space.",
+      "detailedAnalysis": "As India marches closer to its historic human spaceflight milestone, ISRO's year-end reviews and recent technical accomplishments underscore the complexity and precision required for the Gaganyaan mission. Recent milestones include the successful development and testing of the Crew Module Up-righting System (CMUS), a critical safety mechanism designed to ensure that the crew module remains upright after splashing down in the sea, thereby preventing water ingress and stabilizing the capsule for rescue teams. While timelines have been adjusted to prioritize exhaustive uncrewed flight testing (such as the G-1 mission) and life-support validation, India's private space sector and ISRO continue to scale new frontiers. The methodical approach—encompassing parachute tests, integrated air drop tests (IADT), and CMUS trials—reflects India's commitment to astronaut safety as a non-negotiable prerequisite in national space governance.",
+      "backgroundContext": "Gaganyaan is India's flagship human spaceflight mission aiming to demonstrate human spaceflight capability by launching a crew into an orbit of 400 km and safely bringing them back to Earth.",
+      "strategicImportance": "Demonstrates India's elite technological capability in human spaceflight, joining an exclusive club of space-faring nations capable of crewed orbital missions, thereby boosting strategic space autonomy.",
+      "staticGkConnection": "ISRO was founded on August 15, 1969, and is headquartered in Bengaluru, Karnataka, functioning under the Department of Space, Government of India.",
+      "stakeholders": [
+        "ISRO",
+        "Department of Space",
+        "Ministry of Science and Technology",
+        "Indian Private Space Industry"
+      ],
+      "relatedTopics": [
+        "Gaganyaan Mission",
+        "Crew Module Up-righting System (CMUS)",
+        "ISRO G-1 Mission",
+        "Indian Human Spaceflight Programme"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 90,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary purpose of the Crew Module Up-righting System (CMUS) in the Gaganyaan mission?",
+          "Which organization leads the implementation of India's human spaceflight program, Gaganyaan?"
+        ],
+        "interviewQuestions": [
+          "Why is human spaceflight capability considered a strategic asset for a rising global power like India?",
+          "Discuss the technological challenges involved in ensuring crew safety during orbital re-entry and splashdown."
+        ],
+        "ssbDiscussionTopics": [
+          "India's Space Odyssey: Balancing Scientific Ambition with Cost-Effective Innovation",
+          "The Rise of Private Sector Participation in India's Space Economy"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "What is the primary function of the Crew Module Up-righting System (CMUS) recently tested by ISRO for the Gaganyaan G1 mission?",
+          "options": [
+            "To provide emergency thrust during launch abort scenarios",
+            "To ensure the crew capsule floats in an upright position after sea splashdown for safe rescue",
+            "To shield the spacecraft from extreme thermal radiation during atmospheric re-entry",
+            "To generate onboard solar power during orbital flight"
+          ],
+          "correct": 1,
+          "explanation": "The Crew Module Up-righting System (CMUS) is designed to ensure that the crew module rights itself into an upright floating position following sea splashdown, safeguarding astronauts and easing recovery."
+        },
+        {
+          "question": "Which organization is the nodal agency executing India's flagship human spaceflight mission 'Gaganyaan'?",
+          "options": [
+            "DRDO",
+            "HAL",
+            "ISRO",
+            "DAE"
+          ],
+          "correct": 2,
+          "explanation": "ISRO (Indian Space Research Organisation) is the nodal agency executing the Gaganyaan human spaceflight mission."
+        }
+      ],
+      "topicColor": "#d97706"
+    },
+    {
+      "id": "december-2026-auto-1798094150178-3",
+      "topic": "Awards & Appointments",
+      "subtopic": "National Institutional Leadership",
+      "text": "Renowned writer and lyricist Prasoon Joshi was officially appointed as the Chairman of Prasar Bharati, assuming leadership of India's premier public broadcaster to steer its strategic media modernization and content outreach.",
+      "publicationDate": "2026-12-23",
+      "originalSource": "DD News / Ministry of Information and Broadcasting",
+      "relatedOfficialDocuments": "Appointments Committee of the Cabinet (ACC) Notification 2026",
+      "upscHighlights": [
+        "Prasoon Joshi appointed as the Chairman of Prasar Bharati.",
+        "Prasar Bharati is India's statutory public broadcaster encompassing Doordarshan and All India Radio.",
+        "Focuses on steering digital modernization, public outreach, and content enhancement in public broadcasting.",
+        "Brings extensive creative, media, and communication industry expertise to national broadcasting governance."
+      ],
+      "quickSummary": "In a notable high-level appointment, acclaimed lyricist, writer, and media expert Prasoon Joshi has been appointed as the Chairman of Prasar Bharati. His leadership is expected to drive creative modernization, digital transformation, and enhanced public engagement across India's national public broadcasting networks, Doordarshan and All India Radio.",
+      "detailedAnalysis": "The appointment of Prasoon Joshi as Chairman of Prasar Bharati places a veteran creative professional at the helm of India's statutory public broadcasting agency. Prasar Bharati, which comprises Doordarshan (DD) and All India Radio (AIR), plays an indispensable role in disseminating public information, educational content, and cultural programming across the length and breadth of the country. In an era marked by digital disruption, over-the-top (OTT) media platforms, and algorithmic content distribution, public broadcasters face the dual challenge of retaining traditional audiences while innovating for tech-savvy digital natives. Joshi's extensive background in advertising, cinema, and cultural communication positions him to guide Prasar Bharati's ongoing modernization initiatives, enhance global outreach through platforms like DD India, and strengthen the credibility and reach of public service broadcasting in India.",
+      "backgroundContext": "Prasar Bharati was established under the Prasar Bharati Act enacted in 1990 and came into effect on November 23, 1997, functioning as an autonomous body under the Ministry of Information and Broadcasting.",
+      "strategicImportance": "Strengthens India's soft power projection, cultural diplomacy, and domestic communication infrastructure through modernized public broadcasting.",
+      "staticGkConnection": "Prasar Bharati is India's largest public broadcasting agency, headquartered in New Delhi, comprising All India Radio (Akashvani) and Doordarshan.",
+      "stakeholders": [
+        "Ministry of Information and Broadcasting",
+        "Prasar Bharati",
+        "Prasoon Joshi"
+      ],
+      "relatedTopics": [
+        "Prasar Bharati Chairman",
+        "Public Broadcasting in India",
+        "Doordarshan & All India Radio",
+        "Media Modernization"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "Medium",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Who was recently appointed as the Chairman of Prasar Bharati?",
+          "When did Prasar Bharati officially come into existence as a statutory autonomous body?"
+        ],
+        "interviewQuestions": [
+          "What role does a public broadcaster like Prasar Bharati play in a democratic society with a vibrant private media landscape?",
+          "How can public media enhance India's soft power globally?"
+        ],
+        "ssbDiscussionTopics": [
+          "The Relevance of Public Service Broadcasting in the Age of Social Media and Fake News",
+          "Cultural Diplomacy and India's Global Media Outreach"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Who was appointed as the Chairman of Prasar Bharati in December 2026?",
+          "options": [
+            "C.P. Radhakrishnan",
+            "Prasoon Joshi",
+            "Dr. Ashok Kumar Lahiri",
+            "Gagan Narang"
+          ],
+          "correct": 1,
+          "explanation": "Renowned writer and lyricist Prasoon Joshi was appointed as the Chairman of Prasar Bharati."
+        },
+        {
+          "question": "Prasar Bharati, India's public broadcaster, comprises which of the following principal networks?",
+          "options": [
+            "Doordarshan and All India Radio",
+            "DD News and Sansad TV only",
+            "All India Radio and private FM channels",
+            "Doordarshan and private cable networks"
+          ],
+          "correct": 0,
+          "explanation": "Prasar Bharati is the statutory autonomous public broadcaster established under an Act of Parliament, comprising Doordarshan and All India Radio."
+        }
+      ],
+      "topicColor": "#6d28d9"
+    },
+    {
       "id": "december-2026-auto-1797997914644-1",
       "topic": "Defence & Security",
       "subtopic": "Jointmanship & Strategic Operations",
