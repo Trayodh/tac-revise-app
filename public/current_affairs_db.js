@@ -29763,6 +29763,158 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1798221616258-1",
+      "topic": "Defence & Security",
+      "subtopic": "Joint Exercises & Military Coordination",
+      "text": "The Indian Army and Indian Air Force (IAF) successfully conducted a high-level joint conclave and operational exercise 'Samanvay 2026' at the Central Air Command Headquarters in Prayagraj, focusing on cross-domain synergy, theaterization preparation, and integrated logistics.",
+      "publicationDate": "2026-12-25",
+      "originalSource": "SSBCrack",
+      "relatedOfficialDocuments": "Exercise Samanvay 2026 Directives",
+      "upscHighlights": [
+        "Conducted jointly by the Indian Army and IAF at Central Air Command HQ, Prayagraj.",
+        "Aimed at enhancing operational synergy, cross-domain coordination, and theaterization preparedness.",
+        "Emphasized integrated logistics, tactical air-land integration, and unified command structures.",
+        "Aligns with India's ongoing higher defence reforms and creation of integrated joint commands."
+      ],
+      "quickSummary": "The Indian Army and Indian Air Force convened at the Central Air Command Headquarters in Prayagraj for 'Exercise Samanvay 2026'. The high-level conclave focused on optimizing multi-domain joint warfighting, streamlining cross-domain military coordination, and accelerating integrated theater command preparations.",
+      "detailedAnalysis": "Exercise Samanvay 2026 represents a critical step in the Indian Armed Forces' ongoing transition towards integrated theater commands. By bringing together senior leadership from both the Army and the Air Force at the Central Air Command in Prayagraj, the conclave addressed critical gaps in air-land tactical integration, joint logistics, and communication interoperability. The discussions directly feed into the broader military doctrine shift emphasizing jointness over single-service stovepipes, especially vital given contemporary multi-domain threat environments along India's northern and western borders.",
+      "backgroundContext": "Following lessons from historical joint operations and modern global conflicts highlighting the imperative of multi-domain integration, the Indian military has institutionalized joint exercises like 'Ex Samanvay' and 'Ex Dweep Shakti' to operationalize jointness ahead of formal theater command rollout.",
+      "strategicImportance": "Crucial for actualizing India's military reform roadmap toward integrated theater commands, ensuring seamless coordination between ground forces and tactical air assets during conflict contingencies.",
+      "staticGkConnection": "The Central Air Command of the IAF is headquartered in Prayagraj (Uttar Pradesh). India currently operates under 17 single-service commands moving toward integrated theater commands overseen by the Chief of Defence Staff (CDS).",
+      "stakeholders": [
+        "Indian Army",
+        "Indian Air Force",
+        "Central Air Command",
+        "Ministry of Defence"
+      ],
+      "relatedTopics": [
+        "Theatre Commands",
+        "Exercise Samanvay",
+        "Joint Doctrine",
+        "IAF Central Air Command"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What was the primary objective of Exercise Samanvay 2026?",
+          "Where is the headquarters of the Central Air Command of the IAF located?"
+        ],
+        "interviewQuestions": [
+          "How do joint exercises like Samanvay facilitate the transition toward integrated theater commands?"
+        ],
+        "ssbDiscussionTopics": [
+          "Jointmanship vs. Single-service autonomy in modern warfare."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Exercise Samanvay 2026, held recently, involved joint deliberations and operational drills between which two services?",
+          "options": [
+            "Indian Army and Indian Navy",
+            "Indian Army and Indian Air Force",
+            "Indian Navy and Indian Air Force",
+            "Indian Army and Indian Coast Guard"
+          ],
+          "correct": 1,
+          "explanation": "Exercise Samanvay 2026 was conducted as a joint conclave and operational exercise between the Indian Army and the Indian Air Force at the Central Air Command HQ in Prayagraj."
+        },
+        {
+          "question": "Where is the Headquarters of the Central Air Command of the Indian Air Force located?",
+          "options": [
+            "New Delhi",
+            "Bengaluru",
+            "Prayagraj",
+            "Shillong"
+          ],
+          "correct": 2,
+          "explanation": "The Central Air Command of the Indian Air Force is headquartered in Prayagraj (formerly Allahabad), Uttar Pradesh."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "december-2026-auto-1798221616258-2",
+      "topic": "Polity & Governance",
+      "subtopic": "Public Institutions & Media Bodies",
+      "text": "Renowned writer and lyricist Prasoon Joshi has been officially appointed as the Chairperson of Prasar Bharati, India's public service broadcaster, succeeding previous leadership to steer modernization and content reforms.",
+      "publicationDate": "2026-12-23",
+      "originalSource": "PIB / DD News",
+      "relatedOfficialDocuments": "Appointments Committee of the Cabinet (ACC) Notification",
+      "upscHighlights": [
+        "Prasoon Joshi appointed as Chairperson of Prasar Bharati.",
+        "Prasar Bharati is India's statutory autonomous public service broadcaster, comprising Doordarshan (DD) and All India Radio (AIR).",
+        "Established under the Prasar Bharati Act of 1990 (operationalized in 1997).",
+        "Mandated to provide objective public broadcasting, promote national integration, and reflect cultural diversity."
+      ],
+      "quickSummary": "Acclaimed lyricist and media professional Prasoon Joshi has been appointed as the new Chairperson of Prasar Bharati. The appointment places a veteran creative leader at the helm of India's apex public broadcasting agency, overseeing both Doordarshan and All India Radio during a period of digital media transformation.",
+      "detailedAnalysis": "Prasoon Joshi's appointment to lead Prasar Bharati marks a strategic effort to infuse creative dynamism and private-sector media acumen into India's public broadcasting apparatus. Prasar Bharati, established under the 1990 Act, operates as an autonomous body funded largely by the government but designed to maintain editorial independence. As traditional broadcasting converges with OTT and digital streaming platforms, leadership under Joshi is expected to accelerate Prasar Bharati's modernization, improve content quality on DD and AIR, and expand its global digital footprint via DD India.",
+      "backgroundContext": "Prasar Bharati was created to insulate India's state broadcaster from direct government control, ensuring objective news and cultural programming. Recent years have seen extensive digitalization efforts, including the launch of the Prasar Bharati OTT platform.",
+      "strategicImportance": "Public broadcasting is a vital instrument of soft power, national security communication, and rural information dissemination, making institutional leadership critical for countering misinformation and projecting national narratives.",
+      "staticGkConnection": "Prasar Bharati was established on November 23, 1997, pursuant to the Prasar Bharati (Broadcasting Corporation of India) Act, 1990. It is India's largest public broadcasting agency.",
+      "stakeholders": [
+        "Ministry of Information and Broadcasting",
+        "Prasar Bharati",
+        "Doordarshan",
+        "All India Radio"
+      ],
+      "relatedTopics": [
+        "Prasar Bharati Act 1990",
+        "Public Broadcasting in India",
+        "Doordarshan and AIR",
+        "Media Regulation"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Who was appointed as the Chairperson of Prasar Bharati in December 2026?",
+          "Under which statutory act was Prasar Bharati established?"
+        ],
+        "interviewQuestions": [
+          "What role does public broadcasting play in a digital era dominated by private media conglomerates?"
+        ],
+        "ssbDiscussionTopics": [
+          "The relevance of state-funded public broadcasters in modern democracies."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Who was appointed as the Chairperson of Prasar Bharati in December 2026?",
+          "options": [
+            "Apurva Chandra",
+            "Prasoon Joshi",
+            "Gaurav Dwivedi",
+            "Shashi Shekhar Vempati"
+          ],
+          "correct": 1,
+          "explanation": "Renowned writer and lyricist Prasoon Joshi was appointed as the Chairperson of Prasar Bharati."
+        },
+        {
+          "question": "Prasar Bharati, India's public service broadcaster, was established under an Act of Parliament enacted in which year?",
+          "options": [
+            "1985",
+            "1990",
+            "1997",
+            "2002"
+          ],
+          "correct": 1,
+          "explanation": "Prasar Bharati was established pursuant to the Prasar Bharati (Broadcasting Corporation of India) Act enacted in 1990 (and came into effect in 1997)."
+        }
+      ],
+      "topicColor": "#4f46e5"
+    },
+    {
       "id": "december-2026-auto-1798181329926-1",
       "topic": "Defence & Security",
       "subtopic": "Military Leadership & Appointments",
