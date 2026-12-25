@@ -3,7 +3,7 @@
 // =============================================================================
 window.CA_META = {
   "examCycle": "CDS 1/NDA 1 2027 & AFCAT 1 2027",
-  "lastRefreshed": "December 17, 2026",
+  "lastRefreshed": "December 25, 2026",
   "coverageFrom": "August 2026",
   "coverageTo": "April 2027",
   "cycleNote": "CDS/NDA Cycle: Sep 2026 — Apr 2027 | AFCAT Cycle: Aug 2026 — Jan 2027"
@@ -766,23 +766,66 @@ window.CA_DATES_DATA = [
     "name": "55th Vijay Diwas (1971 Indo-Pak War Victory)",
     "theme": "55 Years of Tri-Service Valour & Victory",
     "significance": "Honours India's decisive military victory in the 1971 War leading to Pakistan's surrender in Dhaka and the birth of Bangladesh."
+  },
+  {
+    "date": "Dec 19",
+    "name": "Goa Liberation Day (65th Anniversary)",
+    "theme": "Operation Vijay (December 19, 1961)",
+    "significance": "Marks the liberation of Goa, Daman & Diu from 451 years of Portuguese rule via Tri-Service Operation Vijay (1961)."
+  },
+  {
+    "date": "Dec 20",
+    "name": "Sashastra Seema Bal (SSB) Raising Day",
+    "theme": "Service, Security and Brotherhood",
+    "significance": "SSB raised on Dec 20, 1963 guarding India–Nepal and India–Bhutan borders."
+  },
+  {
+    "date": "Dec 22",
+    "name": "National Mathematics Day",
+    "theme": "139th Birth Anniversary of Srinivasa Ramanujan",
+    "significance": "Celebrates mathematical genius Srinivasa Ramanujan (born Dec 22, 1887); 2026 programs highlighted AI and foundational mathematics."
+  },
+  {
+    "date": "Dec 23",
+    "name": "Kisan Diwas (National Farmers' Day)",
+    "theme": "Honouring Chaudhary Charan Singh & Rural India",
+    "significance": "Commemorates the birth anniversary of 5th Prime Minister Chaudhary Charan Singh."
+  },
+  {
+    "date": "Dec 24",
+    "name": "National Consumer Rights Day",
+    "theme": "Technology-Enabled Consumer Protection: Safe Products and Smart Governance",
+    "significance": "Marks 40 years of the Consumer Protection Act, 1986; 2026 highlighted SAJAG Dashboard and e-Jagriti portal."
+  },
+  {
+    "date": "Dec 25",
+    "name": "Good Governance Day (Sushasan Diwas)",
+    "theme": "Prashasan Gaon Ki Ore (Good Governance Week Dec 18–25)",
+    "significance": "Honours former PM Bharat Ratna Atal Bihari Vajpayee with citizen-centric digital & rural governance campaigns."
   }
 ];
 
 window.CA_SPORTS_DATA = [
   {
-    "event": "India vs Sri Lanka ODI Series 2026 (2nd ODI — Bengaluru)",
-    "winner": "India (397/8) beat Sri Lanka (301 all out) by 96 runs to level series 1–1; Captain Rohit Sharma scored 179 (122 balls)",
-    "country": "India / Sri Lanka",
-    "placeHeld": "M. Chinnaswamy Stadium, Bengaluru (1st ODI: Visakhapatnam, Dec 13)",
-    "period": "December 13–16, 2026"
-  },
-  {
-    "event": "8th Khelo India Youth Games (KIYG) 2026",
-    "winner": "Hosted across 6 Telangana cities (5,914 athletes, 29 sports incl. demo Karra Samu); Maharashtra & Haryana leading early medal tally",
+    "event": "8th Khelo India Youth Games (KIYG) 2026 (Final Medal Tally)",
+    "winner": "Maharashtra Champion (4th consecutive / 6th overall) with 143 medals (58G, 35S, 50B); Haryana 2nd (49G, 25S, 31B); Rajasthan 3rd (22G, 18S, 17B)",
     "country": "India",
     "placeHeld": "Hyderabad & 5 Telangana Cities (Telangana)",
     "period": "December 11–22, 2026"
+  },
+  {
+    "event": "India vs Sri Lanka ODI Series 2026 (Final Result — 2–1 India)",
+    "winner": "India won the series 2–1 after winning 3rd ODI in Ahmedabad (Dec 19) by 9 wickets via Shubman Gill (172*) & Virat Kohli (107*) unbroken 273* stand (2nd ODI Bengaluru Dec 16: India won by 96 runs, Rohit Sharma 179)",
+    "country": "India / Sri Lanka",
+    "placeHeld": "Visakhapatnam (Dec 13), Bengaluru (Dec 16) & Ahmedabad (Dec 19)",
+    "period": "December 13–19, 2026"
+  },
+  {
+    "event": "88th Senior National Badminton Championships 2026",
+    "winner": "Men's Singles: Dhruv Negi (def. Tankara Gnana Dattu Talasila); Women's Singles: Anmol Kharb (def. Ashmita Chaliha)",
+    "country": "India",
+    "placeHeld": "Kalinga Stadium, Bhubaneswar, Odisha",
+    "period": "December 2026"
   },
   {
     "event": "Odisha Masters 2026 (BWF World Tour Super 100)",

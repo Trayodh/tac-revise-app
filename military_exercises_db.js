@@ -1374,6 +1374,58 @@ let MILITARY_EXERCISES_LIVE = {
     {
       "tier": 1,
       "year": 2026,
+      "date": "December 15–23, 2026",
+      "exercise_name": "BEL ₹440 Cr 'Shakti' EW Contract (Indian Navy) & Army Sovereign AI 'PRATHAM'",
+      "edition": "Indigenous Naval EW, Military AI & DRDO Tech Transfers",
+      "type": "Procurement & Defence Tech",
+      "participant_nations": [
+        "India"
+      ],
+      "exercise_domain": [
+        "Navy",
+        "Army",
+        "Air",
+        "Cyber & AI"
+      ],
+      "location": "New Delhi / Multi-Command (India)",
+      "strategic_significance": "On Dec 23, BEL secured a ₹440 crore Indian Navy contract for two indigenous 'Shakti' Electronic Warfare systems; President Droupadi Murmu launched 'PRATHAM' (India's 1st offline air-gapped 10B-parameter sovereign military LLM for the Indian Army under ADITI/iDEX), alongside HAL HTT-40 'Ankur' integration and DRDO NASM-SR/VSHORADS technology transfers.",
+      "exam_importance": "Top-tier CDS/NDA/AFCAT question on defence electronic warfare ('Shakti' EW) and sovereign military AI ('PRATHAM').",
+      "units_and_hardware": {
+        "India": [
+          "BEL 'Shakti' EW Suite (2 Naval Units — ₹440 Cr)",
+          "Indian Army Sovereign LLM 'PRATHAM' (Neuralix AI / EKAM AI)",
+          "JalaSimha ROV, HTT-40 Ankur & NASM-SR / VSHORADS"
+        ]
+      }
+    },
+    {
+      "tier": 2,
+      "year": 2026,
+      "date": "December 19, 2026",
+      "exercise_name": "Operation Vijay Commemoration (65th Goa Liberation Day — Dec 19)",
+      "edition": "65th Anniversary (1961–2026)",
+      "type": "Historical / Tri-Service Operation",
+      "participant_nations": [
+        "India"
+      ],
+      "exercise_domain": [
+        "Army",
+        "Navy",
+        "Air",
+        "Tri-Service"
+      ],
+      "location": "Goa, Daman & Diu",
+      "strategic_significance": "Marks the 65th anniversary of Operation Vijay (December 18–19, 1961), the swift tri-service military action led by Indian Army, Navy, and Air Force liberating Goa, Daman & Diu from 451 years of Portuguese colonial rule.",
+      "exam_importance": "Classic CDS/NDA Historical Military Operations distinction: Operation Vijay 1961 (Goa Liberation, Dec 19) vs Operation Vijay 1999 (Kargil, July 26).",
+      "units_and_hardware": {
+        "India": [
+          "Indian Armed Forces (Operation Vijay 1961)"
+        ]
+      }
+    },
+    {
+      "tier": 1,
+      "year": 2026,
       "date": "December 17, 2026 (Effective Dec 21, 2026)",
       "exercise_name": "DFPM-2026 (Delegation of Financial Powers for CFAs in MoD)",
       "edition": "Replaces 2015 / 2018 Framework",

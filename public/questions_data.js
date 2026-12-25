@@ -139700,7 +139700,7 @@ const CBT_EXAMS_DATABASE = [
     "id": "cds-ca-dec2026",
     "exam": "CDS",
     "subject": "Current Affairs",
-    "title": "CDS High-Yield Current Affairs (Dec 1–17, 2026 Sitrep & G20)",
+    "title": "CDS High-Yield Current Affairs (Dec 1–25, 2026 Sitrep & G20)",
     "duration": 35,
     "rules": {
       "correctMarks": 0.83,
@@ -140096,6 +140096,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "Indian captain Rohit Sharma scored 179 off 122 balls in the 2nd ODI at Bengaluru on December 16, 2026 as India beat Sri Lanka by 96 runs.",
         "topicId": "ca-sports",
         "exam": "CDS"
+      },
+      {
+        "question": "In December 2026, Bharat Electronics Limited (BEL) won a ₹440 crore Indian Navy contract for two indigenous 'Shakti' Electronic Warfare (EW) suites, while President Murmu launched which sovereign, air-gapped 10B-parameter military LLM for the Indian Army under ADITI/iDEX?",
+        "options": [
+          "EKAM-Chat",
+          "PRATHAM",
+          "SAMRAT-AI",
+          "KAVACH-LLM"
+        ],
+        "correct": 1,
+        "explanation": "BEL secured the ₹440 crore contract for two 'Shakti' EW systems for frontline naval warships, while 'PRATHAM' (developed by Neuralix AI under ADITI/iDEX) is India's first offline sovereign military LLM for the Indian Army.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "Consider the following highlights of Parliament's Winter Session (December 21–30, 2026) and Gaganyaan disclosures:\n1. Lok Sabha passed the CGST, IGST, and UTGST (Amendment) Bills, 2026 implementing the 57th GST Council decisions.\n2. Rajya Sabha took up the National Anti-Doping (Amendment) Bill, 2026 aligning Indian law with the 2027 World Anti-Doping Code.\n3. The Government confirmed Gaganyaan's first uncrewed G-1 flight ('Vyommitra') is targeted for Q1 2027 ahead of the maiden crewed flight by 2028.\nWhich of the statements given above are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three statements accurately summarize Parliament's Winter Session legislative business (Dec 21–24) and the revised Gaganyaan schedule (G-1 in Q1 2027, crewed mission & BAS-01 by 2028).",
+        "topicId": "ca-schemes",
+        "exam": "CDS"
+      },
+      {
+        "question": "Who was appointed in December 2026 as the first Chairperson of India's National Sports Tribunal (under the National Sports Governance Act, 2025), while FSIB recommended Beena Vaheed to head UCO Bank and India's forex reserves reached $702.04 billion?",
+        "options": [
+          "Justice Sanjiv Khanna",
+          "Former Jharkhand HC Chief Justice Ravi Ranjan",
+          "Justice Surya Kant",
+          "Justice Vikram Nath"
+        ],
+        "correct": 1,
+        "explanation": "Former Jharkhand High Court Chief Justice Ravi Ranjan was appointed as the first Chairperson of the National Sports Tribunal (under the National Sports Governance Act, 2025).",
+        "topicId": "ca-awards",
+        "exam": "CDS"
+      },
+      {
+        "question": "Which state won its fourth consecutive overall championship at the 8th Khelo India Youth Games (KIYG) 2026 in Telangana (Dec 11–22) with 143 medals (58 Gold), while Shubman Gill (172*) and Virat Kohli (107*) powered India to a 2–1 ODI series win over Sri Lanka in Ahmedabad (Dec 19)?",
+        "options": [
+          "Haryana (1st, 58G)",
+          "Maharashtra (1st, 143 medals / 58G, ahead of Haryana & Rajasthan)",
+          "Telangana (1st, 58G)",
+          "Rajasthan (1st, 58G)"
+        ],
+        "correct": 1,
+        "explanation": "Maharashtra won its fourth consecutive KIYG title in Telangana with 143 medals (58 Gold, 35 Silver, 50 Bronze), finishing ahead of Haryana (2nd, 49G) and Rajasthan (3rd, 22G), alongside Dhruv Negi & Anmol Kharb winning the 88th Senior National Badminton singles titles.",
+        "topicId": "ca-sports",
+        "exam": "CDS"
+      },
+      {
+        "question": "Match the late-December national observances (Dec 19–25, 2026) with their significance:\n1. Dec 19 — Goa Liberation Day (Operation Vijay, 1961)\n2. Dec 22 — National Mathematics Day (139th birth anniversary of Srinivasa Ramanujan); Dec 23 — Kisan Diwas (Chaudhary Charan Singh)\n3. Dec 24 — National Consumer Rights Day (40 yrs CPA 1986; SAJAG & e-Jagriti); Dec 25 — Good Governance Day (Atal Bihari Vajpayee & 'Prashasan Gaon Ki Ore')\nWhich of the above pairs are correctly matched?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three are correctly matched: Dec 19 (Goa Liberation Day), Dec 22 (National Mathematics Day), Dec 23 (Kisan Diwas), Dec 24 (National Consumer Rights Day — 'Technology-Enabled Consumer Protection: Safe Products and Smart Governance'), and Dec 25 (Good Governance Day).",
+        "topicId": "ca-dates",
+        "exam": "CDS"
       }
     ]
   },
@@ -140103,7 +140168,7 @@ const CBT_EXAMS_DATABASE = [
     "id": "nda-ca-dec2026",
     "exam": "NDA",
     "subject": "Current Affairs",
-    "title": "NDA High-Yield Current Affairs (Dec 1–17, 2026 Sitrep & G20)",
+    "title": "NDA High-Yield Current Affairs (Dec 1–25, 2026 Sitrep & G20)",
     "duration": 35,
     "rules": {
       "correctMarks": 4,
@@ -140499,6 +140564,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "Indian captain Rohit Sharma scored 179 off 122 balls in the 2nd ODI at Bengaluru on December 16, 2026 as India beat Sri Lanka by 96 runs.",
         "topicId": "ca-sports",
         "exam": "NDA"
+      },
+      {
+        "question": "In December 2026, Bharat Electronics Limited (BEL) won a ₹440 crore Indian Navy contract for two indigenous 'Shakti' Electronic Warfare (EW) suites, while President Murmu launched which sovereign, air-gapped 10B-parameter military LLM for the Indian Army under ADITI/iDEX?",
+        "options": [
+          "EKAM-Chat",
+          "PRATHAM",
+          "SAMRAT-AI",
+          "KAVACH-LLM"
+        ],
+        "correct": 1,
+        "explanation": "BEL secured the ₹440 crore contract for two 'Shakti' EW systems for frontline naval warships, while 'PRATHAM' (developed by Neuralix AI under ADITI/iDEX) is India's first offline sovereign military LLM for the Indian Army.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "Consider the following highlights of Parliament's Winter Session (December 21–30, 2026) and Gaganyaan disclosures:\n1. Lok Sabha passed the CGST, IGST, and UTGST (Amendment) Bills, 2026 implementing the 57th GST Council decisions.\n2. Rajya Sabha took up the National Anti-Doping (Amendment) Bill, 2026 aligning Indian law with the 2027 World Anti-Doping Code.\n3. The Government confirmed Gaganyaan's first uncrewed G-1 flight ('Vyommitra') is targeted for Q1 2027 ahead of the maiden crewed flight by 2028.\nWhich of the statements given above are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three statements accurately summarize Parliament's Winter Session legislative business (Dec 21–24) and the revised Gaganyaan schedule (G-1 in Q1 2027, crewed mission & BAS-01 by 2028).",
+        "topicId": "ca-schemes",
+        "exam": "NDA"
+      },
+      {
+        "question": "Who was appointed in December 2026 as the first Chairperson of India's National Sports Tribunal (under the National Sports Governance Act, 2025), while FSIB recommended Beena Vaheed to head UCO Bank and India's forex reserves reached $702.04 billion?",
+        "options": [
+          "Justice Sanjiv Khanna",
+          "Former Jharkhand HC Chief Justice Ravi Ranjan",
+          "Justice Surya Kant",
+          "Justice Vikram Nath"
+        ],
+        "correct": 1,
+        "explanation": "Former Jharkhand High Court Chief Justice Ravi Ranjan was appointed as the first Chairperson of the National Sports Tribunal (under the National Sports Governance Act, 2025).",
+        "topicId": "ca-awards",
+        "exam": "NDA"
+      },
+      {
+        "question": "Which state won its fourth consecutive overall championship at the 8th Khelo India Youth Games (KIYG) 2026 in Telangana (Dec 11–22) with 143 medals (58 Gold), while Shubman Gill (172*) and Virat Kohli (107*) powered India to a 2–1 ODI series win over Sri Lanka in Ahmedabad (Dec 19)?",
+        "options": [
+          "Haryana (1st, 58G)",
+          "Maharashtra (1st, 143 medals / 58G, ahead of Haryana & Rajasthan)",
+          "Telangana (1st, 58G)",
+          "Rajasthan (1st, 58G)"
+        ],
+        "correct": 1,
+        "explanation": "Maharashtra won its fourth consecutive KIYG title in Telangana with 143 medals (58 Gold, 35 Silver, 50 Bronze), finishing ahead of Haryana (2nd, 49G) and Rajasthan (3rd, 22G), alongside Dhruv Negi & Anmol Kharb winning the 88th Senior National Badminton singles titles.",
+        "topicId": "ca-sports",
+        "exam": "NDA"
+      },
+      {
+        "question": "Match the late-December national observances (Dec 19–25, 2026) with their significance:\n1. Dec 19 — Goa Liberation Day (Operation Vijay, 1961)\n2. Dec 22 — National Mathematics Day (139th birth anniversary of Srinivasa Ramanujan); Dec 23 — Kisan Diwas (Chaudhary Charan Singh)\n3. Dec 24 — National Consumer Rights Day (40 yrs CPA 1986; SAJAG & e-Jagriti); Dec 25 — Good Governance Day (Atal Bihari Vajpayee & 'Prashasan Gaon Ki Ore')\nWhich of the above pairs are correctly matched?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three are correctly matched: Dec 19 (Goa Liberation Day), Dec 22 (National Mathematics Day), Dec 23 (Kisan Diwas), Dec 24 (National Consumer Rights Day — 'Technology-Enabled Consumer Protection: Safe Products and Smart Governance'), and Dec 25 (Good Governance Day).",
+        "topicId": "ca-dates",
+        "exam": "NDA"
       }
     ]
   },
@@ -140506,7 +140636,7 @@ const CBT_EXAMS_DATABASE = [
     "id": "afcat-ca-dec2026",
     "exam": "AFCAT",
     "subject": "Current Affairs",
-    "title": "AFCAT High-Yield Current Affairs (Dec 1–17, 2026 Sitrep & G20)",
+    "title": "AFCAT High-Yield Current Affairs (Dec 1–25, 2026 Sitrep & G20)",
     "duration": 35,
     "rules": {
       "correctMarks": 3,
@@ -140901,6 +141031,71 @@ const CBT_EXAMS_DATABASE = [
         "correct": 1,
         "explanation": "Indian captain Rohit Sharma scored 179 off 122 balls in the 2nd ODI at Bengaluru on December 16, 2026 as India beat Sri Lanka by 96 runs.",
         "topicId": "ca-sports",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "In December 2026, Bharat Electronics Limited (BEL) won a ₹440 crore Indian Navy contract for two indigenous 'Shakti' Electronic Warfare (EW) suites, while President Murmu launched which sovereign, air-gapped 10B-parameter military LLM for the Indian Army under ADITI/iDEX?",
+        "options": [
+          "EKAM-Chat",
+          "PRATHAM",
+          "SAMRAT-AI",
+          "KAVACH-LLM"
+        ],
+        "correct": 1,
+        "explanation": "BEL secured the ₹440 crore contract for two 'Shakti' EW systems for frontline naval warships, while 'PRATHAM' (developed by Neuralix AI under ADITI/iDEX) is India's first offline sovereign military LLM for the Indian Army.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Consider the following highlights of Parliament's Winter Session (December 21–30, 2026) and Gaganyaan disclosures:\n1. Lok Sabha passed the CGST, IGST, and UTGST (Amendment) Bills, 2026 implementing the 57th GST Council decisions.\n2. Rajya Sabha took up the National Anti-Doping (Amendment) Bill, 2026 aligning Indian law with the 2027 World Anti-Doping Code.\n3. The Government confirmed Gaganyaan's first uncrewed G-1 flight ('Vyommitra') is targeted for Q1 2027 ahead of the maiden crewed flight by 2028.\nWhich of the statements given above are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three statements accurately summarize Parliament's Winter Session legislative business (Dec 21–24) and the revised Gaganyaan schedule (G-1 in Q1 2027, crewed mission & BAS-01 by 2028).",
+        "topicId": "ca-schemes",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Who was appointed in December 2026 as the first Chairperson of India's National Sports Tribunal (under the National Sports Governance Act, 2025), while FSIB recommended Beena Vaheed to head UCO Bank and India's forex reserves reached $702.04 billion?",
+        "options": [
+          "Justice Sanjiv Khanna",
+          "Former Jharkhand HC Chief Justice Ravi Ranjan",
+          "Justice Surya Kant",
+          "Justice Vikram Nath"
+        ],
+        "correct": 1,
+        "explanation": "Former Jharkhand High Court Chief Justice Ravi Ranjan was appointed as the first Chairperson of the National Sports Tribunal (under the National Sports Governance Act, 2025).",
+        "topicId": "ca-awards",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which state won its fourth consecutive overall championship at the 8th Khelo India Youth Games (KIYG) 2026 in Telangana (Dec 11–22) with 143 medals (58 Gold), while Shubman Gill (172*) and Virat Kohli (107*) powered India to a 2–1 ODI series win over Sri Lanka in Ahmedabad (Dec 19)?",
+        "options": [
+          "Haryana (1st, 58G)",
+          "Maharashtra (1st, 143 medals / 58G, ahead of Haryana & Rajasthan)",
+          "Telangana (1st, 58G)",
+          "Rajasthan (1st, 58G)"
+        ],
+        "correct": 1,
+        "explanation": "Maharashtra won its fourth consecutive KIYG title in Telangana with 143 medals (58 Gold, 35 Silver, 50 Bronze), finishing ahead of Haryana (2nd, 49G) and Rajasthan (3rd, 22G), alongside Dhruv Negi & Anmol Kharb winning the 88th Senior National Badminton singles titles.",
+        "topicId": "ca-sports",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Match the late-December national observances (Dec 19–25, 2026) with their significance:\n1. Dec 19 — Goa Liberation Day (Operation Vijay, 1961)\n2. Dec 22 — National Mathematics Day (139th birth anniversary of Srinivasa Ramanujan); Dec 23 — Kisan Diwas (Chaudhary Charan Singh)\n3. Dec 24 — National Consumer Rights Day (40 yrs CPA 1986; SAJAG & e-Jagriti); Dec 25 — Good Governance Day (Atal Bihari Vajpayee & 'Prashasan Gaon Ki Ore')\nWhich of the above pairs are correctly matched?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three are correctly matched: Dec 19 (Goa Liberation Day), Dec 22 (National Mathematics Day), Dec 23 (Kisan Diwas), Dec 24 (National Consumer Rights Day — 'Technology-Enabled Consumer Protection: Safe Products and Smart Governance'), and Dec 25 (Good Governance Day).",
+        "topicId": "ca-dates",
         "exam": "AFCAT"
       }
     ]
@@ -143093,8 +143288,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "cds-ca-cycle-master-2026",
     "exam": "CDS",
     "subject": "Current Affairs",
-    "title": "CDS Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 17, 2026)",
-    "duration": 50,
+    "title": "CDS Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 25, 2026)",
+    "duration": 55,
     "rules": {
       "correctMarks": 0.83,
       "incorrectMarks": -0.27
@@ -143749,6 +143944,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "Captain Rohit Sharma struck 179 off 122 balls as India beat Sri Lanka by 96 runs in the 2nd ODI at Bengaluru on Dec 16, 2026.",
         "topicId": "ca-sports",
         "exam": "CDS"
+      },
+      {
+        "question": "In December 2026, BEL secured a ₹440 crore Indian Navy contract to supply two indigenous 'Shakti' Electronic Warfare (EW) suites, while President Murmu launched which offline sovereign 10B-parameter military LLM for the Indian Army?",
+        "options": [
+          "SHAKTI-GPT",
+          "PRATHAM",
+          "TRINETRA-AI",
+          "SAMARTH"
+        ],
+        "correct": 1,
+        "explanation": "BEL won the ₹440 Cr Navy 'Shakti' EW contract on Dec 23, while 'PRATHAM' (developed under ADITI/iDEX) is the Indian Army's sovereign offline air-gapped military LLM.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "Which state won its fourth consecutive championship at the 8th Khelo India Youth Games (Dec 11–22, 2026, Telangana) with 143 medals (58 Gold), finishing ahead of Haryana (49 Gold) and Rajasthan (22 Gold)?",
+        "options": [
+          "Telangana",
+          "Maharashtra",
+          "Karnataka",
+          "Tamil Nadu"
+        ],
+        "correct": 1,
+        "explanation": "Maharashtra finished 1st in the 8th KIYG 2026 final tally with 143 medals (58G, 35S, 50B).",
+        "topicId": "ca-sports",
+        "exam": "CDS"
+      },
+      {
+        "question": "In the 3rd ODI series decider against Sri Lanka at Ahmedabad (Dec 19, 2026), India won by 9 wickets to seal the series 2–1 via an unbroken 273-run stand between:",
+        "options": [
+          "Rohit Sharma & Yashasvi Jaiswal",
+          "Shubman Gill (172*) & Virat Kohli (107*)",
+          "KL Rahul & Shreyas Iyer",
+          "Suryakumar Yadav & Hardik Pandya"
+        ],
+        "correct": 1,
+        "explanation": "Shubman Gill (172*) and Virat Kohli (107*) chased 311/5 in Ahmedabad to give India a 9-wicket win and a 2–1 ODI series victory over Sri Lanka.",
+        "topicId": "ca-sports",
+        "exam": "CDS"
+      },
+      {
+        "question": "Who won the Men's and Women's Singles titles respectively at the 88th Senior National Badminton Championships 2026 held at Kalinga Stadium, Bhubaneswar?",
+        "options": [
+          "Lakshya Sen and P.V. Sindhu",
+          "Dhruv Negi and Anmol Kharb",
+          "Priyanshu Rajawat and Unnati Hooda",
+          "Pranay Shettigar and Ashmita Chaliha"
+        ],
+        "correct": 1,
+        "explanation": "Dhruv Negi defeated Tankara Gnana Dattu Talasila in Men's Singles and Anmol Kharb defeated Ashmita Chaliha in Women's Singles at the 88th Senior National Badminton Championships in Bhubaneswar.",
+        "topicId": "ca-sports",
+        "exam": "CDS"
+      },
+      {
+        "question": "When was Operation Vijay launched in 1961 to liberate Goa, Daman & Diu (commemorated on Goa Liberation Day), and what revised schedule was confirmed in Parliament for Gaganyaan's first uncrewed G-1 flight ('Vyommitra')?",
+        "options": [
+          "Dec 16, 1961; Q3 2026",
+          "Dec 19, 1961; Q1 2027 (with maiden crewed flight by 2028)",
+          "Aug 15, 1961; Q4 2027",
+          "Dec 25, 1961; Q2 2026"
+        ],
+        "correct": 1,
+        "explanation": "Goa Liberation Day (Dec 19) marks Operation Vijay (1961), while Parliament confirmed Gaganyaan's uncrewed G-1 orbital test (with Vyommitra) for Q1 2027 and maiden crewed flight by 2028.",
+        "topicId": "ca-schemes",
+        "exam": "CDS"
       }
     ]
   },
@@ -143756,8 +144016,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "nda-ca-cycle-master-2026",
     "exam": "NDA",
     "subject": "Current Affairs",
-    "title": "NDA Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 17, 2026)",
-    "duration": 50,
+    "title": "NDA Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 25, 2026)",
+    "duration": 55,
     "rules": {
       "correctMarks": 4,
       "incorrectMarks": -1.33
@@ -144412,6 +144672,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "Captain Rohit Sharma struck 179 off 122 balls as India beat Sri Lanka by 96 runs in the 2nd ODI at Bengaluru on Dec 16, 2026.",
         "topicId": "ca-sports",
         "exam": "NDA"
+      },
+      {
+        "question": "In December 2026, BEL secured a ₹440 crore Indian Navy contract to supply two indigenous 'Shakti' Electronic Warfare (EW) suites, while President Murmu launched which offline sovereign 10B-parameter military LLM for the Indian Army?",
+        "options": [
+          "SHAKTI-GPT",
+          "PRATHAM",
+          "TRINETRA-AI",
+          "SAMARTH"
+        ],
+        "correct": 1,
+        "explanation": "BEL won the ₹440 Cr Navy 'Shakti' EW contract on Dec 23, while 'PRATHAM' (developed under ADITI/iDEX) is the Indian Army's sovereign offline air-gapped military LLM.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "Which state won its fourth consecutive championship at the 8th Khelo India Youth Games (Dec 11–22, 2026, Telangana) with 143 medals (58 Gold), finishing ahead of Haryana (49 Gold) and Rajasthan (22 Gold)?",
+        "options": [
+          "Telangana",
+          "Maharashtra",
+          "Karnataka",
+          "Tamil Nadu"
+        ],
+        "correct": 1,
+        "explanation": "Maharashtra finished 1st in the 8th KIYG 2026 final tally with 143 medals (58G, 35S, 50B).",
+        "topicId": "ca-sports",
+        "exam": "NDA"
+      },
+      {
+        "question": "In the 3rd ODI series decider against Sri Lanka at Ahmedabad (Dec 19, 2026), India won by 9 wickets to seal the series 2–1 via an unbroken 273-run stand between:",
+        "options": [
+          "Rohit Sharma & Yashasvi Jaiswal",
+          "Shubman Gill (172*) & Virat Kohli (107*)",
+          "KL Rahul & Shreyas Iyer",
+          "Suryakumar Yadav & Hardik Pandya"
+        ],
+        "correct": 1,
+        "explanation": "Shubman Gill (172*) and Virat Kohli (107*) chased 311/5 in Ahmedabad to give India a 9-wicket win and a 2–1 ODI series victory over Sri Lanka.",
+        "topicId": "ca-sports",
+        "exam": "NDA"
+      },
+      {
+        "question": "Who won the Men's and Women's Singles titles respectively at the 88th Senior National Badminton Championships 2026 held at Kalinga Stadium, Bhubaneswar?",
+        "options": [
+          "Lakshya Sen and P.V. Sindhu",
+          "Dhruv Negi and Anmol Kharb",
+          "Priyanshu Rajawat and Unnati Hooda",
+          "Pranay Shettigar and Ashmita Chaliha"
+        ],
+        "correct": 1,
+        "explanation": "Dhruv Negi defeated Tankara Gnana Dattu Talasila in Men's Singles and Anmol Kharb defeated Ashmita Chaliha in Women's Singles at the 88th Senior National Badminton Championships in Bhubaneswar.",
+        "topicId": "ca-sports",
+        "exam": "NDA"
+      },
+      {
+        "question": "When was Operation Vijay launched in 1961 to liberate Goa, Daman & Diu (commemorated on Goa Liberation Day), and what revised schedule was confirmed in Parliament for Gaganyaan's first uncrewed G-1 flight ('Vyommitra')?",
+        "options": [
+          "Dec 16, 1961; Q3 2026",
+          "Dec 19, 1961; Q1 2027 (with maiden crewed flight by 2028)",
+          "Aug 15, 1961; Q4 2027",
+          "Dec 25, 1961; Q2 2026"
+        ],
+        "correct": 1,
+        "explanation": "Goa Liberation Day (Dec 19) marks Operation Vijay (1961), while Parliament confirmed Gaganyaan's uncrewed G-1 orbital test (with Vyommitra) for Q1 2027 and maiden crewed flight by 2028.",
+        "topicId": "ca-schemes",
+        "exam": "NDA"
       }
     ]
   },
@@ -144419,8 +144744,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "afcat-ca-cycle-master-2026",
     "exam": "AFCAT",
     "subject": "Current Affairs",
-    "title": "AFCAT Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 17, 2026)",
-    "duration": 50,
+    "title": "AFCAT Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 25, 2026)",
+    "duration": 55,
     "rules": {
       "correctMarks": 3,
       "incorrectMarks": -1
@@ -145074,6 +145399,71 @@ const CBT_EXAMS_DATABASE = [
         "correct": 1,
         "explanation": "Captain Rohit Sharma struck 179 off 122 balls as India beat Sri Lanka by 96 runs in the 2nd ODI at Bengaluru on Dec 16, 2026.",
         "topicId": "ca-sports",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "In December 2026, BEL secured a ₹440 crore Indian Navy contract to supply two indigenous 'Shakti' Electronic Warfare (EW) suites, while President Murmu launched which offline sovereign 10B-parameter military LLM for the Indian Army?",
+        "options": [
+          "SHAKTI-GPT",
+          "PRATHAM",
+          "TRINETRA-AI",
+          "SAMARTH"
+        ],
+        "correct": 1,
+        "explanation": "BEL won the ₹440 Cr Navy 'Shakti' EW contract on Dec 23, while 'PRATHAM' (developed under ADITI/iDEX) is the Indian Army's sovereign offline air-gapped military LLM.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which state won its fourth consecutive championship at the 8th Khelo India Youth Games (Dec 11–22, 2026, Telangana) with 143 medals (58 Gold), finishing ahead of Haryana (49 Gold) and Rajasthan (22 Gold)?",
+        "options": [
+          "Telangana",
+          "Maharashtra",
+          "Karnataka",
+          "Tamil Nadu"
+        ],
+        "correct": 1,
+        "explanation": "Maharashtra finished 1st in the 8th KIYG 2026 final tally with 143 medals (58G, 35S, 50B).",
+        "topicId": "ca-sports",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "In the 3rd ODI series decider against Sri Lanka at Ahmedabad (Dec 19, 2026), India won by 9 wickets to seal the series 2–1 via an unbroken 273-run stand between:",
+        "options": [
+          "Rohit Sharma & Yashasvi Jaiswal",
+          "Shubman Gill (172*) & Virat Kohli (107*)",
+          "KL Rahul & Shreyas Iyer",
+          "Suryakumar Yadav & Hardik Pandya"
+        ],
+        "correct": 1,
+        "explanation": "Shubman Gill (172*) and Virat Kohli (107*) chased 311/5 in Ahmedabad to give India a 9-wicket win and a 2–1 ODI series victory over Sri Lanka.",
+        "topicId": "ca-sports",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Who won the Men's and Women's Singles titles respectively at the 88th Senior National Badminton Championships 2026 held at Kalinga Stadium, Bhubaneswar?",
+        "options": [
+          "Lakshya Sen and P.V. Sindhu",
+          "Dhruv Negi and Anmol Kharb",
+          "Priyanshu Rajawat and Unnati Hooda",
+          "Pranay Shettigar and Ashmita Chaliha"
+        ],
+        "correct": 1,
+        "explanation": "Dhruv Negi defeated Tankara Gnana Dattu Talasila in Men's Singles and Anmol Kharb defeated Ashmita Chaliha in Women's Singles at the 88th Senior National Badminton Championships in Bhubaneswar.",
+        "topicId": "ca-sports",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "When was Operation Vijay launched in 1961 to liberate Goa, Daman & Diu (commemorated on Goa Liberation Day), and what revised schedule was confirmed in Parliament for Gaganyaan's first uncrewed G-1 flight ('Vyommitra')?",
+        "options": [
+          "Dec 16, 1961; Q3 2026",
+          "Dec 19, 1961; Q1 2027 (with maiden crewed flight by 2028)",
+          "Aug 15, 1961; Q4 2027",
+          "Dec 25, 1961; Q2 2026"
+        ],
+        "correct": 1,
+        "explanation": "Goa Liberation Day (Dec 19) marks Operation Vijay (1961), while Parliament confirmed Gaganyaan's uncrewed G-1 orbital test (with Vyommitra) for Q1 2027 and maiden crewed flight by 2028.",
+        "topicId": "ca-schemes",
         "exam": "AFCAT"
       }
     ]

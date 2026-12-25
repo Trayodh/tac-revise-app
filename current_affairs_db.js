@@ -29763,1390 +29763,265 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
-      "id": "december-2026-auto-1798094150178-1",
-      "topic": "Defence & Security",
-      "subtopic": "Defence Procurement & Indigenous Systems",
-      "text": "Bharat Electronics Limited (BEL) secured a landmark ₹440 crore contract from the Indian Navy to supply two advanced, indigenous 'Shakti' Electronic Warfare (EW) systems designed to boost the combat survivability and electronic surveillance capabilities of frontline naval warships.",
+      "id": "dec-2026-024",
+      "topic": "Important Days Dec 19–25 & Good Governance Week",
+      "publicationDate": "2026-12-25",
+      "originalSource": "PIB / Ministry of Consumer Affairs / DARPG",
+      "relatedOfficialDocuments": "Goa Liberation Day (Dec 19), National Mathematics Day (Dec 22), Kisan Diwas (Dec 23), National Consumer Rights Day (Dec 24) & Good Governance Day (Dec 25, 2026)",
+      "text": "Late December 2026 featured flagship national observances: **Goa Liberation Day** (**Dec 19**, 1961 *Operation Vijay*), **National Mathematics Day** (**Dec 22**, 139th Ramanujan Jayanti), **Kisan Diwas** (**Dec 23**, Chaudhary Charan Singh), **National Consumer Rights Day** (**Dec 24**, 40 years of CPA 1986 — *'Technology-Enabled Consumer Protection: Safe Products and Smart Governance'*, showcasing *SAJAG* & *e-Jagriti*), and **Good Governance Day** (**Dec 25**, Atal Bihari Vajpayee Jayanti & **Prashasan Gaon Ki Ore**).",
+      "details": {
+        "winner": "DARPG, Department of Consumer Affairs & National Observances",
+        "award": "December 19–25 National Days, Themes & Governance Portals",
+        "nationality": "India",
+        "summary": "Good Governance Week (Dec 18–25) ran Prashasan Gaon Ki Ore grassroots redressal; National Consumer Day showcased SAJAG Dashboard and e-Jagriti marking 40 years of the Consumer Protection Act, 1986."
+      },
+      "upscHighlights": [
+        "December 19 (Goa Liberation Day — 65th Anniversary): Commemorates **Operation Vijay (Dec 19, 1961)** liberating Goa, Daman & Diu from 451 years of Portuguese rule (Goa later became India's 25th state on 30 May 1987).",
+        "December 22 (National Mathematics Day) & December 23 (Kisan Diwas): Dec 22 honours the **139th birth anniversary of Srinivasa Ramanujan**; Dec 23 honours 5th PM **Chaudhary Charan Singh** (*Kisan Diwas* / National Farmers' Day).",
+        "December 24 (National Consumer Rights Day — 40 Years of CPA 1986): 2026 Theme ***'Technology-Enabled Consumer Protection: Safe Products and Smart Governance'*** — highlighted the **SAJAG Dashboard** & **e-Jagriti** portal.",
+        "December 25 (Good Governance Day / Sushasan Diwas): Birth anniversary of Bharat Ratna **Atal Bihari Vajpayee**, culminating **Good Governance Week (Dec 18–25, 2026)** and DARPG's **Prashasan Gaon Ki Ore** rural grievance redressal drive."
+      ],
+      "institutionalContext": "Consumer Protection Act, 1986 (assented Dec 24, 1986) was later replaced and modernized by the **Consumer Protection Act, 2019** (establishing the Central Consumer Protection Authority — CCPA).",
+      "strategicImportance": "Guaranteed NDA, CDS, AFCAT, and CAPF Important Days, Themes & Portals question.",
+      "quickSummary": "**Dec 19**: <mark class=\"exam-target\">Goa Liberation Day</mark> (*Op Vijay 1961*); **Dec 22**: <mark class=\"exam-target\">National Mathematics Day</mark> (139th Ramanujan); **Dec 23**: <mark class=\"exam-target\">Kisan Diwas</mark>; **Dec 24**: <mark class=\"exam-target\">National Consumer Rights Day</mark> (40 yrs of CPA 1986, *SAJAG/e-Jagriti*); **Dec 25**: <mark class=\"exam-target\">Good Governance Day</mark> (*Prashasan Gaon Ki Ore*).",
+      "detailedAnalysis": "Don't mix up **World Consumer Rights Day (March 15)** with India's **National Consumer Rights Day (December 24)** marking the Presidential assent to the Consumer Protection Act, 1986.",
+      "backgroundContext": "Also remember CAPF Raising Day on **Dec 20**: Sashastra Seema Bal (**SSB** — est. Dec 20, 1963 guarding India–Nepal & India–Bhutan borders).",
+      "stakeholders": [
+        "Department of Administrative Reforms & Public Grievances (DARPG)",
+        "Department of Consumer Affairs (e-Jagriti / SAJAG)",
+        "Government of Goa & Farming Community"
+      ],
+      "relatedTopics": [
+        "Dec 19 Goa Liberation (Op Vijay 1961) vs Dec 20 SSB Day",
+        "Dec 24 National Consumer Day (40 Yrs CPA 1986, e-Jagriti/SAJAG)",
+        "Dec 25 Good Governance Day (Atal Bihari Vajpayee / Prashasan Gaon Ki Ore)"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "Which of the following late-December Indian national observances and their 2026 milestones are correctly matched?\n1. December 19 — Goa Liberation Day (Operation Vijay, 1961)\n2. December 24 — National Consumer Rights Day ('Technology-Enabled Consumer Protection: Safe Products and Smart Governance'; SAJAG & e-Jagriti, marking 40 years of the 1986 Act)\n3. December 25 — Good Governance Day (birth anniversary of Atal Bihari Vajpayee; culminating 'Prashasan Gaon Ki Ore' Good Governance Week)\nSelect the correct answer:",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three are correctly matched: Goa Liberation Day (Dec 19, Operation Vijay 1961), National Consumer Rights Day (Dec 24, 40 years of CPA 1986 with SAJAG & e-Jagriti), and Good Governance Day (Dec 25, Atal Bihari Vajpayee Jayanti & Prashasan Gaon Ki Ore)."
+      }
+    },
+    {
+      "id": "dec-2026-023",
+      "topic": "Sports — KIYG 2026 Final Tally, 3rd ODI & Senior Badminton",
       "publicationDate": "2026-12-23",
-      "originalSource": "Livemint / MoD",
-      "relatedOfficialDocuments": "BEL-Indian Navy Contract Notification 2026",
+      "originalSource": "MYAS / BCCI / BAI / PIB",
+      "relatedOfficialDocuments": "8th KIYG 2026 Final Medal Tally (Dec 22 — Maharashtra Champion), India vs SL 3rd ODI (Dec 19 — India 2-1 Series Win) & 88th Senior National Badminton (Bhubaneswar)",
+      "text": "**Maharashtra** clinched its **4th consecutive (6th overall)** **Khelo India Youth Games** crown on Dec 22 in Telangana with **143 medals (58 Gold)** ahead of **Haryana (2nd — 49G)** and **Rajasthan (3rd — 22G)**; in cricket, **India beat Sri Lanka by 9 wickets** at Ahmedabad (Dec 19) to win the ODI series **2–1** (**Shubman Gill 172*, Virat Kohli 107*** — 273* stand); and **Dhruv Negi & Anmol Kharb** won the **88th Senior National Badminton** singles titles in Bhubaneswar.",
+      "details": {
+        "winner": "Maharashtra (8th KIYG Champion), Team India (2–1 ODI Series) & Dhruv Negi / Anmol Kharb (88th Sr Nationals)",
+        "award": "8th KIYG 2026 Title, India–Sri Lanka ODI Series (2–1) & 88th Sr National Badminton",
+        "nationality": "India",
+        "summary": "Maharashtra tallied 58G-35S-50B (143); Gill (172*) & Kohli (107*) chased 311/5 in Ahmedabad; Anmol Kharb def. Ashmita Chaliha & Dhruv Negi def. Tankara Gnana Dattu Talasila at Kalinga Stadium."
+      },
       "upscHighlights": [
-        "BEL bagged a ₹440 crore contract to supply two indigenous Shakti EW systems.",
-        "Systems are designated for frontline warships of the Indian Navy.",
-        "A significant boost to Atmanirbhar Bharat in naval electronic warfare and defense manufacturing.",
-        "Shakti EW system provides comprehensive electronic support and countermeasures against modern anti-ship missiles."
+        "8th Khelo India Youth Games 2026 Final Tally (Telangana, Dec 11–22): **Maharashtra (1st)** won its 4th consecutive & 6th overall title with **143 medals (58 Gold, 35 Silver, 50 Bronze)**; **Haryana (2nd)** tallied **49G, 25S, 31B**; **Rajasthan (3rd)** tallied **22G, 18S, 17B** (host Telangana finished inside the top 10).",
+        "India vs Sri Lanka 3rd ODI Decider (Dec 19 — Narendra Modi Stadium, Ahmedabad): India defeated Sri Lanka by **9 wickets** to win the series **2–1**; **Shubman Gill (172*)** and **Virat Kohli (107*)** forged a record unbroken **273-run** 2nd-wicket partnership chasing 311/5.",
+        "88th Senior National Badminton Championships 2026 (Kalinga Stadium, Bhubaneswar): **Dhruv Negi** won Men's Singles (def. Tankara Gnana Dattu Talasila), **Anmol Kharb** won Women's Singles (def. Ashmita Chaliha), **Bhargav Ram Arigela & Viswa Tej Gobburu** (MD), **Diya Bheemaiah B. & Angel Punera** (WD), and **Divyansh Rawat & Dianka Waldia** (XD)."
       ],
-      "quickSummary": "Bharat Electronics Limited (BEL) has signed a ₹440 crore contract with the Indian Navy to manufacture and deliver two state-of-the-art indigenous Shakti Electronic Warfare systems. This procurement underscores India's accelerating push towards self-reliance in cutting-edge naval defense technologies, significantly enhancing electronic surveillance and defensive capabilities of frontline warships against incoming missile threats.",
-      "detailedAnalysis": "The contract awarded to BEL for the Shakti Electronic Warfare (EW) system marks another major milestone in India's naval modernization and indigenization strategy. The Shakti system is an integrated electronic warfare suite designed to provide comprehensive electronic support measures (ESM) and electronic countermeasures (ECM) for defense against modern, complex anti-ship missile threats. Developed indigenously through extensive collaboration between the Defence Research and Development Organisation (DRDO) and defence public sector undertakings like BEL, the system leverages sophisticated digital receiver technology and high-performance signal processors. For India's maritime security architecture, deploying advanced electronic shielding on frontline warships is paramount, especially given the proliferation of advanced anti-access/area-denial (A2/AD) weapon systems in the Indo-Pacific region. This contract further cements BEL's pivotal role as a premier defense electronics integrator under the Atmanirbhar Bharat initiative.",
-      "backgroundContext": "The Shakti EW system project was previously cleared by the Defence Acquisition Council (DAC) under Make-in-India categories to equip Indian Navy capital ships with state-of-the-art indigenous electronic defense suites, reducing reliance on expensive foreign imports.",
-      "strategicImportance": "Enhances the Indian Navy's electronic survivability and situational awareness in contested maritime zones, ensuring robust deterrence and electronic dominance in the Indo-Pacific theatre.",
-      "staticGkConnection": "Bharat Electronics Limited (BEL) is a Navratna Defence Public Sector Undertaking (DPSU) under the Ministry of Defence, established in 1954 in Bengaluru, Karnataka.",
+      "institutionalContext": "Earlier at the 2nd ODI in Bengaluru (Dec 16), Captain Rohit Sharma hammered 179 as India levelled the series 1–1 before clinching the 3rd ODI in Ahmedabad.",
+      "strategicImportance": "Guaranteed AFCAT, CDS, and NDA Sports Medal Tallies, Cricket Records & Badminton Champions question.",
+      "quickSummary": "<mark class=\"exam-target\">Maharashtra</mark> topped the <mark class=\"exam-target\">8th KIYG 2026</mark> tally with <mark class=\"exam-target\">143 medals (58 Gold)</mark>; India beat Sri Lanka 2–1 behind <mark class=\"exam-target\">Shubman Gill (172*) & Virat Kohli (107*)</mark> in Ahmedabad (Dec 19); and <mark class=\"exam-target\">Dhruv Negi & Anmol Kharb</mark> won the 88th Senior National Badminton singles crowns.",
+      "detailedAnalysis": "Memorize the top 3 medal-tally podium of **8th KIYG 2026 (Telangana)**: 1st **Maharashtra** (58G, 143 total) > 2nd **Haryana** (49G, 105 total) > 3rd **Rajasthan** (22G, 57 total).",
+      "backgroundContext": "Also note that sporting bodies raised concern regarding potential omission of hockey and T20 cricket from initial 2032 Brisbane Olympics discussions.",
       "stakeholders": [
-        "Indian Navy",
-        "Bharat Electronics Limited (BEL)",
-        "Ministry of Defence (MoD)",
-        "DRDO"
+        "Ministry of Youth Affairs & Sports / Maharashtra / Telangana",
+        "BCCI & Indian Cricket Team",
+        "Badminton Association of India (BAI)"
       ],
       "relatedTopics": [
-        "Shakti EW System",
-        "Naval Electronic Warfare",
-        "Atmanirbhar Bharat in Defence",
-        "Indo-Pacific Maritime Security"
+        "8th KIYG 2026 Final Tally (Maharashtra 58G)",
+        "India vs Sri Lanka 2026 ODI Series (2–1)",
+        "88th Senior National Badminton (Dhruv Negi & Anmol Kharb)"
       ],
       "examRelevanceMatrix": {
         "NDA": "High",
         "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
+        "AFCAT": "High",
+        "CAPF": "Medium",
+        "UPSC": "Medium"
       },
-      "examImportanceScore": 92,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What is the primary function of the Shakti Electronic Warfare system supplied to the Indian Navy?",
-          "Which public sector undertaking secured the ₹440 crore contract for the Shakti EW systems?"
+      "mcq": {
+        "question": "Which state topped the overall medal tally at the 8th Khelo India Youth Games (KIYG) 2026 in Telangana (Dec 11–22) with 143 medals (58 Gold) ahead of Haryana and Rajasthan, while Dhruv Negi and Anmol Kharb won singles titles at the 88th Senior National Badminton Championships in Bhubaneswar?",
+        "options": [
+          "Haryana",
+          "Maharashtra",
+          "Telangana",
+          "Tamil Nadu"
         ],
-        "interviewQuestions": [
-          "How do electronic warfare systems like Shakti contribute to the survivability of modern warships in a multi-domain threat environment?",
-          "Discuss the significance of indigenizing defense electronics under Atmanirbhar Bharat."
-        ],
-        "ssbDiscussionTopics": [
-          "Technological Self-Reliance in Indian Defence: Challenges and Opportunities",
-          "The Evolving Nature of Naval Warfare and Electronic Dominance in the Indo-Pacific"
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Which defence public sector undertaking recently bagged a ₹440 crore contract from the Indian Navy to supply indigenous 'Shakti' Electronic Warfare systems?",
-          "options": [
-            "Hindustan Aeronautics Limited (HAL)",
-            "Bharat Electronics Limited (BEL)",
-            "Mazagon Dock Shipbuilders Limited",
-            "Bharat Dynamics Limited (BDL)"
-          ],
-          "correct": 1,
-          "explanation": "Bharat Electronics Limited (BEL) secured a ₹440 crore contract from the Indian Navy to supply two indigenous Shakti Electronic Warfare systems for warships."
-        },
-        {
-          "question": "What is the primary operational role of the Shakti Electronic Warfare system inducted by the Indian Navy?",
-          "options": [
-            "Submarine rescue and underwater deep-sea exploration",
-            "Providing electronic support measures and countermeasures against anti-ship missiles",
-            "Long-range ballistic missile tracking and early warning",
-            "Autonomous mine-sweeping in coastal waters"
-          ],
-          "correct": 1,
-          "explanation": "The Shakti system is an advanced integrated electronic warfare suite designed to provide comprehensive electronic support and countermeasures to protect naval warships against incoming anti-ship missiles."
-        }
-      ],
-      "topicColor": "#dc2626"
+        "correct": 1,
+        "explanation": "Maharashtra won its fourth consecutive (and sixth overall) Khelo India Youth Games championship title in Telangana with 143 medals (58G, 35S, 50B), finishing ahead of Haryana (2nd, 49G) and Rajasthan (3rd, 22G)."
+      }
     },
     {
-      "id": "december-2026-auto-1798094150178-2",
-      "topic": "Science & Technology",
-      "subtopic": "Space Exploration & ISRO Missions",
-      "text": "The Government and ISRO officially confirmed the revised timeline for India's maiden human spaceflight mission, 'Gaganyaan', with the uncrewed G-1 orbital test flight and subsequent crewed mission now slated for 2027/2028, following the successful testing of critical recovery and support systems such as the Crew Module Up-righting System (CMUS).",
+      "id": "dec-2026-022",
+      "topic": "Appointments, Economy & RBI December Bulletin",
+      "publicationDate": "2026-12-24",
+      "originalSource": "RBI / FSIB / PIB / News",
+      "relatedOfficialDocuments": "Justice Ravi Ranjan (1st National Sports Tribunal Chair), Prasoon Joshi (Prasar Bharati), Beena Vaheed (UCO Bank) & RBI Dec 2026 Bulletin ($702.04B Forex)",
+      "text": "Key institutional updates in mid-to-late December 2026 saw former Jharkhand HC Chief Justice **Ravi Ranjan** appointed as the first Chairperson of the **National Sports Tribunal** (under National Sports Governance Act, 2025), **Beena Vaheed** recommended by FSIB as **UCO Bank MD & CEO**, **Prasoon Joshi** leading **Prasar Bharati's** modernization, and the **RBI December 2026 Bulletin (Dec 24)** alongside India's forex reserves climbing to **$702.04 billion**.",
+      "details": {
+        "winner": "Justice Ravi Ranjan (NST), Beena Vaheed (UCO Bank), Prasoon Joshi (Prasar Bharati) & RBI",
+        "award": "Statutory & Banking Appointments + $702.04B Forex Reserves",
+        "nationality": "India",
+        "summary": "64th MPC minutes (Dec 18) explained the +50 bps hike to 6.00%; RBI consulted banks on non-disruptive forex accumulation; Brickwork Ratings lifted FY27 GDP forecast to 7.5%."
+      },
+      "upscHighlights": [
+        "1st Chairperson of National Sports Tribunal (NST): Former Jharkhand HC Chief Justice **Justice Ravi Ranjan** appointed to lead India's dedicated sports dispute-resolution tribunal constituted under the **National Sports Governance Act, 2025**.",
+        "Public Broadcaster & Banking Leadership: Noted lyricist **Prasoon Joshi** (appointed Prasar Bharati Chairman in May 2026) steered Prasar Bharati modernization drives; **FSIB** (Financial Services Institutions Bureau) recommended Bank of Baroda ED **Beena Vaheed** as MD & CEO of **UCO Bank**.",
+        "RBI MPC Minutes (Dec 18), Dec Bulletin (Dec 24) & Forex Reserves: 64th MPC minutes underscored anti-inflation 'calibrated tightening' (repo **6.00%**); RBI December Bulletin reviewed *State of the Economy* & *Government Finances 2026-27*; forex reserves jumped $3.45B to **$702.04 billion**, with RBI consulting commercial banks on non-volatility reserve rebuilding."
+      ],
+      "institutionalContext": "Prasar Bharati is India's autonomous public broadcaster established under the Prasar Bharati Act, 1990 (comprising Doordarshan & Akashvani/AIR).",
+      "strategicImportance": "High-yield Appointments & Banking/Economy question for CDS, AFCAT, and CAPF.",
+      "quickSummary": "Former Jharkhand HC CJ <mark class=\"exam-target\">Justice Ravi Ranjan</mark> was named 1st Chairperson of the <mark class=\"exam-target\">National Sports Tribunal</mark>; FSIB picked <mark class=\"exam-target\">Beena Vaheed</mark> for UCO Bank; and the <mark class=\"exam-target\">RBI Dec Bulletin</mark> accompanied forex reserves reaching <mark class=\"exam-target\">$702.04B</mark>.",
+      "detailedAnalysis": "Note **FSIB** (replaced the Banks Board Bureau in 2022): recommends top full-time directors for Public Sector Banks, PSIs, and financial institutions.",
+      "backgroundContext": "Additionally, Brickwork Ratings raised India's FY27 real GDP growth projection to 7.5%.",
+      "stakeholders": [
+        "Ministry of Youth Affairs & Sports (NST)",
+        "Reserve Bank of India (RBI) & FSIB",
+        "Prasar Bharati (Chairman Prasoon Joshi)"
+      ],
+      "relatedTopics": [
+        "National Sports Tribunal (Act 2025 & Justice Ravi Ranjan)",
+        "RBI December 2026 Bulletin & $702.04B Forex Reserves",
+        "FSIB & UCO Bank (Beena Vaheed)"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "Medium"
+      },
+      "mcq": {
+        "question": "Who was appointed as the first Chairperson of India's National Sports Tribunal (constituted under the National Sports Governance Act, 2025) in December 2026, while FSIB recommended Beena Vaheed to head UCO Bank?",
+        "options": [
+          "Justice D.Y. Chandrachud",
+          "Former Jharkhand HC Chief Justice Ravi Ranjan",
+          "Justice Sanjiv Khanna",
+          "Justice Indira Banerjee"
+        ],
+        "correct": 1,
+        "explanation": "Former Jharkhand High Court Chief Justice Ravi Ranjan was appointed the first Chairperson of the National Sports Tribunal under the National Sports Governance Act, 2025."
+      }
+    },
+    {
+      "id": "dec-2026-021",
+      "topic": "Parliament Winter Session & Gaganyaan Revised Schedule",
+      "publicationDate": "2026-12-24",
+      "originalSource": "PIB / PRS / Parliament of India / ISRO",
+      "relatedOfficialDocuments": "Parliament Winter Session (Dec 21–30, 2026): 3 GST Amendment Bills, National Anti-Doping (Amendment) Bill & Revised Gaganyaan Schedule (Q1 2027 / 2028)",
+      "text": "During Parliament's **Winter Session (Dec 21–30, 2026)**, Lok Sabha passed **three GST Amendment Bills (CGST, IGST, UTGST 2026)** implementing the 57th GST Council decisions while Rajya Sabha took up the **National Anti-Doping (Amendment) Bill, 2026** (WADA Code 2027), and the Government confirmed **Gaganyaan's 1st uncrewed G-1 flight (*Vyommitra*) in Q1 2027** ahead of the **2028 maiden crewed flight**.",
+      "details": {
+        "winner": "Parliament of India, GST Council & ISRO (Gaganyaan / BAS-01)",
+        "award": "Winter Session 2026 Bills & Revised Gaganyaan / BAS-01 Schedule",
+        "nationality": "India",
+        "summary": "Session also listed NCT of Delhi Laws (Special Provisions) Second Amendment Bill (extending protection till Dec 31, 2030) and Banking Corporate Governance Reforms Bill; CSIR-IMTECH (Chandigarh) partnered NASA on Gaganyaan microbial research."
+      },
+      "upscHighlights": [
+        "GST Amendment Bills Passed by Lok Sabha (Dec 21–24): **CGST, IGST & UTGST (Amendment) Bills, 2026** adjust prosecution thresholds and streamline indirect tax compliance per the 57th GST Council.",
+        "Sports & Urban Governance Bills: **National Anti-Doping (Amendment) Bill, 2026** aligns Indian law with the revised **World Anti-Doping Code (effective Jan 1, 2027)**; **NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026** extends protection up to **Dec 31, 2030**; plus Supplementary Demands for Grants (2026–27) & Banking Corporate Governance Reforms Bill.",
+        "Gaganyaan & Space Timeline Confirmed in Parliament: 1st uncrewed **G-1 orbital mission** (with half-humanoid **Vyommitra**) slated for **Q1 2027**; maiden **crewed flight & Bharatiya Antariksh Station (BAS-01)** planned by **2028**, backed by Launch Escape System tests, **Crew Module Up-righting System (CMUS)** trials, and **CSIR-IMTECH Chandigarh–NASA** life-support microbial research."
+      ],
+      "institutionalContext": "Parliament's Winter Session ran Dec 21–30 following PM Modi's Dec 21 opening remarks highlighting ~8% growth across 'Loktantra' and 'Arthtantra'.",
+      "strategicImportance": "High-yield Polity (Parliamentary Bills, GST Council Article 279A) & Space Missions question for UPSC, CDS & CAPF.",
+      "quickSummary": "In the <mark class=\"exam-target\">Winter Session (Dec 21–30)</mark>, Lok Sabha passed <mark class=\"exam-target\">3 GST Amendment Bills</mark> &amp; took up the <mark class=\"exam-target\">National Anti-Doping Bill</mark>, while ISRO confirmed <mark class=\"exam-target\">Gaganyaan G-1 (Vyommitra) for Q1 2027</mark> and the maiden <mark class=\"exam-target\">crewed flight by 2028</mark>.",
+      "detailedAnalysis": "Key Gaganyaan milestones to keep straight: **TV-D1** (in-flight abort), **IADT-02** (parachute drop), **CMUS** (Crew Module Up-righting System after splashdown), **G-1 (Q1 2027)** uncrewed test with robot *Vyommitra*, and **crewed flight / BAS-01 (2028)**.",
+      "backgroundContext": "57th GST Council recommendations also guided the CGST/IGST/UTGST amendments under the constitutional framework of Article 279A.",
+      "stakeholders": [
+        "Parliament of India (Lok Sabha & Rajya Sabha)",
+        "ISRO & CSIR-IMTECH Chandigarh",
+        "GST Council & NADA India"
+      ],
+      "relatedTopics": [
+        "Parliament Winter Session 2026 Bills",
+        "Gaganyaan Q1 2027 (G-1) & 2028 Crewed Timeline",
+        "National Anti-Doping Amendment & WADA 2027 Code"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "According to official Government disclosures during Parliament's Winter Session (Dec 21–24, 2026), when is ISRO's first uncrewed 'Gaganyaan' orbital flight (carrying half-humanoid 'Vyommitra') targeted, and when is the maiden crewed mission planned?",
+        "options": [
+          "Q3 2026; 2027",
+          "Q1 2027 (uncrewed G-1); 2028 (crewed flight & BAS-01 module)",
+          "Q4 2027; 2030",
+          "January 2027; July 2027"
+        ],
+        "correct": 1,
+        "explanation": "Parliamentary disclosures confirmed that Gaganyaan's first uncrewed G-1 orbital mission (with half-humanoid Vyommitra) is targeted for Q1 2027, followed by the maiden crewed flight and BAS-01 module by 2028."
+      }
+    },
+    {
+      "id": "dec-2026-020",
+      "topic": "Defence Tech — BEL 'Shakti' EW & Army AI 'PRATHAM'",
       "publicationDate": "2026-12-23",
-      "originalSource": "PIB / ISRO / The Federal",
-      "relatedOfficialDocuments": "Department of Space Year-End Review 2026",
+      "originalSource": "MoD / PIB / Indian Navy / Indian Army",
+      "relatedOfficialDocuments": "BEL ₹440 Cr Navy 'Shakti' EW Contract (Dec 23), Indian Army Sovereign LLM 'PRATHAM' (Dec 15) & DRDO NASM-SR/VSHORADS ToTs",
+      "text": "**Bharat Electronics Limited (BEL)** secured a **₹440 crore contract** from the MoD/Indian Navy (Dec 23, 2026) for two indigenous **'Shakti' Electronic Warfare (EW)** suites, complementing President Droupadi Murmu's launch of the Indian Army's offline sovereign military LLM **'PRATHAM'** (10B MoE model built by Neuralix AI under ADITI/iDEX), *JalaSimha* ROVs, HAL **HTT-40 *Ankur*** integration, and DRDO **NASM-SR / VSHORADS** tech transfers.",
+      "details": {
+        "winner": "BEL (Shakti EW), Indian Army (PRATHAM AI / Neuralix AI), HAL & DRDO",
+        "award": "₹440 Cr Navy 'Shakti' EW Systems & Sovereign Defence AI 'PRATHAM'",
+        "nationality": "India",
+        "summary": "'PRATHAM' runs air-gapped on 'EKAM AI' networks; BEL's 'Shakti' EW boosts frontline warship survivability; Adani Defence & partners advance NASM-SR & VSHORADS manufacturing."
+      },
       "upscHighlights": [
-        "Gaganyaan human spaceflight mission timeline updated with crewed launch targeted for 2027-2028.",
-        "ISRO successfully developed and tested the Crew Module Up-righting System (CMUS) for the G1 mission.",
-        "Highlights India's rigorous step-by-step approach to human spaceflight safety and crew module water recovery.",
-        "Reinforces indigenous technological capabilities in life-support and orbital re-entry mechanisms."
+        "BEL ₹440 Cr 'Shakti' EW Contract (Dec 23, 2026): MoD contracted **BEL** to supply two indigenous **'Shakti' Electronic Warfare systems** for frontline Indian Navy warships to intercept, deceive, and jam hostile radar emitters.",
+        "Indian Army 'PRATHAM' Sovereign AI: Launched by President Droupadi Murmu (Dec 15), **PRATHAM** is India's first sovereign military Large Language Model (10B-parameter Mixture-of-Experts built by Neuralix AI under **ADITI/iDEX**) operating offline inside air-gapped **EKAM AI** defence networks.",
+        "Multi-Domain Indigenisation: Navy tracked **JalaSimha** underwater ROVs & **Jalkapi** XLUUV; HAL & IAF advanced **HTT-40 *Ankur*** basic trainer integration; DRDO finalized **NASM-SR** & **VSHORADS** ToTs with Adani Defence and sought production partners for UCAV **Ghatak**; Vajra Corps displayed winter anti-drone 'cope cages'."
       ],
-      "quickSummary": "The Indian Space Research Organisation (ISRO) has advanced key validation milestones for the Gaganyaan human spaceflight program, successfully developing the Crew Module Up-righting System (CMUS) while government updates place the timeline for crewed orbital missions into 2027/2028. This deliberate, safety-first roadmap ensures meticulous testing of escape, recovery, and life-support systems prior to sending Indian astronauts into space.",
-      "detailedAnalysis": "As India marches closer to its historic human spaceflight milestone, ISRO's year-end reviews and recent technical accomplishments underscore the complexity and precision required for the Gaganyaan mission. Recent milestones include the successful development and testing of the Crew Module Up-righting System (CMUS), a critical safety mechanism designed to ensure that the crew module remains upright after splashing down in the sea, thereby preventing water ingress and stabilizing the capsule for rescue teams. While timelines have been adjusted to prioritize exhaustive uncrewed flight testing (such as the G-1 mission) and life-support validation, India's private space sector and ISRO continue to scale new frontiers. The methodical approach—encompassing parachute tests, integrated air drop tests (IADT), and CMUS trials—reflects India's commitment to astronaut safety as a non-negotiable prerequisite in national space governance.",
-      "backgroundContext": "Gaganyaan is India's flagship human spaceflight mission aiming to demonstrate human spaceflight capability by launching a crew into an orbit of 400 km and safely bringing them back to Earth.",
-      "strategicImportance": "Demonstrates India's elite technological capability in human spaceflight, joining an exclusive club of space-faring nations capable of crewed orbital missions, thereby boosting strategic space autonomy.",
-      "staticGkConnection": "ISRO was founded on August 15, 1969, and is headquartered in Bengaluru, Karnataka, functioning under the Department of Space, Government of India.",
+      "institutionalContext": "ADITI (Acing Development of Innovative Technologies with iDEX) funds critical deep-tech military breakthroughs such as sovereign air-gapped AI models like PRATHAM.",
+      "strategicImportance": "Guaranteed CDS/NDA/AFCAT Defence Technology, Naval Systems & Military AI question.",
+      "quickSummary": "<mark class=\"exam-target\">BEL</mark> won a <mark class=\"exam-target\">₹440 crore</mark> contract for two Navy <mark class=\"exam-target\">'Shakti' EW</mark> systems (Dec 23), while President Murmu launched the Indian Army's 10B-parameter offline sovereign military LLM <mark class=\"exam-target\">'PRATHAM'</mark> under ADITI/iDEX.",
+      "detailedAnalysis": "Pair Naval underwater/air milestones clearly: **JalaSimha** (indigenous ROV) & **Jalkapi** (XLUUV); **HTT-40 *Ankur*** (IAF basic turboprop trainer); **Shakti EW** (BEL naval electronic warfare); **PRATHAM** (air-gapped Army LLM).",
+      "backgroundContext": "Additionally, Air Marshal George Thomas held talks with Lt Gen Mohit Malhotra in Jaipur (Dec 22) and Lt Gen VMB Krishnan met Vice Adm Gurcharan Singh in Kolkata (Dec 18) on theatre synergy.",
       "stakeholders": [
-        "ISRO",
-        "Department of Space",
-        "Ministry of Science and Technology",
-        "Indian Private Space Industry"
+        "Bharat Electronics Limited (BEL) & Indian Navy",
+        "Indian Army & Neuralix AI (ADITI/iDEX)",
+        "DRDO, HAL & Adani Defence"
       ],
       "relatedTopics": [
-        "Gaganyaan Mission",
-        "Crew Module Up-righting System (CMUS)",
-        "ISRO G-1 Mission",
-        "Indian Human Spaceflight Programme"
+        "BEL 'Shakti' Electronic Warfare Suite",
+        "Indian Army Sovereign LLM 'PRATHAM' (EKAM AI)",
+        "HTT-40 Ankur, NASM-SR & VSHORADS"
       ],
       "examRelevanceMatrix": {
         "NDA": "High",
         "CDS": "High",
         "AFCAT": "High",
-        "CAPF": "Medium"
+        "CAPF": "High",
+        "UPSC": "Medium"
       },
-      "examImportanceScore": 90,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What is the primary purpose of the Crew Module Up-righting System (CMUS) in the Gaganyaan mission?",
-          "Which organization leads the implementation of India's human spaceflight program, Gaganyaan?"
+      "mcq": {
+        "question": "Which public sector defence enterprise secured a ₹440 crore contract in December 2026 to supply two indigenous 'Shakti' Electronic Warfare (EW) systems to the Indian Navy, alongside the launch of the Indian Army's air-gapped sovereign military LLM named 'PRATHAM'?",
+        "options": [
+          "Hindustan Aeronautics Limited (HAL)",
+          "Bharat Electronics Limited (BEL)",
+          "Bharat Dynamics Limited (BDL)",
+          "Mazagon Dock Shipbuilders Limited (MDL)"
         ],
-        "interviewQuestions": [
-          "Why is human spaceflight capability considered a strategic asset for a rising global power like India?",
-          "Discuss the technological challenges involved in ensuring crew safety during orbital re-entry and splashdown."
-        ],
-        "ssbDiscussionTopics": [
-          "India's Space Odyssey: Balancing Scientific Ambition with Cost-Effective Innovation",
-          "The Rise of Private Sector Participation in India's Space Economy"
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "What is the primary function of the Crew Module Up-righting System (CMUS) recently tested by ISRO for the Gaganyaan G1 mission?",
-          "options": [
-            "To provide emergency thrust during launch abort scenarios",
-            "To ensure the crew capsule floats in an upright position after sea splashdown for safe rescue",
-            "To shield the spacecraft from extreme thermal radiation during atmospheric re-entry",
-            "To generate onboard solar power during orbital flight"
-          ],
-          "correct": 1,
-          "explanation": "The Crew Module Up-righting System (CMUS) is designed to ensure that the crew module rights itself into an upright floating position following sea splashdown, safeguarding astronauts and easing recovery."
-        },
-        {
-          "question": "Which organization is the nodal agency executing India's flagship human spaceflight mission 'Gaganyaan'?",
-          "options": [
-            "DRDO",
-            "HAL",
-            "ISRO",
-            "DAE"
-          ],
-          "correct": 2,
-          "explanation": "ISRO (Indian Space Research Organisation) is the nodal agency executing the Gaganyaan human spaceflight mission."
-        }
-      ],
-      "topicColor": "#d97706"
-    },
-    {
-      "id": "december-2026-auto-1798094150178-3",
-      "topic": "Awards & Appointments",
-      "subtopic": "National Institutional Leadership",
-      "text": "Renowned writer and lyricist Prasoon Joshi was officially appointed as the Chairman of Prasar Bharati, assuming leadership of India's premier public broadcaster to steer its strategic media modernization and content outreach.",
-      "publicationDate": "2026-12-23",
-      "originalSource": "DD News / Ministry of Information and Broadcasting",
-      "relatedOfficialDocuments": "Appointments Committee of the Cabinet (ACC) Notification 2026",
-      "upscHighlights": [
-        "Prasoon Joshi appointed as the Chairman of Prasar Bharati.",
-        "Prasar Bharati is India's statutory public broadcaster encompassing Doordarshan and All India Radio.",
-        "Focuses on steering digital modernization, public outreach, and content enhancement in public broadcasting.",
-        "Brings extensive creative, media, and communication industry expertise to national broadcasting governance."
-      ],
-      "quickSummary": "In a notable high-level appointment, acclaimed lyricist, writer, and media expert Prasoon Joshi has been appointed as the Chairman of Prasar Bharati. His leadership is expected to drive creative modernization, digital transformation, and enhanced public engagement across India's national public broadcasting networks, Doordarshan and All India Radio.",
-      "detailedAnalysis": "The appointment of Prasoon Joshi as Chairman of Prasar Bharati places a veteran creative professional at the helm of India's statutory public broadcasting agency. Prasar Bharati, which comprises Doordarshan (DD) and All India Radio (AIR), plays an indispensable role in disseminating public information, educational content, and cultural programming across the length and breadth of the country. In an era marked by digital disruption, over-the-top (OTT) media platforms, and algorithmic content distribution, public broadcasters face the dual challenge of retaining traditional audiences while innovating for tech-savvy digital natives. Joshi's extensive background in advertising, cinema, and cultural communication positions him to guide Prasar Bharati's ongoing modernization initiatives, enhance global outreach through platforms like DD India, and strengthen the credibility and reach of public service broadcasting in India.",
-      "backgroundContext": "Prasar Bharati was established under the Prasar Bharati Act enacted in 1990 and came into effect on November 23, 1997, functioning as an autonomous body under the Ministry of Information and Broadcasting.",
-      "strategicImportance": "Strengthens India's soft power projection, cultural diplomacy, and domestic communication infrastructure through modernized public broadcasting.",
-      "staticGkConnection": "Prasar Bharati is India's largest public broadcasting agency, headquartered in New Delhi, comprising All India Radio (Akashvani) and Doordarshan.",
-      "stakeholders": [
-        "Ministry of Information and Broadcasting",
-        "Prasar Bharati",
-        "Prasoon Joshi"
-      ],
-      "relatedTopics": [
-        "Prasar Bharati Chairman",
-        "Public Broadcasting in India",
-        "Doordarshan & All India Radio",
-        "Media Modernization"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "Medium",
-        "AFCAT": "High",
-        "CAPF": "Medium"
-      },
-      "examImportanceScore": 85,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "Who was recently appointed as the Chairman of Prasar Bharati?",
-          "When did Prasar Bharati officially come into existence as a statutory autonomous body?"
-        ],
-        "interviewQuestions": [
-          "What role does a public broadcaster like Prasar Bharati play in a democratic society with a vibrant private media landscape?",
-          "How can public media enhance India's soft power globally?"
-        ],
-        "ssbDiscussionTopics": [
-          "The Relevance of Public Service Broadcasting in the Age of Social Media and Fake News",
-          "Cultural Diplomacy and India's Global Media Outreach"
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Who was appointed as the Chairman of Prasar Bharati in December 2026?",
-          "options": [
-            "C.P. Radhakrishnan",
-            "Prasoon Joshi",
-            "Dr. Ashok Kumar Lahiri",
-            "Gagan Narang"
-          ],
-          "correct": 1,
-          "explanation": "Renowned writer and lyricist Prasoon Joshi was appointed as the Chairman of Prasar Bharati."
-        },
-        {
-          "question": "Prasar Bharati, India's public broadcaster, comprises which of the following principal networks?",
-          "options": [
-            "Doordarshan and All India Radio",
-            "DD News and Sansad TV only",
-            "All India Radio and private FM channels",
-            "Doordarshan and private cable networks"
-          ],
-          "correct": 0,
-          "explanation": "Prasar Bharati is the statutory autonomous public broadcaster established under an Act of Parliament, comprising Doordarshan and All India Radio."
-        }
-      ],
-      "topicColor": "#6d28d9"
-    },
-    {
-      "id": "december-2026-auto-1797997914644-1",
-      "topic": "Defence & Security",
-      "subtopic": "Jointmanship & Strategic Operations",
-      "text": "Air Marshal George Thomas held high-level bilateral talks with Lieutenant General Mohit Malhotra in Jaipur to review and consolidate Army-Air Force operational synergy, joint planning, and cross-domain military coordination in the western sector.",
-      "publicationDate": "2026-12-22",
-      "originalSource": "SSBCrack / MoD Feeds",
-      "relatedOfficialDocuments": "Integrated Joint Operations Directive 2026",
-      "upscHighlights": [
-        "Reviewed inter-service command structures between the Indian Army and Indian Air Force.",
-        "Focused on integrated theater command preparations and multi-domain combat readiness.",
-        "Emphasized joint logistical integration, communications security, and tactical air support.",
-        "Highlighted the significance of joint training facilities stationed in Jaipur."
-      ],
-      "quickSummary": "Air Marshal George Thomas and Lt Gen Mohit Malhotra met in Jaipur in December 2026 to deepen operational synergy between the Indian Army and Indian Air Force. The discussions centred on advancing joint theater command preparations, shared logistics, and synchronized combat response mechanisms for western sector security.",
-      "detailedAnalysis": "The high-level interaction between senior leadership of the Indian Army and Indian Air Force reflects the accelerated push towards India's overarching military theaterisation goals. As modern warfare demands rapid, seamless integration across air and land domains, exercises and planning frameworks being reviewed in regional headquarters like Jaipur are crucial. The talks addressed interoperability challenges, communication bottlenecks, and joint aerial-ground strike coordination, ensuring that both services operate with unified intent during contingencies.",
-      "backgroundContext": "Following the mandate by the Chiefs of Staff Committee to fast-track integrated military commands, India's armed forces have been systematically aligning regional commands, sharing operational intelligence, and conducting bilateral cross-service briefings to eliminate administrative and tactical friction.",
-      "strategicImportance": "Enhancing inter-service synergy is vital for optimizing resource allocation, reducing response times in multi-domain conflict scenarios, and successfully implementing the proposed integrated theater commands along India's strategic borders.",
-      "staticGkConnection": "The South Western Command of the Indian Army and the South Western Air Command (SWAC) of the Indian Air Force are both headquartered in Gandhinagar/Jaipur sectors, acting as vital nodes for western frontier defense.",
-      "stakeholders": [
-        "Indian Army",
-        "Indian Air Force",
-        "Ministry of Defence"
-      ],
-      "relatedTopics": [
-        "Theater Commands",
-        "Jointmanship",
-        "Chief of Defence Staff"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "High",
-        "CDS": "High",
-        "AFCAT": "High",
-        "CAPF": "Medium"
-      },
-      "examImportanceScore": 88,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What was the primary objective of the meeting between Air Marshal George Thomas and Lt Gen Mohit Malhotra?",
-          "Why is inter-service synergy between the Army and Air Force critical for India's current military posture?"
-        ],
-        "interviewQuestions": [
-          "How do joint operations differ from traditional single-service military planning in modern warfare?",
-          "What are the primary structural challenges in implementing integrated theater commands in India?"
-        ],
-        "ssbDiscussionTopics": [
-          "Theatre Command Structure: The Future of India's National Security Architecture.",
-          "Jointmanship as a Force Multiplier for the Indian Armed Forces."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "The recent high-level talks between Air Marshal George Thomas and Lt Gen Mohit Malhotra in Jaipur primarily focused on which of the following?",
-          "options": [
-            "Naval blockade tactics in the Arabian Sea",
-            "Strengthening Army-Air Force operational synergy and joint theater command preparations",
-            "Procurement of fifth-generation stealth fighters from foreign allies",
-            "Establishing joint space defense stations under ISRO"
-          ],
-          "correct": 1,
-          "explanation": "The meeting in Jaipur between senior Army and Air Force commanders specifically targeted enhancing inter-service synergy, joint operational planning, and preparations for integrated theater commands."
-        },
-        {
-          "question": "Which of the following commands of the Indian Air Force operates primarily in the western and south-western sectors alongside the Army's corresponding regional formations?",
-          "options": [
-            "Eastern Air Command",
-            "South Western Air Command (SWAC)",
-            "Training Command",
-            "Southern Air Command"
-          ],
-          "correct": 1,
-          "explanation": "South Western Air Command (SWAC), headquartered in Gandhinagar, coordinates closely with the Army's South Western Command in the western and northwestern sectors."
-        }
-      ],
-      "topicColor": "#dc2626"
-    },
-    {
-      "id": "december-2026-auto-1797997914644-2",
-      "topic": "Economy & Finance",
-      "subtopic": "Monetary Policy & Foreign Exchange",
-      "text": "The Reserve Bank of India (RBI) initiated consultations with commercial banks to formulate efficient strategies for rebuilding foreign exchange reserves without inducing downward pressure or volatility on the Indian Rupee.",
-      "publicationDate": "2026-12-22",
-      "originalSource": "The Economic Times / RBI",
-      "relatedOfficialDocuments": "RBI Foreign Exchange Management Guidelines",
-      "upscHighlights": [
-        "RBI engaged with commercial banks to design reserve accumulation mechanisms.",
-        "Aims to rebuild foreign exchange reserves while maintaining stability in the domestic currency.",
-        "Balances external sector shocks against domestic liquidity management.",
-        "Reflects proactive central banking amidst evolving global macroeconomic currents."
-      ],
-      "quickSummary": "Amid robust external trade performance and fluctuating global capital flows, the Reserve Bank of India (RBI) has begun consulting major commercial banks to strategize on replenishing its foreign exchange reserves. The key objective is to absorb foreign currency inflows or manage strategic purchases smoothly, ensuring that aggressive reserve accumulation does not trigger unintended depreciation or volatility in the Indian Rupee.",
-      "detailedAnalysis": "Managing foreign exchange reserves is a core responsibility of the RBI under the Reserve Bank of India Act, 1934. When foreign institutional investments or export surpluses surge, unsterilized or aggressive dollar purchases by the central bank can inject excessive rupee liquidity into the domestic market, fuelling inflationary pressures, or conversely, clumsy intervention can destabilize exchange rate parity. By consulting commercial banks, the RBI seeks to leverage sophisticated market instruments, swap arrangements, and optimized intervention timing to accumulate reserves safely above the $700 billion mark without distorting domestic interest rates or currency valuations.",
-      "backgroundContext": "India's foreign exchange reserves crossed $702 billion in late 2026, supported by strong macroeconomic fundamentals. However, global commodity price volatility and shifting US Federal Reserve rate trajectories require central banks to maintain robust war chests of reserves to insulate against sudden capital flight.",
-      "strategicImportance": "Adequate foreign exchange reserves act as a vital economic shock absorber, ensuring sovereign solvency, backing international trade settlements, and preserving investor confidence in India's macroeconomic stability.",
-      "staticGkConnection": "Under Section 40 of the RBI Act, 1934, the Reserve Bank is statutorily empowered to hold and manage foreign currency assets, gold, and Special Drawing Rights (SDRs) constituting India's official forex reserves.",
-      "stakeholders": [
-        "Reserve Bank of India",
-        "Scheduled Commercial Banks",
-        "Ministry of Finance"
-      ],
-      "relatedTopics": [
-        "Forex Reserves",
-        "RBI Monetary Policy",
-        "Indian Rupee Stability"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 82,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What is the primary goal of the RBI's recent consultations with banks regarding forex reserves?",
-          "Which statutory body in India is entrusted with managing foreign exchange reserves?"
-        ],
-        "interviewQuestions": [
-          "How does aggressive accumulation of foreign exchange reserves impact domestic money supply and inflation?",
-          "What factors determine the optimal level of foreign exchange reserves for an emerging economy like India?"
-        ],
-        "ssbDiscussionTopics": [
-          "India's Economic Resilience and the Management of External Sector Vulnerabilities.",
-          "Balancing Export Competitiveness with Currency Stability."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Why does the Reserve Bank of India carefully manage the timing and mechanism of rebuilding its foreign exchange reserves?",
-          "options": [
-            "To directly regulate corporate tax slabs for exporting firms",
-            "To prevent sudden volatility or downward pressure on the Indian Rupee and manage domestic liquidity",
-            "To fix international crude oil benchmark prices",
-            "To replace physical currency notes with digital tokens"
-          ],
-          "correct": 1,
-          "explanation": "Strategic reserve accumulation requires careful handling to avoid destabilizing the rupee exchange rate or flooding domestic markets with unsterilized liquidity."
-        },
-        {
-          "question": "Under which statutory enactment is the Reserve Bank of India empowered to hold and manage India's foreign exchange reserves?",
-          "options": [
-            "Banking Regulation Act, 1949",
-            "Reserve Bank of India Act, 1934",
-            "Foreign Exchange Management Act (FEMA), 1999",
-            "Negotiable Instruments Act, 1881"
-          ],
-          "correct": 1,
-          "explanation": "Section 40 and related provisions of the Reserve Bank of India Act, 1934, provide the statutory mandate for holding and managing India's foreign currency assets and gold reserves."
-        }
-      ],
-      "topicColor": "#0891b2"
-    },
-    {
-      "id": "december-2026-auto-1797997914644-3",
-      "topic": "Environment & Ecology",
-      "subtopic": "Climate Change & Economic Assessment",
-      "text": "A comprehensive climate policy report released in December 2026 estimated that India requires an astronomical climate investment of $22.7 trillion to successfully achieve its national Net Zero carbon emission target by the year 2070.",
-      "publicationDate": "2026-12-19",
-      "originalSource": "TheWire.in / Climate Policy Assessment",
-      "relatedOfficialDocuments": "India Long-Term Low-Carbon Development Strategy",
-      "upscHighlights": [
-        "Estimated cumulative climate investment of $22.7 trillion required for India's Net Zero 2070 goal.",
-        "Covers energy transition, green transport, industrial decarbonization, and urban infrastructure.",
-        "Highlights the critical necessity of international climate finance and green technology transfers.",
-        "Bridges national climate pledges made at COP summits with domestic financial requirements."
-      ],
-      "quickSummary": "A major economic and climate study published in December 2026 underscored the colossal financial commitment required for India's green transition, estimating that $22.7 trillion in cumulative investments will be needed by 2070 to achieve Net Zero emissions. The report details necessary capital allocations across renewable energy grids, electric mobility, green hydrogen, and climate-resilient urban infrastructure.",
-      "detailedAnalysis": "Achieving Net Zero emissions by 2070—a target announced by Prime Minister Narendra Modi at COP26 in Glasgow—is an immense developmental and financial undertaking for a growing economy like India. The estimated $22.7 trillion requirement reflects the massive overhaul needed across India's fossil-fuel-dependent sectors. Transitioning to renewable energy generation, expanding interstate green energy corridors, retrofitting heavy industries (steel, cement, chemical) with carbon capture and hydrogen fuel, and transforming public transit networks necessitate unprecedented blended finance models combining public exchequer support, domestic capital markets, and foreign green investments under frameworks like UNFCCC climate finance.",
-      "backgroundContext": "At international climate forums, India has consistently maintained that its green transition is contingent upon the availability of low-cost, predictable climate finance and intellectual property transfers from developed nations, who bear historical responsibility for cumulative global emissions.",
-      "strategicImportance": "Quantifying the financial roadmap for Net Zero is crucial for formulating national fiscal policies, structuring sovereign green bonds, and strengthening India's negotiation stances at multilateral climate negotiations.",
-      "staticGkConnection": "India's updated Nationally Determined Contributions (NDCs) under the Paris Agreement include reducing emissions intensity of its GDP by 45% by 2030 from 2005 levels and achieving about 50% cumulative electric power installed capacity from non-fossil fuel-based energy resources by 2030.",
-      "stakeholders": [
-        "Ministry of Environment, Forest and Climate Change",
-        "Ministry of Finance",
-        "NITI Aayog",
-        "International Climate Agencies"
-      ],
-      "relatedTopics": [
-        "Net Zero 2070",
-        "Climate Finance",
-        "Green Bonds",
-        "Paris Agreement"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 85,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What is the estimated financial investment required for India to achieve its Net Zero target by 2070 according to recent reports?",
-          "What is India's targeted year for achieving Net Zero carbon emissions?"
-        ],
-        "interviewQuestions": [
-          "How can India balance its rapid industrial growth and energy demands with stringent Net Zero carbon commitments?",
-          "What role do international financial institutions and green bonds play in funding India's climate transition?"
-        ],
-        "ssbDiscussionTopics": [
-          "India's Leadership in Global Climate Action vs. Developmental Imperatives.",
-          "The Economics of Net Zero: Challenges and Opportunities for Emerging Nations."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "According to recent climate investment studies, approximately how much capital is estimated to be required for India to achieve Net Zero emissions by 2070?",
-          "options": [
-            "$2.5 Trillion",
-            "$10.5 Trillion",
-            "$22.7 Trillion",
-            "$50.0 Trillion"
-          ],
-          "correct": 2,
-          "explanation": "Recent assessments indicate that an estimated $22.7 trillion in cumulative climate investment is necessary to fully decarbonize India's economy and reach Net Zero by 2070."
-        },
-        {
-          "question": "At which international climate summit did India officially announce its target of achieving Net Zero carbon emissions by the year 2070?",
-          "options": [
-            "COP21 in Paris (2015)",
-            "COP26 in Glasgow (2021)",
-            "COP28 in Dubai (2023)",
-            "COP15 in Copenhagen (2009)"
-          ],
-          "correct": 1,
-          "explanation": "Prime Minister Narendra Modi announced India's Panchamrit targets, including the 2070 Net Zero goal, at the COP26 climate summit in Glasgow in November 2021."
-        }
-      ],
-      "topicColor": "#059669"
-    },
-    {
-      "id": "december-2026-auto-1797964003757-1",
-      "topic": "Science & Technology",
-      "subtopic": "Space Exploration & Astrobiology",
-      "text": "Chandigarh's CSIR-IMTECH, in collaboration with NASA, successfully identified specific microbial strains crucial for supporting life-support systems and biological experiments in ISRO's upcoming Gaganyaan human spaceflight mission.",
-      "publicationDate": "2026-12-22",
-      "originalSource": "The Tribune",
-      "relatedOfficialDocuments": "CSIR-IMTECH & NASA Joint Astrobiology Research Brief",
-      "upscHighlights": [
-        "CSIR-IMTECH (Chandigarh) and NASA collaborated to identify specialized microbial strains",
-        "Aids life-support systems, waste recycling, and bio-regenerative modules for ISRO's Gaganyaan mission",
-        "Highlights international scientific cooperation in human spaceflight and astrobiology",
-        "Crucial for science & tech syllabus covering ISRO space missions and biotechnology"
-      ],
-      "quickSummary": "In a significant boost to India's maiden human spaceflight program, Chandigarh-based CSIR-Institute of Microbial Technology (IMTECH), working alongside NASA, has identified specialized microbes essential for long-duration space missions. These microbial strains play a critical role in closed-loop life-support systems, organic waste management, and nutritional synthesis, providing vital technical backing for ISRO's Gaganyaan astronauts.",
-      "detailedAnalysis": "As ISRO advances toward executing the Gaganyaan human spaceflight mission, biological and environmental life-support systems have taken center stage. The identification of resilient microbial strains by CSIR-IMTECH in coordination with NASA addresses the intricate challenge of sustaining human life in microgravity. These microorganisms are engineered for bioregenerative life-support systems (BLSS), which recycle carbon dioxide, purify wastewater, and convert organic waste into usable nutrients—indispensable technologies for both orbital flights and future interplanetary human missions.",
-      "backgroundContext": "Human spaceflight requires closed ecological systems where resources must be continuously recycled. Microorganisms serve as bio-catalysts for waste degradation and oxygen generation in confined spacecraft environments.",
-      "strategicImportance": "Mastering closed-loop biological life-support systems reduces payload dependency on Earth resupply missions, marking a vital capability milestone for India's long-term human space exploration roadmap, including future space stations.",
-      "staticGkConnection": "CSIR-IMTECH (Institute of Microbial Technology) is a constituent establishment of the Council of Scientific and Industrial Research (CSIR), located in Chandigarh.",
-      "stakeholders": [
-        "ISRO",
-        "CSIR-IMTECH",
-        "NASA",
-        "Department of Space, Government of India"
-      ],
-      "relatedTopics": [
-        "Gaganyaan Mission",
-        "Astrobiology",
-        "Bioregenerative Life Support Systems",
-        "CSIR Laboratories"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "High",
-        "CDS": "High",
-        "AFCAT": "High",
-        "CAPF": "Medium"
-      },
-      "examImportanceScore": 88,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What is the significance of the CSIR-IMTECH and NASA collaboration in the context of the Gaganyaan mission?",
-          "How do microbial strains contribute to space life-support systems?"
-        ],
-        "interviewQuestions": [
-          "How does international scientific collaboration enhance India's indigenous space capabilities?",
-          "What are the primary biological challenges humans face during extended orbital spaceflights?"
-        ],
-        "ssbDiscussionTopics": [
-          "India's Human Spaceflight Program: Strategic and Scientific Implications",
-          "International Space Partnerships: Balancing Cooperation with Technological Self-Reliance"
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "CSIR-Institute of Microbial Technology (IMTECH), which collaborated to identify microbes for space life support, is located in:",
-          "options": [
-            "Bengaluru, Karnataka",
-            "Chandigarh",
-            "Hyderabad, Telangana",
-            "Pune, Maharashtra"
-          ],
-          "correct": 1,
-          "explanation": "CSIR-IMTECH is a premier biotechnology research establishment located in Chandigarh."
-        },
-        {
-          "question": "What is the primary utility of specialized microbial strains in closed-loop life-support systems for space missions like Gaganyaan?",
-          "options": [
-            "Generating magnetic shielding against solar radiation",
-            "Recycling organic waste, purifying water, and aiding oxygen generation",
-            "Providing propulsion thrust through microbial combustion",
-            "Acting as primary structural materials for spacecraft hulls"
-          ],
-          "correct": 1,
-          "explanation": "Microbes are utilized in bioregenerative life support systems to process organic waste, recycle water, and assist in gas exchange (oxygen production/carbon dioxide scrubbing)."
-        },
-        {
-          "question": "Consider the following statements regarding India's Gaganyaan mission:\n1. It is India's maiden human spaceflight program aiming to send astronauts into low Earth orbit.\n2. CSIR laboratories and DRDO labs are providing critical technological inputs for crew module life support.\nWhich of the statements given above is/are correct?",
-          "options": [
-            "1 only",
-            "2 only",
-            "Both 1 and 2",
-            "Neither 1 nor 2"
-          ],
-          "correct": 2,
-          "explanation": "Both statements are correct. Gaganyaan is India's flagship human spaceflight mission, heavily supported by indigenous R&D institutions including CSIR and DRDO."
-        }
-      ],
-      "topicColor": "#d97706"
-    },
-    {
-      "id": "december-2026-auto-1797964003757-2",
-      "topic": "International Relations",
-      "subtopic": "Bilateral Defence & Strategic Diplomacy",
-      "text": "External Affairs Minister S. Jaishankar outlined India's evolving foreign policy doctrine in December 2026, emphasizing strategic autonomy, proactive multi-alignment, and the pragmatic pursuit of national interests amidst shifting global power poles.",
-      "publicationDate": "2026-12-22",
-      "originalSource": "Press Information Bureau / Ministry of External Affairs",
-      "relatedOfficialDocuments": "Parliamentary Address on India's Foreign Policy Framework",
-      "upscHighlights": [
-        "EAM S. Jaishankar articulated India's foreign policy stance during Parliament's Winter Session",
-        "Emphasized multi-alignment, 'strategic autonomy', and engaging with all major power centers",
-        "Highlighted India's rise to the top 5 global economies as a factor changing international perception",
-        "Essential for UPSC GS Paper 2 (International Relations and Bilateral Groupings)"
-      ],
-      "quickSummary": "During high-level parliamentary debates in December 2026, External Affairs Minister S. Jaishankar reaffirmed India's foreign policy cornerstone: maintaining complete strategic autonomy while actively engaging across all global power poles. Highlighting India's ascent into the top five global economies, Jaishankar noted that the international community increasingly treats India as an indispensable anchor of stability, economic resilience, and rule-based multilateralism.",
-      "detailedAnalysis": "India's diplomatic strategy has transitioned from non-alignment to multi-alignment, a pragmatic approach where New Delhi maintains simultaneous strategic partnerships with competing global powers—such as the US, Russia, Europe, and the Global South—without entering rigid alliances. EAM Jaishankar's articulation during the Winter Session of Parliament underscores how economic heft and robust domestic manufacturing under Atmanirbhar Bharat have given India greater diplomatic leverage. By positioning itself as a voice for developing nations through platforms like the G20 and Global South summits, India successfully navigates polarization in contemporary geopolitics.",
-      "backgroundContext": "India's foreign policy has traditionally been rooted in the Non-Aligned Movement (NAM). In recent decades, this evolved into multi-alignment, driven by the need to secure critical technologies, energy supplies, and defence partnerships.",
-      "strategicImportance": "Strategic autonomy ensures that India retains complete sovereignty over its foreign policy decisions, vital for safeguarding national security, maritime trade corridors, and geopolitical interests in the Indo-Pacific.",
-      "staticGkConnection": "The Ministry of External Affairs (MEA) is the nodal government body responsible for India's foreign relations, headed by the External Affairs Minister.",
-      "stakeholders": [
-        "Ministry of External Affairs (MEA)",
-        "Parliament of India",
-        "International Diplomatic Missions"
-      ],
-      "relatedTopics": [
-        "Strategic Autonomy",
-        "Multi-alignment",
-        "India's Foreign Policy",
-        "Indo-Pacific Geopolitics"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 86,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "Distinguish between non-alignment and multi-alignment in the context of modern Indian foreign policy.",
-          "How has India's economic growth enhanced its diplomatic bargaining power globally?"
-        ],
-        "interviewQuestions": [
-          "How can India balance its strategic partnerships with both Western democracies and traditional partners like Russia?",
-          "What does 'strategic autonomy' mean for a rising global power like India?"
-        ],
-        "ssbDiscussionTopics": [
-          "India's Rise as a Global Security Provider and Anchor of Stability",
-          "Navigating Great Power Rivalries: The Relevance of Multi-alignment"
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "The concept of 'Multi-alignment' in India's current foreign policy primarily signifies:",
-          "options": [
-            "Strict military alliance with a single superpower bloc",
-            "Complete isolation and neutrality from global affairs",
-            "Engaging simultaneously with multiple global power centers to advance national interests independently",
-            "Relinquishing regional security responsibilities to international bodies"
-          ],
-          "correct": 2,
-          "explanation": "Multi-alignment allows India to maintain constructive, independent partnerships with various global powers (US, Russia, Europe, etc.) without being bound by formal alliance structures."
-        },
-        {
-          "question": "Consider the following statements regarding India's diplomatic outreach:\n1. India champions the interests of the Global South in multilateral forums.\n2. India's foreign policy strictly precludes bilateral trade agreements with Western nations.\nWhich of the statements given above is/are correct?",
-          "options": [
-            "1 only",
-            "2 only",
-            "Both 1 and 2",
-            "Neither 1 nor 2"
-          ],
-          "correct": 0,
-          "explanation": "Statement 1 is correct (India actively champions the Global South). Statement 2 is incorrect because India actively pursues comprehensive economic and trade partnerships with Western nations (e.g., US, EU)."
-        },
-        {
-          "question": "Which ministry is principally responsible for formulating and implementing India's external affairs and diplomatic engagements?",
-          "options": [
-            "Ministry of Defence",
-            "Ministry of External Affairs",
-            "Cabinet Secretariat",
-            "National Security Council Secretariat"
-          ],
-          "correct": 1,
-          "explanation": "The Ministry of External Affairs (MEA) is the nodal ministry handling India's foreign relations."
-        }
-      ],
-      "topicColor": "#7c3aed"
-    },
-    {
-      "id": "december-2026-auto-1797914380764-1",
-      "topic": "Polity & Governance",
-      "subtopic": "Parliamentary Legislation & Amendments",
-      "text": "The Union Government introduced five key legislative bills during Parliament's Winter Session, featuring amendments to Goods and Services Tax (GST) laws and a significantly strengthened National Anti-Doping Act framework to tighten regulatory compliance and sports integrity.",
-      "publicationDate": "2026-12-21",
-      "originalSource": "The Indian Express / PIB",
-      "relatedOfficialDocuments": "Winter Session Legislative Agenda 2026",
-      "upscHighlights": [
-        "Introduction of five major bills in Parliament during the Winter Session 2026.",
-        "Comprehensive amendments proposed to streamline India's Goods and Services Tax (GST) architecture.",
-        "Stricter anti-doping provisions introduced to align national sports standards with global WADA benchmarks.",
-        "Reinforces legislative commitment to clean sports and enhanced tax compliance mechanisms."
-      ],
-      "quickSummary": "During the Winter Session of Parliament commencing in December 2026, the Union Government introduced five crucial bills. These include comprehensive amendments to streamline GST laws and a stricter anti-doping legislative framework designed to fortify India's regulatory ecosystem against sports corruption and doping infractions.",
-      "detailedAnalysis": "The introduction of these legislative measures underscores the government's dual focus on economic consolidation through indirect tax refinement and institutional integrity in sports governance. The proposed anti-doping legislative amendments seek to bridge existing loopholes, granting statutory bodies enhanced investigative powers, rigorous penal deterrence, and seamless operational alignment with the World Anti-Doping Agency (WADA) code. Simultaneously, the GST law amendments target procedural bottlenecks, aiming to improve ease of doing business and reduce litigation.",
-      "backgroundContext": "The Winter Session of Parliament serves as a primary legislative window for passing key structural and fiscal reforms. Strengthening anti-doping laws has become imperative as India positions itself as a global sporting hub aiming to host major international multi-sport events.",
-      "strategicImportance": "Ensures absolute regulatory compliance in international sports standards, safeguarding the reputation of Indian athletes while enhancing revenue collection efficiency and tax transparency domestically.",
-      "staticGkConnection": "Article 107 and 108 of the Constitution of India regarding legislative procedures and ordinary bills; National Anti-Doping Agency (NADA) established under the Societies Registration Act.",
-      "stakeholders": [
-        "Ministry of Parliamentary Affairs",
-        "Ministry of Finance",
-        "Ministry of Youth Affairs and Sports",
-        "National Anti-Doping Agency (NADA)"
-      ],
-      "relatedTopics": [
-        "GST Council",
-        "WADA Compliance",
-        "Parliamentary Winter Session",
-        "Sports Integrity"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 82,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What are the primary objectives of the newly introduced legislative bills during the 2026 Winter Session?",
-          "How do the proposed amendments to anti-doping laws strengthen India's sports framework?"
-        ],
-        "interviewQuestions": [
-          "Why is legislative tightening of anti-doping regulations critical for India's sporting ambitions?",
-          "How do frequent GST amendments impact federal fiscal federalism and business compliance?"
-        ],
-        "ssbDiscussionTopics": [
-          "Ethics and Integrity in Professional Sports: The Role of Strict Legislation.",
-          "Balancing Tax Rationalization with Revenue Security in India's Economy."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Which of the following key legislative areas were addressed among the bills introduced in Parliament during the December 2026 Winter Session?",
-          "options": [
-            "Space Exploration and Satellite Licensing",
-            "GST Law Amendments and Stricter Anti-Doping Laws",
-            "Nuclear Liability and Deep Sea Mining Code",
-            "Forest Conservation and Wildlife Sanctuary Redemarcation"
-          ],
-          "correct": 1,
-          "explanation": "The government introduced five bills during the Winter Session, prominently featuring amendments to GST laws and a strengthened anti-doping legal framework."
-        },
-        {
-          "question": "The National Anti-Doping Agency (NADA) works in close conjunction with which global organization to maintain sporting integrity?",
-          "options": [
-            "International Olympic Committee (IOC)",
-            "World Anti-Doping Agency (WADA)",
-            "Court of Arbitration for Sport (CAS)",
-            "United Nations Educational, Scientific and Cultural Organization (UNESCO)"
-          ],
-          "correct": 1,
-          "explanation": "NADA aligns its national testing, educational, and penal frameworks directly with the global standards set by the World Anti-Doping Agency (WADA)."
-        }
-      ],
-      "topicColor": "#4f46e5"
-    },
-    {
-      "id": "december-2026-auto-1797833101776-1",
-      "topic": "Science & Technology",
-      "subtopic": "Space Missions & Testing",
-      "text": "ISRO successfully conducted a critical safety system test for the Gaganyaan crew module, validating launch escape systems ahead of the uncrewed G-1 orbital test flight.",
-      "publicationDate": "2026-12-20",
-      "originalSource": "The Tribune",
-      "relatedOfficialDocuments": "Gaganyaan Mission Safety Validation Protocols",
-      "upscHighlights": [
-        "ISRO successfully tested the crew module safety and abort systems.",
-        "Crucial preparatory milestone for the upcoming uncrewed G-1 mission.",
-        "Validates high-altitude escape mechanisms for human spaceflight safety.",
-        "Advances India's domestic human-rated launch vehicle capabilities under Atmanirbhar Bharat."
-      ],
-      "quickSummary": "ISRO successfully completed a key safety system test for the Gaganyaan crew module on December 20, 2026. This test validates the launch abort and escape mechanisms required to protect astronauts during emergencies, marking a vital technical stepping stone toward India's maiden crewed spaceflight programme.",
-      "detailedAnalysis": "The successful execution of the Gaganyaan safety system test reinforces ISRO's methodical approach to human spaceflight safety. Human rating of launch systems demands exhaustive redundancy and abort testing to ensure crew survivability across all phases of atmospheric ascent. As ISRO gears up for the uncrewed G-1 test flight, validating these escape rockets and parachute deployment sequences provides crucial telemetry and operational confidence.",
-      "backgroundContext": "Gaganyaan is India's flagship human spaceflight mission aiming to send a crew into low Earth orbit. Rigorous component testing, uncrewed precursor flights (G-1, G-2), and integrated air-drop tests precede the final manned flight.",
-      "strategicImportance": "Demonstrating indigenous crew escape and life support technologies cements India's status among an elite group of space-faring nations capable of autonomous human space exploration.",
-      "staticGkConnection": "ISRO headquarters: Bengaluru, Karnataka. Chairman: Dr. Jagannath Nayak. First Indian in space: Rakesh Sharma (1984 aboard Soyuz T-11).",
-      "stakeholders": [
-        "ISRO",
-        "Department of Space",
-        "Indian Aerospace Industry"
-      ],
-      "relatedTopics": [
-        "Gaganyaan Mission",
-        "Human Spaceflight",
-        "Launch Escape System",
-        "LVM3"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "High",
-        "CDS": "High",
-        "AFCAT": "High",
-        "CAPF": "Medium"
-      },
-      "examImportanceScore": 88,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What is the primary objective of ISRO's recent Gaganyaan safety system test?",
-          "Name the heavy-lift launch vehicle designated for the Gaganyaan mission."
-        ],
-        "interviewQuestions": [
-          "How does human spaceflight capability enhance India's strategic standing in global space diplomacy?"
-        ],
-        "ssbDiscussionTopics": [
-          "Space commercialization vs. national space exploration priorities."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Which launch vehicle is configured to carry India's Gaganyaan crewed spacecraft into orbit?",
-          "options": [
-            "PSLV-XL",
-            "SSLV-D2",
-            "LVM3 (GSLV Mk III)",
-            "NVS-03"
-          ],
-          "correct": 2,
-          "explanation": "LVM3 (Launch Vehicle Mark-3), formerly known as GSLV Mk III, is India's heaviest operational rocket and is human-rated for the Gaganyaan mission."
-        },
-        {
-          "question": "What was the main purpose of ISRO's recent pre-G-1 milestone test in December 2026?",
-          "options": [
-            "Testing cryogenic upper stage re-ignition",
-            "Validating crew module abort and safety escape systems",
-            "Deploying NavIC backup navigation payloads",
-            "Testing solid rocket boosters for lunar landing"
-          ],
-          "correct": 1,
-          "explanation": "The test focused on validating the crew module's safety and abort systems to ensure astronaut survivability during emergency launch scenarios."
-        }
-      ],
-      "topicColor": "#d97706"
-    },
-    {
-      "id": "december-2026-auto-1797833101776-2",
-      "topic": "Economy & Finance",
-      "subtopic": "Macroeconomic Indicators & Forex",
-      "text": "RBI data revealed that India's foreign exchange reserves rose by $3.45 billion, reaching $702.04 billion, bolstered by robust external sector performance.",
-      "publicationDate": "2026-12-18",
-      "originalSource": "Business Standard",
-      "relatedOfficialDocuments": "RBI Weekly Statistical Supplement",
-      "upscHighlights": [
-        "India's forex reserves crossed the $702 billion threshold.",
-        "Increase of $3.45 billion driven by foreign portfolio inflows and stable trade balances.",
-        "Provides strong external buffer against global macroeconomic volatility.",
-        "Reflects proactive monetary management by the Reserve Bank of India."
-      ],
-      "quickSummary": "According to Reserve Bank of India data released in December 2026, India's foreign exchange reserves expanded by $3.45 billion to touch $702.04 billion. This robust reserve accumulation equips the central bank with formidable firepower to defend the rupee against imported inflationary pressures and global financial shocks.",
-      "detailedAnalysis": "A high foreign exchange reserve buffer is vital for emerging market economies navigating tightening global liquidity and geopolitical trade shifts. The growth in reserves underscores sustained investor confidence, steady remittances, and effective reserve management by the RBI, ensuring macro-financial stability even as domestic policy incorporates calibrated rate adjustments.",
-      "backgroundContext": "Forex reserves comprise foreign currency assets (FCAs), gold, Special Drawing Rights (SDRs), and the reserve position in the IMF. The RBI intervenes in the foreign exchange market to curb excessive volatility.",
-      "strategicImportance": "Adequate forex reserves safeguard sovereign credit ratings, ensure uninterrupted import cover for critical energy and defense supplies, and insulate the domestic economy from external contagion.",
-      "staticGkConnection": "RBI Governor: Sanjay Malhotra. Headquarters: Mumbai. Established: April 1, 1935, under the Reserve Bank of India Act, 1934.",
-      "stakeholders": [
-        "Reserve Bank of India",
-        "Ministry of Finance",
-        "Foreign Institutional Investors"
-      ],
-      "relatedTopics": [
-        "Foreign Exchange Reserves",
-        "RBI Monetary Policy",
-        "Balance of Payments",
-        "Macroeconomic Stability"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "High",
-        "AFCAT": "High",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 82,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What are the four core components of India's foreign exchange reserves as reported by the RBI?"
-        ],
-        "interviewQuestions": [
-          "How do high foreign exchange reserves impact a developing nation's macroeconomic resilience?"
-        ],
-        "ssbDiscussionTopics": [
-          "De-dollarization trends and the global standing of the Indian Rupee."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Which of the following is NOT a component of India's foreign exchange reserves maintained by the RBI?",
-          "options": [
-            "Foreign Currency Assets (FCAs)",
-            "Gold reserves",
-            "Special Drawing Rights (SDRs)",
-            "Comptroller and Auditor General Treasury Bonds"
-          ],
-          "correct": 3,
-          "explanation": "CAG Treasury Bonds are not part of forex reserves. The four components are FCAs, Gold, SDRs, and Reserve Position in the IMF."
-        },
-        {
-          "question": "What is the primary purpose of maintaining substantial foreign exchange reserves by a central bank?",
-          "options": [
-            "To finance domestic retail banking operations",
-            "To provide a buffer against external economic shocks and stabilize exchange rate volatility",
-            "To fund state-level infrastructure projects directly",
-            "To replace commercial bank deposits entirely"
-          ],
-          "correct": 1,
-          "explanation": "Forex reserves act as a crucial cushion to manage currency volatility and ensure smooth external trade settlements."
-        }
-      ],
-      "topicColor": "#0891b2"
-    },
-    {
-      "id": "december-2026-auto-1797833101776-3",
-      "topic": "Environment & Ecology",
-      "subtopic": "Marine Ecosystems & Climate Vulnerability",
-      "text": "A comprehensive scientific study published in December 2026 warned that climate change and El Nino phenomena threaten up to 98% of coral reefs in Indian waters with severe degradation.",
-      "publicationDate": "2026-12-17",
-      "originalSource": "Deccan Herald",
-      "relatedOfficialDocuments": "Intergovernmental Panel on Climate Change (IPCC) Marine Biodiversity Reports",
-      "upscHighlights": [
-        "Up to 98% of Indian coral reefs face extreme devastation risks from climate change and El Nino.",
-        "Marine heatwaves accelerate coral bleaching across Lakshadweep and Andaman seas.",
-        "Threatens vital marine biodiversity, coastal fisheries, and natural storm barriers.",
-        "Highlights the urgent need for robust marine conservation and global emission mitigation."
-      ],
-      "quickSummary": "A stark scientific report published in December 2026 revealed that compounding pressures from marine heatwaves, ocean warming, and El Nino cycles could devastate up to 98% of coral reefs in India. This ecological crisis threatens coastal livelihoods, marine biodiversity, and natural coastal defenses in archipelagos like Lakshadweep and the Andaman & Nicobar Islands.",
-      "detailedAnalysis": "Coral reefs are among the most sensitive marine ecosystems, acting as nurseries for marine life and natural breakwaters against tropical storms. Rising sea surface temperatures disrupt symbiotic algae (zooxanthellae) living within corals, leading to widespread bleaching and mortality. The findings emphasize that localized conservation efforts must be paired with aggressive global climate mitigation to prevent irreversible ecosystem collapse.",
-      "backgroundContext": "Recent Indian marine research also led to the discovery of new coral species in Lakshadweep by the Zoological Survey of India (ZSI), underscoring the urgent need to protect these fragile marine habitats before they succumb to warming oceans.",
-      "strategicImportance": "Protecting coral ecosystems is vital for national maritime security, coastal resilience, and sustenance of the blue economy in the Indian Ocean Region.",
-      "staticGkConnection": "Minister of Environment, Forest and Climate Change: Bhupender Yadav. Major Indian coral reef regions: Gulf of Mannar, Gulf of Kutch, Lakshadweep, Andaman and Nicobar Islands.",
-      "stakeholders": [
-        "Ministry of Environment, Forest and Climate Change",
-        "Zoological Survey of India (ZSI)",
-        "National Centre for Sustainable Coastal Management"
-      ],
-      "relatedTopics": [
-        "Coral Bleaching",
-        "El Nino Southern Oscillation",
-        "Marine Biodiversity",
-        "Blue Economy"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "High",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 86,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "Name the four major coral reef regions found within Indian territorial waters."
-        ],
-        "interviewQuestions": [
-          "What are the primary ecological consequences of marine heatwaves on tropical coral reef ecosystems?"
-        ],
-        "ssbDiscussionTopics": [
-          "Balancing coastal economic development with marine ecosystem preservation."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "What is the primary biological cause of coral bleaching during marine heatwaves and El Nino events?",
-          "options": [
-            "Proliferation of invasive starfish species consuming coral polyps",
-            "Expulsion of symbiotic algae (zooxanthellae) by stressed corals due to elevated sea temperatures",
-            "Excessive freshwater runoff diluting ocean salinity below survivable thresholds",
-            "Overgrowth of deep-sea hydrothermal bacteria"
-          ],
-          "correct": 1,
-          "explanation": "When ocean temperatures spike, corals experience thermal stress and expel the symbiotic algae (zooxanthellae) that provide them with food and color, leading to bleaching."
-        },
-        {
-          "question": "Which of the following Indian island groups is particularly vulnerable to coral degradation due to its coral-atoll formation?",
-          "options": [
-            "Majuli Island",
-            "Lakshadweep Islands",
-            "New Moore Island",
-            "Pamban Island"
-          ],
-          "correct": 1,
-          "explanation": "Lakshadweep is an archipelago consisting of coral atolls, making its marine ecosystem exceptionally sensitive to ocean warming and coral bleaching."
-        }
-      ],
-      "topicColor": "#059669"
-    },
-    {
-      "id": "december-2026-auto-1797734330730-1",
-      "topic": "Economy & Finance",
-      "subtopic": "Banking Appointments & Financial Institutions",
-      "text": "The Financial Services Institutions Bureau (FSIB) has officially recommended Beena Vaheed for the position of Managing Director and Chief Executive Officer (MD & CEO) of UCO Bank.",
-      "publicationDate": "2026-12-16",
-      "originalSource": "Financial Services Institutions Bureau (FSIB)",
-      "relatedOfficialDocuments": "FSIB Recommendation Notice for Public Sector Bank Leadership",
-      "upscHighlights": [
-        "FSIB recommended Beena Vaheed as the new MD and CEO of UCO Bank.",
-        "FSIB is the nodal personnel selection agency for top-tier executive posts in Public Sector Banks (PSBs) and financial institutions.",
-        "Strengthens gender representation in leadership roles across India's public banking sector.",
-        "The recommendation requires final clearance from the Appointments Committee of the Cabinet (ACC)."
-      ],
-      "quickSummary": "In a significant move reinforcing leadership diversity in public sector banking, the Financial Services Institutions Bureau (FSIB) recommended Beena Vaheed as the Managing Director and Chief Executive Officer of UCO Bank. The appointment underlines the government's continued focus on merit-based professional governance in public sector financial institutions.",
-      "detailedAnalysis": "The FSIB, successor to the Banks Board Bureau (BBB), plays a pivotal role in vetting and recommending candidates for high-level executive positions in Public Sector Banks, public sector insurance companies, and financial institutions. Beena Vaheed's nomination reflects extensive banking experience and adds to the growing pipeline of women leaders managing premier national financial institutions. Final operationalization of this appointment awaits formal clearance by the Appointments Committee of the Cabinet (ACC) headed by the Prime Minister.",
-      "backgroundContext": "The FSIB was constituted by the Central Government to professionalize governance of public sector financial institutions, insulating top-level appointments from bureaucratic delays while ensuring rigorous selection standards.",
-      "strategicImportance": "Competent leadership in Public Sector Banks is critical for maintaining financial stability, driving credit growth, managing Non-Performing Assets (NPAs), and executing national financial inclusion mandates.",
-      "staticGkConnection": "Structure and mandate of the Financial Services Institutions Bureau (FSIB), history of UCO Bank, and the role of the Appointments Committee of the Cabinet (ACC).",
-      "stakeholders": [
-        "Financial Services Institutions Bureau (FSIB)",
-        "UCO Bank",
-        "Ministry of Finance",
-        "Appointments Committee of the Cabinet (ACC)"
-      ],
-      "relatedTopics": [
-        "FSIB Appointments",
-        "UCO Bank MD & CEO",
-        "Public Sector Banking Reforms",
-        "Beena Vaheed"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Low",
-        "CDS": "Medium",
-        "AFCAT": "High",
-        "CAPF": "Medium"
-      },
-      "examImportanceScore": 65,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "Which organization recommended Beena Vaheed as the MD and CEO of UCO Bank?",
-          "What is the primary mandate of the Financial Services Institutions Bureau (FSIB)?"
-        ],
-        "interviewQuestions": [
-          "What role do Public Sector Banks play in fulfilling India's developmental and financial inclusion objectives?"
-        ],
-        "ssbDiscussionTopics": [
-          "Women empowerment and leadership in India's financial sector."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Which agency recommended Beena Vaheed for the post of Managing Director and CEO of UCO Bank?",
-          "options": [
-            "Reserve Bank of India (RBI)",
-            "Financial Services Institutions Bureau (FSIB)",
-            "Securities and Exchange Board of India (SEBI)",
-            "National Bank for Agriculture and Rural Development (NABARD)"
-          ],
-          "correct": 1,
-          "explanation": "The Financial Services Institutions Bureau (FSIB) recommended Beena Vaheed as the MD and CEO of UCO Bank."
-        },
-        {
-          "question": "The Financial Services Institutions Bureau (FSIB) replaced which earlier institution responsible for board-level appointments in public sector banks?",
-          "options": [
-            "Banking Codes and Standards Board of India",
-            "Banks Board Bureau (BBB)",
-            "National Credit Council",
-            "Industrial Development Bank of India"
-          ],
-          "correct": 1,
-          "explanation": "The FSIB replaced the Banks Board Bureau (BBB) to advise the government on top-level appointments in public sector banks and financial institutions."
-        }
-      ],
-      "topicColor": "#0891b2"
-    },
-    {
-      "id": "december-2026-auto-1797658707199-1",
-      "topic": "Defence & Security",
-      "subtopic": "Inter-Services Jointmanship & Integration",
-      "text": "Lt Gen VMB Krishnan met Vice Admiral Gurcharan Singh in Kolkata in December 2026 to review and reaffirm operational Army-Navy jointmanship, emphasizing integrated theatre command preparations and multi-domain synergy.",
-      "publicationDate": "2026-12-18",
-      "originalSource": "SSBCrack",
-      "relatedOfficialDocuments": "",
-      "upscHighlights": [
-        "High-level bilateral meeting between senior Indian Army and Indian Navy commanders in Kolkata.",
-        "Focused heavily on advancing institutional jointmanship and theaterisation concepts.",
-        "Aimed at optimizing cross-service logistics, communication, and multi-domain operations.",
-        "Aligns with India's overarching military transformation strategy toward integrated commands."
-      ],
-      "quickSummary": "In December 2026, Lt Gen VMB Krishnan and Vice Admiral Gurcharan Singh held strategic discussions in Kolkata to reinforce Army-Navy jointmanship. The meeting emphasized operational collaboration, joint doctrine alignment, and integrated multi-domain warfighting capabilities vital for modern defence preparedness.",
-      "detailedAnalysis": "The meeting between Lt Gen VMB Krishnan and Vice Admiral Gurcharan Singh represents a crucial step in the Indian Armed Forces' ongoing transition toward integrated theater commands. As modern warfare increasingly demands seamless coordination across land, sea, air, cyber, and space domains, inter-service cooperation between the Army and the Navy is paramount. Discussions centered on bridging operational gaps, standardizing joint standard operating procedures (SOPs), and enhancing amphibious and littoral combat readiness along India's vast coastline and island territories.",
-      "backgroundContext": "The Indian military has been actively pursuing comprehensive structural reforms, moving away from legacy single-service stovepipes toward integrated joint structures under the Chief of Defence Staff (CDS). Regional headquarters, such as those in Kolkata (HQ Eastern Command/Naval Officer-in-Charge areas), play a pivotal role in operationalizing theater-level synergy.",
-      "strategicImportance": "Enhancing Army-Navy jointmanship is critical for securing India's maritime trade routes, projecting power across the Indo-Pacific, and countering multi-front security challenges effectively through unified resource allocation and tactical execution.",
-      "staticGkConnection": "The Andaman & Nicobar Command (ANC) is India's first and currently only tri-service theater command, established in 2001.",
-      "stakeholders": [
-        "Indian Army",
-        "Indian Navy",
-        "Integrated Defence Staff (IDS)"
-      ],
-      "relatedTopics": [
-        "Theaterisation of Armed Forces",
-        "Ex Dweep Shakti",
-        "Chief of Defence Staff"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "High",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 85,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What is the strategic significance of Army-Navy jointmanship meetings?",
-          "Why is theaterisation a major reform for the Indian Armed Forces?"
-        ],
-        "interviewQuestions": [
-          "How does inter-service cooperation enhance India's maritime and continental security posture?"
-        ],
-        "ssbDiscussionTopics": [
-          "Integration of the Indian Armed Forces: Challenges and Way Forward."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Which of the following is India's first operational tri-service theater command?",
-          "options": [
-            "Strategic Forces Command",
-            "Andaman & Nicobar Command",
-            "Integrated Defence Staff",
-            "Northern Command"
-          ],
-          "correct": 1,
-          "explanation": "The Andaman & Nicobar Command (ANC), set up in October 2001, is India's first and oldest tri-service theater command."
-        },
-        {
-          "question": "The concept of theaterisation in the Indian military aims primarily to achieve which of the following?",
-          "options": [
-            "Complete privatization of defence production",
-            "Integration of resources and joint command under single theater commanders",
-            "Reduction of active-duty personnel strength by 50%",
-            "Abolition of the post of Chief of Defence Staff"
-          ],
-          "correct": 1,
-          "explanation": "Theaterisation aims to integrate the combat resources of the Army, Navy, and Air Force under a single designated commander to fight future wars cohesively."
-        }
-      ],
-      "topicColor": "#dc2626"
-    },
-    {
-      "id": "december-2026-auto-1797658707199-2",
-      "topic": "Economy & Finance",
-      "subtopic": "Macroeconomic Outlook & Growth Projections",
-      "text": "Brickwork Ratings revised India's FY27 real GDP growth forecast upward to 7.5%, underpinned by robust domestic consumption, sustained capital expenditure, and strong high-frequency economic indicators.",
-      "publicationDate": "2026-12-18",
-      "originalSource": "Economic Times",
-      "relatedOfficialDocuments": "",
-      "upscHighlights": [
-        "Brickwork Ratings projects India's FY27 GDP growth at 7.5%.",
-        "Driven by strong domestic demand, manufacturing vigor, and government capital expenditure.",
-        "Reflects continued economic resilience amidst global monetary tightening.",
-        "Complements strong Q2 FY27 growth figures recorded earlier in the fiscal year."
-      ],
-      "quickSummary": "Rating agency Brickwork Ratings raised India's Gross Domestic Product (GDP) growth projection for FY27 to 7.5%. The upgrade highlights the Indian economy's strong underlying momentum, robust credit growth, and sustained public infrastructure investments acting as shock absorbers against global economic headwinds.",
-      "detailedAnalysis": "Despite global uncertainties, inflationary pressures, and monetary policy tightening by central banks worldwide, the Indian economy continues to outperform major global peers. The upward revision by Brickwork Ratings is supported by robust high-frequency indicators, including strong GST collections, surging manufacturing PMI, credit expansion, and targeted government capital expenditure. This growth trajectory reinforces India's status as the world's fastest-growing major economy.",
-      "backgroundContext": "Rating agencies periodically update national growth forecasts based on quarterly data releases, agricultural performance, industrial output (IIP), and inflationary trends.",
-      "strategicImportance": "Sustained high economic growth provides the fiscal space necessary for massive defence modernization, infrastructure expansion, and social welfare provisioning.",
-      "staticGkConnection": "GDP (Gross Domestic Product) measures the total monetary value of all finished goods and services produced within a country's borders in a specific time period.",
-      "stakeholders": [
-        "Ministry of Finance",
-        "Reserve Bank of India (RBI)",
-        "Brickwork Ratings"
-      ],
-      "relatedTopics": [
-        "RBI Monetary Policy",
-        "Capital Expenditure (CapEx)",
-        "High-Frequency Economic Indicators"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 78,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What are the main growth drivers cited for India's strong economic performance in FY27?",
-          "What is the significance of high-frequency indicators in economic forecasting?"
-        ],
-        "interviewQuestions": [
-          "How does sustained economic growth translate into strategic and national security capabilities for India?"
-        ],
-        "ssbDiscussionTopics": [
-          "India's Economic Resilience in a Volatile Global Economy."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Which of the following institutions is primarily responsible for compiling and publishing national GDP data in India?",
-          "options": [
-            "Reserve Bank of India (RBI)",
-            "National Statistical Office (NSO) under Ministry of Statistics and Programme Implementation",
-            "NITI Aayog",
-            "Securities and Exchange Board of India (SEBI)"
-          ],
-          "correct": 1,
-          "explanation": "The National Statistical Office (NSO), operating under the Ministry of Statistics and Programme Implementation (MoSPI), is responsible for calculating and releasing India's GDP data."
-        },
-        {
-          "question": "What does the term 'capital expenditure' (CapEx) primarily refer to in government budgeting?",
-          "options": [
-            "Spending on day-to-day administrative running costs and salaries",
-            "Expenditure that creates long-term physical or financial assets, such as roads, railways, and defence equipment",
-            "Subsidies provided on food and fertilizers",
-            "Interest payments on national debt"
-          ],
-          "correct": 1,
-          "explanation": "Capital expenditure (CapEx) refers to government spending aimed at creating assets, improving infrastructure, and boosting long-term productive capacity."
-        }
-      ],
-      "topicColor": "#0891b2"
-    },
-    {
-      "id": "december-2026-auto-1797562657223-1",
-      "topic": "Awards & Appointments",
-      "subtopic": "Judicial & Tribunals Appointments",
-      "text": "Former Jharkhand High Court Chief Justice Ravi Ranjan was officially appointed as the chairperson of the National Sports Tribunal, strengthening institutional dispute resolution mechanisms in Indian sports.",
-      "publicationDate": "2026-12-15",
-      "originalSource": "The Tribune",
-      "relatedOfficialDocuments": "Appointments Committee of the Cabinet Notification",
-      "upscHighlights": [
-        "Former Jharkhand HC Chief Justice Ravi Ranjan assumes charge as National Sports Tribunal Chairperson.",
-        "Aims to provide swift, specialized, and transparent adjudication for sports-related disputes.",
-        "Reduces judicial burden on regular courts for sports governance matters.",
-        "Enhances professionalization and legal compliance within Indian sports federations."
-      ],
-      "quickSummary": "Justice Ravi Ranjan, former Chief Justice of the Jharkhand High Court, was appointed as the chairperson of the National Sports Tribunal. This key appointment aims to streamline arbitration, contract disputes, disciplinary actions, and selection controversies within Indian sports administration through specialized judicial oversight.",
-      "detailedAnalysis": "The appointment of a high-ranking retired Chief Justice to head the National Sports Tribunal marks a crucial milestone in streamlining sports governance in India. Historically, sports administration disputes, doping appeals, and selection controversies frequently resulted in protracted litigation in civil courts and High Courts, often disrupting athletes' preparations and administrative stability. A dedicated tribunal led by an experienced jurist ensures that disputes are handled with domain expertise, speed, and judicial rigor, aligning Indian sports administration with international best practices like the Court of Arbitration for Sport (CAS).",
-      "backgroundContext": "Indian sports administration has faced recurring governance challenges, prompting legislative and judicial interventions to establish specialized mechanisms for quick and fair dispute resolution, reducing corruption and administrative deadlocks.",
-      "strategicImportance": "Strengthens institutional governance and legal certainty in the sports sector, which is vital as India bids for major global sporting events like the 2036 Olympics.",
-      "staticGkConnection": "National Sports Governance Code, Article 32 & 226 of the Constitution of India (Writ jurisdictions).",
-      "stakeholders": [
-        "Ministry of Youth Affairs and Sports",
-        "National Sports Tribunal",
-        "Indian Olympic Association (IOA)",
-        "National Sports Federations"
-      ],
-      "relatedTopics": [
-        "Sports Governance",
-        "Judicial Appointments",
-        "National Sports Tribunal",
-        "Arbitration in Sports"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Low",
-        "CDS": "Medium",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 72,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "Who was appointed as the chairperson of the National Sports Tribunal in December 2026?",
-          "What is the significance of having a specialized tribunal for sports disputes?"
-        ],
-        "interviewQuestions": [
-          "How does excessive court litigation affect athletes' performance and sports administration in India?",
-          "What structural reforms are needed to clean up sports governance in India?"
-        ],
-        "ssbDiscussionTopics": [
-          "Autonomy of Sports Bodies vs. Government Accountability and Judicial Oversight"
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Who was appointed as the chairperson of the National Sports Tribunal in December 2026?",
-          "options": [
-            "Justice Dipak Misra",
-            "Justice Ravi Ranjan",
-            "Justice Hemant Gupta",
-            "Justice S.A. Bobde"
-          ],
-          "correct": 1,
-          "explanation": "Former Jharkhand High Court Chief Justice Ravi Ranjan was appointed as the chairperson of the National Sports Tribunal."
-        }
-      ],
-      "topicColor": "#6d28d9"
-    },
-    {
-      "id": "december-2026-auto-1797528321917-1",
-      "topic": "Defence & Security",
-      "subtopic": "Military Technology & AI",
-      "text": "The Indian Army introduced 'PRATHAM', a sovereign, offline-capable Artificial Intelligence model designed specifically for secure tactical deployment and edge computing in contested environments.",
-      "publicationDate": "2026-12-15",
-      "originalSource": "Elets CIO / Indian Army",
-      "relatedOfficialDocuments": "Army Tactical AI Directive 2026",
-      "upscHighlights": [
-        "PRATHAM is an indigenous, sovereign AI model built to operate completely offline without reliance on cloud infrastructure.",
-        "Designed for tactical edge computing to assist field commanders in battlefield decision-making.",
-        "Ensures absolute data security and operational secrecy by eliminating vulnerability to external cyber intercepts.",
-        "Aligns with the broader Atmanirbhar Bharat initiative in critical military technologies and artificial intelligence."
-      ],
-      "quickSummary": "The Indian Army has deployed 'PRATHAM', a sovereign AI model capable of operating entirely offline. Designed for tactical edge computing, PRATHAM enhances battlefield decision-making and ensures robust data security in sensitive operational zones without depending on cloud connectivity.",
-      "detailedAnalysis": "In modern network-centric warfare, reliance on cloud-based AI solutions introduces vulnerabilities related to latency, bandwidth constraints, and cyber-attacks. PRATHAM addresses these gaps by providing tactical units with standalone processing power. By operating locally on hardware at the edge of the battlefield, it empowers commanders with real-time intelligence synthesis, logistics optimization, and threat assessment while maintaining total information isolation from public networks.",
-      "backgroundContext": "The Indian Armed Forces have accelerated their digital transformation roadmaps, emphasizing indigenous software and hardware solutions to safeguard critical military networks from foreign surveillance and electronic warfare.",
-      "strategicImportance": "Secures tactical communications and enhances autonomous operational capability in high-altitude and remote border regions where satellite connectivity is fragile or compromised.",
-      "staticGkConnection": "Centre for Artificial Intelligence and Robotics (CAIR), a premier DRDO lab specializing in AI and command-and-control systems.",
-      "stakeholders": [
-        "Indian Army",
-        "Ministry of Defence",
-        "DRDO",
-        "Domestic Tech Startups"
-      ],
-      "relatedTopics": [
-        "Artificial Intelligence in Warfare",
-        "Edge Computing",
-        "Atmanirbhar Bharat in Defence",
-        "Tactical Communications"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "High",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 88,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What is PRATHAM in the context of the Indian Army?",
-          "Why is offline-capable AI significant for modern military operations?"
-        ],
-        "interviewQuestions": [
-          "How can artificial intelligence transform tactical decision-making at the borders?",
-          "What are the security challenges of integrating AI into military hardware?"
-        ],
-        "ssbDiscussionTopics": [
-          "Integration of Disruptive Technologies (AI, Quantum, Robotics) in Indian Military Strategy",
-          "Cybersecurity and Data Sovereignty in Defence Preparedness"
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "What is 'PRATHAM', recently introduced by the Indian Army?",
-          "options": [
-            "A high-altitude long-endurance surveillance drone",
-            "A sovereign, offline-capable AI model for tactical deployments",
-            "An indigenous anti-tank guided missile system",
-            "A new naval destroyer class under Project 15B"
-          ],
-          "correct": 1,
-          "explanation": "PRATHAM is an indigenous, sovereign AI model deployed by the Indian Army that operates entirely offline to assist in tactical edge computing and secure battlefield decisions."
-        },
-        {
-          "question": "Why is 'edge computing' using offline AI models critical for military forces?",
-          "options": [
-            "It completely removes the need for human soldiers in combat zones",
-            "It eliminates reliance on vulnerable cloud infrastructure and ensures operational data security",
-            "It reduces the financial cost of ammunition procurement",
-            "It replaces satellite communication entirely with underwater acoustic links"
-          ],
-          "correct": 1,
-          "explanation": "Offline edge computing allows military units to process data locally without depending on cloud servers or vulnerable external networks, thereby protecting sensitive operational data from intercepts."
-        }
-      ],
-      "topicColor": "#dc2626"
-    },
-    {
-      "id": "december-2026-auto-1797528321917-2",
-      "topic": "International Relations",
-      "subtopic": "India-EU Strategic Partnership",
-      "text": "During high-level diplomatic engagements in December 2026, European Union Foreign Policy Chief Kallas called for significantly deeper EU-India defence and security ties to effectively counter rising 'coercive' power politics globally.",
-      "publicationDate": "2026-12-17",
-      "originalSource": "ThePrint / Ministry of External Affairs",
-      "relatedOfficialDocuments": "India-EU Security and Defence Dialogue Framework",
-      "upscHighlights": [
-        "EU Foreign Policy Chief emphasized the convergence of security interests between India and Europe.",
-        "Focuses on countering coercive geopolitical strategies and safeguarding a rules-based international order.",
-        "Builds upon ongoing negotiations for the comprehensive India-EU Free Trade Agreement (FTA).",
-        "Highlights maritime security, Indo-Pacific stability, and defence-industrial co-development as core pillars."
-      ],
-      "quickSummary": "EU Foreign Policy Chief Kallas has advocated for robust defence and security collaboration between the European Union and India. Citing mounting geopolitical challenges and coercive power politics, the partnership seeks to reinforce maritime security, ensure supply chain resilience, and uphold multilateralism across the Indo-Pacific and European theatres.",
-      "detailedAnalysis": "The evolving security architecture in both Europe and the Indo-Pacific has created strong strategic incentives for New Delhi and Brussels to transcend traditional trade-centric engagements. With shared concerns regarding unilateral coercion, supply chain weaponization, and freedom of navigation, both powers are institutionalizing frameworks for joint military exercises, defense technology collaboration, and critical mineral security.",
-      "backgroundContext": "India and the EU re-energized their strategic partnership at the 2020 Summit, subsequently establishing specialized dialogues on maritime security, security and defence, and counter-terrorism.",
-      "strategicImportance": "Diversifies India's strategic partnerships, balances major power friction, and enhances technological cooperation in dual-use sectors.",
-      "staticGkConnection": "The European Union (EU) is an economic and political union of 27 member states headquartered in Brussels, Belgium.",
-      "stakeholders": [
-        "Government of India (MEA, MoD)",
-        "European External Action Service (EEAS)",
-        "European Union Member States"
-      ],
-      "relatedTopics": [
-        "India-EU Free Trade Agreement",
-        "Indo-Pacific Security Architecture",
-        "Rules-Based International Order",
-        "Bilateral Defence Cooperation"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 84,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What are the key drivers behind closer India-EU defence cooperation?",
-          "Name the headquarters of the European Union."
-        ],
-        "interviewQuestions": [
-          "How does the security of the Indo-Pacific connect with European security interests?",
-          "What challenges face the finalization of the India-EU Free Trade Agreement?"
-        ],
-        "ssbDiscussionTopics": [
-          "Multipolar World Order: The Strategic Significance of India-EU Ties",
-          "Economic Security vs. Strategic Autonomy in Indian Foreign Policy"
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Who recently called for deeper EU-India defence ties to counter coercive power politics?",
-          "options": [
-            "NATO Secretary General",
-            "EU Foreign Policy Chief Kallas",
-            "President of the European Commission",
-            "High Representative of the African Union"
-          ],
-          "correct": 1,
-          "explanation": "EU Foreign Policy Chief Kallas called for stronger security and defence linkages between the EU and India to counter coercive geopolitical pressures."
-        },
-        {
-          "question": "Which of the following is a primary shared objective between India and the EU in their strategic outlook?",
-          "options": [
-            "Establishing a unified currency union across Eurasia",
-            "Promoting a free, open, and rules-based Indo-Pacific order",
-            "Formulating a joint military command structure",
-            "Abolishing all bilateral visa requirements completely"
-          ],
-          "correct": 1,
-          "explanation": "Both India and the EU strongly advocate for multilateralism, freedom of navigation, and a free, open, and rules-based order in the Indo-Pacific."
-        }
-      ],
-      "topicColor": "#7c3aed"
+        "correct": 1,
+        "explanation": "Bharat Electronics Limited (BEL) secured the ₹440 crore contract to supply two indigenous 'Shakti' EW systems to the Indian Navy, while 'PRATHAM' is the Indian Army's 10B-parameter air-gapped sovereign LLM developed under ADITI/iDEX."
+      }
     },
     {
       "id": "dec-2026-019",
@@ -32139,6 +31014,773 @@ window.CURRENT_AFFAIRS_DB = {
     },
     {
       "id": "dec-2026-auto-01",
+      "topic": "Defence & Security",
+      "subtopic": "Jointmanship & Strategic Operations",
+      "text": "Air Marshal George Thomas held high-level bilateral talks with Lieutenant General Mohit Malhotra in Jaipur to review and consolidate Army-Air Force operational synergy, joint planning, and cross-domain military coordination in the western sector.",
+      "publicationDate": "2026-12-22",
+      "originalSource": "SSBCrack / MoD Feeds",
+      "relatedOfficialDocuments": "Integrated Joint Operations Directive 2026",
+      "upscHighlights": [
+        "Reviewed inter-service command structures between the Indian Army and Indian Air Force.",
+        "Focused on integrated theater command preparations and multi-domain combat readiness.",
+        "Emphasized joint logistical integration, communications security, and tactical air support.",
+        "Highlighted the significance of joint training facilities stationed in Jaipur."
+      ],
+      "quickSummary": "Air Marshal George Thomas and Lt Gen Mohit Malhotra met in Jaipur in December 2026 to deepen operational synergy between the Indian Army and Indian Air Force. The discussions centred on advancing joint theater command preparations, shared logistics, and synchronized combat response mechanisms for western sector security.",
+      "detailedAnalysis": "The high-level interaction between senior leadership of the Indian Army and Indian Air Force reflects the accelerated push towards India's overarching military theaterisation goals. As modern warfare demands rapid, seamless integration across air and land domains, exercises and planning frameworks being reviewed in regional headquarters like Jaipur are crucial. The talks addressed interoperability challenges, communication bottlenecks, and joint aerial-ground strike coordination, ensuring that both services operate with unified intent during contingencies.",
+      "backgroundContext": "Following the mandate by the Chiefs of Staff Committee to fast-track integrated military commands, India's armed forces have been systematically aligning regional commands, sharing operational intelligence, and conducting bilateral cross-service briefings to eliminate administrative and tactical friction.",
+      "strategicImportance": "Enhancing inter-service synergy is vital for optimizing resource allocation, reducing response times in multi-domain conflict scenarios, and successfully implementing the proposed integrated theater commands along India's strategic borders.",
+      "staticGkConnection": "The South Western Command of the Indian Army and the South Western Air Command (SWAC) of the Indian Air Force are both headquartered in Gandhinagar/Jaipur sectors, acting as vital nodes for western frontier defense.",
+      "stakeholders": [
+        "Indian Army",
+        "Indian Air Force",
+        "Ministry of Defence"
+      ],
+      "relatedTopics": [
+        "Theater Commands",
+        "Jointmanship",
+        "Chief of Defence Staff"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What was the primary objective of the meeting between Air Marshal George Thomas and Lt Gen Mohit Malhotra?",
+          "Why is inter-service synergy between the Army and Air Force critical for India's current military posture?"
+        ],
+        "interviewQuestions": [
+          "How do joint operations differ from traditional single-service military planning in modern warfare?",
+          "What are the primary structural challenges in implementing integrated theater commands in India?"
+        ],
+        "ssbDiscussionTopics": [
+          "Theatre Command Structure: The Future of India's National Security Architecture.",
+          "Jointmanship as a Force Multiplier for the Indian Armed Forces."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The recent high-level talks between Air Marshal George Thomas and Lt Gen Mohit Malhotra in Jaipur primarily focused on which of the following?",
+          "options": [
+            "Naval blockade tactics in the Arabian Sea",
+            "Strengthening Army-Air Force operational synergy and joint theater command preparations",
+            "Procurement of fifth-generation stealth fighters from foreign allies",
+            "Establishing joint space defense stations under ISRO"
+          ],
+          "correct": 1,
+          "explanation": "The meeting in Jaipur between senior Army and Air Force commanders specifically targeted enhancing inter-service synergy, joint operational planning, and preparations for integrated theater commands."
+        },
+        {
+          "question": "Which of the following commands of the Indian Air Force operates primarily in the western and south-western sectors alongside the Army's corresponding regional formations?",
+          "options": [
+            "Eastern Air Command",
+            "South Western Air Command (SWAC)",
+            "Training Command",
+            "Southern Air Command"
+          ],
+          "correct": 1,
+          "explanation": "South Western Air Command (SWAC), headquartered in Gandhinagar, coordinates closely with the Army's South Western Command in the western and northwestern sectors."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "dec-2026-auto-02",
+      "topic": "Economy & Finance",
+      "subtopic": "Monetary Policy & Foreign Exchange",
+      "text": "The Reserve Bank of India (RBI) initiated consultations with commercial banks to formulate efficient strategies for rebuilding foreign exchange reserves without inducing downward pressure or volatility on the Indian Rupee.",
+      "publicationDate": "2026-12-22",
+      "originalSource": "The Economic Times / RBI",
+      "relatedOfficialDocuments": "RBI Foreign Exchange Management Guidelines",
+      "upscHighlights": [
+        "RBI engaged with commercial banks to design reserve accumulation mechanisms.",
+        "Aims to rebuild foreign exchange reserves while maintaining stability in the domestic currency.",
+        "Balances external sector shocks against domestic liquidity management.",
+        "Reflects proactive central banking amidst evolving global macroeconomic currents."
+      ],
+      "quickSummary": "Amid robust external trade performance and fluctuating global capital flows, the Reserve Bank of India (RBI) has begun consulting major commercial banks to strategize on replenishing its foreign exchange reserves. The key objective is to absorb foreign currency inflows or manage strategic purchases smoothly, ensuring that aggressive reserve accumulation does not trigger unintended depreciation or volatility in the Indian Rupee.",
+      "detailedAnalysis": "Managing foreign exchange reserves is a core responsibility of the RBI under the Reserve Bank of India Act, 1934. When foreign institutional investments or export surpluses surge, unsterilized or aggressive dollar purchases by the central bank can inject excessive rupee liquidity into the domestic market, fuelling inflationary pressures, or conversely, clumsy intervention can destabilize exchange rate parity. By consulting commercial banks, the RBI seeks to leverage sophisticated market instruments, swap arrangements, and optimized intervention timing to accumulate reserves safely above the $700 billion mark without distorting domestic interest rates or currency valuations.",
+      "backgroundContext": "India's foreign exchange reserves crossed $702 billion in late 2026, supported by strong macroeconomic fundamentals. However, global commodity price volatility and shifting US Federal Reserve rate trajectories require central banks to maintain robust war chests of reserves to insulate against sudden capital flight.",
+      "strategicImportance": "Adequate foreign exchange reserves act as a vital economic shock absorber, ensuring sovereign solvency, backing international trade settlements, and preserving investor confidence in India's macroeconomic stability.",
+      "staticGkConnection": "Under Section 40 of the RBI Act, 1934, the Reserve Bank is statutorily empowered to hold and manage foreign currency assets, gold, and Special Drawing Rights (SDRs) constituting India's official forex reserves.",
+      "stakeholders": [
+        "Reserve Bank of India",
+        "Scheduled Commercial Banks",
+        "Ministry of Finance"
+      ],
+      "relatedTopics": [
+        "Forex Reserves",
+        "RBI Monetary Policy",
+        "Indian Rupee Stability"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary goal of the RBI's recent consultations with banks regarding forex reserves?",
+          "Which statutory body in India is entrusted with managing foreign exchange reserves?"
+        ],
+        "interviewQuestions": [
+          "How does aggressive accumulation of foreign exchange reserves impact domestic money supply and inflation?",
+          "What factors determine the optimal level of foreign exchange reserves for an emerging economy like India?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's Economic Resilience and the Management of External Sector Vulnerabilities.",
+          "Balancing Export Competitiveness with Currency Stability."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Why does the Reserve Bank of India carefully manage the timing and mechanism of rebuilding its foreign exchange reserves?",
+          "options": [
+            "To directly regulate corporate tax slabs for exporting firms",
+            "To prevent sudden volatility or downward pressure on the Indian Rupee and manage domestic liquidity",
+            "To fix international crude oil benchmark prices",
+            "To replace physical currency notes with digital tokens"
+          ],
+          "correct": 1,
+          "explanation": "Strategic reserve accumulation requires careful handling to avoid destabilizing the rupee exchange rate or flooding domestic markets with unsterilized liquidity."
+        },
+        {
+          "question": "Under which statutory enactment is the Reserve Bank of India empowered to hold and manage India's foreign exchange reserves?",
+          "options": [
+            "Banking Regulation Act, 1949",
+            "Reserve Bank of India Act, 1934",
+            "Foreign Exchange Management Act (FEMA), 1999",
+            "Negotiable Instruments Act, 1881"
+          ],
+          "correct": 1,
+          "explanation": "Section 40 and related provisions of the Reserve Bank of India Act, 1934, provide the statutory mandate for holding and managing India's foreign currency assets and gold reserves."
+        }
+      ],
+      "topicColor": "#0891b2"
+    },
+    {
+      "id": "dec-2026-auto-03",
+      "topic": "Environment & Ecology",
+      "subtopic": "Climate Change & Economic Assessment",
+      "text": "A comprehensive climate policy report released in December 2026 estimated that India requires an astronomical climate investment of $22.7 trillion to successfully achieve its national Net Zero carbon emission target by the year 2070.",
+      "publicationDate": "2026-12-19",
+      "originalSource": "TheWire.in / Climate Policy Assessment",
+      "relatedOfficialDocuments": "India Long-Term Low-Carbon Development Strategy",
+      "upscHighlights": [
+        "Estimated cumulative climate investment of $22.7 trillion required for India's Net Zero 2070 goal.",
+        "Covers energy transition, green transport, industrial decarbonization, and urban infrastructure.",
+        "Highlights the critical necessity of international climate finance and green technology transfers.",
+        "Bridges national climate pledges made at COP summits with domestic financial requirements."
+      ],
+      "quickSummary": "A major economic and climate study published in December 2026 underscored the colossal financial commitment required for India's green transition, estimating that $22.7 trillion in cumulative investments will be needed by 2070 to achieve Net Zero emissions. The report details necessary capital allocations across renewable energy grids, electric mobility, green hydrogen, and climate-resilient urban infrastructure.",
+      "detailedAnalysis": "Achieving Net Zero emissions by 2070—a target announced by Prime Minister Narendra Modi at COP26 in Glasgow—is an immense developmental and financial undertaking for a growing economy like India. The estimated $22.7 trillion requirement reflects the massive overhaul needed across India's fossil-fuel-dependent sectors. Transitioning to renewable energy generation, expanding interstate green energy corridors, retrofitting heavy industries (steel, cement, chemical) with carbon capture and hydrogen fuel, and transforming public transit networks necessitate unprecedented blended finance models combining public exchequer support, domestic capital markets, and foreign green investments under frameworks like UNFCCC climate finance.",
+      "backgroundContext": "At international climate forums, India has consistently maintained that its green transition is contingent upon the availability of low-cost, predictable climate finance and intellectual property transfers from developed nations, who bear historical responsibility for cumulative global emissions.",
+      "strategicImportance": "Quantifying the financial roadmap for Net Zero is crucial for formulating national fiscal policies, structuring sovereign green bonds, and strengthening India's negotiation stances at multilateral climate negotiations.",
+      "staticGkConnection": "India's updated Nationally Determined Contributions (NDCs) under the Paris Agreement include reducing emissions intensity of its GDP by 45% by 2030 from 2005 levels and achieving about 50% cumulative electric power installed capacity from non-fossil fuel-based energy resources by 2030.",
+      "stakeholders": [
+        "Ministry of Environment, Forest and Climate Change",
+        "Ministry of Finance",
+        "NITI Aayog",
+        "International Climate Agencies"
+      ],
+      "relatedTopics": [
+        "Net Zero 2070",
+        "Climate Finance",
+        "Green Bonds",
+        "Paris Agreement"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the estimated financial investment required for India to achieve its Net Zero target by 2070 according to recent reports?",
+          "What is India's targeted year for achieving Net Zero carbon emissions?"
+        ],
+        "interviewQuestions": [
+          "How can India balance its rapid industrial growth and energy demands with stringent Net Zero carbon commitments?",
+          "What role do international financial institutions and green bonds play in funding India's climate transition?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's Leadership in Global Climate Action vs. Developmental Imperatives.",
+          "The Economics of Net Zero: Challenges and Opportunities for Emerging Nations."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "According to recent climate investment studies, approximately how much capital is estimated to be required for India to achieve Net Zero emissions by 2070?",
+          "options": [
+            "$2.5 Trillion",
+            "$10.5 Trillion",
+            "$22.7 Trillion",
+            "$50.0 Trillion"
+          ],
+          "correct": 2,
+          "explanation": "Recent assessments indicate that an estimated $22.7 trillion in cumulative climate investment is necessary to fully decarbonize India's economy and reach Net Zero by 2070."
+        },
+        {
+          "question": "At which international climate summit did India officially announce its target of achieving Net Zero carbon emissions by the year 2070?",
+          "options": [
+            "COP21 in Paris (2015)",
+            "COP26 in Glasgow (2021)",
+            "COP28 in Dubai (2023)",
+            "COP15 in Copenhagen (2009)"
+          ],
+          "correct": 1,
+          "explanation": "Prime Minister Narendra Modi announced India's Panchamrit targets, including the 2070 Net Zero goal, at the COP26 climate summit in Glasgow in November 2021."
+        }
+      ],
+      "topicColor": "#059669"
+    },
+    {
+      "id": "dec-2026-auto-04",
+      "topic": "International Relations",
+      "subtopic": "Bilateral Defence & Strategic Diplomacy",
+      "text": "External Affairs Minister S. Jaishankar outlined India's evolving foreign policy doctrine in December 2026, emphasizing strategic autonomy, proactive multi-alignment, and the pragmatic pursuit of national interests amidst shifting global power poles.",
+      "publicationDate": "2026-12-22",
+      "originalSource": "Press Information Bureau / Ministry of External Affairs",
+      "relatedOfficialDocuments": "Parliamentary Address on India's Foreign Policy Framework",
+      "upscHighlights": [
+        "EAM S. Jaishankar articulated India's foreign policy stance during Parliament's Winter Session",
+        "Emphasized multi-alignment, 'strategic autonomy', and engaging with all major power centers",
+        "Highlighted India's rise to the top 5 global economies as a factor changing international perception",
+        "Essential for UPSC GS Paper 2 (International Relations and Bilateral Groupings)"
+      ],
+      "quickSummary": "During high-level parliamentary debates in December 2026, External Affairs Minister S. Jaishankar reaffirmed India's foreign policy cornerstone: maintaining complete strategic autonomy while actively engaging across all global power poles. Highlighting India's ascent into the top five global economies, Jaishankar noted that the international community increasingly treats India as an indispensable anchor of stability, economic resilience, and rule-based multilateralism.",
+      "detailedAnalysis": "India's diplomatic strategy has transitioned from non-alignment to multi-alignment, a pragmatic approach where New Delhi maintains simultaneous strategic partnerships with competing global powers—such as the US, Russia, Europe, and the Global South—without entering rigid alliances. EAM Jaishankar's articulation during the Winter Session of Parliament underscores how economic heft and robust domestic manufacturing under Atmanirbhar Bharat have given India greater diplomatic leverage. By positioning itself as a voice for developing nations through platforms like the G20 and Global South summits, India successfully navigates polarization in contemporary geopolitics.",
+      "backgroundContext": "India's foreign policy has traditionally been rooted in the Non-Aligned Movement (NAM). In recent decades, this evolved into multi-alignment, driven by the need to secure critical technologies, energy supplies, and defence partnerships.",
+      "strategicImportance": "Strategic autonomy ensures that India retains complete sovereignty over its foreign policy decisions, vital for safeguarding national security, maritime trade corridors, and geopolitical interests in the Indo-Pacific.",
+      "staticGkConnection": "The Ministry of External Affairs (MEA) is the nodal government body responsible for India's foreign relations, headed by the External Affairs Minister.",
+      "stakeholders": [
+        "Ministry of External Affairs (MEA)",
+        "Parliament of India",
+        "International Diplomatic Missions"
+      ],
+      "relatedTopics": [
+        "Strategic Autonomy",
+        "Multi-alignment",
+        "India's Foreign Policy",
+        "Indo-Pacific Geopolitics"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 86,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Distinguish between non-alignment and multi-alignment in the context of modern Indian foreign policy.",
+          "How has India's economic growth enhanced its diplomatic bargaining power globally?"
+        ],
+        "interviewQuestions": [
+          "How can India balance its strategic partnerships with both Western democracies and traditional partners like Russia?",
+          "What does 'strategic autonomy' mean for a rising global power like India?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's Rise as a Global Security Provider and Anchor of Stability",
+          "Navigating Great Power Rivalries: The Relevance of Multi-alignment"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The concept of 'Multi-alignment' in India's current foreign policy primarily signifies:",
+          "options": [
+            "Strict military alliance with a single superpower bloc",
+            "Complete isolation and neutrality from global affairs",
+            "Engaging simultaneously with multiple global power centers to advance national interests independently",
+            "Relinquishing regional security responsibilities to international bodies"
+          ],
+          "correct": 2,
+          "explanation": "Multi-alignment allows India to maintain constructive, independent partnerships with various global powers (US, Russia, Europe, etc.) without being bound by formal alliance structures."
+        },
+        {
+          "question": "Consider the following statements regarding India's diplomatic outreach:\n1. India champions the interests of the Global South in multilateral forums.\n2. India's foreign policy strictly precludes bilateral trade agreements with Western nations.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 0,
+          "explanation": "Statement 1 is correct (India actively champions the Global South). Statement 2 is incorrect because India actively pursues comprehensive economic and trade partnerships with Western nations (e.g., US, EU)."
+        },
+        {
+          "question": "Which ministry is principally responsible for formulating and implementing India's external affairs and diplomatic engagements?",
+          "options": [
+            "Ministry of Defence",
+            "Ministry of External Affairs",
+            "Cabinet Secretariat",
+            "National Security Council Secretariat"
+          ],
+          "correct": 1,
+          "explanation": "The Ministry of External Affairs (MEA) is the nodal ministry handling India's foreign relations."
+        }
+      ],
+      "topicColor": "#7c3aed"
+    },
+    {
+      "id": "dec-2026-auto-05",
+      "topic": "Economy & Finance",
+      "subtopic": "Macroeconomic Indicators & Forex",
+      "text": "RBI data revealed that India's foreign exchange reserves rose by $3.45 billion, reaching $702.04 billion, bolstered by robust external sector performance.",
+      "publicationDate": "2026-12-18",
+      "originalSource": "Business Standard",
+      "relatedOfficialDocuments": "RBI Weekly Statistical Supplement",
+      "upscHighlights": [
+        "India's forex reserves crossed the $702 billion threshold.",
+        "Increase of $3.45 billion driven by foreign portfolio inflows and stable trade balances.",
+        "Provides strong external buffer against global macroeconomic volatility.",
+        "Reflects proactive monetary management by the Reserve Bank of India."
+      ],
+      "quickSummary": "According to Reserve Bank of India data released in December 2026, India's foreign exchange reserves expanded by $3.45 billion to touch $702.04 billion. This robust reserve accumulation equips the central bank with formidable firepower to defend the rupee against imported inflationary pressures and global financial shocks.",
+      "detailedAnalysis": "A high foreign exchange reserve buffer is vital for emerging market economies navigating tightening global liquidity and geopolitical trade shifts. The growth in reserves underscores sustained investor confidence, steady remittances, and effective reserve management by the RBI, ensuring macro-financial stability even as domestic policy incorporates calibrated rate adjustments.",
+      "backgroundContext": "Forex reserves comprise foreign currency assets (FCAs), gold, Special Drawing Rights (SDRs), and the reserve position in the IMF. The RBI intervenes in the foreign exchange market to curb excessive volatility.",
+      "strategicImportance": "Adequate forex reserves safeguard sovereign credit ratings, ensure uninterrupted import cover for critical energy and defense supplies, and insulate the domestic economy from external contagion.",
+      "staticGkConnection": "RBI Governor: Sanjay Malhotra. Headquarters: Mumbai. Established: April 1, 1935, under the Reserve Bank of India Act, 1934.",
+      "stakeholders": [
+        "Reserve Bank of India",
+        "Ministry of Finance",
+        "Foreign Institutional Investors"
+      ],
+      "relatedTopics": [
+        "Foreign Exchange Reserves",
+        "RBI Monetary Policy",
+        "Balance of Payments",
+        "Macroeconomic Stability"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What are the four core components of India's foreign exchange reserves as reported by the RBI?"
+        ],
+        "interviewQuestions": [
+          "How do high foreign exchange reserves impact a developing nation's macroeconomic resilience?"
+        ],
+        "ssbDiscussionTopics": [
+          "De-dollarization trends and the global standing of the Indian Rupee."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which of the following is NOT a component of India's foreign exchange reserves maintained by the RBI?",
+          "options": [
+            "Foreign Currency Assets (FCAs)",
+            "Gold reserves",
+            "Special Drawing Rights (SDRs)",
+            "Comptroller and Auditor General Treasury Bonds"
+          ],
+          "correct": 3,
+          "explanation": "CAG Treasury Bonds are not part of forex reserves. The four components are FCAs, Gold, SDRs, and Reserve Position in the IMF."
+        },
+        {
+          "question": "What is the primary purpose of maintaining substantial foreign exchange reserves by a central bank?",
+          "options": [
+            "To finance domestic retail banking operations",
+            "To provide a buffer against external economic shocks and stabilize exchange rate volatility",
+            "To fund state-level infrastructure projects directly",
+            "To replace commercial bank deposits entirely"
+          ],
+          "correct": 1,
+          "explanation": "Forex reserves act as a crucial cushion to manage currency volatility and ensure smooth external trade settlements."
+        }
+      ],
+      "topicColor": "#0891b2"
+    },
+    {
+      "id": "dec-2026-auto-06",
+      "topic": "Environment & Ecology",
+      "subtopic": "Marine Ecosystems & Climate Vulnerability",
+      "text": "A comprehensive scientific study published in December 2026 warned that climate change and El Nino phenomena threaten up to 98% of coral reefs in Indian waters with severe degradation.",
+      "publicationDate": "2026-12-17",
+      "originalSource": "Deccan Herald",
+      "relatedOfficialDocuments": "Intergovernmental Panel on Climate Change (IPCC) Marine Biodiversity Reports",
+      "upscHighlights": [
+        "Up to 98% of Indian coral reefs face extreme devastation risks from climate change and El Nino.",
+        "Marine heatwaves accelerate coral bleaching across Lakshadweep and Andaman seas.",
+        "Threatens vital marine biodiversity, coastal fisheries, and natural storm barriers.",
+        "Highlights the urgent need for robust marine conservation and global emission mitigation."
+      ],
+      "quickSummary": "A stark scientific report published in December 2026 revealed that compounding pressures from marine heatwaves, ocean warming, and El Nino cycles could devastate up to 98% of coral reefs in India. This ecological crisis threatens coastal livelihoods, marine biodiversity, and natural coastal defenses in archipelagos like Lakshadweep and the Andaman & Nicobar Islands.",
+      "detailedAnalysis": "Coral reefs are among the most sensitive marine ecosystems, acting as nurseries for marine life and natural breakwaters against tropical storms. Rising sea surface temperatures disrupt symbiotic algae (zooxanthellae) living within corals, leading to widespread bleaching and mortality. The findings emphasize that localized conservation efforts must be paired with aggressive global climate mitigation to prevent irreversible ecosystem collapse.",
+      "backgroundContext": "Recent Indian marine research also led to the discovery of new coral species in Lakshadweep by the Zoological Survey of India (ZSI), underscoring the urgent need to protect these fragile marine habitats before they succumb to warming oceans.",
+      "strategicImportance": "Protecting coral ecosystems is vital for national maritime security, coastal resilience, and sustenance of the blue economy in the Indian Ocean Region.",
+      "staticGkConnection": "Minister of Environment, Forest and Climate Change: Bhupender Yadav. Major Indian coral reef regions: Gulf of Mannar, Gulf of Kutch, Lakshadweep, Andaman and Nicobar Islands.",
+      "stakeholders": [
+        "Ministry of Environment, Forest and Climate Change",
+        "Zoological Survey of India (ZSI)",
+        "National Centre for Sustainable Coastal Management"
+      ],
+      "relatedTopics": [
+        "Coral Bleaching",
+        "El Nino Southern Oscillation",
+        "Marine Biodiversity",
+        "Blue Economy"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 86,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Name the four major coral reef regions found within Indian territorial waters."
+        ],
+        "interviewQuestions": [
+          "What are the primary ecological consequences of marine heatwaves on tropical coral reef ecosystems?"
+        ],
+        "ssbDiscussionTopics": [
+          "Balancing coastal economic development with marine ecosystem preservation."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "What is the primary biological cause of coral bleaching during marine heatwaves and El Nino events?",
+          "options": [
+            "Proliferation of invasive starfish species consuming coral polyps",
+            "Expulsion of symbiotic algae (zooxanthellae) by stressed corals due to elevated sea temperatures",
+            "Excessive freshwater runoff diluting ocean salinity below survivable thresholds",
+            "Overgrowth of deep-sea hydrothermal bacteria"
+          ],
+          "correct": 1,
+          "explanation": "When ocean temperatures spike, corals experience thermal stress and expel the symbiotic algae (zooxanthellae) that provide them with food and color, leading to bleaching."
+        },
+        {
+          "question": "Which of the following Indian island groups is particularly vulnerable to coral degradation due to its coral-atoll formation?",
+          "options": [
+            "Majuli Island",
+            "Lakshadweep Islands",
+            "New Moore Island",
+            "Pamban Island"
+          ],
+          "correct": 1,
+          "explanation": "Lakshadweep is an archipelago consisting of coral atolls, making its marine ecosystem exceptionally sensitive to ocean warming and coral bleaching."
+        }
+      ],
+      "topicColor": "#059669"
+    },
+    {
+      "id": "dec-2026-auto-07",
+      "topic": "Economy & Finance",
+      "subtopic": "Banking Appointments & Financial Institutions",
+      "text": "The Financial Services Institutions Bureau (FSIB) has officially recommended Beena Vaheed for the position of Managing Director and Chief Executive Officer (MD & CEO) of UCO Bank.",
+      "publicationDate": "2026-12-16",
+      "originalSource": "Financial Services Institutions Bureau (FSIB)",
+      "relatedOfficialDocuments": "FSIB Recommendation Notice for Public Sector Bank Leadership",
+      "upscHighlights": [
+        "FSIB recommended Beena Vaheed as the new MD and CEO of UCO Bank.",
+        "FSIB is the nodal personnel selection agency for top-tier executive posts in Public Sector Banks (PSBs) and financial institutions.",
+        "Strengthens gender representation in leadership roles across India's public banking sector.",
+        "The recommendation requires final clearance from the Appointments Committee of the Cabinet (ACC)."
+      ],
+      "quickSummary": "In a significant move reinforcing leadership diversity in public sector banking, the Financial Services Institutions Bureau (FSIB) recommended Beena Vaheed as the Managing Director and Chief Executive Officer of UCO Bank. The appointment underlines the government's continued focus on merit-based professional governance in public sector financial institutions.",
+      "detailedAnalysis": "The FSIB, successor to the Banks Board Bureau (BBB), plays a pivotal role in vetting and recommending candidates for high-level executive positions in Public Sector Banks, public sector insurance companies, and financial institutions. Beena Vaheed's nomination reflects extensive banking experience and adds to the growing pipeline of women leaders managing premier national financial institutions. Final operationalization of this appointment awaits formal clearance by the Appointments Committee of the Cabinet (ACC) headed by the Prime Minister.",
+      "backgroundContext": "The FSIB was constituted by the Central Government to professionalize governance of public sector financial institutions, insulating top-level appointments from bureaucratic delays while ensuring rigorous selection standards.",
+      "strategicImportance": "Competent leadership in Public Sector Banks is critical for maintaining financial stability, driving credit growth, managing Non-Performing Assets (NPAs), and executing national financial inclusion mandates.",
+      "staticGkConnection": "Structure and mandate of the Financial Services Institutions Bureau (FSIB), history of UCO Bank, and the role of the Appointments Committee of the Cabinet (ACC).",
+      "stakeholders": [
+        "Financial Services Institutions Bureau (FSIB)",
+        "UCO Bank",
+        "Ministry of Finance",
+        "Appointments Committee of the Cabinet (ACC)"
+      ],
+      "relatedTopics": [
+        "FSIB Appointments",
+        "UCO Bank MD & CEO",
+        "Public Sector Banking Reforms",
+        "Beena Vaheed"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Low",
+        "CDS": "Medium",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 65,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which organization recommended Beena Vaheed as the MD and CEO of UCO Bank?",
+          "What is the primary mandate of the Financial Services Institutions Bureau (FSIB)?"
+        ],
+        "interviewQuestions": [
+          "What role do Public Sector Banks play in fulfilling India's developmental and financial inclusion objectives?"
+        ],
+        "ssbDiscussionTopics": [
+          "Women empowerment and leadership in India's financial sector."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which agency recommended Beena Vaheed for the post of Managing Director and CEO of UCO Bank?",
+          "options": [
+            "Reserve Bank of India (RBI)",
+            "Financial Services Institutions Bureau (FSIB)",
+            "Securities and Exchange Board of India (SEBI)",
+            "National Bank for Agriculture and Rural Development (NABARD)"
+          ],
+          "correct": 1,
+          "explanation": "The Financial Services Institutions Bureau (FSIB) recommended Beena Vaheed as the MD and CEO of UCO Bank."
+        },
+        {
+          "question": "The Financial Services Institutions Bureau (FSIB) replaced which earlier institution responsible for board-level appointments in public sector banks?",
+          "options": [
+            "Banking Codes and Standards Board of India",
+            "Banks Board Bureau (BBB)",
+            "National Credit Council",
+            "Industrial Development Bank of India"
+          ],
+          "correct": 1,
+          "explanation": "The FSIB replaced the Banks Board Bureau (BBB) to advise the government on top-level appointments in public sector banks and financial institutions."
+        }
+      ],
+      "topicColor": "#0891b2"
+    },
+    {
+      "id": "dec-2026-auto-08",
+      "topic": "Defence & Security",
+      "subtopic": "Inter-Services Jointmanship & Integration",
+      "text": "Lt Gen VMB Krishnan met Vice Admiral Gurcharan Singh in Kolkata in December 2026 to review and reaffirm operational Army-Navy jointmanship, emphasizing integrated theatre command preparations and multi-domain synergy.",
+      "publicationDate": "2026-12-18",
+      "originalSource": "SSBCrack",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "High-level bilateral meeting between senior Indian Army and Indian Navy commanders in Kolkata.",
+        "Focused heavily on advancing institutional jointmanship and theaterisation concepts.",
+        "Aimed at optimizing cross-service logistics, communication, and multi-domain operations.",
+        "Aligns with India's overarching military transformation strategy toward integrated commands."
+      ],
+      "quickSummary": "In December 2026, Lt Gen VMB Krishnan and Vice Admiral Gurcharan Singh held strategic discussions in Kolkata to reinforce Army-Navy jointmanship. The meeting emphasized operational collaboration, joint doctrine alignment, and integrated multi-domain warfighting capabilities vital for modern defence preparedness.",
+      "detailedAnalysis": "The meeting between Lt Gen VMB Krishnan and Vice Admiral Gurcharan Singh represents a crucial step in the Indian Armed Forces' ongoing transition toward integrated theater commands. As modern warfare increasingly demands seamless coordination across land, sea, air, cyber, and space domains, inter-service cooperation between the Army and the Navy is paramount. Discussions centered on bridging operational gaps, standardizing joint standard operating procedures (SOPs), and enhancing amphibious and littoral combat readiness along India's vast coastline and island territories.",
+      "backgroundContext": "The Indian military has been actively pursuing comprehensive structural reforms, moving away from legacy single-service stovepipes toward integrated joint structures under the Chief of Defence Staff (CDS). Regional headquarters, such as those in Kolkata (HQ Eastern Command/Naval Officer-in-Charge areas), play a pivotal role in operationalizing theater-level synergy.",
+      "strategicImportance": "Enhancing Army-Navy jointmanship is critical for securing India's maritime trade routes, projecting power across the Indo-Pacific, and countering multi-front security challenges effectively through unified resource allocation and tactical execution.",
+      "staticGkConnection": "The Andaman & Nicobar Command (ANC) is India's first and currently only tri-service theater command, established in 2001.",
+      "stakeholders": [
+        "Indian Army",
+        "Indian Navy",
+        "Integrated Defence Staff (IDS)"
+      ],
+      "relatedTopics": [
+        "Theaterisation of Armed Forces",
+        "Ex Dweep Shakti",
+        "Chief of Defence Staff"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the strategic significance of Army-Navy jointmanship meetings?",
+          "Why is theaterisation a major reform for the Indian Armed Forces?"
+        ],
+        "interviewQuestions": [
+          "How does inter-service cooperation enhance India's maritime and continental security posture?"
+        ],
+        "ssbDiscussionTopics": [
+          "Integration of the Indian Armed Forces: Challenges and Way Forward."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which of the following is India's first operational tri-service theater command?",
+          "options": [
+            "Strategic Forces Command",
+            "Andaman & Nicobar Command",
+            "Integrated Defence Staff",
+            "Northern Command"
+          ],
+          "correct": 1,
+          "explanation": "The Andaman & Nicobar Command (ANC), set up in October 2001, is India's first and oldest tri-service theater command."
+        },
+        {
+          "question": "The concept of theaterisation in the Indian military aims primarily to achieve which of the following?",
+          "options": [
+            "Complete privatization of defence production",
+            "Integration of resources and joint command under single theater commanders",
+            "Reduction of active-duty personnel strength by 50%",
+            "Abolition of the post of Chief of Defence Staff"
+          ],
+          "correct": 1,
+          "explanation": "Theaterisation aims to integrate the combat resources of the Army, Navy, and Air Force under a single designated commander to fight future wars cohesively."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "dec-2026-auto-09",
+      "topic": "Economy & Finance",
+      "subtopic": "Macroeconomic Outlook & Growth Projections",
+      "text": "Brickwork Ratings revised India's FY27 real GDP growth forecast upward to 7.5%, underpinned by robust domestic consumption, sustained capital expenditure, and strong high-frequency economic indicators.",
+      "publicationDate": "2026-12-18",
+      "originalSource": "Economic Times",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Brickwork Ratings projects India's FY27 GDP growth at 7.5%.",
+        "Driven by strong domestic demand, manufacturing vigor, and government capital expenditure.",
+        "Reflects continued economic resilience amidst global monetary tightening.",
+        "Complements strong Q2 FY27 growth figures recorded earlier in the fiscal year."
+      ],
+      "quickSummary": "Rating agency Brickwork Ratings raised India's Gross Domestic Product (GDP) growth projection for FY27 to 7.5%. The upgrade highlights the Indian economy's strong underlying momentum, robust credit growth, and sustained public infrastructure investments acting as shock absorbers against global economic headwinds.",
+      "detailedAnalysis": "Despite global uncertainties, inflationary pressures, and monetary policy tightening by central banks worldwide, the Indian economy continues to outperform major global peers. The upward revision by Brickwork Ratings is supported by robust high-frequency indicators, including strong GST collections, surging manufacturing PMI, credit expansion, and targeted government capital expenditure. This growth trajectory reinforces India's status as the world's fastest-growing major economy.",
+      "backgroundContext": "Rating agencies periodically update national growth forecasts based on quarterly data releases, agricultural performance, industrial output (IIP), and inflationary trends.",
+      "strategicImportance": "Sustained high economic growth provides the fiscal space necessary for massive defence modernization, infrastructure expansion, and social welfare provisioning.",
+      "staticGkConnection": "GDP (Gross Domestic Product) measures the total monetary value of all finished goods and services produced within a country's borders in a specific time period.",
+      "stakeholders": [
+        "Ministry of Finance",
+        "Reserve Bank of India (RBI)",
+        "Brickwork Ratings"
+      ],
+      "relatedTopics": [
+        "RBI Monetary Policy",
+        "Capital Expenditure (CapEx)",
+        "High-Frequency Economic Indicators"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 78,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What are the main growth drivers cited for India's strong economic performance in FY27?",
+          "What is the significance of high-frequency indicators in economic forecasting?"
+        ],
+        "interviewQuestions": [
+          "How does sustained economic growth translate into strategic and national security capabilities for India?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's Economic Resilience in a Volatile Global Economy."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which of the following institutions is primarily responsible for compiling and publishing national GDP data in India?",
+          "options": [
+            "Reserve Bank of India (RBI)",
+            "National Statistical Office (NSO) under Ministry of Statistics and Programme Implementation",
+            "NITI Aayog",
+            "Securities and Exchange Board of India (SEBI)"
+          ],
+          "correct": 1,
+          "explanation": "The National Statistical Office (NSO), operating under the Ministry of Statistics and Programme Implementation (MoSPI), is responsible for calculating and releasing India's GDP data."
+        },
+        {
+          "question": "What does the term 'capital expenditure' (CapEx) primarily refer to in government budgeting?",
+          "options": [
+            "Spending on day-to-day administrative running costs and salaries",
+            "Expenditure that creates long-term physical or financial assets, such as roads, railways, and defence equipment",
+            "Subsidies provided on food and fertilizers",
+            "Interest payments on national debt"
+          ],
+          "correct": 1,
+          "explanation": "Capital expenditure (CapEx) refers to government spending aimed at creating assets, improving infrastructure, and boosting long-term productive capacity."
+        }
+      ],
+      "topicColor": "#0891b2"
+    },
+    {
+      "id": "dec-2026-auto-10",
+      "topic": "International Relations",
+      "subtopic": "India-EU Strategic Partnership",
+      "text": "During high-level diplomatic engagements in December 2026, European Union Foreign Policy Chief Kallas called for significantly deeper EU-India defence and security ties to effectively counter rising 'coercive' power politics globally.",
+      "publicationDate": "2026-12-17",
+      "originalSource": "ThePrint / Ministry of External Affairs",
+      "relatedOfficialDocuments": "India-EU Security and Defence Dialogue Framework",
+      "upscHighlights": [
+        "EU Foreign Policy Chief emphasized the convergence of security interests between India and Europe.",
+        "Focuses on countering coercive geopolitical strategies and safeguarding a rules-based international order.",
+        "Builds upon ongoing negotiations for the comprehensive India-EU Free Trade Agreement (FTA).",
+        "Highlights maritime security, Indo-Pacific stability, and defence-industrial co-development as core pillars."
+      ],
+      "quickSummary": "EU Foreign Policy Chief Kallas has advocated for robust defence and security collaboration between the European Union and India. Citing mounting geopolitical challenges and coercive power politics, the partnership seeks to reinforce maritime security, ensure supply chain resilience, and uphold multilateralism across the Indo-Pacific and European theatres.",
+      "detailedAnalysis": "The evolving security architecture in both Europe and the Indo-Pacific has created strong strategic incentives for New Delhi and Brussels to transcend traditional trade-centric engagements. With shared concerns regarding unilateral coercion, supply chain weaponization, and freedom of navigation, both powers are institutionalizing frameworks for joint military exercises, defense technology collaboration, and critical mineral security.",
+      "backgroundContext": "India and the EU re-energized their strategic partnership at the 2020 Summit, subsequently establishing specialized dialogues on maritime security, security and defence, and counter-terrorism.",
+      "strategicImportance": "Diversifies India's strategic partnerships, balances major power friction, and enhances technological cooperation in dual-use sectors.",
+      "staticGkConnection": "The European Union (EU) is an economic and political union of 27 member states headquartered in Brussels, Belgium.",
+      "stakeholders": [
+        "Government of India (MEA, MoD)",
+        "European External Action Service (EEAS)",
+        "European Union Member States"
+      ],
+      "relatedTopics": [
+        "India-EU Free Trade Agreement",
+        "Indo-Pacific Security Architecture",
+        "Rules-Based International Order",
+        "Bilateral Defence Cooperation"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 84,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What are the key drivers behind closer India-EU defence cooperation?",
+          "Name the headquarters of the European Union."
+        ],
+        "interviewQuestions": [
+          "How does the security of the Indo-Pacific connect with European security interests?",
+          "What challenges face the finalization of the India-EU Free Trade Agreement?"
+        ],
+        "ssbDiscussionTopics": [
+          "Multipolar World Order: The Strategic Significance of India-EU Ties",
+          "Economic Security vs. Strategic Autonomy in Indian Foreign Policy"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Who recently called for deeper EU-India defence ties to counter coercive power politics?",
+          "options": [
+            "NATO Secretary General",
+            "EU Foreign Policy Chief Kallas",
+            "President of the European Commission",
+            "High Representative of the African Union"
+          ],
+          "correct": 1,
+          "explanation": "EU Foreign Policy Chief Kallas called for stronger security and defence linkages between the EU and India to counter coercive geopolitical pressures."
+        },
+        {
+          "question": "Which of the following is a primary shared objective between India and the EU in their strategic outlook?",
+          "options": [
+            "Establishing a unified currency union across Eurasia",
+            "Promoting a free, open, and rules-based Indo-Pacific order",
+            "Formulating a joint military command structure",
+            "Abolishing all bilateral visa requirements completely"
+          ],
+          "correct": 1,
+          "explanation": "Both India and the EU strongly advocate for multilateralism, freedom of navigation, and a free, open, and rules-based order in the Indo-Pacific."
+        }
+      ],
+      "topicColor": "#7c3aed"
+    },
+    {
+      "id": "dec-2026-auto-11",
       "topic": "Economy & Finance",
       "subtopic": "Macroeconomic Growth & Ratings",
       "text": "Oxford Economics raised India's GDP growth forecast for 2027 to 6.9%, while projecting further monetary policy tightening by the Reserve Bank of India (RBI) to curb persistent inflationary pressures.",
@@ -32214,7 +31856,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#0891b2"
     },
     {
-      "id": "dec-2026-auto-02",
+      "id": "dec-2026-auto-12",
       "topic": "Sports",
       "subtopic": "Olympic Games & International Sports Governance",
       "text": "Sporting bodies and sports analysts expressed grave concern as hockey and T20 cricket faced uncertainty regarding their inclusion in the initial sports program for the 2032 Brisbane Olympic Games by the International Olympic Committee (IOC).",
@@ -32290,7 +31932,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#0d9488"
     },
     {
-      "id": "dec-2026-auto-03",
+      "id": "dec-2026-auto-13",
       "topic": "Environment & Ecology",
       "subtopic": "Climate Change & Atmospheric Science",
       "text": "A landmark scientific study published in *Nature* in December 2026 reveals that greenhouse gas emissions have officially overtaken aerosols as the primary driver of moist heat variability across India during the summer monsoon.",
@@ -32368,7 +32010,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#059669"
     },
     {
-      "id": "dec-2026-auto-04",
+      "id": "dec-2026-auto-14",
       "topic": "Polity & Governance",
       "subtopic": "Constitutional Bodies & Electoral Reforms",
       "text": "The Supreme Court schedules hearings for January 19, 2027, on petitions challenging the constitutional validity of the 2023 Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act.",
@@ -32446,7 +32088,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#4f46e5"
     },
     {
-      "id": "dec-2026-auto-05",
+      "id": "dec-2026-auto-15",
       "topic": "Environment & Ecology",
       "subtopic": "Climate Change & Ecology",
       "text": "A comprehensive report released in December 2026 highlights that India's workforce is increasingly vulnerable to escalating climate risks, prompting calls for robust institutional climate adaptation frameworks.",
@@ -32524,7 +32166,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#059669"
     },
     {
-      "id": "dec-2026-auto-06",
+      "id": "dec-2026-auto-16",
       "topic": "International Relations",
       "subtopic": "Bilateral Strategic Policy",
       "text": "Canada unveils its first major foreign policy framework in over two decades, officially designating India as a 'trusted partner' ahead of the Prime Minister's anticipated diplomatic visit.",
@@ -32601,7 +32243,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#7c3aed"
     },
     {
-      "id": "dec-2026-auto-07",
+      "id": "dec-2026-auto-17",
       "topic": "Defence & Security",
       "subtopic": "Defence Manufacturing & Industrial Corridors",
       "text": "Anadrone Systems breaks ground on a landmark ₹275 crore high-speed target drone manufacturing plant in Nellore, Andhra Pradesh, bolstering Atmanirbhar Bharat in unmanned aerial systems.",
@@ -32678,7 +32320,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-08",
+      "id": "dec-2026-auto-18",
       "topic": "Sports",
       "subtopic": "National Sports Federations & Olympic Preparations",
       "text": "Dr. RP Singh assumes office as the newly elected President of Hockey India, defeating his opponent in a landslide vote, succeeding Dilip Tirkey with an explicit strategic focus on expanding hockey's grassroots footprint and securing podium finishes at the LA 2028 Olympics.",
@@ -32768,7 +32410,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#0d9488"
     },
     {
-      "id": "dec-2026-auto-09",
+      "id": "dec-2026-auto-19",
       "topic": "Defence & Security",
       "subtopic": "Military History & Commemorations",
       "text": "The Indian Armed Forces observed Armed Forces Flag Day 2026, honouring the supreme sacrifices of soldiers, sailors, and airmen while generating nationwide solidarity and welfare contributions for veterans and their families.",
@@ -32845,7 +32487,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-10",
+      "id": "dec-2026-auto-20",
       "topic": "Polity & Governance",
       "subtopic": "Parliamentary Delimitation & Electoral Reforms",
       "text": "Parliament passes the historic Delimitation Bill 2026, setting the stage for expanding the strength of Parliament, redrawing electoral constituencies, and implementing long-awaited legislative reforms.",
@@ -32934,7 +32576,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#4f46e5"
     },
     {
-      "id": "dec-2026-auto-11",
+      "id": "dec-2026-auto-21",
       "topic": "Defence & Security",
       "subtopic": "Military Leadership & Infrastructure",
       "text": "Chief of Defence Staff (CDS) General NS Raja Subramani is allocated the first-ever designated official residence for the CDS in Lutyens' Delhi, marking a major institutional step in consolidating the apex military command structure.",
@@ -33010,7 +32652,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-12",
+      "id": "dec-2026-auto-22",
       "topic": "Defence & Security",
       "subtopic": "Women in Armed Forces",
       "text": "Wing Commander Khushboo Gupta makes history as the first woman officer in the Indian Air Force to command a frontline operational helicopter unit.",
@@ -33085,7 +32727,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-13",
+      "id": "dec-2026-auto-23",
       "topic": "Economy & Finance",
       "subtopic": "Monetary Policy & Inflation",
       "text": "Reserve Bank of India delivers a sharper-than-expected 50 basis points repo rate hike to 6.0%, signalling an aggressive stance against rising inflation risks.",
@@ -33161,7 +32803,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#0891b2"
     },
     {
-      "id": "dec-2026-auto-14",
+      "id": "dec-2026-auto-24",
       "topic": "Environment & Ecology",
       "subtopic": "Marine Biodiversity & Conservation",
       "text": "Zoological Survey of India (ZSI) scientists discover a new coral species in the Lakshadweep archipelago, marking a major milestone in Indian marine biodiversity research.",
@@ -33237,7 +32879,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#059669"
     },
     {
-      "id": "dec-2026-auto-15",
+      "id": "dec-2026-auto-25",
       "topic": "Defence & Security",
       "subtopic": "Military Heritage & Leadership",
       "text": "Lt Gen MS Sodhi (Retd), the oldest living legend of the Indian Army's Corps of Signals, marked his centenarian milestone, celebrating a lifetime of pioneering contributions to military telecommunications.",
@@ -33300,7 +32942,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-16",
+      "id": "dec-2026-auto-26",
       "topic": "Awards & Appointments",
       "subtopic": "Key Institutional Appointments",
       "text": "Ashok Kumar Lahiri is appointed as the Vice Chairperson of NITI Aayog, receiving best wishes from the Prime Minister for steering national developmental goals.",
@@ -33389,7 +33031,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#6d28d9"
     },
     {
-      "id": "dec-2026-auto-17",
+      "id": "dec-2026-auto-27",
       "topic": "Awards & Appointments",
       "subtopic": "Scientific Leadership Appointments",
       "text": "Jagannath Nayak takes charge as the new DRDO Chief, outlining critical priorities for indigenous defence R&D, missile technology modernization, and private sector collaboration.",
@@ -33478,7 +33120,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#6d28d9"
     },
     {
-      "id": "dec-2026-auto-18",
+      "id": "dec-2026-auto-28",
       "topic": "Science & Technology",
       "subtopic": "Space Technology & Private Sector",
       "text": "Skyroot Aerospace prepares to launch its first private orbital mission 'Vikram-1', hailed by leadership as a historic frontier for India's space privatization journey.",
@@ -33567,7 +33209,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#d97706"
     },
     {
-      "id": "dec-2026-auto-19",
+      "id": "dec-2026-auto-29",
       "topic": "Defence & Security",
       "subtopic": "Judicial Rulings & Armed Forces",
       "text": "Delhi High Court rules that women cannot be denied vacant armed forces seats specifically reserved for male candidates, strengthening gender inclusivity in military recruitment.",
@@ -33645,7 +33287,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-20",
+      "id": "dec-2026-auto-30",
       "topic": "Defence & Security",
       "subtopic": "Naval Operations & Military Heritage",
       "text": "The Indian Navy marked Navy Day 2026 with the observance of Operation Trident Legacy, holding wreath-laying ceremonies at the National War Memorial led by the CDS and service chiefs, and reaffirming its commitment to maritime security.",
@@ -33723,7 +33365,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-21",
+      "id": "dec-2026-auto-31",
       "topic": "Defence & Security",
       "subtopic": "Bilateral Military Diplomacy",
       "text": "Indian Army Chief and Royal Bhutan Army Chief of Operations (COO) hold high-level bilateral discussions in New Delhi, focusing on further deepening long-standing defence cooperation, strategic coordination, and regional security along the Himalayan borders.",
@@ -33799,7 +33441,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-22",
+      "id": "dec-2026-auto-32",
       "topic": "Defence & Security",
       "subtopic": "Defence Exhibitions & International Cooperation",
       "text": "Defence Minister invites senior military leadership from friendly foreign nations and global defence industry representatives to Aero India 2027, emphasizing co-development, co-production, and robust partnerships.",
@@ -33878,7 +33520,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-23",
+      "id": "dec-2026-auto-33",
       "topic": "Science & Technology",
       "subtopic": "Space Navigation & ISRO",
       "text": "ISRO's indigenous navigation system 'NavIC' achieves full operational status following the successful deployment and integration of the NVS-03 navigation satellite, bolstering India's independent satellite navigation capabilities.",
@@ -33968,7 +33610,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#d97706"
     },
     {
-      "id": "dec-2026-auto-24",
+      "id": "dec-2026-auto-34",
       "topic": "Defence & Security",
       "subtopic": "Bilateral Military Exercises",
       "text": "The 5th meeting of the India-Tanzania Joint Defence Cooperation Committee (JDCC) was successfully held in Jaipur, boosting bilateral defense-industrial and strategic cooperation.",
@@ -34043,7 +33685,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-25",
+      "id": "dec-2026-auto-35",
       "topic": "Defence & Security",
       "subtopic": "Military Appointments",
       "text": "Lieutenant General Suresh Bhambhu formally takes command of the Indian Army's strategically vital Konark Corps (X Corps) as its 29th General Officer Commanding (GOC).",
@@ -34117,7 +33759,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-26",
+      "id": "dec-2026-auto-36",
       "topic": "Science & Technology",
       "subtopic": "Space Exploration & ISRO",
       "text": "NASA officially invites the Indian Space Research Organisation (ISRO) to join its ambitious international Moon Base program, marking a major milestone in bilateral space cooperation.",
@@ -34192,7 +33834,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#d97706"
     },
     {
-      "id": "dec-2026-auto-27",
+      "id": "dec-2026-auto-37",
       "topic": "Defence & Security",
       "text": "Andaman and Nicobar Command (ANC) executes comprehensive multi-domain joint warfighting exercises during 'Ex Dweep Shakti 2026', showcasing integrated tri-service operational readiness.",
       "publicationDate": "2026-12-02",
@@ -34280,7 +33922,7 @@ window.CURRENT_AFFAIRS_DB = {
       ]
     },
     {
-      "id": "dec-2026-auto-28",
+      "id": "dec-2026-auto-38",
       "topic": "Defence & Security",
       "text": "Defence Acquisition Council (DAC) clears major defence acquisition proposals worth Rs 1.10 lakh crore to boost indigenous military capabilities and modernization.",
       "publicationDate": "2026-12-02",
@@ -34358,7 +34000,7 @@ window.CURRENT_AFFAIRS_DB = {
       ]
     },
     {
-      "id": "dec-2026-auto-29",
+      "id": "dec-2026-auto-39",
       "topic": "Defence & Security",
       "text": "Raksha Mantri and Chief Minister of Uttar Pradesh jointly inaugurate the ‘Nausena Shaurya Vatika’ in Lucknow, celebrating naval heritage and inspiring youth.",
       "publicationDate": "2026-12-01",
@@ -34430,7 +34072,7 @@ window.CURRENT_AFFAIRS_DB = {
       ]
     },
     {
-      "id": "dec-2026-auto-30",
+      "id": "dec-2026-auto-40",
       "topic": "Science & Technology",
       "text": "ISRO successfully completes the Integrated Air Drop Test (IADT-02) as a vital milestone for the indigenous Gaganyaan Human Spaceflight Mission.",
       "publicationDate": "2026-11-30",
@@ -34502,7 +34144,7 @@ window.CURRENT_AFFAIRS_DB = {
       ]
     },
     {
-      "id": "dec-2026-auto-31",
+      "id": "dec-2026-auto-41",
       "topic": "Economy & Banking",
       "text": "India's Q2 GDP growth surges to 7.9%, surpassing RBI forecasts, driven robustly by manufacturing, construction, and export sectors.",
       "publicationDate": "2026-11-30",

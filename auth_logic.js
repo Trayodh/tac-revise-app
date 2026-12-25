@@ -18,8 +18,10 @@ function toggleAuthMode() {
 }
 
 async function handleAuthAction() {
-  const email = document.getElementById('auth-email').value;
+  const email = document.getElementById('auth-email').value.trim();
+  const normalizedEmail = email.toLowerCase();
   const password = document.getElementById('auth-password').value;
+  const isAdminEmail = normalizedEmail === 'trayodh@gmail.com';
   
   if (!email || !password) {
     alert('Please enter both email and password.');
@@ -41,7 +43,7 @@ async function handleAuthAction() {
         if (error) throw error;
         
         // Create user profile in Supabase
-        const defaultStatus = email === 'trayodh@gmail.com' ? 'active' : 'pending_payment';
+        const defaultStatus = isAdminEmail ? 'active' : 'pending_payment';
         if (data.user) {
           const { error: profileError } = await window.supabaseClient
             .from('user_profiles')
@@ -56,8 +58,11 @@ async function handleAuthAction() {
         }
 
         if (typeof STATE !== 'undefined') {
-          STATE.activeProfile = { email: email, status: email === 'trayodh@gmail.com' ? 'active' : 'pending_payment' };
+          STATE.activeProfile = { email: email, status: isAdminEmail ? 'active' : 'pending_payment' };
           if (typeof saveState === 'function') saveState();
+        }
+        if (typeof window.syncScreenshotProtection === 'function') {
+          window.syncScreenshotProtection(data.user || email);
         }
         document.getElementById('auth-modal').style.display = 'none';
         const landingPage = document.getElementById('landing-page-container');
@@ -69,15 +74,22 @@ async function handleAuthAction() {
           document.getElementById('onboarding-modal').style.display = 'flex';
         }
       } else {
+        if (isAdminEmail) {
+          alert('Admin sign-up requires an active internet connection for authentication.');
+          return;
+        }
         if (typeof STATE !== 'undefined') {
-          STATE.activeProfile = { email: email, status: email === 'trayodh@gmail.com' ? 'active' : 'pending_payment' };
+          STATE.activeProfile = { email: email, status: 'pending_payment' };
           if (typeof saveState === 'function') saveState();
+        }
+        if (typeof window.syncScreenshotProtection === 'function') {
+          window.syncScreenshotProtection(email);
         }
         let offlineUsers = JSON.parse(localStorage.getItem('offline_users')) || [];
         if (!offlineUsers.find(u => u.email === email)) {
           offlineUsers.push({ 
             email: email, 
-            status: email === 'trayodh@gmail.com' ? 'active' : 'pending_payment', 
+            status: 'pending_payment', 
             created_at: new Date().toISOString(),
             id: 'mock-' + Math.random().toString(36).substring(2, 9)
           });
@@ -106,7 +118,7 @@ async function handleAuthAction() {
         alert('Sign in successful!');
         
         // Fetch user profile from Supabase
-        let userStatus = email === 'trayodh@gmail.com' ? 'active' : 'pending_payment';
+        let userStatus = isAdminEmail ? 'active' : 'pending_payment';
         let txId = null;
         if (data.user) {
           const { data: profileData } = await window.supabaseClient
@@ -143,10 +155,14 @@ async function handleAuthAction() {
           if (typeof switchScreen === 'function') switchScreen('dashboard');
         }
       } else {
+        if (isAdminEmail) {
+          alert('Admin sign-in requires an active internet connection for password verification.');
+          return;
+        }
         alert('Offline mode: Sign in mocked.');
         if (typeof STATE !== 'undefined') {
           let offlineUsers = JSON.parse(localStorage.getItem('offline_users')) || [];
-          let userStatus = email === 'trayodh@gmail.com' ? 'active' : 'pending_payment';
+          let userStatus = 'pending_payment';
           let foundUser = offlineUsers.find(u => u.email === email);
           
           if (foundUser) {
@@ -176,13 +192,16 @@ async function handleAuthAction() {
       }
     }
   } catch (error) {
-    // Handle Supabase rate limits gracefully by offering local fallback
-    if (error.message && error.message.toLowerCase().includes('rate limit')) {
+    // Handle Supabase rate limits gracefully by offering local fallback (never for admin email)
+    if (error.message && error.message.toLowerCase().includes('rate limit') && !isAdminEmail) {
       const useOffline = confirm(`Supabase Error: ${error.message}\n\nSupabase limits email signups to 3 per hour on the free tier by default.\n\nWould you like to bypass this and continue in local testing mode?`);
       if (useOffline) {
         if (typeof STATE !== 'undefined') {
-          STATE.activeProfile = { email: email, status: email === 'trayodh@gmail.com' ? 'active' : 'pending_payment' };
+          STATE.activeProfile = { email: email, status: 'pending_payment' };
           if (typeof saveState === 'function') saveState();
+        }
+        if (typeof window.syncScreenshotProtection === 'function') {
+          window.syncScreenshotProtection(email);
         }
         document.getElementById('auth-modal').style.display = 'none';
         const landingPage = document.getElementById('landing-page-container');
@@ -201,18 +220,10 @@ async function handleAuthAction() {
       alert("You already have an account! Switching to Sign In.");
       if (isSignUpMode) toggleAuthMode();
       return;
-    } else if (error.message && error.message.toLowerCase().includes('invalid login credentials') && email === 'trayodh@gmail.com') {
-      // Admin bypass for local testing and recovery
-      if (typeof STATE !== 'undefined') {
-        STATE.activeProfile = { email: email, status: 'active' };
-        if (typeof saveState === 'function') saveState();
-      }
-      document.getElementById('auth-modal').style.display = 'none';
-      const landingPage = document.getElementById('landing-page-container');
-      if (landingPage) landingPage.style.display = 'none';
-      updateUserProfile({ email: email });
-      if (typeof switchScreen === 'function') switchScreen('dashboard');
-      return;
+    }
+    if (typeof window.syncScreenshotProtection === 'function') {
+      const currentProfile = (typeof STATE !== 'undefined' && STATE.activeProfile) ? STATE.activeProfile : null;
+      window.syncScreenshotProtection(currentProfile);
     }
     alert(`Error: ${error.message}`);
   } finally {
@@ -222,6 +233,9 @@ async function handleAuthAction() {
 }
 
 function updateUserProfile(user) {
+  if (typeof window.syncScreenshotProtection === 'function') {
+    window.syncScreenshotProtection(user);
+  }
   if (!user) return;
   const avatar = document.getElementById('profile-avatar');
   const infoContainer = document.querySelector('.profile-info');
@@ -257,6 +271,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     window.supabaseClient.auth.onAuthStateChange(async (event, session) => {
       if (session && session.user) {
         updateUserProfile(session.user);
+      } else if (typeof window.syncScreenshotProtection === 'function') {
+        window.syncScreenshotProtection(null);
       }
     });
 
@@ -291,6 +307,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   if (!hasSession) {
+    if (typeof window.syncScreenshotProtection === 'function') {
+      window.syncScreenshotProtection(null);
+    }
     const landingPage = document.getElementById('landing-page-container');
     if (landingPage) {
       landingPage.style.display = 'block';
@@ -315,11 +334,15 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // Extra fallback: re-check admin status after 1.5s to handle any race conditions
   setTimeout(() => {
+    const profile = (typeof STATE !== 'undefined' && STATE.activeProfile) ? STATE.activeProfile : null;
+    if (typeof window.syncScreenshotProtection === 'function') {
+      window.syncScreenshotProtection(profile);
+    }
     const adminNav = document.getElementById('nav-item-admin');
     if (adminNav && adminNav.style.display !== 'flex') {
       // Check STATE and Supabase session
-      if (typeof STATE !== 'undefined' && STATE.activeProfile && STATE.activeProfile.email) {
-        if (STATE.activeProfile.email.toLowerCase() === 'trayodh@gmail.com') {
+      if (profile && profile.email) {
+        if (profile.email.toLowerCase() === 'trayodh@gmail.com') {
           adminNav.style.display = 'flex';
         }
       }
@@ -399,6 +422,9 @@ window.signOutAndGoToLanding = async function() {
   if (typeof STATE !== 'undefined') {
     STATE.activeProfile = null;
     if (typeof saveState === 'function') saveState();
+  }
+  if (typeof window.syncScreenshotProtection === 'function') {
+    window.syncScreenshotProtection(null);
   }
   
   // Hide all screens
