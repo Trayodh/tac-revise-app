@@ -29763,6 +29763,162 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1798181329926-1",
+      "topic": "Defence & Security",
+      "subtopic": "Military Leadership & Appointments",
+      "text": "General Upendra Dwivedi retires as Chief of the Army Staff (COAS) on December 24, 2026, concluding over four decades of distinguished military service marked by major transformative reforms and operational leadership.",
+      "publicationDate": "2026-12-24",
+      "originalSource": "DD News / Ministry of Defence",
+      "relatedOfficialDocuments": "Gazette Notification on Army Staff Succession",
+      "upscHighlights": [
+        "General Upendra Dwivedi stepped down after more than 40 years of exemplary service in the Indian Army.",
+        "His tenure witnessed critical advancements in indigenous weapon induction, theatre command integration, and border posture management.",
+        "The COAS serves as the principal professional advisor to the Defence Minister on matters relating to the Indian Army.",
+        "Retirement of Service Chiefs follows statutory age and tenure limits stipulated under Army Rules, 1954."
+      ],
+      "quickSummary": "General Upendra Dwivedi officially retired as the Chief of the Army Staff (COAS) on December 24, 2026, after serving the nation for over four decades. His tenure was defined by pivotal modernization initiatives, strengthening indigenous procurement through Atmanirbhar Bharat, and steering structural preparations for integrated theatre commands.",
+      "detailedAnalysis": "The retirement of General Upendra Dwivedi marks a significant transition at the apex command level of the Indian Army. Taking charge during a period of complex geo-strategic shifts along northern and western borders, General Dwivedi championed multi-domain operational readiness, the absorption of niche technologies like AI and sovereign LLMs ('PRATHAM'), and structural jointness with the Navy and Air Force. His leadership navigated the Army through critical security challenges while accelerating the transition from legacy equipment to advanced indigenous systems. The appointment and retirement of service chiefs remain a cornerstone of India's civilian control over the military, governed by established protocols under the Ministry of Defence.",
+      "backgroundContext": "The Chief of the Army Staff is the professional head and commander of the Indian Army. General Dwivedi assumed the role after illustrious service in various command and staff appointments, including Northern Army Commander, before taking the top post.",
+      "strategicImportance": "Leadership transitions at the apex level of the Indian Armed Forces are vital for continuity in military strategy, defense procurement alignment, and strategic deterrence posture along contested borders.",
+      "staticGkConnection": "The President of India is the Supreme Commander of the Armed Forces. The Army Headquarters is located in New Delhi, headed by the COAS who operates under the Ministry of Defence.",
+      "stakeholders": [
+        "Ministry of Defence",
+        "Indian Army",
+        "Appointments Committee of the Cabinet (ACC)",
+        "General Upendra Dwivedi"
+      ],
+      "relatedTopics": [
+        "Chief of the Army Staff",
+        "Integrated Theatre Commands",
+        "Atmanirbhar Bharat in Defence",
+        "Ministry of Defence"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 90,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Who is the Chief of the Army Staff who retired in December 2026 after four decades of service?",
+          "What is the statutory role of the COAS within the Ministry of Defence?"
+        ],
+        "interviewQuestions": [
+          "How do leadership transitions at the service chief level impact ongoing military modernization and theaterization?",
+          "What are the core pillars of civil-military coordination in India's defence framework?"
+        ],
+        "ssbDiscussionTopics": [
+          "The evolving role of indigenous technology in modernizing the Indian Army.",
+          "Significance of jointness and theaterization in future warfare."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "General Upendra Dwivedi, who retired in December 2026, served in which apex military position?",
+          "options": [
+            "Chief of Defence Staff (CDS)",
+            "Chief of the Army Staff (COAS)",
+            "Chief of the Naval Staff (CNS)",
+            "Director General Military Operations (DGMO)"
+          ],
+          "correct": 1,
+          "explanation": "General Upendra Dwivedi retired as the Chief of the Army Staff (COAS) in December 2026 after over four decades of service."
+        },
+        {
+          "question": "Under the constitutional framework of India, who is the Supreme Commander of the Armed Forces?",
+          "options": [
+            "Prime Minister of India",
+            "Defence Minister",
+            "President of India",
+            "Chief of Defence Staff"
+          ],
+          "correct": 2,
+          "explanation": "Article 53(2) of the Constitution of India states that the supreme command of the Defence Forces of the Union shall be vested in the President."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "december-2026-auto-1798181329926-2",
+      "topic": "Polity & Governance",
+      "subtopic": "Parliamentary Legislation & Budgets",
+      "text": "During Parliament's Winter Session in December 2026, the legislature cleared key financial allocations including ₹1.10 lakh crore in supplementary spending toward fertilizer subsidies, alongside ongoing debates on GST Amendment Bills and banking reforms.",
+      "publicationDate": "2026-12-24",
+      "originalSource": "PIB / Parliament Proceedings",
+      "relatedOfficialDocuments": "Appropriation Bills 2026, GST Amendment Acts",
+      "upscHighlights": [
+        "Parliament approved ₹1.10 lakh crore in additional spending primarily targeted at fertilizer subsidies.",
+        "Supplementary demands for grants are introduced under Article 115 of the Constitution when authorized grants are found insufficient.",
+        "Lok Sabha passed three GST Amendment Bills (CGST, IGST, UTGST) reflecting 57th GST Council decisions.",
+        "Demonstrates fiscal commitment to shielding farmers from global fertilizer price volatility."
+      ],
+      "quickSummary": "Parliament's Winter Session in December 2026 witnessed the clearance of ₹1.10 lakh crore in supplementary expenditures, heavily directed toward sustaining fertilizer subsidies for the farming community. The session also featured intense legislative business, including the passage of GST Amendment Bills and referral of banking reforms to a parliamentary standing committee.",
+      "detailedAnalysis": "The approval of ₹1.10 lakh crore in supplementary spending highlights the fiscal measures undertaken by the government to stabilize input costs for the agricultural sector amidst fluctuating global commodity and fertilizer prices. Under Article 115 of the Constitution, supplementary grants are presented to Parliament when the amount authorized by the Appropriation Act for a particular service for the current financial year is found to be insufficient. Simultaneously, the legislative agenda included crucial economic bills such as the GST Amendment Bills to enact 57th GST Council recommendations, balancing federal fiscal management with cooperative federalism.",
+      "backgroundContext": "Supplementary grants are a vital instrument of parliamentary control over public finance, ensuring executive accountability when expenditure exceeds budgeted estimates.",
+      "strategicImportance": "Timely fertilizer subsidies ensure food security, protect rural livelihoods from global supply chain shocks, and maintain agricultural output stability.",
+      "staticGkConnection": "Article 115 of the Constitution of India governs Supplementary, Additional or Excess Grants. Money bills can only be introduced in the Lok Sabha under Article 110.",
+      "stakeholders": [
+        "Ministry of Finance",
+        "Ministry of Chemicals and Fertilizers",
+        "Parliament of India",
+        "Reserve Bank of India"
+      ],
+      "relatedTopics": [
+        "Supplementary Demands for Grants",
+        "Fertilizer Subsidy in India",
+        "GST Council",
+        "Parliamentary Winter Session"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Low",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which constitutional article deals with Supplementary, Additional or Excess Grants in India?",
+          "What was the primary focus of the ₹1.10 lakh crore supplementary spending approved by Parliament in December 2026?"
+        ],
+        "interviewQuestions": [
+          "How do supplementary grants balance unanticipated fiscal expenditures with parliamentary financial control?",
+          "What role do fertilizer subsidies play in India's macroeconomic and food security framework?"
+        ],
+        "ssbDiscussionTopics": [
+          "Fiscal discipline vs. welfare spending in developing economies.",
+          "The importance of parliamentary oversight in budget management."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which Article of the Indian Constitution provides for Supplementary, Additional or Excess Grants?",
+          "options": [
+            "Article 110",
+            "Article 112",
+            "Article 115",
+            "Article 117"
+          ],
+          "correct": 2,
+          "explanation": "Article 115 of the Indian Constitution governs Supplementary, Additional or Excess Grants."
+        },
+        {
+          "question": "Parliament approved an extra spend of ₹1.10 lakh crore during the December 2026 session primarily for which sector?",
+          "options": [
+            "Defence procurement",
+            "Fertilizer subsidy push",
+            "Highway infrastructure",
+            "Digital public infrastructure"
+          ],
+          "correct": 1,
+          "explanation": "The supplementary spending was largely allocated to support fertilizer subsidies and shield farmers from price volatility."
+        }
+      ],
+      "topicColor": "#4f46e5"
+    },
+    {
       "id": "dec-2026-024",
       "topic": "Important Days Dec 19–25 & Good Governance Week",
       "publicationDate": "2026-12-25",
