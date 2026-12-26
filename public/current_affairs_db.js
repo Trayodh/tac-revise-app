@@ -29763,6 +29763,83 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1798304593776-1",
+      "topic": "Science & Technology",
+      "subtopic": "Space Missions & ISRO",
+      "text": "Prime Minister Narendra Modi hailed the successful launch of ISRO's GSLV-F17 carrying the advanced Earth Observation Satellite EOS-05, marking a major milestone in strengthening India's space sovereignty and operational remote sensing capabilities.",
+      "publicationDate": "2026-12-25",
+      "originalSource": "ISRO / PIB",
+      "relatedOfficialDocuments": "GSLV-F17 / EOS-05 Mission Brochure",
+      "upscHighlights": [
+        "ISRO successfully launched the GSLV-F17 rocket placing the EOS-05 Earth Observation Satellite into orbit.",
+        "The mission reinforces India's space sovereignty and enhances high-resolution remote sensing for strategic surveillance and resource mapping.",
+        "GSLV (Geosynchronous Satellite Launch Vehicle) utilises the indigenous Cryogenic Upper Stage (CUS).",
+        "The launch highlights India's self-reliance in heavy-lift launch vehicle technology."
+      ],
+      "quickSummary": "ISRO successfully executed the GSLV-F17 mission carrying the EOS-05 Earth Observation Satellite on December 25, 2026. Hailed by the leadership as a proud moment for national space sovereignty, the mission boosts India's capabilities in high-resolution remote sensing, disaster management, and strategic surveillance using indigenous cryogenic propulsion.",
+      "detailedAnalysis": "The successful launch of EOS-05 via the GSLV-F17 vehicle underscores ISRO's continued prowess in heavy-lift launch systems and earth observation technology. EOS-05 is equipped with state-of-the-art imaging payloads designed to provide all-weather, high-resolution data critical for agricultural planning, meteorological forecasting, and border surveillance. The deployment validates the reliability of the indigenous Cryogenic Upper Stage (CUS), which is vital for placing heavier payloads into Geosynchronous Transfer Orbit (GTO). This mission further consolidates India's position as a preferred global partner for space commerce and satellite launches.",
+      "backgroundContext": "The Geostationary Satellite Launch Vehicle (GSLV) is a three-stage launch vehicle with solid, liquid, and cryogenic stages. Developing the indigenous cryogenic engine was a critical technological milestone for India to overcome international technology denial regimes, enabling the launch of heavier communication and earth observation satellites independently.",
+      "strategicImportance": "Enhanced earth observation capabilities directly feed into national security by providing high-resolution imagery for border monitoring, maritime domain awareness, and rapid response mapping during humanitarian assistance and disaster relief (HADR) operations.",
+      "staticGkConnection": "ISRO Chairman: Dr. S. Somanath (noting recent leadership transition context); Headquarters: Bengaluru, Karnataka; First GSLV flight with indigenous cryogenic stage: GSLV-D5 (2014).",
+      "stakeholders": [
+        "ISRO",
+        "Department of Space",
+        "Government of India"
+      ],
+      "relatedTopics": [
+        "GSLV-F17",
+        "EOS-05",
+        "Cryogenic Upper Stage",
+        "Earth Observation Satellites"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which launch vehicle was used by ISRO for the EOS-05 mission?",
+          "What is the strategic significance of Earth Observation Satellites like EOS-05 for India?"
+        ],
+        "interviewQuestions": [
+          "How do indigenous heavy-lift launch capabilities like GSLV contribute to India's strategic autonomy?",
+          "What role do earth observation satellites play in modern national security frameworks?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's Space Privatization and Strategic Sovereignty in the 21st Century",
+          "The intersection of civilian space technology and national defence preparedness"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The GSLV-F17 mission successfully placed which satellite into orbit?",
+          "options": [
+            "EOS-05",
+            "NVS-03",
+            "Aditya-L1",
+            "RISAT-2BR2"
+          ],
+          "correct": 0,
+          "explanation": "ISRO successfully launched the GSLV-F17 carrying the EOS-05 Earth Observation Satellite, reinforcing India's remote sensing capabilities."
+        },
+        {
+          "question": "Which critical indigenous technology distinguishes GSLV from ISRO's PSLV launcher?",
+          "options": [
+            "S-200 Solid Rocket Boosters",
+            "Vikas Liquid Engine",
+            "Indigenous Cryogenic Upper Stage (CUS)",
+            "Scramjet Air-Breathing Engine"
+          ],
+          "correct": 2,
+          "explanation": "GSLV incorporates an indigenous Cryogenic Upper Stage (CUS) utilizing liquid hydrogen and liquid oxygen, which is essential for launching heavier payloads into GTO."
+        }
+      ],
+      "topicColor": "#d97706"
+    },
+    {
       "id": "december-2026-auto-1798256310159-1",
       "topic": "Social Issues & Schemes",
       "subtopic": "Higher Education & Research Schemes",
