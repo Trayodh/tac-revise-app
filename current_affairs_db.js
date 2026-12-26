@@ -29763,6 +29763,94 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1798256310159-1",
+      "topic": "Social Issues & Schemes",
+      "subtopic": "Higher Education & Research Schemes",
+      "text": "The Union Government officially launched the 'Prime Minister Research Chair Scheme 2026' to attract global Indian academic talent and foster advanced research ecosystems across premier institutions.",
+      "publicationDate": "2026-12-24",
+      "originalSource": "PIB / Ministry of Education",
+      "relatedOfficialDocuments": "Prime Minister Research Chair Scheme Guidelines 2026",
+      "upscHighlights": [
+        "Aimed at reversing brain drain by incentivizing top-tier global Indian scientific and academic minds to return.",
+        "Provides world-class research grants, fellowships, and institutional infrastructure support.",
+        "Focuses on critical and emerging technologies like AI, quantum computing, advanced materials, and green energy.",
+        "Aligns with the vision of Atmanirbhar Bharat and Vikshit Bharat 2047."
+      ],
+      "quickSummary": "The Ministry of Education rolled out the Prime Minister Research Chair Scheme 2026 in late December 2026. The initiative targets eminent global Indian researchers and academics, offering them prestigious chairs with robust financial backing and autonomy to lead cutting-edge research in India's premier higher education and scientific institutions.",
+      "detailedAnalysis": "India's higher education landscape has witnessed steady growth, with gross enrollment ratios rising and institutional capacities expanding. However, retaining and attracting top global research talent remains critical for fostering indigenous innovation. The Prime Minister Research Chair Scheme 2026 bridges this gap by offering competitive packages, unhindered grant access, and institutional autonomy. By targeting domains such as quantum technology, semiconductor design, artificial intelligence, and biotechnology, the scheme directly supports national security, economic competitiveness, and technological sovereignty.",
+      "backgroundContext": "Over the past decade, India has expanded its higher education enrolment significantly, adding millions of students, notably boosting female enrolment. Programs like Prime Minister's Research Fellowships (PMRF) have targeted doctoral students; the new Chair Scheme elevates this by attracting senior global talent.",
+      "strategicImportance": "Building domestic R&D depth is essential to reduce technological dependence on foreign powers, secure critical supply chains, and drive the knowledge economy envisioned for Vikshit Bharat.",
+      "staticGkConnection": "Institutions of Eminence (IoE) framework and National Education Policy (NEP) 2020 emphasize transforming India into a global knowledge superpower.",
+      "stakeholders": [
+        "Ministry of Education",
+        "UGC",
+        "AICTE",
+        "IITs and IISc",
+        "Global Indian Diaspora Academics"
+      ],
+      "relatedTopics": [
+        "Prime Minister Research Chair Scheme",
+        "Higher Education in India",
+        "NEP 2020",
+        "Atmanirbhar Bharat"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Low",
+        "CDS": "Medium",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary objective of the Prime Minister Research Chair Scheme 2026?",
+          "Which ministry oversees the implementation of higher education research schemes in India?"
+        ],
+        "interviewQuestions": [
+          "How can India effectively reverse brain drain and build a world-class domestic R&D ecosystem?"
+        ],
+        "ssbDiscussionTopics": [
+          "Bridging the gap between academic research and industrial application in India."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The newly launched 'Prime Minister Research Chair Scheme 2026' primarily aims to:",
+          "options": [
+            "Provide free primary education to rural girl children",
+            "Attract global Indian academic and scientific talent to premier Indian institutions",
+            "Provide universal health insurance for university professors",
+            "Digitize all historical manuscripts across central libraries"
+          ],
+          "correct": 1,
+          "explanation": "The scheme is designed to attract top-tier global Indian talent to spearhead advanced research in Indian institutions."
+        },
+        {
+          "question": "Which of the following policy frameworks provides the broader foundational vision for modernizing India's higher education and research ecosystem?",
+          "options": [
+            "National Education Policy (NEP) 2020",
+            "Kothari Commission Report",
+            "Wood's Despatch of 1854",
+            "Raja Rammohan Roy Educational Act"
+          ],
+          "correct": 0,
+          "explanation": "NEP 2020 serves as the overarching policy guiding higher education reforms and research excellence in India."
+        },
+        {
+          "question": "Consider the following regarding India's higher education sector: \n1. Female enrollment has shown notable growth over the past decade.\n2. The Prime Minister Research Chair Scheme focuses on cutting-edge fields like AI and quantum computing.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct based on recent educational progress reports and scheme announcements."
+        }
+      ],
+      "topicColor": "#db2777"
+    },
+    {
       "id": "december-2026-auto-1798221616258-1",
       "topic": "Defence & Security",
       "subtopic": "Joint Exercises & Military Coordination",
