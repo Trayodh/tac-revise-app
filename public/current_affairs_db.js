@@ -29763,6 +29763,158 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1798340898657-1",
+      "topic": "Defence & Security",
+      "subtopic": "Military Leadership & Appointments",
+      "text": "Lieutenant General AVS Rathee formally assumed charge as the Chief of Staff of the Indian Army's Eastern Command, succeeding Lieutenant General Gambhir Singh.",
+      "publicationDate": "2026-12-26",
+      "originalSource": "SSBCrack",
+      "relatedOfficialDocuments": "",
+      "upscHighlights": [
+        "Lt Gen AVS Rathee took over as Chief of Staff of the Indian Army's Eastern Command.",
+        "Succeeds Lt Gen Gambhir Singh at the Kolkata-headquartered command.",
+        "Eastern Command is one of the operational commands responsible for guarding India's borders along the eastern sector, including the sensitive LAC with China.",
+        "Highlights key senior command transitions within the Indian Army's operational hierarchy."
+      ],
+      "quickSummary": "Lieutenant General AVS Rathee took over as the Chief of Staff of the Indian Army's Eastern Command, succeeding Lt Gen Gambhir Singh. Headquartered in Kolkata, the Eastern Command plays a pivotal role in India's defence architecture, particularly regarding security along the eastern borders and the Line of Actual Control (LAC).",
+      "detailedAnalysis": "Senior-level command appointments in the Indian Army reflect ongoing leadership rotations to infuse operational experience into apex formations. The Eastern Command oversees vast and strategically complex sectors, stretching from Sikkim and Arunachal Pradesh down to the international borders with neighbouring nations. Lt Gen Rathee's appointment comes at a time when the Indian Army is undergoing extensive modernization, theaterization preparations, and enhanced infrastructure development along the northern borders.",
+      "backgroundContext": "The Eastern Command of the Indian Army is one of its seven operational commands. Its responsibilities include counter-insurgency operations in the northeast and conventional defence along the LAC in the eastern sector.",
+      "strategicImportance": "Command transitions at the Chief of Staff level ensure continuity of strategic planning, logistics coordination, and operational readiness in strategically vital operational theaters.",
+      "staticGkConnection": "The Indian Army is divided into seven operational commands: Northern (Udhampur), Western (Chandimandir), Eastern (Kolkata), Southern (Pune), Central (Lucknow), Southwestern (Jaipur), and Training Command (Shimla), alongside the Andaman and Nicobar Command (Port Blair) and Strategic Forces Command.",
+      "stakeholders": [
+        "Indian Army",
+        "Eastern Command",
+        "Lt Gen AVS Rathee",
+        "Ministry of Defence"
+      ],
+      "relatedTopics": [
+        "Eastern Command",
+        "Indian Army Leadership",
+        "Line of Actual Control",
+        "Military Commands"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 75,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Who assumed charge as the Chief of Staff of the Indian Army's Eastern Command in December 2026?",
+          "Where is the headquarters of the Indian Army's Eastern Command located?"
+        ],
+        "interviewQuestions": [
+          "What is the significance of the Eastern Command in India's overall strategic defence posture?"
+        ],
+        "ssbDiscussionTopics": [
+          "The role of senior military leadership rotations in maintaining operational readiness."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Who assumed charge as the Chief of Staff of the Indian Army's Eastern Command in December 2026?",
+          "options": [
+            "Lt Gen Upendra Dwivedi",
+            "Lt Gen AVS Rathee",
+            "Lt Gen Suresh Bhambhu",
+            "Lt Gen Subhasis Das"
+          ],
+          "correct": 1,
+          "explanation": "Lt Gen AVS Rathee took over as the Chief of Staff of the Indian Army's Eastern Command, succeeding Lt Gen Gambhir Singh."
+        },
+        {
+          "question": "Where is the headquarters of the Indian Army's Eastern Command located?",
+          "options": [
+            "Guwahati",
+            "Kolkata",
+            "Shillong",
+            "Patna"
+          ],
+          "correct": 1,
+          "explanation": "The Indian Army's Eastern Command is headquartered in Kolkata, West Bengal."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "december-2026-auto-1798340898657-2",
+      "topic": "Economy & Finance",
+      "subtopic": "RBI Bulletin & Macroeconomic Indicators",
+      "text": "The Reserve Bank of India (RBI) released its December 2026 Bulletin, highlighting that while the Indian economy remains resilient with Q2 real GDP growth at 7.9%, persistent inflation risks and global liquidity headwinds require continued vigilance.",
+      "publicationDate": "2026-12-24",
+      "originalSource": "RBI Bulletin / Business Standard",
+      "relatedOfficialDocuments": "RBI Monthly Bulletin December 2026",
+      "upscHighlights": [
+        "RBI December 2026 Bulletin underscores Indian economic resilience with Q2 GDP growth at 7.9%.",
+        "Highlights that inflation risks are turning more entrenched and broad-based.",
+        "Notes external global liquidity risks and rural headwinds affecting demand dynamics.",
+        "Reinforces the RBI's calibrated tightening monetary policy stance."
+      ],
+      "quickSummary": "The Reserve Bank of India (RBI) published its December 2026 Bulletin, pointing out that India's economic growth remains robust, evidenced by a Q2 real GDP expansion of 7.9%. However, the central bank cautioned that inflation pressures are hardening and becoming broad-based, necessitating cautious monetary management and calibrated policy tightening amid global uncertainties.",
+      "detailedAnalysis": "The RBI Bulletin provides a comprehensive assessment of macroeconomic conditions in India. Despite strong domestic manufacturing and construction activities propelling Q2 GDP to 7.9%, the central bank flagged persistent price pressures, commodity price volatility, and global financial tightening. The analysis underscores the delicate balancing act central banks must perform between sustaining high growth momentum and anchoring inflation expectations within the mandated tolerance band.",
+      "backgroundContext": "The RBI issues monthly bulletins containing articles, statistical tables, and policy reviews prepared by its Department of Economic and Policy Research, serving as an authoritative tracker of India's macroeconomic trajectory.",
+      "strategicImportance": "Macroeconomic stability is vital for national security and sustained geopolitical leverage. Managing inflation and maintaining high growth anchors India's status as a bright spot in the global economy.",
+      "staticGkConnection": "The Monetary Policy Committee (MPC) is a statutory body established under Section 45ZB of the Reserve Bank of India Act, 1934, tasked with fixing the benchmark repo rate to contain inflation while keeping growth objectives in mind.",
+      "stakeholders": [
+        "Reserve Bank of India",
+        "Ministry of Finance",
+        "Monetary Policy Committee",
+        "Scheduled Commercial Banks"
+      ],
+      "relatedTopics": [
+        "RBI Bulletin",
+        "GDP Growth Q2 FY27",
+        "Inflation Trends",
+        "Monetary Policy Stance"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Low",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What was India's real GDP growth rate highlighted in the RBI's December 2026 assessments?",
+          "What primary macroeconomic risk did the December 2026 RBI Bulletin flag?"
+        ],
+        "interviewQuestions": [
+          "How does the RBI balance the trade-off between controlling inflation and supporting high GDP growth?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's economic resilience versus global inflationary headwinds."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "According to the RBI Bulletin released in December 2026, what was India's real GDP growth rate recorded for Q2?",
+          "options": [
+            "6.5%",
+            "7.2%",
+            "7.9%",
+            "8.4%"
+          ],
+          "correct": 2,
+          "explanation": "The RBI Bulletin highlighted that India's Q2 real GDP growth surged to 7.9%, driven by strong domestic performance."
+        },
+        {
+          "question": "Which statutory body in India is responsible for determining the policy repo rate under the RBI Act, 1934?",
+          "options": [
+            "Securities and Exchange Board of India",
+            "Monetary Policy Committee",
+            "National Development Council",
+            "Finance Commission"
+          ],
+          "correct": 1,
+          "explanation": "The Monetary Policy Committee (MPC), established under Section 45ZB of the RBI Act, 1934, determines the policy repo rate."
+        }
+      ],
+      "topicColor": "#0891b2"
+    },
+    {
       "id": "december-2026-auto-1798304593776-1",
       "topic": "Science & Technology",
       "subtopic": "Space Missions & ISRO",
