@@ -29763,6 +29763,86 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1798352432974-1",
+      "topic": "Defence & Security",
+      "subtopic": "Strategic Roadmap & Defence Vision",
+      "text": "Raksha Mantri Rajnath Singh officially released the comprehensive 'Defence Forces Vision 2047' roadmap in late December 2026, outlining strategic milestones to transform the Indian Armed Forces into a fully modernized, technologically advanced, and self-reliant global military power by the centenary of India's independence.",
+      "publicationDate": "2026-12-26",
+      "originalSource": "PIB / Ministry of Defence",
+      "relatedOfficialDocuments": "Defence Forces Vision 2047",
+      "upscHighlights": [
+        "Outlines long-term modernization trajectories for the Army, Navy, and Air Force up to 2047.",
+        "Emphasizes jointness, theaterization, and cross-domain operational readiness.",
+        "Focuses on deep integration of indigenous defense manufacturing, AI, quantum tech, and unmanned systems.",
+        "Aligns with the broader national objective of achieving complete defense self-reliance (Atmanirbhar Bharat)."
+      ],
+      "quickSummary": "Raksha Mantri Rajnath Singh released the 'Defence Forces Vision 2047' roadmap on December 26, 2026. The framework lays down comprehensive strategic guidelines for modernizing India's military capabilities, accelerating indigenous production, and institutionalizing joint tri-service synergy in anticipation of future multi-domain warfare challenges leading up to 2047.",
+      "detailedAnalysis": "The 'Defence Forces Vision 2047' serves as the strategic blueprint for the Indian military's evolution over the next two decades. As India positions itself as a net security provider in the Indo-Pacific and beyond, the roadmap addresses critical capability gaps, promotes joint theater commands, and institutionalizes disruptive technologies like Artificial Intelligence (AI), autonomous drone swarms, and quantum communications. It integrates seamlessly with existing procurement reforms such as the Defence Production and Procurement Manual (DFPM 2026) to ensure bureaucratic agility and fiscal efficiency.",
+      "backgroundContext": "With rapid geopolitical realignments, technological disruption in warfare (exemplified by conflicts in Europe and West Asia), and India's push for domestic defense industrialization, the Ministry of Defence recognized the need for a synchronized long-term vision transcending routine five-year defense plans.",
+      "strategicImportance": "Positions India's military apparatus to effectively deter multi-front conventional and asymmetric threats while securing critical maritime trade chokepoints across the Indo-Pacific region.",
+      "staticGkConnection": "Integration of Supreme Commander powers (President of India), role of Chief of Defence Staff (CDS), and evolution of India's higher defense organization following the Shekatkar Committee recommendations.",
+      "stakeholders": [
+        "Ministry of Defence (MoD)",
+        "Chief of Defence Staff (CDS)",
+        "Indian Army",
+        "Indian Navy",
+        "Indian Air Force",
+        "DRDO"
+      ],
+      "relatedTopics": [
+        "Atmanirbhar Bharat in Defence",
+        "Theatre Commands",
+        "DFPM-2026",
+        "Indo-Pacific Security"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 92,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary objective of the 'Defence Forces Vision 2047' roadmap?",
+          "How does Vision 2047 align with India's defense industrialization goals?"
+        ],
+        "interviewQuestions": [
+          "How do you visualize the transformation of the Indian Armed Forces by 2047 in terms of technology and jointness?",
+          "What are the major technological domains India must master to secure its strategic autonomy?"
+        ],
+        "ssbDiscussionTopics": [
+          "Atmanirbhar Bharat in Defence: Challenges and Roadmap towards 2047",
+          "Technological Disruption and Future Wars: Preparing the Indian Soldier"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The 'Defence Forces Vision 2047' roadmap, released in December 2026, primarily aims to achieve which of the following?",
+          "options": [
+            "Complete privatization of India's ordnance factories",
+            "Transformation of the Indian Armed Forces into a future-ready, self-reliant global military power by 2047",
+            "Downsizing active military personnel to reduce the defense budget",
+            "Merging all three services into a single unified branch"
+          ],
+          "correct": 1,
+          "explanation": "The Defence Forces Vision 2047 roadmap outlines strategic milestones to transform the Indian Armed Forces into a modernized, tech-enabled, and self-reliant military force by India's centenary of independence in 2047."
+        },
+        {
+          "question": "Which ministry released the 'Defence Forces Vision 2047' document in December 2026?",
+          "options": [
+            "Ministry of External Affairs",
+            "Ministry of Home Affairs",
+            "Ministry of Defence",
+            "Ministry of Finance"
+          ],
+          "correct": 2,
+          "explanation": "The roadmap was released by Raksha Mantri Rajnath Singh under the aegis of the Ministry of Defence."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
       "id": "december-2026-auto-1798340898657-1",
       "topic": "Defence & Security",
       "subtopic": "Military Leadership & Appointments",
