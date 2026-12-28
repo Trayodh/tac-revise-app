@@ -29763,6 +29763,83 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1798442111883-1",
+      "topic": "Science & Technology",
+      "subtopic": "Space Exploration & ISRO",
+      "text": "The European Space Agency (ESA) and the Indian Space Research Organisation (ISRO) formalized a landmark framework agreement to expand bilateral cooperation on future space exploration, Earth observation missions, and scientific data sharing.",
+      "publicationDate": "2026-12-24",
+      "originalSource": "ESA / ISRO",
+      "relatedOfficialDocuments": "ESA-ISRO Space Cooperation Framework 2026",
+      "upscHighlights": [
+        "Formalizes collaboration between ISRO and ESA across planetary science and atmospheric monitoring.",
+        "Builds upon past successful data exchanges, including telemetry support for India's Chandrayaan and Mars Orbiter missions.",
+        "Aims to enhance joint capabilities in tracking space debris and earth observation analytics.",
+        "Aligns with India's rising stature as a reliable commercial and scientific space partner globally."
+      ],
+      "quickSummary": "The European Space Agency (ESA) and ISRO agreed on a future cooperation framework covering deep space exploration, Earth observation, and space debris tracking. This agreement cements bilateral scientific ties and expands technical interoperability between European and Indian space infrastructure.",
+      "detailedAnalysis": "The strategic partnership agreement between ESA and ISRO represents a deepening of technical ties between India and European space bodies. Historically, ESA stations have provided crucial ground-station support and tracking data for Indian deep-space missions like Chandrayaan-1, Chandrayaan-3, and Mangalyaan. The new framework formalizes joint initiatives in climate monitoring via advanced Earth observation satellites, tracking and mitigating orbital space debris, and potential payloads sharing on interplanetary missions.",
+      "backgroundContext": "ISRO has steadily broadened its international partnerships, moving from purely domestic technological development to cooperative ventures with space agencies like NASA, JAXA, and ESA.",
+      "strategicImportance": "Strengthens India's scientific diplomacy, ensures deep-space tracking redundancy through European ground networks, and fosters collaborative climate monitoring.",
+      "staticGkConnection": "The European Space Agency (ESA) is an intergovernmental organization of 22 member states, headquartered in Paris, France.",
+      "stakeholders": [
+        "ISRO",
+        "European Space Agency (ESA)",
+        "Department of Space, Government of India"
+      ],
+      "relatedTopics": [
+        "Gaganyaan Mission",
+        "Chandrayaan Programme",
+        "Space Debris Management",
+        "International Space Cooperation"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which major international agency signed a space cooperation agreement with ISRO in December 2026?",
+          "What are the primary focus areas of the ESA-ISRO space cooperation framework?"
+        ],
+        "interviewQuestions": [
+          "How do international collaborations like ESA-ISRO benefit India's deep-space missions?",
+          "What role do global ground station networks play during interplanetary space missions?"
+        ],
+        "ssbDiscussionTopics": [
+          "Space Diplomacy: India's emergence as a soft power through low-cost, high-reliability space missions.",
+          "The growing threat of orbital debris and the need for international regulatory frameworks."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The European Space Agency (ESA), which recently agreed on a cooperation framework with ISRO, is headquartered in which city?",
+          "options": [
+            "Geneva, Switzerland",
+            "Brussels, Belgium",
+            "Paris, France",
+            "Vienna, Austria"
+          ],
+          "correct": 2,
+          "explanation": "The European Space Agency (ESA) is headquartered in Paris, France."
+        },
+        {
+          "question": "Consider the following statements regarding ISRO's international partnerships: \n1. ESA ground stations have historically provided tracking support for Indian lunar and Mars missions.\n2. The recent ESA-ISRO pact includes cooperation in Earth observation and space debris management. \nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. ESA tracking stations have supported Indian deep-space missions, and the new framework covers Earth observation and debris tracking."
+        }
+      ],
+      "topicColor": "#d97706"
+    },
+    {
       "id": "december-2026-auto-1798352432974-1",
       "topic": "Defence & Security",
       "subtopic": "Strategic Roadmap & Defence Vision",
