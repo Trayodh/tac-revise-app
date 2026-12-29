@@ -29763,6 +29763,157 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1798571943760-1",
+      "topic": "Defence & Security",
+      "subtopic": "Joint Military Operations & Tri-Service Synergy",
+      "text": "Navy Chief Admiral Krishna Swaminathan visited the Konark Corps headquarters, calling for enhanced operational jointness and cross-domain synergy among the Indian Army, Navy, and Air Force.",
+      "publicationDate": "2026-12-29",
+      "originalSource": "SSBCrack / PIB",
+      "relatedOfficialDocuments": "Tri-Service Integration Directives 2026",
+      "upscHighlights": [
+        "Admiral Krishna Swaminathan emphasized tri-service integration during his visit to the Konark Corps.",
+        "Highlighted the imperative of joint doctrines for modern multi-domain battlefields.",
+        "Focused on theatre command preparations and integrated logistics across services.",
+        "Strengthens India's evolving military posture toward unified theaterisation."
+      ],
+      "quickSummary": "Chief of the Naval Staff Admiral Krishna Swaminathan visited the Indian Army's Konark Corps in late December 2026, underlining the critical need for deeper operational jointness and synergy among the Army, Navy, and Air Force as India advances toward integrated theater commands.",
+      "detailedAnalysis": "The push for jointmanship and integrated theater commands is the cornerstone of India's ongoing military modernization. Admiral Swaminathan's interaction with the Konark Corps highlights how maritime and land components must operate seamlessly with air power in modern warfare. This visit underscores the Ministry of Defence's strategic push to break traditional inter-service silos, ensuring that future conflicts are fought with unified intelligence, surveillance, and target acquisition (ISTA) grids and synchronized logistics.",
+      "backgroundContext": "Following the formalization of the Defence Forces Vision 2047 and the establishment of dedicated tri-service command structures, senior military leadership has systematically emphasized cross-service coordination.",
+      "strategicImportance": "Crucial for restructuring India's military architecture into unified theatre commands, reducing redundancy, and optimizing resource allocation for multi-domain operations.",
+      "staticGkConnection": "The Chief of the Naval Staff (CNS), Chief of the Army Staff (COAS), and Chief of the Air Staff (CAS) coordinate under the apex guidance of the Chief of Defence Staff (CDS) and the Department of Military Affairs (DMA).",
+      "stakeholders": [
+        "Indian Navy",
+        "Indian Army",
+        "Konark Corps",
+        "Ministry of Defence"
+      ],
+      "relatedTopics": [
+        "Theaterisation",
+        "Tri-Service Synergy",
+        "Konark Corps",
+        "Admiral Krishna Swaminathan"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the significance of the recent visit by the Navy Chief to the Konark Corps?",
+          "How does tri-service synergy enhance India's national security framework?"
+        ],
+        "interviewQuestions": [
+          "Why has India's military leadership prioritized joint theater commands over traditional single-service commands?"
+        ],
+        "ssbDiscussionTopics": [
+          "Integration of Armed Forces: Challenges and Roadmap to Theaterisation in India."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which naval chief recently visited the Indian Army's Konark Corps to advocate for greater inter-service jointness?",
+          "options": [
+            "Admiral R. Hari Kumar",
+            "Admiral Krishna Swaminathan",
+            "Admiral Sunil Lanba",
+            "Admiral Karambir Singh"
+          ],
+          "correct": 1,
+          "explanation": "Admiral Krishna Swaminathan visited the Konark Corps in late December 2026 to emphasize joint warfighting and operational synergy among the Army, Navy, and Air Force."
+        },
+        {
+          "question": "The concept of 'Theaterisation' in the Indian Armed Forces primarily aims at:",
+          "options": [
+            "Increasing the budget of individual service headquarters",
+            "Integrating the resources of Army, Navy, and Air Force under a single unified commander for specific geographical zones",
+            "Outsourcing non-combat logistics to private defence contractors",
+            "Abolishing the post of Chief of Defence Staff"
+          ],
+          "correct": 1,
+          "explanation": "Theaterisation involves integrating the operational assets of all three services under one operational commander to ensure seamless joint operations."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "december-2026-auto-1798571943760-2",
+      "topic": "Science & Technology",
+      "subtopic": "Space Exploration & Satellite Missions",
+      "text": "ISRO has officially approved two foundational SpaDeX (Space Docking Experiment) missions to validate critical technologies required for Chandrayaan-4 and the upcoming Indian Space Station.",
+      "publicationDate": "2026-12-29",
+      "originalSource": "ISRO / PIB",
+      "relatedOfficialDocuments": "ISRO Space Programme Roadmap 2026",
+      "upscHighlights": [
+        "ISRO approved two SpaDeX missions to test autonomous space docking capabilities.",
+        "Crucial technological stepping stone for the ambitious Chandrayaan-4 sample return mission.",
+        "Vital for future modular assembly of the Indian Space Station in low Earth orbit.",
+        "Demonstrates India's growing mastery over complex orbital rendezvous and docking mechanics."
+      ],
+      "quickSummary": "In late December 2026, ISRO greenlit two SpaDeX (Space Docking Experiment) missions aimed at mastering autonomous rendezvous, docking, and formation flying in space. This capability is an indispensable precursor for executing the complex Chandrayaan-4 lunar sample return mission and for assembling modular components of India's planned indigenous space station.",
+      "detailedAnalysis": "Space docking is one of the most technologically demanding capabilities in aerospace engineering, currently mastered by only a handful of space-faring nations. The SpaDeX missions will involve launching two separate spacecraft that will autonomously locate, approach, and dock with each other in orbit. For India, this technology is non-negotiable: Chandrayaan-4 requires robotic transfer and docking of lunar ascent modules in lunar orbit, while the proposed Bharatiya Space Station requires modular orbital assembly. This milestone marks ISRO's transition from orbital observation and landing to advanced orbital engineering.",
+      "backgroundContext": "ISRO's long-term roadmap envisions establishing an Indian space station by the 2030s and executing robotic sample return lunar missions following Chandrayaan-3's historic success.",
+      "strategicImportance": "Elevates India into an elite club of space powers capable of autonomous orbital docking, securing technological self-reliance for deep-space exploration and orbital infrastructure.",
+      "staticGkConnection": "Rendezvous and docking were first successfully demonstrated during the US Gemini and Soviet Soyuz programs in the 1960s.",
+      "stakeholders": [
+        "ISRO",
+        "Department of Space",
+        "Indian Space Industry"
+      ],
+      "relatedTopics": [
+        "SpaDeX",
+        "Chandrayaan-4",
+        "Indian Space Station",
+        "Orbital Docking"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 92,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary objective of ISRO's SpaDeX missions?",
+          "Why is space docking technology critical for the Chandrayaan-4 mission?"
+        ],
+        "interviewQuestions": [
+          "How do autonomous rendezvous and docking capabilities change India's standing in advanced space exploration?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's Space Ambitions: From Lunar Landings to Building an Indigenous Space Station."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "What does 'SpaDeX' stand for in the context of ISRO's recent mission approvals?",
+          "options": [
+            "Space Deep Exploration",
+            "Space Docking Experiment",
+            "Specialized Payload Design Extension",
+            "Supersonic Parachute Deployment Exercise"
+          ],
+          "correct": 1,
+          "explanation": "SpaDeX stands for Space Docking Experiment, designed by ISRO to test autonomous orbital rendezvous and docking."
+        },
+        {
+          "question": "Which future Indian space endeavours will directly benefit from successful SpaDeX missions?",
+          "options": [
+            "Gaganyaan human spaceflight only",
+            "Chandrayaan-4 lunar sample return and the Indian Space Station",
+            "Mangalyaan-2 interplanetary orbiter only",
+            "NavIC satellite constellation expansion"
+          ],
+          "correct": 1,
+          "explanation": "SpaDeX technology is essential for Chandrayaan-4 (which requires docking of lunar modules) and for assembling modular segments of the Indian Space Station."
+        }
+      ],
+      "topicColor": "#d97706"
+    },
+    {
       "id": "december-2026-auto-1798442111883-1",
       "topic": "Science & Technology",
       "subtopic": "Space Exploration & ISRO",
