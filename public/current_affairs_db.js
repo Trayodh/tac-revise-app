@@ -29763,6 +29763,83 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1798614178409-1",
+      "topic": "Science & Technology",
+      "subtopic": "Space Technology & Launch Vehicles",
+      "text": "ISRO finalized the test vehicle design, launch, and landing site specifications for its ambitious Reusable Launch Vehicle (RLV) program, aiming to significantly slash orbital launch costs.",
+      "publicationDate": "2026-12-30",
+      "originalSource": "ISRO / PIB",
+      "relatedOfficialDocuments": "Department of Space Annual Review 2026",
+      "upscHighlights": [
+        "ISRO finalized the blueprint and geographical landing facilities for India's Reusable Launch Vehicle (RLV) test flights.",
+        "Designed to drastically reduce payload deployment costs by recovering and reusing the primary booster stages.",
+        "Complements India's growing commercial space ambitions alongside upcoming Gaganyaan uncrewed and crewed test sequences.",
+        "Positions India among elite space-faring nations capable of routine vertical takeoff and horizontal/vertical landing (VTOL/RLV)."
+      ],
+      "quickSummary": "In late December 2026, ISRO finalized the comprehensive test vehicle design, launch profiles, and landing site infrastructure for its Reusable Launch Vehicle (RLV) initiative. This milestone marks a critical step forward in India's quest for cost-effective, sustainable orbital access, reinforcing its technological sovereignty in aerospace engineering.",
+      "detailedAnalysis": "The finalization of the RLV test vehicle configuration and dedicated landing infrastructure represents a pivotal evolution in India's space program. Traditional expendable launch systems incur massive recurring manufacturing costs. By perfecting reusable rocket stages—akin to technologies pursued globally by private entities—ISRO aims to secure a commanding edge in the multi-billion-dollar global commercial satellite launch market. This development aligns closely with the burgeoning Indian private space ecosystem comprising over 450 startups, ensuring end-to-end indigenous technological capability from sub-orbital demonstrators to full-scale orbital reusable boosters.",
+      "backgroundContext": "ISRO's RLV-TD (Technology Demonstrator) previously validated atmospheric re-entry, autonomous navigation, and landing capabilities. The current phase scales these proofs-of-concept into operational, reusable orbital transport stages.",
+      "strategicImportance": "Mastering reusable rocket technology is indispensable for maintaining India's competitive advantage in strategic payload delivery, deep-space exploration logistics, and commercial launch services.",
+      "staticGkConnection": "Satish Dhawan Space Centre (SDSC), Sriharikota, Andhra Pradesh; ISRO Chairman: Dr. S. Somanath.",
+      "stakeholders": [
+        "ISRO",
+        "Department of Space",
+        "Indian Private Space Industry"
+      ],
+      "relatedTopics": [
+        "Reusable Launch Vehicle (RLV)",
+        "Gaganyaan Mission",
+        "NavIC",
+        "Indian Space Economy"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the primary objective of ISRO's Reusable Launch Vehicle (RLV) program?",
+          "Name the premier space agency responsible for developing India's reusable rocket architectures."
+        ],
+        "interviewQuestions": [
+          "How does reusable rocket technology alter the economics of commercial space missions for India?",
+          "What are the major engineering challenges associated with autonomous atmospheric re-entry and landing?"
+        ],
+        "ssbDiscussionTopics": [
+          "Commercialization of Space: Balancing ISRO's national mandates with private sector growth.",
+          "India's leadership in cost-effective space exploration."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "What is the primary strategic objective of ISRO's Reusable Launch Vehicle (RLV) program?",
+          "options": [
+            "To entirely replace ballistic missile arsenals",
+            "To significantly reduce orbital launch costs through booster recovery and reuse",
+            "To establish a permanent manned base on Mars",
+            "To conduct deep-sea mineral exploration using rocket telemetry"
+          ],
+          "correct": 1,
+          "explanation": "The primary objective of the RLV program is to drastically lower payload deployment costs by enabling the recovery and reuse of expensive rocket stages."
+        },
+        {
+          "question": "Which organization spearheads India's civilian space exploration and launch vehicle development?",
+          "options": [
+            "DRDO",
+            "HAL",
+            "ISRO",
+            "DAE"
+          ],
+          "correct": 2,
+          "explanation": "ISRO (Indian Space Research Organisation), operating under the Department of Space, is responsible for India's space program."
+        }
+      ],
+      "topicColor": "#d97706"
+    },
+    {
       "id": "dec-2026-028",
       "topic": "Parliament Winter Session Conclusion & Legislative Outcomes",
       "publicationDate": "2026-12-30",
