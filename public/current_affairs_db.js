@@ -29763,6 +29763,160 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1798603021482-1",
+      "topic": "Economy & Finance",
+      "subtopic": "Banking & Cybersecurity",
+      "text": "The Ministry of Finance instructed Public Sector Banks (PSBs) to comprehensively review and upgrade their cyber defences and crisis recovery frameworks to safeguard digital financial infrastructure.",
+      "publicationDate": "2026-12-27",
+      "originalSource": "Ministry of Finance / Elets BFSI",
+      "relatedOfficialDocuments": "FinMin Cyber Resilience Guidelines 2026",
+      "upscHighlights": [
+        "Ministry of Finance directs Public Sector Banks (PSBs) to conduct rigorous cyber audit and vulnerability assessment.",
+        "Focus on strengthening digital payment networks and hardening cloud and core banking solutions against ransomware.",
+        "Emphasizes business continuity plans and rapid incident response mechanisms across financial institutions.",
+        "Crucial step given the exponential surge in digital transactions and sophisticated cross-border cyber threats."
+      ],
+      "quickSummary": "In response to escalating digital security threats, the Ministry of Finance has directed Public Sector Banks to reinforce their cyber defences, enterprise resilience, and incident recovery plans. The directive underscores the government's focus on securing India's rapidly growing digital banking architecture and protecting consumer financial data from state-sponsored and criminal cyber attacks.",
+      "detailedAnalysis": "As India transitions rapidly toward a cashless, digitized economy anchored by UPI and open banking APIs, the threat surface for cyber warfare and financial cybercrime has grown exponentially. The Finance Ministry's latest directive mandates that all PSBs audit their legacy systems, third-party vendor integrations, and endpoint securities. Banks are required to implement zero-trust architecture, robust encryption standards, and isolated backup frameworks (air-gapped recovery systems) to guarantee uninterrupted banking operations even during coordinated cyber assaults.",
+      "backgroundContext": "With cyber espionage and ransomware attacks targeting critical financial infrastructure globally, Indian regulators including the RBI, CERT-In, and the Department of Financial Services have steadily tightened compliance mandates for banking institutions.",
+      "strategicImportance": "Financial security is an integral component of national security. Protecting critical banking infrastructure from disruptive cyber operations ensures economic stability and maintains public trust in sovereign financial systems.",
+      "staticGkConnection": "CERT-In (Indian Computer Emergency Response Team) operates under the Ministry of Electronics and Information Technology (MeitY) as the nodal agency for handling cybersecurity threats.",
+      "stakeholders": [
+        "Ministry of Finance",
+        "Reserve Bank of India (RBI)",
+        "Indian Banks' Association (IBA)",
+        "Public Sector Banks"
+      ],
+      "relatedTopics": [
+        "Cybersecurity",
+        "Digital Banking",
+        "Zero-Trust Architecture",
+        "CERT-In"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What prompted the Ministry of Finance to issue new cyber defence guidelines for Public Sector Banks?",
+          "Why is cybersecurity considered a critical pillar of national economic security?"
+        ],
+        "interviewQuestions": [
+          "How can India balance the rapid expansion of digital financial inclusion with robust cyber resilience?",
+          "What are the major cyber threats facing the Indian banking sector today?"
+        ],
+        "ssbDiscussionTopics": [
+          "Digital India vs. Cyber Vulnerability: Securing the Nation's Financial Backbone."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which ministry recently directed Public Sector Banks (PSBs) to review and upgrade their cyber defences and recovery plans?",
+          "options": [
+            "Ministry of Home Affairs",
+            "Ministry of Finance",
+            "Ministry of Electronics and Information Technology",
+            "Ministry of Corporate Affairs"
+          ],
+          "correct": 1,
+          "explanation": "The Ministry of Finance directed Public Sector Banks to comprehensively review their cyber defences and recovery plans to protect critical financial infrastructure."
+        },
+        {
+          "question": "Which nodal agency is responsible for dealing with cybersecurity incidents and emergency threats in India's digital domain?",
+          "options": [
+            "TRAI",
+            "SEBI",
+            "CERT-In",
+            "NITI Aayog"
+          ],
+          "correct": 2,
+          "explanation": "CERT-In (Indian Computer Emergency Response Team), operating under MeitY, is the national nodal agency for responding to cybersecurity incidents."
+        }
+      ],
+      "topicColor": "#0891b2"
+    },
+    {
+      "id": "december-2026-auto-1798603021482-2",
+      "topic": "Environment & Ecology",
+      "subtopic": "Climate Change & Economic Impact",
+      "text": "A comprehensive government-backed economic impact assessment report highlighted that climate change could cost the Indian economy an estimated ₹72 trillion by 2030, underscoring the urgent need for robust adaptation frameworks.",
+      "publicationDate": "2026-12-29",
+      "originalSource": "Government Climate Policy Report / Sanskriti IAS",
+      "relatedOfficialDocuments": "National Climate Adaptation and Economic Risk Report 2026",
+      "upscHighlights": [
+        "Estimates potential climate change economic damages to reach ₹72 trillion by 2030 in India.",
+        "Identifies agriculture, infrastructure, coastal zones, and labor productivity as primary vulnerable sectors.",
+        "Stresses the integration of climate risk mitigation into fiscal planning and capital allocation.",
+        "Reinforces India's commitment to proactive climate adaptation alongside ambitious Net Zero 2070 targets."
+      ],
+      "quickSummary": "A major government report released in late December 2026 warned that escalating climate change impacts could inflict economic losses amounting to ₹72 trillion on India by 2030. The study highlights severe risks to agricultural yields, coastal infrastructure, public health, and labor productivity, calling for immediate capital investments in climate-resilient infrastructure and adaptive governance.",
+      "detailedAnalysis": "The financial cost of climate change is shifting from a long-term environmental concern to an immediate macroeconomic threat. Rising temperatures, erratic monsoons, glacial melt, and extreme weather events directly impair agricultural productivity, damage urban transport networks, and reduce outdoor labor efficiency. The report emphasizes that proactive investments in climate resilience—such as flood-resistant urban drainage, drought-resilient crop varieties, and robust early warning systems—will yield significantly higher economic returns than post-disaster relief expenditures.",
+      "backgroundContext": "India has experienced an increasing frequency of extreme weather anomalies in recent years, including unseasonal floods, severe heatwaves, and intensified cyclones, prompting a shift toward comprehensive climate risk modeling.",
+      "strategicImportance": "Quantifying climate economic risk is vital for national security, food security, and fiscal stability, ensuring that India's growth trajectory remains resilient against ecological shocks.",
+      "staticGkConnection": "India's updated Nationally Determined Contributions (NDCs) under the Paris Agreement target a reduction in the emissions intensity of GDP by 45% by 2030 from 2005 levels.",
+      "stakeholders": [
+        "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+        "NITI Aayog",
+        "Reserve Bank of India",
+        "State Disaster Management Authorities"
+      ],
+      "relatedTopics": [
+        "Climate Adaptation",
+        "Macroeconomic Impact",
+        "Net Zero 2070",
+        "Sustainable Development"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What estimated economic cost does the recent government report project for climate change impacts in India by 2030?",
+          "Which key economic sectors are identified as most vulnerable to climate risks in India?"
+        ],
+        "interviewQuestions": [
+          "How can India reconcile its rapid economic growth aspirations with the mounting economic costs of climate change?",
+          "What is the difference between climate mitigation and climate adaptation in public policy?"
+        ],
+        "ssbDiscussionTopics": [
+          "Climate Resilient Infrastructure: The Key to India's Sustainable Future."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "According to recent government economic reports, what is the projected economic cost of climate change to India by 2030?",
+          "options": [
+            "₹25 trillion",
+            "₹50 trillion",
+            "₹72 trillion",
+            "₹100 trillion"
+          ],
+          "correct": 2,
+          "explanation": "Recent government assessments estimate that climate change could cost the Indian economy ₹72 trillion by 2030."
+        },
+        {
+          "question": "Which of the following refers to actions taken to adjust to actual or expected climate change impacts rather than tackling root causes?",
+          "options": [
+            "Climate Mitigation",
+            "Climate Adaptation",
+            "Carbon Sequestration",
+            "Decarbonization"
+          ],
+          "correct": 1,
+          "explanation": "Climate adaptation involves adjusting to actual or expected future climate impacts to minimize harm, whereas mitigation focuses on reducing greenhouse gas emissions."
+        }
+      ],
+      "topicColor": "#059669"
+    },
+    {
       "id": "december-2026-auto-1798571943760-1",
       "topic": "Defence & Security",
       "subtopic": "Joint Military Operations & Tri-Service Synergy",
