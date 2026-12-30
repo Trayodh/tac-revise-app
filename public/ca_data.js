@@ -3,7 +3,7 @@
 // =============================================================================
 window.CA_META = {
   "examCycle": "CDS 1/NDA 1 2027 & AFCAT 1 2027",
-  "lastRefreshed": "December 25, 2026",
+  "lastRefreshed": "December 30, 2026",
   "coverageFrom": "August 2026",
   "coverageTo": "April 2027",
   "cycleNote": "CDS/NDA Cycle: Sep 2026 — Apr 2027 | AFCAT Cycle: Aug 2026 — Jan 2027"
@@ -104,12 +104,20 @@ window.CA_VISITS_DATA = [
 
 window.CA_AWARDS_DATA = [
   {
+    "awardName": "Pradhan Mantri Rashtriya Bal Puraskar 2026 (Veer Baal Diwas)",
+    "categoryOfWork": "Bravery, Innovation, Social Service, Sports & Culture (Children)",
+    "workName": "Conferred on Dec 26, 2026 alongside Veer Baal Diwas celebrations at Bharat Mandapam honouring the Chhote Sahibzadas",
+    "recipient": "National Child Awardees (2026 Cohort)",
+    "recipientCountry": "India",
+    "givingCountry": "Ministry of Women & Child Development / President of India (Dec 26, 2026)"
+  },
+  {
     "awardName": "7th National Water Awards (2025) — Best State Winners",
     "categoryOfWork": "Water Resource Management, Jal Jeevan Mission & Jal Sanchay",
     "workName": "Announced Dec 14, 2026 (69 total winners): 1st in Water Resource Management (Uttar Pradesh), Jal Jeevan Mission (Tamil Nadu), Jal Sanchay Jan Bhagidari (Andhra Pradesh)",
     "recipient": "Uttar Pradesh, Tamil Nadu & Andhra Pradesh",
     "recipientCountry": "India",
-    "givingCountry": "Ministry of Jal Shakti (President's Ceremony Dec 28, 2026)"
+    "givingCountry": "Ministry of Jal Shakti — Conferred by President Droupadi Murmu (Dec 28, 2026)"
   },
   {
     "awardName": "National Energy Conservation Awards (NECA) 2026",
@@ -802,10 +810,29 @@ window.CA_DATES_DATA = [
     "name": "Good Governance Day (Sushasan Diwas)",
     "theme": "Prashasan Gaon Ki Ore (Good Governance Week Dec 18–25)",
     "significance": "Honours former PM Bharat Ratna Atal Bihari Vajpayee with citizen-centric digital & rural governance campaigns."
+  },
+  {
+    "date": "Dec 26",
+    "name": "Veer Baal Diwas",
+    "theme": "Homage to Chhote Sahibzadas & PM Rashtriya Bal Puraskar",
+    "significance": "Honours Sahibzada Zorawar Singh Ji & Sahibzada Fateh Singh Ji (sons of Guru Gobind Singh Ji); national event at Bharat Mandapam, New Delhi."
+  },
+  {
+    "date": "Dec 27",
+    "name": "International Day of Epidemic Preparedness",
+    "theme": "WHO & UN Global Health Resilience",
+    "significance": "Observed by the UN/WHO (est. 2020) to strengthen pandemic early-warning, One Health coordination, and vaccine research."
   }
 ];
 
 window.CA_SPORTS_DATA = [
+  {
+    "event": "2026 FIDE World Rapid Chess Championship",
+    "winner": "Open Gold: GM Pranav V (India, undefeated 10/13, 2nd Indian after V. Anand 2017; Magnus Carlsen Silver, Alexey Sarana Bronze); Women's Gold: GM Lei Tingjie (China, 9/11)",
+    "country": "India (Open) / China (Women's)",
+    "placeHeld": "Istanbul, Türkiye (WOW Convention Center)",
+    "period": "December 26–28, 2026 (Blitz: Dec 29–30)"
+  },
   {
     "event": "8th Khelo India Youth Games (KIYG) 2026 (Final Medal Tally)",
     "winner": "Maharashtra Champion (4th consecutive / 6th overall) with 143 medals (58G, 35S, 50B); Haryana 2nd (49G, 25S, 31B); Rajasthan 3rd (22G, 18S, 17B)",

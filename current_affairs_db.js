@@ -29763,1091 +29763,212 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
-      "id": "december-2026-auto-1798603021482-1",
-      "topic": "Economy & Finance",
-      "subtopic": "Banking & Cybersecurity",
-      "text": "The Ministry of Finance instructed Public Sector Banks (PSBs) to comprehensively review and upgrade their cyber defences and crisis recovery frameworks to safeguard digital financial infrastructure.",
-      "publicationDate": "2026-12-27",
-      "originalSource": "Ministry of Finance / Elets BFSI",
-      "relatedOfficialDocuments": "FinMin Cyber Resilience Guidelines 2026",
+      "id": "dec-2026-028",
+      "topic": "Parliament Winter Session Conclusion & Legislative Outcomes",
+      "publicationDate": "2026-12-30",
+      "originalSource": "PIB / PRS Legislative Research / Parliament",
+      "relatedOfficialDocuments": "Parliament Winter Session Conclusion (Dec 21–30, 2026): Railways, Anti-Doping, GI Goods, 3 GST Bills & Tobacco Board Amendment",
+      "text": "Parliament's compact **10-day Winter Session (Dec 21–30, 2026 — 7 sittings)** concluded on **December 30, 2026**, having enacted/advanced key reforms including the **Railways (Amendment) Bill, 2026**, **National Anti-Doping (Amendment) Bill, 2026** (criminal penalties against PED traffickers & WADA 2027 alignment), **Geographical Indications of Goods (Amendment) Bill, 2026**, **three GST Amendment Bills**, and Supplementary Demands (₹1.10L Cr fertilizer allocation).",
+      "details": {
+        "winner": "Parliament of India (Winter Session Dec 21–30, 2026)",
+        "award": "Railways, Anti-Doping, GI Protection & GST Amendment Legislation",
+        "nationality": "India",
+        "summary": "Session spanned 7 sittings over 10 days; Govt categorically ruled out privatization of Indian Railways during debate on Railways (Amendment) Bill, 2026; Rajya Sabha passed the GI Goods Amendment Bill."
+      },
       "upscHighlights": [
-        "Ministry of Finance directs Public Sector Banks (PSBs) to conduct rigorous cyber audit and vulnerability assessment.",
-        "Focus on strengthening digital payment networks and hardening cloud and core banking solutions against ransomware.",
-        "Emphasizes business continuity plans and rapid incident response mechanisms across financial institutions.",
-        "Crucial step given the exponential surge in digital transactions and sophisticated cross-border cyber threats."
+        "Railways (Amendment) Bill, 2026: Passed by Parliament amending the Railways Act, 1989 to modernize railway governance while explicitly ruling out privatization of Indian Railways.",
+        "National Anti-Doping (Amendment) Bill, 2026: Passed introducing stringent criminal penalties against traffickers and suppliers of performance-enhancing drugs (PEDs) and aligning India with the 2027 World Anti-Doping Code.",
+        "Trade, GI & Fiscal Legislation: Rajya Sabha passed the **Geographical Indications of Goods (Registration & Protection) Amendment Bill, 2026**; Lok Sabha cleared **CGST, IGST & UTGST (Amendment) Bills, 2026**, Supplementary Demands (incl. ₹1.10L Cr fertilizer subsidy), and took up the **Tobacco Board (Amendment) Bill, 2026**."
       ],
-      "quickSummary": "In response to escalating digital security threats, the Ministry of Finance has directed Public Sector Banks to reinforce their cyber defences, enterprise resilience, and incident recovery plans. The directive underscores the government's focus on securing India's rapidly growing digital banking architecture and protecting consumer financial data from state-sponsored and criminal cyber attacks.",
-      "detailedAnalysis": "As India transitions rapidly toward a cashless, digitized economy anchored by UPI and open banking APIs, the threat surface for cyber warfare and financial cybercrime has grown exponentially. The Finance Ministry's latest directive mandates that all PSBs audit their legacy systems, third-party vendor integrations, and endpoint securities. Banks are required to implement zero-trust architecture, robust encryption standards, and isolated backup frameworks (air-gapped recovery systems) to guarantee uninterrupted banking operations even during coordinated cyber assaults.",
-      "backgroundContext": "With cyber espionage and ransomware attacks targeting critical financial infrastructure globally, Indian regulators including the RBI, CERT-In, and the Department of Financial Services have steadily tightened compliance mandates for banking institutions.",
-      "strategicImportance": "Financial security is an integral component of national security. Protecting critical banking infrastructure from disruptive cyber operations ensures economic stability and maintains public trust in sovereign financial systems.",
-      "staticGkConnection": "CERT-In (Indian Computer Emergency Response Team) operates under the Ministry of Electronics and Information Technology (MeitY) as the nodal agency for handling cybersecurity threats.",
+      "institutionalContext": "Geographical Indications of Goods (Registration & Protection) Act, 1999 (in force 2003) protects region-specific handicrafts, agri-products & manufactures under WTO TRIPS Article 22.",
+      "strategicImportance": "High-yield Polity & Governance Legislation question for UPSC, CDS & CAPF.",
+      "quickSummary": "Parliament's <mark class=\"exam-target\">Winter Session (Dec 21–30, 2026)</mark> passed the <mark class=\"exam-target\">Railways (Amendment) Bill</mark>, <mark class=\"exam-target\">National Anti-Doping (Amendment) Bill</mark>, <mark class=\"exam-target\">GI of Goods (Amendment) Bill</mark>, and <mark class=\"exam-target\">3 GST Amendment Bills</mark>.",
+      "detailedAnalysis": "Note **Article 85** constitutional rules tested around brief sessions like Dec 21–30: the maximum permissible gap between two sessions of Parliament is **6 months**, and **Prorogation** ends a session (done by the President on Cabinet advice) vs **Adjournment Sine Die** (done by the Presiding Officer).",
+      "backgroundContext": "Session also featured debates on Rabi crop El Niño risks and Ministry of Finance directives on PSB cyber-resilience.",
       "stakeholders": [
-        "Ministry of Finance",
-        "Reserve Bank of India (RBI)",
-        "Indian Banks' Association (IBA)",
-        "Public Sector Banks"
+        "Lok Sabha & Rajya Sabha",
+        "Ministry of Railways & Ministry of Commerce",
+        "Ministry of Youth Affairs & Sports (NADA)"
       ],
       "relatedTopics": [
-        "Cybersecurity",
-        "Digital Banking",
-        "Zero-Trust Architecture",
-        "CERT-In"
+        "Railways (Amendment) Bill 2026 & Anti-Doping Amendment",
+        "GI of Goods Act 1999 Amendment",
+        "Article 85 (Prorogation vs Adjournment Sine Die)"
       ],
       "examRelevanceMatrix": {
         "NDA": "Medium",
         "CDS": "High",
-        "AFCAT": "High",
-        "CAPF": "High"
+        "AFCAT": "Medium",
+        "CAPF": "High",
+        "UPSC": "High"
       },
-      "examImportanceScore": 82,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What prompted the Ministry of Finance to issue new cyber defence guidelines for Public Sector Banks?",
-          "Why is cybersecurity considered a critical pillar of national economic security?"
+      "mcq": {
+        "question": "Which set of bills formed key legislative business during Parliament's compact Winter Session (December 21–30, 2026)?\n1. Railways (Amendment) Bill, 2026 (amending the Railways Act, 1989)\n2. National Anti-Doping (Amendment) Bill, 2026 (penalties on PED traffickers & WADA 2027 alignment)\n3. Geographical Indications of Goods (Registration & Protection) Amendment Bill, 2026 & three GST Amendment Bills\nSelect the correct answer:",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
         ],
-        "interviewQuestions": [
-          "How can India balance the rapid expansion of digital financial inclusion with robust cyber resilience?",
-          "What are the major cyber threats facing the Indian banking sector today?"
-        ],
-        "ssbDiscussionTopics": [
-          "Digital India vs. Cyber Vulnerability: Securing the Nation's Financial Backbone."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Which ministry recently directed Public Sector Banks (PSBs) to review and upgrade their cyber defences and recovery plans?",
-          "options": [
-            "Ministry of Home Affairs",
-            "Ministry of Finance",
-            "Ministry of Electronics and Information Technology",
-            "Ministry of Corporate Affairs"
-          ],
-          "correct": 1,
-          "explanation": "The Ministry of Finance directed Public Sector Banks to comprehensively review their cyber defences and recovery plans to protect critical financial infrastructure."
-        },
-        {
-          "question": "Which nodal agency is responsible for dealing with cybersecurity incidents and emergency threats in India's digital domain?",
-          "options": [
-            "TRAI",
-            "SEBI",
-            "CERT-In",
-            "NITI Aayog"
-          ],
-          "correct": 2,
-          "explanation": "CERT-In (Indian Computer Emergency Response Team), operating under MeitY, is the national nodal agency for responding to cybersecurity incidents."
-        }
-      ],
-      "topicColor": "#0891b2"
+        "correct": 3,
+        "explanation": "All three groups were central to the Dec 21–30, 2026 Winter Session of Parliament alongside the Tobacco Board (Amendment) Bill and Supplementary Demands for Grants."
+      }
     },
     {
-      "id": "december-2026-auto-1798603021482-2",
-      "topic": "Environment & Ecology",
-      "subtopic": "Climate Change & Economic Impact",
-      "text": "A comprehensive government-backed economic impact assessment report highlighted that climate change could cost the Indian economy an estimated ₹72 trillion by 2030, underscoring the urgent need for robust adaptation frameworks.",
+      "id": "dec-2026-027",
+      "topic": "7th National Water Awards, Veer Baal Diwas & PMRC 2026",
+      "publicationDate": "2026-12-28",
+      "originalSource": "PIB / President's Secretariat / MoE",
+      "relatedOfficialDocuments": "7th National Water Awards Ceremony (Dec 28), Veer Baal Diwas & Bal Puraskar (Dec 26) & PM Research Chair (PMRC) Scheme 2026",
+      "text": "On **December 28, 2026**, President **Droupadi Murmu** conferred the **7th National Water Awards** (69 winners; **Uttar Pradesh** 1st in Best State WRM) urging **'Water Discipline'** and revival of traditional **Naulas, Surangams, Johads & Vavs**; on **December 26**, India marked **Veer Baal Diwas** (*Chhote Sahibzadas*) & **PM Rashtriya Bal Puraskar** at **Bharat Mandapam**; and the Union Govt launched the **Prime Minister Research Chair (PMRC) Scheme 2026**.",
+      "details": {
+        "winner": "Uttar Pradesh (7th NWA Top State), Bal Puraskar Awardees & Indian HEIs",
+        "award": "7th National Water Awards (Dec 28), Veer Baal Diwas (Dec 26) & PMRC 2026",
+        "nationality": "India",
+        "summary": "President Murmu stressed water budgeting alongside financial budgeting; Veer Baal Diwas honoured Sahibzada Zorawar Singh & Fateh Singh Ji; PMRC under NEP 2020 attracts diaspora scientists to Indian HEIs."
+      },
+      "upscHighlights": [
+        "7th National Water Awards Presidential Ceremony (Dec 28, New Delhi): Conferred on 69 winners (Best State WRM: **1st Uttar Pradesh**, 2nd Haryana, 3rd Gujarat); President Murmu urged adoption of local **water budgeting** ('Water Discipline') combining modern tech with traditional systems — *Naulas/Gharats* (Himalayas), *Surangams* (Kerala), *Johads* (Rajasthan), and *Vavs* (Gujarat).",
+        "Veer Baal Diwas (Dec 26, Bharat Mandapam, New Delhi): Honours the martyrdom of Guru Gobind Singh Ji's younger sons, *Chhote Sahibzadas* **Sahibzada Zorawar Singh Ji** and **Sahibzada Fateh Singh Ji**, paired with the **Pradhan Mantri Rashtriya Bal Puraskar** (MWCD).",
+        "Prime Minister Research Chair (PMRC) Scheme 2026 & Dec 27 Epidemic Day: Central Sector Scheme by **Ministry of Education** under **NEP 2020** to bring top Indian-origin researchers abroad back into premier HEIs/labs for AI, quantum, semiconductor & materials R&D. Dec 27 also marked the **International Day of Epidemic Preparedness**."
+      ],
+      "institutionalContext": "Match traditional Indian water-harvesting systems frequently tested in UPSC Prelims/CDS: **Kuls/Naulas** (HP/Uttarakhand), **Surangam** (Kerala/Karnataka), **Johad/Khadin/Tanka** (Rajasthan), **Vav/Baori** (Gujarat/North India), **Zing** (Ladakh), **Ahar-Pyne** (Bihar).",
+      "strategicImportance": "High-yield Culture, Environment (Traditional Water Conservation), Schemes & Awards question for UPSC, CDS & CAPF.",
+      "quickSummary": "President Murmu presented the <mark class=\"exam-target\">7th National Water Awards (Dec 28)</mark> urging 'Water Discipline' & traditional <mark class=\"exam-target\">Naulas/Surangams/Johads/Vavs</mark>; Dec 26 marked <mark class=\"exam-target\">Veer Baal Diwas</mark> (Bharat Mandapam); and Govt launched the <mark class=\"exam-target\">PM Research Chair (PMRC) Scheme 2026</mark>.",
+      "detailedAnalysis": "Note **Surangam** (horizontal tunnel wells carved in laterite hills of Kasaragod, Kerala) vs **Karez/Qanat** (underground aqueducts in Deccan/Bidar) vs **Vav** (stepwells of Gujarat like Rani ki Vav).",
+      "backgroundContext": "The 7th NWA also crowned Tamil Nadu (1st in Jal Jeevan Mission) and Andhra Pradesh (1st in Jal Sanchay Jan Bhagidari).",
+      "stakeholders": [
+        "President's Secretariat & Ministry of Jal Shakti",
+        "Ministry of Women & Child Development",
+        "Ministry of Education (NEP 2020)"
+      ],
+      "relatedTopics": [
+        "7th National Water Awards & Traditional Water Systems",
+        "Veer Baal Diwas (Dec 26) & Bal Puraskar",
+        "Prime Minister Research Chair (PMRC) Scheme 2026"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "While conferring the 7th National Water Awards on December 28, 2026 (where Uttar Pradesh topped the Best State WRM category), President Droupadi Murmu urged reviving traditional water conservation structures. Which traditional water-harvesting structure is correctly paired with its region?",
+        "options": [
+          "Surangams — Rajasthan; Johads — Kerala",
+          "Naulas — Himalayas; Surangams — Kerala; Johads — Rajasthan; Vavs — Gujarat",
+          "Vavs — Himachal Pradesh; Naulas — Tamil Nadu",
+          "Johads — Assam; Surangams — Bihar"
+        ],
+        "correct": 1,
+        "explanation": "Naulas and Gharats belong to the Himalayan region, Surangams to Kerala, Johads to Rajasthan, and Vavs (stepwells) to Gujarat."
+      }
+    },
+    {
+      "id": "dec-2026-026",
+      "topic": "Sports — 2026 FIDE World Rapid Chess Championship",
+      "publicationDate": "2026-12-28",
+      "originalSource": "FIDE / ChessBase / Sports",
+      "relatedOfficialDocuments": "2026 FIDE World Rapid & Blitz Chess Championships (Istanbul, Türkiye — Dec 26–30, 2026)",
+      "text": "20-year-old Indian Grandmaster **Pranav V** (Pranav Venkatesh) won the **2026 FIDE World Rapid Chess Championship** Open title in **Istanbul, Türkiye** (**Dec 26–28, 2026**) undefeated with **10/13 points**, beating **Magnus Carlsen** (Silver, 9.5) and **Alexey Sarana** (Bronze, 9.5) to become only the **second Indian** after **Viswanathan Anand (2017)** to win World Rapid Gold; **Lei Tingjie** (China) won the Women's title (9/11).",
+      "details": {
+        "winner": "GM Pranav V (India — Open Gold) & GM Lei Tingjie (China — Women's Gold)",
+        "award": "2026 FIDE World Rapid Chess Championship",
+        "nationality": "India / China",
+        "summary": "Pranav V defeated R. Praggnanandhaa in Round 13 to clinch sole 1st (10/13); Lei Tingjie won 4 straight closing games including vs Kateryna Lagno (Silver) while Mariya Muzychuk took Bronze; World Blitz runs Dec 29–30."
+      },
+      "upscHighlights": [
+        "Open World Rapid Champion (Dec 28, Istanbul): **GM Pranav V** (20, India) scored an undefeated **10/13**, defeating R. Praggnanandhaa in the final round to finish half a point clear of **Magnus Carlsen** (Silver) & **Alexey Sarana** (Bronze).",
+        "Historic Indian Milestone: Pranav V became only the **2nd Indian in history** to win the FIDE World Rapid Championship Open title after **Viswanathan Anand** (2017, Riyadh).",
+        "Women's World Rapid Champion: China's **Lei Tingjie** rallied with 4 consecutive wins (defeating Kateryna Lagno in the final round) for Gold (**9/11**), ahead of **Kateryna Lagno** (Silver) and **Mariya Muzychuk** (Bronze); World Blitz Championships held Dec 29–30 at Istanbul's WOW Convention Center."
+      ],
+      "institutionalContext": "Closes an extraordinary 2026 chess year featuring D. Gukesh vs Javokhir Sindarov (World Classical Final in Geneva) and India's Nona Gaprindashvili Cup at the 46th Olympiad (Samarkand).",
+      "strategicImportance": "Guaranteed AFCAT, CDS, and NDA Sports & Chess Champions question.",
+      "quickSummary": "India's 20-year-old GM <mark class=\"exam-target\">Pranav V</mark> won the <mark class=\"exam-target\">2026 FIDE World Rapid Chess Championship</mark> in <mark class=\"exam-target\">Istanbul</mark> (undefeated 10/13 ahead of Magnus Carlsen), becoming the 2nd Indian champion after Viswanathan Anand (2017); <mark class=\"exam-target\">Lei Tingjie</mark> won Women's Gold.",
+      "detailedAnalysis": "Distinguish the two 2026 World Chess champions cleanly: **Javokhir Sindarov** (Uzbekistan — **World Classical Champion**, def. D. Gukesh 7.5–5.5 in Geneva) vs **Pranav V** (India — **World Rapid Champion**, 10/13 in Istanbul).",
+      "backgroundContext": "Viswanathan Anand won the Open World Rapid title in 2017, while Koneru Humpy won Women's World Rapid in 2019 and 2024.",
+      "stakeholders": [
+        "FIDE",
+        "All India Chess Federation (AICF)",
+        "GM Pranav V & GM Lei Tingjie"
+      ],
+      "relatedTopics": [
+        "GM Pranav V (2026 World Rapid Champion, Istanbul)",
+        "Lei Tingjie (Women's World Rapid 2026)",
+        "2026 Chess Honours (Sindarov, Samarkand Olympiad & Pranav V)"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium",
+        "UPSC": "Medium"
+      },
+      "mcq": {
+        "question": "Which 20-year-old Indian Grandmaster remained undefeated (10/13 points) ahead of Magnus Carlsen to win the 2026 FIDE World Rapid Chess Championship in Istanbul, Türkiye, becoming only the second Indian Open winner after Viswanathan Anand (2017)?",
+        "options": [
+          "R. Praggnanandhaa",
+          "Pranav V (Pranav Venkatesh)",
+          "Arjun Erigaisi",
+          "Nihal Sarin"
+        ],
+        "correct": 1,
+        "explanation": "20-year-old Indian GM Pranav V scored an undefeated 10/13 points in Istanbul (Dec 26–28, 2026) to win the 2026 FIDE World Rapid Championship ahead of Magnus Carlsen and Alexey Sarana."
+      }
+    },
+    {
+      "id": "dec-2026-025",
+      "topic": "DRDO Pinaka LRGR Test, HEAUV & Defence Forces Vision 2047",
       "publicationDate": "2026-12-29",
-      "originalSource": "Government Climate Policy Report / Sanskriti IAS",
-      "relatedOfficialDocuments": "National Climate Adaptation and Economic Risk Report 2026",
+      "originalSource": "PIB / DRDO / Ministry of Defence",
+      "relatedOfficialDocuments": "Pinaka LRGR Flight-Test (Dec 29, Chandipur), HEAUV Deep-Sea Trials, Defence Forces Vision 2047 & Samanvay 2026",
+      "text": "On **December 29, 2026**, **DRDO** successfully flight-tested the advanced **Pinaka Long Range Guided Rocket (LRGR)** from **ITR Chandipur, Odisha**, alongside deep-sea Arabian Sea trials of the **High Endurance Autonomous Underwater Vehicle (HEAUV)**, RM Rajnath Singh's release of **'Defence Forces Vision 2047'**, Army–IAF **'Samanvay 2026'** conclave in **Prayagraj**, Navy Chief Adm. Krishna Swaminathan visiting **Konark Corps HQ**, and **Lt Gen AVS Rathee** taking charge as Chief of Staff, **Eastern Command**.",
+      "details": {
+        "winner": "DRDO (ITR Chandipur & NSTL), Indian Navy, CSL & Indian Armed Forces",
+        "award": "Pinaka LRGR Test, HEAUV Arabian Sea Trials & Defence Forces Vision 2047",
+        "nationality": "India / Egypt (MoD Bilateral)",
+        "summary": "Pinaka LRGR met Army PSQRs from an in-service launcher; HEAUV built with CSL demonstrated deep diving & sonar mapping; Vision 2047 charts 'purple' jointness across AI, space, cyber & cognitive warfare."
+      },
       "upscHighlights": [
-        "Estimates potential climate change economic damages to reach ₹72 trillion by 2030 in India.",
-        "Identifies agriculture, infrastructure, coastal zones, and labor productivity as primary vulnerable sectors.",
-        "Stresses the integration of climate risk mitigation into fiscal planning and capital allocation.",
-        "Reinforces India's commitment to proactive climate adaptation alongside ambitious Net Zero 2070 targets."
+        "Pinaka Long Range Guided Rocket (LRGR) (Dec 29, 2026 — ITR Chandipur): Fired to maximum range from an in-service launcher, validating Army Provisional Staff Qualitative Requirements (PSQR) with precision guidance and control.",
+        "High Endurance Autonomous Underwater Vehicle (HEAUV): Jointly developed by DRDO's NSTL, NPOL, CAIR, Indian Navy & **Cochin Shipyard Ltd. (CSL)**; demonstrated deep-sea diving, autonomous navigation & indigenous sonar mapping in the Arabian Sea.",
+        "Vision 2047 & Jointness Milestones: **'Defence Forces Vision 2047'** aligns Tri-Service integration ('purple culture'), cyber, space & AI with *Viksit Bharat 2047*; **Samanvay 2026** (Central Air Command HQ, Prayagraj, Dec 25) boosted Army–IAF synergy; **Adm. Krishna Swaminathan** visited **Konark Corps (XII Corps)** HQ (Dec 29); **Lt Gen AVS Rathee** took over as COS, Eastern Command; RM Rajnath Singh met Egypt's Defence Minister **Lt Gen Ashraf Salem Zaher** (Dec 21)."
       ],
-      "quickSummary": "A major government report released in late December 2026 warned that escalating climate change impacts could inflict economic losses amounting to ₹72 trillion on India by 2030. The study highlights severe risks to agricultural yields, coastal infrastructure, public health, and labor productivity, calling for immediate capital investments in climate-resilient infrastructure and adaptive governance.",
-      "detailedAnalysis": "The financial cost of climate change is shifting from a long-term environmental concern to an immediate macroeconomic threat. Rising temperatures, erratic monsoons, glacial melt, and extreme weather events directly impair agricultural productivity, damage urban transport networks, and reduce outdoor labor efficiency. The report emphasizes that proactive investments in climate resilience—such as flood-resistant urban drainage, drought-resilient crop varieties, and robust early warning systems—will yield significantly higher economic returns than post-disaster relief expenditures.",
-      "backgroundContext": "India has experienced an increasing frequency of extreme weather anomalies in recent years, including unseasonal floods, severe heatwaves, and intensified cyclones, prompting a shift toward comprehensive climate risk modeling.",
-      "strategicImportance": "Quantifying climate economic risk is vital for national security, food security, and fiscal stability, ensuring that India's growth trajectory remains resilient against ecological shocks.",
-      "staticGkConnection": "India's updated Nationally Determined Contributions (NDCs) under the Paris Agreement target a reduction in the emissions intensity of GDP by 45% by 2030 from 2005 levels.",
+      "institutionalContext": "Pinaka MBRL was originally developed by DRDO's ARDE (Pune) and operates alongside guided/extended-range variants (75–120+ km capability in LRGR progression).",
+      "strategicImportance": "Guaranteed CDS/NDA/AFCAT Missile Trials, Autonomous Naval Tech & Tri-Service Doctrine question.",
+      "quickSummary": "<mark class=\"exam-target\">DRDO</mark> flight-tested the <mark class=\"exam-target\">Pinaka LRGR</mark> at Chandipur (Dec 29), paired with <mark class=\"exam-target\">HEAUV</mark> deep-sea trials (with CSL), the <mark class=\"exam-target\">Defence Forces Vision 2047</mark> roadmap, and Army–IAF conclave <mark class=\"exam-target\">Samanvay 2026</mark> (Prayagraj).",
+      "detailedAnalysis": "Note HQ alignments updated in Dec 2026: **Central Air Command** HQ is **Prayagraj** (Samanvay 2026); **Eastern Command (Army)** HQ is **Kolkata** (COS Lt Gen AVS Rathee); **Konark Corps (XII Corps)** HQ is **Jodhpur**.",
+      "backgroundContext": "RM Rajnath Singh also rolled out DFPM-2026 effective December 21, 2026 covering >₹1.25 lakh crore revenue procurements.",
       "stakeholders": [
-        "Ministry of Environment, Forest and Climate Change (MoEFCC)",
-        "NITI Aayog",
-        "Reserve Bank of India",
-        "State Disaster Management Authorities"
+        "DRDO (ITR Chandipur & NSTL)",
+        "Indian Army, Navy, IAF & HQ IDS",
+        "Cochin Shipyard Limited (CSL)"
       ],
       "relatedTopics": [
-        "Climate Adaptation",
-        "Macroeconomic Impact",
-        "Net Zero 2070",
-        "Sustainable Development"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 88,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What estimated economic cost does the recent government report project for climate change impacts in India by 2030?",
-          "Which key economic sectors are identified as most vulnerable to climate risks in India?"
-        ],
-        "interviewQuestions": [
-          "How can India reconcile its rapid economic growth aspirations with the mounting economic costs of climate change?",
-          "What is the difference between climate mitigation and climate adaptation in public policy?"
-        ],
-        "ssbDiscussionTopics": [
-          "Climate Resilient Infrastructure: The Key to India's Sustainable Future."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "According to recent government economic reports, what is the projected economic cost of climate change to India by 2030?",
-          "options": [
-            "₹25 trillion",
-            "₹50 trillion",
-            "₹72 trillion",
-            "₹100 trillion"
-          ],
-          "correct": 2,
-          "explanation": "Recent government assessments estimate that climate change could cost the Indian economy ₹72 trillion by 2030."
-        },
-        {
-          "question": "Which of the following refers to actions taken to adjust to actual or expected climate change impacts rather than tackling root causes?",
-          "options": [
-            "Climate Mitigation",
-            "Climate Adaptation",
-            "Carbon Sequestration",
-            "Decarbonization"
-          ],
-          "correct": 1,
-          "explanation": "Climate adaptation involves adjusting to actual or expected future climate impacts to minimize harm, whereas mitigation focuses on reducing greenhouse gas emissions."
-        }
-      ],
-      "topicColor": "#059669"
-    },
-    {
-      "id": "december-2026-auto-1798571943760-1",
-      "topic": "Defence & Security",
-      "subtopic": "Joint Military Operations & Tri-Service Synergy",
-      "text": "Navy Chief Admiral Krishna Swaminathan visited the Konark Corps headquarters, calling for enhanced operational jointness and cross-domain synergy among the Indian Army, Navy, and Air Force.",
-      "publicationDate": "2026-12-29",
-      "originalSource": "SSBCrack / PIB",
-      "relatedOfficialDocuments": "Tri-Service Integration Directives 2026",
-      "upscHighlights": [
-        "Admiral Krishna Swaminathan emphasized tri-service integration during his visit to the Konark Corps.",
-        "Highlighted the imperative of joint doctrines for modern multi-domain battlefields.",
-        "Focused on theatre command preparations and integrated logistics across services.",
-        "Strengthens India's evolving military posture toward unified theaterisation."
-      ],
-      "quickSummary": "Chief of the Naval Staff Admiral Krishna Swaminathan visited the Indian Army's Konark Corps in late December 2026, underlining the critical need for deeper operational jointness and synergy among the Army, Navy, and Air Force as India advances toward integrated theater commands.",
-      "detailedAnalysis": "The push for jointmanship and integrated theater commands is the cornerstone of India's ongoing military modernization. Admiral Swaminathan's interaction with the Konark Corps highlights how maritime and land components must operate seamlessly with air power in modern warfare. This visit underscores the Ministry of Defence's strategic push to break traditional inter-service silos, ensuring that future conflicts are fought with unified intelligence, surveillance, and target acquisition (ISTA) grids and synchronized logistics.",
-      "backgroundContext": "Following the formalization of the Defence Forces Vision 2047 and the establishment of dedicated tri-service command structures, senior military leadership has systematically emphasized cross-service coordination.",
-      "strategicImportance": "Crucial for restructuring India's military architecture into unified theatre commands, reducing redundancy, and optimizing resource allocation for multi-domain operations.",
-      "staticGkConnection": "The Chief of the Naval Staff (CNS), Chief of the Army Staff (COAS), and Chief of the Air Staff (CAS) coordinate under the apex guidance of the Chief of Defence Staff (CDS) and the Department of Military Affairs (DMA).",
-      "stakeholders": [
-        "Indian Navy",
-        "Indian Army",
-        "Konark Corps",
-        "Ministry of Defence"
-      ],
-      "relatedTopics": [
-        "Theaterisation",
-        "Tri-Service Synergy",
-        "Konark Corps",
-        "Admiral Krishna Swaminathan"
+        "Pinaka LRGR Guided Rocket (ITR Chandipur)",
+        "HEAUV Autonomous Underwater Vehicle (CSL / NSTL)",
+        "Defence Forces Vision 2047 & Samanvay 2026"
       ],
       "examRelevanceMatrix": {
         "NDA": "High",
         "CDS": "High",
         "AFCAT": "High",
-        "CAPF": "Medium"
+        "CAPF": "High",
+        "UPSC": "Medium"
       },
-      "examImportanceScore": 88,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What is the significance of the recent visit by the Navy Chief to the Konark Corps?",
-          "How does tri-service synergy enhance India's national security framework?"
+      "mcq": {
+        "question": "On December 29, 2026, DRDO successfully flight-tested which long-range guided artillery rocket system from ITR Chandipur, Odisha, alongside deep-sea Arabian Sea trials of the High Endurance Autonomous Underwater Vehicle (HEAUV) built with Cochin Shipyard Ltd.?",
+        "options": [
+          "Smerch-ER",
+          "Pinaka Long Range Guided Rocket (LRGR)",
+          "Prahaar Tactical Rocket",
+          "Pralay Quasi-Ballistic Missile"
         ],
-        "interviewQuestions": [
-          "Why has India's military leadership prioritized joint theater commands over traditional single-service commands?"
-        ],
-        "ssbDiscussionTopics": [
-          "Integration of Armed Forces: Challenges and Roadmap to Theaterisation in India."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Which naval chief recently visited the Indian Army's Konark Corps to advocate for greater inter-service jointness?",
-          "options": [
-            "Admiral R. Hari Kumar",
-            "Admiral Krishna Swaminathan",
-            "Admiral Sunil Lanba",
-            "Admiral Karambir Singh"
-          ],
-          "correct": 1,
-          "explanation": "Admiral Krishna Swaminathan visited the Konark Corps in late December 2026 to emphasize joint warfighting and operational synergy among the Army, Navy, and Air Force."
-        },
-        {
-          "question": "The concept of 'Theaterisation' in the Indian Armed Forces primarily aims at:",
-          "options": [
-            "Increasing the budget of individual service headquarters",
-            "Integrating the resources of Army, Navy, and Air Force under a single unified commander for specific geographical zones",
-            "Outsourcing non-combat logistics to private defence contractors",
-            "Abolishing the post of Chief of Defence Staff"
-          ],
-          "correct": 1,
-          "explanation": "Theaterisation involves integrating the operational assets of all three services under one operational commander to ensure seamless joint operations."
-        }
-      ],
-      "topicColor": "#dc2626"
-    },
-    {
-      "id": "december-2026-auto-1798571943760-2",
-      "topic": "Science & Technology",
-      "subtopic": "Space Exploration & Satellite Missions",
-      "text": "ISRO has officially approved two foundational SpaDeX (Space Docking Experiment) missions to validate critical technologies required for Chandrayaan-4 and the upcoming Indian Space Station.",
-      "publicationDate": "2026-12-29",
-      "originalSource": "ISRO / PIB",
-      "relatedOfficialDocuments": "ISRO Space Programme Roadmap 2026",
-      "upscHighlights": [
-        "ISRO approved two SpaDeX missions to test autonomous space docking capabilities.",
-        "Crucial technological stepping stone for the ambitious Chandrayaan-4 sample return mission.",
-        "Vital for future modular assembly of the Indian Space Station in low Earth orbit.",
-        "Demonstrates India's growing mastery over complex orbital rendezvous and docking mechanics."
-      ],
-      "quickSummary": "In late December 2026, ISRO greenlit two SpaDeX (Space Docking Experiment) missions aimed at mastering autonomous rendezvous, docking, and formation flying in space. This capability is an indispensable precursor for executing the complex Chandrayaan-4 lunar sample return mission and for assembling modular components of India's planned indigenous space station.",
-      "detailedAnalysis": "Space docking is one of the most technologically demanding capabilities in aerospace engineering, currently mastered by only a handful of space-faring nations. The SpaDeX missions will involve launching two separate spacecraft that will autonomously locate, approach, and dock with each other in orbit. For India, this technology is non-negotiable: Chandrayaan-4 requires robotic transfer and docking of lunar ascent modules in lunar orbit, while the proposed Bharatiya Space Station requires modular orbital assembly. This milestone marks ISRO's transition from orbital observation and landing to advanced orbital engineering.",
-      "backgroundContext": "ISRO's long-term roadmap envisions establishing an Indian space station by the 2030s and executing robotic sample return lunar missions following Chandrayaan-3's historic success.",
-      "strategicImportance": "Elevates India into an elite club of space powers capable of autonomous orbital docking, securing technological self-reliance for deep-space exploration and orbital infrastructure.",
-      "staticGkConnection": "Rendezvous and docking were first successfully demonstrated during the US Gemini and Soviet Soyuz programs in the 1960s.",
-      "stakeholders": [
-        "ISRO",
-        "Department of Space",
-        "Indian Space Industry"
-      ],
-      "relatedTopics": [
-        "SpaDeX",
-        "Chandrayaan-4",
-        "Indian Space Station",
-        "Orbital Docking"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "High",
-        "CDS": "High",
-        "AFCAT": "High",
-        "CAPF": "Medium"
-      },
-      "examImportanceScore": 92,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What is the primary objective of ISRO's SpaDeX missions?",
-          "Why is space docking technology critical for the Chandrayaan-4 mission?"
-        ],
-        "interviewQuestions": [
-          "How do autonomous rendezvous and docking capabilities change India's standing in advanced space exploration?"
-        ],
-        "ssbDiscussionTopics": [
-          "India's Space Ambitions: From Lunar Landings to Building an Indigenous Space Station."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "What does 'SpaDeX' stand for in the context of ISRO's recent mission approvals?",
-          "options": [
-            "Space Deep Exploration",
-            "Space Docking Experiment",
-            "Specialized Payload Design Extension",
-            "Supersonic Parachute Deployment Exercise"
-          ],
-          "correct": 1,
-          "explanation": "SpaDeX stands for Space Docking Experiment, designed by ISRO to test autonomous orbital rendezvous and docking."
-        },
-        {
-          "question": "Which future Indian space endeavours will directly benefit from successful SpaDeX missions?",
-          "options": [
-            "Gaganyaan human spaceflight only",
-            "Chandrayaan-4 lunar sample return and the Indian Space Station",
-            "Mangalyaan-2 interplanetary orbiter only",
-            "NavIC satellite constellation expansion"
-          ],
-          "correct": 1,
-          "explanation": "SpaDeX technology is essential for Chandrayaan-4 (which requires docking of lunar modules) and for assembling modular segments of the Indian Space Station."
-        }
-      ],
-      "topicColor": "#d97706"
-    },
-    {
-      "id": "december-2026-auto-1798442111883-1",
-      "topic": "Science & Technology",
-      "subtopic": "Space Exploration & ISRO",
-      "text": "The European Space Agency (ESA) and the Indian Space Research Organisation (ISRO) formalized a landmark framework agreement to expand bilateral cooperation on future space exploration, Earth observation missions, and scientific data sharing.",
-      "publicationDate": "2026-12-24",
-      "originalSource": "ESA / ISRO",
-      "relatedOfficialDocuments": "ESA-ISRO Space Cooperation Framework 2026",
-      "upscHighlights": [
-        "Formalizes collaboration between ISRO and ESA across planetary science and atmospheric monitoring.",
-        "Builds upon past successful data exchanges, including telemetry support for India's Chandrayaan and Mars Orbiter missions.",
-        "Aims to enhance joint capabilities in tracking space debris and earth observation analytics.",
-        "Aligns with India's rising stature as a reliable commercial and scientific space partner globally."
-      ],
-      "quickSummary": "The European Space Agency (ESA) and ISRO agreed on a future cooperation framework covering deep space exploration, Earth observation, and space debris tracking. This agreement cements bilateral scientific ties and expands technical interoperability between European and Indian space infrastructure.",
-      "detailedAnalysis": "The strategic partnership agreement between ESA and ISRO represents a deepening of technical ties between India and European space bodies. Historically, ESA stations have provided crucial ground-station support and tracking data for Indian deep-space missions like Chandrayaan-1, Chandrayaan-3, and Mangalyaan. The new framework formalizes joint initiatives in climate monitoring via advanced Earth observation satellites, tracking and mitigating orbital space debris, and potential payloads sharing on interplanetary missions.",
-      "backgroundContext": "ISRO has steadily broadened its international partnerships, moving from purely domestic technological development to cooperative ventures with space agencies like NASA, JAXA, and ESA.",
-      "strategicImportance": "Strengthens India's scientific diplomacy, ensures deep-space tracking redundancy through European ground networks, and fosters collaborative climate monitoring.",
-      "staticGkConnection": "The European Space Agency (ESA) is an intergovernmental organization of 22 member states, headquartered in Paris, France.",
-      "stakeholders": [
-        "ISRO",
-        "European Space Agency (ESA)",
-        "Department of Space, Government of India"
-      ],
-      "relatedTopics": [
-        "Gaganyaan Mission",
-        "Chandrayaan Programme",
-        "Space Debris Management",
-        "International Space Cooperation"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "High",
-        "AFCAT": "High",
-        "CAPF": "Medium"
-      },
-      "examImportanceScore": 82,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "Which major international agency signed a space cooperation agreement with ISRO in December 2026?",
-          "What are the primary focus areas of the ESA-ISRO space cooperation framework?"
-        ],
-        "interviewQuestions": [
-          "How do international collaborations like ESA-ISRO benefit India's deep-space missions?",
-          "What role do global ground station networks play during interplanetary space missions?"
-        ],
-        "ssbDiscussionTopics": [
-          "Space Diplomacy: India's emergence as a soft power through low-cost, high-reliability space missions.",
-          "The growing threat of orbital debris and the need for international regulatory frameworks."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "The European Space Agency (ESA), which recently agreed on a cooperation framework with ISRO, is headquartered in which city?",
-          "options": [
-            "Geneva, Switzerland",
-            "Brussels, Belgium",
-            "Paris, France",
-            "Vienna, Austria"
-          ],
-          "correct": 2,
-          "explanation": "The European Space Agency (ESA) is headquartered in Paris, France."
-        },
-        {
-          "question": "Consider the following statements regarding ISRO's international partnerships: \n1. ESA ground stations have historically provided tracking support for Indian lunar and Mars missions.\n2. The recent ESA-ISRO pact includes cooperation in Earth observation and space debris management. \nWhich of the statements given above is/are correct?",
-          "options": [
-            "1 only",
-            "2 only",
-            "Both 1 and 2",
-            "Neither 1 nor 2"
-          ],
-          "correct": 2,
-          "explanation": "Both statements are correct. ESA tracking stations have supported Indian deep-space missions, and the new framework covers Earth observation and debris tracking."
-        }
-      ],
-      "topicColor": "#d97706"
-    },
-    {
-      "id": "december-2026-auto-1798352432974-1",
-      "topic": "Defence & Security",
-      "subtopic": "Strategic Roadmap & Defence Vision",
-      "text": "Raksha Mantri Rajnath Singh officially released the comprehensive 'Defence Forces Vision 2047' roadmap in late December 2026, outlining strategic milestones to transform the Indian Armed Forces into a fully modernized, technologically advanced, and self-reliant global military power by the centenary of India's independence.",
-      "publicationDate": "2026-12-26",
-      "originalSource": "PIB / Ministry of Defence",
-      "relatedOfficialDocuments": "Defence Forces Vision 2047",
-      "upscHighlights": [
-        "Outlines long-term modernization trajectories for the Army, Navy, and Air Force up to 2047.",
-        "Emphasizes jointness, theaterization, and cross-domain operational readiness.",
-        "Focuses on deep integration of indigenous defense manufacturing, AI, quantum tech, and unmanned systems.",
-        "Aligns with the broader national objective of achieving complete defense self-reliance (Atmanirbhar Bharat)."
-      ],
-      "quickSummary": "Raksha Mantri Rajnath Singh released the 'Defence Forces Vision 2047' roadmap on December 26, 2026. The framework lays down comprehensive strategic guidelines for modernizing India's military capabilities, accelerating indigenous production, and institutionalizing joint tri-service synergy in anticipation of future multi-domain warfare challenges leading up to 2047.",
-      "detailedAnalysis": "The 'Defence Forces Vision 2047' serves as the strategic blueprint for the Indian military's evolution over the next two decades. As India positions itself as a net security provider in the Indo-Pacific and beyond, the roadmap addresses critical capability gaps, promotes joint theater commands, and institutionalizes disruptive technologies like Artificial Intelligence (AI), autonomous drone swarms, and quantum communications. It integrates seamlessly with existing procurement reforms such as the Defence Production and Procurement Manual (DFPM 2026) to ensure bureaucratic agility and fiscal efficiency.",
-      "backgroundContext": "With rapid geopolitical realignments, technological disruption in warfare (exemplified by conflicts in Europe and West Asia), and India's push for domestic defense industrialization, the Ministry of Defence recognized the need for a synchronized long-term vision transcending routine five-year defense plans.",
-      "strategicImportance": "Positions India's military apparatus to effectively deter multi-front conventional and asymmetric threats while securing critical maritime trade chokepoints across the Indo-Pacific region.",
-      "staticGkConnection": "Integration of Supreme Commander powers (President of India), role of Chief of Defence Staff (CDS), and evolution of India's higher defense organization following the Shekatkar Committee recommendations.",
-      "stakeholders": [
-        "Ministry of Defence (MoD)",
-        "Chief of Defence Staff (CDS)",
-        "Indian Army",
-        "Indian Navy",
-        "Indian Air Force",
-        "DRDO"
-      ],
-      "relatedTopics": [
-        "Atmanirbhar Bharat in Defence",
-        "Theatre Commands",
-        "DFPM-2026",
-        "Indo-Pacific Security"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "High",
-        "CDS": "High",
-        "AFCAT": "High",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 92,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What is the primary objective of the 'Defence Forces Vision 2047' roadmap?",
-          "How does Vision 2047 align with India's defense industrialization goals?"
-        ],
-        "interviewQuestions": [
-          "How do you visualize the transformation of the Indian Armed Forces by 2047 in terms of technology and jointness?",
-          "What are the major technological domains India must master to secure its strategic autonomy?"
-        ],
-        "ssbDiscussionTopics": [
-          "Atmanirbhar Bharat in Defence: Challenges and Roadmap towards 2047",
-          "Technological Disruption and Future Wars: Preparing the Indian Soldier"
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "The 'Defence Forces Vision 2047' roadmap, released in December 2026, primarily aims to achieve which of the following?",
-          "options": [
-            "Complete privatization of India's ordnance factories",
-            "Transformation of the Indian Armed Forces into a future-ready, self-reliant global military power by 2047",
-            "Downsizing active military personnel to reduce the defense budget",
-            "Merging all three services into a single unified branch"
-          ],
-          "correct": 1,
-          "explanation": "The Defence Forces Vision 2047 roadmap outlines strategic milestones to transform the Indian Armed Forces into a modernized, tech-enabled, and self-reliant military force by India's centenary of independence in 2047."
-        },
-        {
-          "question": "Which ministry released the 'Defence Forces Vision 2047' document in December 2026?",
-          "options": [
-            "Ministry of External Affairs",
-            "Ministry of Home Affairs",
-            "Ministry of Defence",
-            "Ministry of Finance"
-          ],
-          "correct": 2,
-          "explanation": "The roadmap was released by Raksha Mantri Rajnath Singh under the aegis of the Ministry of Defence."
-        }
-      ],
-      "topicColor": "#dc2626"
-    },
-    {
-      "id": "december-2026-auto-1798340898657-1",
-      "topic": "Defence & Security",
-      "subtopic": "Military Leadership & Appointments",
-      "text": "Lieutenant General AVS Rathee formally assumed charge as the Chief of Staff of the Indian Army's Eastern Command, succeeding Lieutenant General Gambhir Singh.",
-      "publicationDate": "2026-12-26",
-      "originalSource": "SSBCrack",
-      "relatedOfficialDocuments": "",
-      "upscHighlights": [
-        "Lt Gen AVS Rathee took over as Chief of Staff of the Indian Army's Eastern Command.",
-        "Succeeds Lt Gen Gambhir Singh at the Kolkata-headquartered command.",
-        "Eastern Command is one of the operational commands responsible for guarding India's borders along the eastern sector, including the sensitive LAC with China.",
-        "Highlights key senior command transitions within the Indian Army's operational hierarchy."
-      ],
-      "quickSummary": "Lieutenant General AVS Rathee took over as the Chief of Staff of the Indian Army's Eastern Command, succeeding Lt Gen Gambhir Singh. Headquartered in Kolkata, the Eastern Command plays a pivotal role in India's defence architecture, particularly regarding security along the eastern borders and the Line of Actual Control (LAC).",
-      "detailedAnalysis": "Senior-level command appointments in the Indian Army reflect ongoing leadership rotations to infuse operational experience into apex formations. The Eastern Command oversees vast and strategically complex sectors, stretching from Sikkim and Arunachal Pradesh down to the international borders with neighbouring nations. Lt Gen Rathee's appointment comes at a time when the Indian Army is undergoing extensive modernization, theaterization preparations, and enhanced infrastructure development along the northern borders.",
-      "backgroundContext": "The Eastern Command of the Indian Army is one of its seven operational commands. Its responsibilities include counter-insurgency operations in the northeast and conventional defence along the LAC in the eastern sector.",
-      "strategicImportance": "Command transitions at the Chief of Staff level ensure continuity of strategic planning, logistics coordination, and operational readiness in strategically vital operational theaters.",
-      "staticGkConnection": "The Indian Army is divided into seven operational commands: Northern (Udhampur), Western (Chandimandir), Eastern (Kolkata), Southern (Pune), Central (Lucknow), Southwestern (Jaipur), and Training Command (Shimla), alongside the Andaman and Nicobar Command (Port Blair) and Strategic Forces Command.",
-      "stakeholders": [
-        "Indian Army",
-        "Eastern Command",
-        "Lt Gen AVS Rathee",
-        "Ministry of Defence"
-      ],
-      "relatedTopics": [
-        "Eastern Command",
-        "Indian Army Leadership",
-        "Line of Actual Control",
-        "Military Commands"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 75,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "Who assumed charge as the Chief of Staff of the Indian Army's Eastern Command in December 2026?",
-          "Where is the headquarters of the Indian Army's Eastern Command located?"
-        ],
-        "interviewQuestions": [
-          "What is the significance of the Eastern Command in India's overall strategic defence posture?"
-        ],
-        "ssbDiscussionTopics": [
-          "The role of senior military leadership rotations in maintaining operational readiness."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Who assumed charge as the Chief of Staff of the Indian Army's Eastern Command in December 2026?",
-          "options": [
-            "Lt Gen Upendra Dwivedi",
-            "Lt Gen AVS Rathee",
-            "Lt Gen Suresh Bhambhu",
-            "Lt Gen Subhasis Das"
-          ],
-          "correct": 1,
-          "explanation": "Lt Gen AVS Rathee took over as the Chief of Staff of the Indian Army's Eastern Command, succeeding Lt Gen Gambhir Singh."
-        },
-        {
-          "question": "Where is the headquarters of the Indian Army's Eastern Command located?",
-          "options": [
-            "Guwahati",
-            "Kolkata",
-            "Shillong",
-            "Patna"
-          ],
-          "correct": 1,
-          "explanation": "The Indian Army's Eastern Command is headquartered in Kolkata, West Bengal."
-        }
-      ],
-      "topicColor": "#dc2626"
-    },
-    {
-      "id": "december-2026-auto-1798340898657-2",
-      "topic": "Economy & Finance",
-      "subtopic": "RBI Bulletin & Macroeconomic Indicators",
-      "text": "The Reserve Bank of India (RBI) released its December 2026 Bulletin, highlighting that while the Indian economy remains resilient with Q2 real GDP growth at 7.9%, persistent inflation risks and global liquidity headwinds require continued vigilance.",
-      "publicationDate": "2026-12-24",
-      "originalSource": "RBI Bulletin / Business Standard",
-      "relatedOfficialDocuments": "RBI Monthly Bulletin December 2026",
-      "upscHighlights": [
-        "RBI December 2026 Bulletin underscores Indian economic resilience with Q2 GDP growth at 7.9%.",
-        "Highlights that inflation risks are turning more entrenched and broad-based.",
-        "Notes external global liquidity risks and rural headwinds affecting demand dynamics.",
-        "Reinforces the RBI's calibrated tightening monetary policy stance."
-      ],
-      "quickSummary": "The Reserve Bank of India (RBI) published its December 2026 Bulletin, pointing out that India's economic growth remains robust, evidenced by a Q2 real GDP expansion of 7.9%. However, the central bank cautioned that inflation pressures are hardening and becoming broad-based, necessitating cautious monetary management and calibrated policy tightening amid global uncertainties.",
-      "detailedAnalysis": "The RBI Bulletin provides a comprehensive assessment of macroeconomic conditions in India. Despite strong domestic manufacturing and construction activities propelling Q2 GDP to 7.9%, the central bank flagged persistent price pressures, commodity price volatility, and global financial tightening. The analysis underscores the delicate balancing act central banks must perform between sustaining high growth momentum and anchoring inflation expectations within the mandated tolerance band.",
-      "backgroundContext": "The RBI issues monthly bulletins containing articles, statistical tables, and policy reviews prepared by its Department of Economic and Policy Research, serving as an authoritative tracker of India's macroeconomic trajectory.",
-      "strategicImportance": "Macroeconomic stability is vital for national security and sustained geopolitical leverage. Managing inflation and maintaining high growth anchors India's status as a bright spot in the global economy.",
-      "staticGkConnection": "The Monetary Policy Committee (MPC) is a statutory body established under Section 45ZB of the Reserve Bank of India Act, 1934, tasked with fixing the benchmark repo rate to contain inflation while keeping growth objectives in mind.",
-      "stakeholders": [
-        "Reserve Bank of India",
-        "Ministry of Finance",
-        "Monetary Policy Committee",
-        "Scheduled Commercial Banks"
-      ],
-      "relatedTopics": [
-        "RBI Bulletin",
-        "GDP Growth Q2 FY27",
-        "Inflation Trends",
-        "Monetary Policy Stance"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Low",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 82,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What was India's real GDP growth rate highlighted in the RBI's December 2026 assessments?",
-          "What primary macroeconomic risk did the December 2026 RBI Bulletin flag?"
-        ],
-        "interviewQuestions": [
-          "How does the RBI balance the trade-off between controlling inflation and supporting high GDP growth?"
-        ],
-        "ssbDiscussionTopics": [
-          "India's economic resilience versus global inflationary headwinds."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "According to the RBI Bulletin released in December 2026, what was India's real GDP growth rate recorded for Q2?",
-          "options": [
-            "6.5%",
-            "7.2%",
-            "7.9%",
-            "8.4%"
-          ],
-          "correct": 2,
-          "explanation": "The RBI Bulletin highlighted that India's Q2 real GDP growth surged to 7.9%, driven by strong domestic performance."
-        },
-        {
-          "question": "Which statutory body in India is responsible for determining the policy repo rate under the RBI Act, 1934?",
-          "options": [
-            "Securities and Exchange Board of India",
-            "Monetary Policy Committee",
-            "National Development Council",
-            "Finance Commission"
-          ],
-          "correct": 1,
-          "explanation": "The Monetary Policy Committee (MPC), established under Section 45ZB of the RBI Act, 1934, determines the policy repo rate."
-        }
-      ],
-      "topicColor": "#0891b2"
-    },
-    {
-      "id": "december-2026-auto-1798304593776-1",
-      "topic": "Science & Technology",
-      "subtopic": "Space Missions & ISRO",
-      "text": "Prime Minister Narendra Modi hailed the successful launch of ISRO's GSLV-F17 carrying the advanced Earth Observation Satellite EOS-05, marking a major milestone in strengthening India's space sovereignty and operational remote sensing capabilities.",
-      "publicationDate": "2026-12-25",
-      "originalSource": "ISRO / PIB",
-      "relatedOfficialDocuments": "GSLV-F17 / EOS-05 Mission Brochure",
-      "upscHighlights": [
-        "ISRO successfully launched the GSLV-F17 rocket placing the EOS-05 Earth Observation Satellite into orbit.",
-        "The mission reinforces India's space sovereignty and enhances high-resolution remote sensing for strategic surveillance and resource mapping.",
-        "GSLV (Geosynchronous Satellite Launch Vehicle) utilises the indigenous Cryogenic Upper Stage (CUS).",
-        "The launch highlights India's self-reliance in heavy-lift launch vehicle technology."
-      ],
-      "quickSummary": "ISRO successfully executed the GSLV-F17 mission carrying the EOS-05 Earth Observation Satellite on December 25, 2026. Hailed by the leadership as a proud moment for national space sovereignty, the mission boosts India's capabilities in high-resolution remote sensing, disaster management, and strategic surveillance using indigenous cryogenic propulsion.",
-      "detailedAnalysis": "The successful launch of EOS-05 via the GSLV-F17 vehicle underscores ISRO's continued prowess in heavy-lift launch systems and earth observation technology. EOS-05 is equipped with state-of-the-art imaging payloads designed to provide all-weather, high-resolution data critical for agricultural planning, meteorological forecasting, and border surveillance. The deployment validates the reliability of the indigenous Cryogenic Upper Stage (CUS), which is vital for placing heavier payloads into Geosynchronous Transfer Orbit (GTO). This mission further consolidates India's position as a preferred global partner for space commerce and satellite launches.",
-      "backgroundContext": "The Geostationary Satellite Launch Vehicle (GSLV) is a three-stage launch vehicle with solid, liquid, and cryogenic stages. Developing the indigenous cryogenic engine was a critical technological milestone for India to overcome international technology denial regimes, enabling the launch of heavier communication and earth observation satellites independently.",
-      "strategicImportance": "Enhanced earth observation capabilities directly feed into national security by providing high-resolution imagery for border monitoring, maritime domain awareness, and rapid response mapping during humanitarian assistance and disaster relief (HADR) operations.",
-      "staticGkConnection": "ISRO Chairman: Dr. S. Somanath (noting recent leadership transition context); Headquarters: Bengaluru, Karnataka; First GSLV flight with indigenous cryogenic stage: GSLV-D5 (2014).",
-      "stakeholders": [
-        "ISRO",
-        "Department of Space",
-        "Government of India"
-      ],
-      "relatedTopics": [
-        "GSLV-F17",
-        "EOS-05",
-        "Cryogenic Upper Stage",
-        "Earth Observation Satellites"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "High",
-        "CDS": "High",
-        "AFCAT": "High",
-        "CAPF": "Medium"
-      },
-      "examImportanceScore": 88,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "Which launch vehicle was used by ISRO for the EOS-05 mission?",
-          "What is the strategic significance of Earth Observation Satellites like EOS-05 for India?"
-        ],
-        "interviewQuestions": [
-          "How do indigenous heavy-lift launch capabilities like GSLV contribute to India's strategic autonomy?",
-          "What role do earth observation satellites play in modern national security frameworks?"
-        ],
-        "ssbDiscussionTopics": [
-          "India's Space Privatization and Strategic Sovereignty in the 21st Century",
-          "The intersection of civilian space technology and national defence preparedness"
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "The GSLV-F17 mission successfully placed which satellite into orbit?",
-          "options": [
-            "EOS-05",
-            "NVS-03",
-            "Aditya-L1",
-            "RISAT-2BR2"
-          ],
-          "correct": 0,
-          "explanation": "ISRO successfully launched the GSLV-F17 carrying the EOS-05 Earth Observation Satellite, reinforcing India's remote sensing capabilities."
-        },
-        {
-          "question": "Which critical indigenous technology distinguishes GSLV from ISRO's PSLV launcher?",
-          "options": [
-            "S-200 Solid Rocket Boosters",
-            "Vikas Liquid Engine",
-            "Indigenous Cryogenic Upper Stage (CUS)",
-            "Scramjet Air-Breathing Engine"
-          ],
-          "correct": 2,
-          "explanation": "GSLV incorporates an indigenous Cryogenic Upper Stage (CUS) utilizing liquid hydrogen and liquid oxygen, which is essential for launching heavier payloads into GTO."
-        }
-      ],
-      "topicColor": "#d97706"
-    },
-    {
-      "id": "december-2026-auto-1798256310159-1",
-      "topic": "Social Issues & Schemes",
-      "subtopic": "Higher Education & Research Schemes",
-      "text": "The Union Government officially launched the 'Prime Minister Research Chair Scheme 2026' to attract global Indian academic talent and foster advanced research ecosystems across premier institutions.",
-      "publicationDate": "2026-12-24",
-      "originalSource": "PIB / Ministry of Education",
-      "relatedOfficialDocuments": "Prime Minister Research Chair Scheme Guidelines 2026",
-      "upscHighlights": [
-        "Aimed at reversing brain drain by incentivizing top-tier global Indian scientific and academic minds to return.",
-        "Provides world-class research grants, fellowships, and institutional infrastructure support.",
-        "Focuses on critical and emerging technologies like AI, quantum computing, advanced materials, and green energy.",
-        "Aligns with the vision of Atmanirbhar Bharat and Vikshit Bharat 2047."
-      ],
-      "quickSummary": "The Ministry of Education rolled out the Prime Minister Research Chair Scheme 2026 in late December 2026. The initiative targets eminent global Indian researchers and academics, offering them prestigious chairs with robust financial backing and autonomy to lead cutting-edge research in India's premier higher education and scientific institutions.",
-      "detailedAnalysis": "India's higher education landscape has witnessed steady growth, with gross enrollment ratios rising and institutional capacities expanding. However, retaining and attracting top global research talent remains critical for fostering indigenous innovation. The Prime Minister Research Chair Scheme 2026 bridges this gap by offering competitive packages, unhindered grant access, and institutional autonomy. By targeting domains such as quantum technology, semiconductor design, artificial intelligence, and biotechnology, the scheme directly supports national security, economic competitiveness, and technological sovereignty.",
-      "backgroundContext": "Over the past decade, India has expanded its higher education enrolment significantly, adding millions of students, notably boosting female enrolment. Programs like Prime Minister's Research Fellowships (PMRF) have targeted doctoral students; the new Chair Scheme elevates this by attracting senior global talent.",
-      "strategicImportance": "Building domestic R&D depth is essential to reduce technological dependence on foreign powers, secure critical supply chains, and drive the knowledge economy envisioned for Vikshit Bharat.",
-      "staticGkConnection": "Institutions of Eminence (IoE) framework and National Education Policy (NEP) 2020 emphasize transforming India into a global knowledge superpower.",
-      "stakeholders": [
-        "Ministry of Education",
-        "UGC",
-        "AICTE",
-        "IITs and IISc",
-        "Global Indian Diaspora Academics"
-      ],
-      "relatedTopics": [
-        "Prime Minister Research Chair Scheme",
-        "Higher Education in India",
-        "NEP 2020",
-        "Atmanirbhar Bharat"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Low",
-        "CDS": "Medium",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 85,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What is the primary objective of the Prime Minister Research Chair Scheme 2026?",
-          "Which ministry oversees the implementation of higher education research schemes in India?"
-        ],
-        "interviewQuestions": [
-          "How can India effectively reverse brain drain and build a world-class domestic R&D ecosystem?"
-        ],
-        "ssbDiscussionTopics": [
-          "Bridging the gap between academic research and industrial application in India."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "The newly launched 'Prime Minister Research Chair Scheme 2026' primarily aims to:",
-          "options": [
-            "Provide free primary education to rural girl children",
-            "Attract global Indian academic and scientific talent to premier Indian institutions",
-            "Provide universal health insurance for university professors",
-            "Digitize all historical manuscripts across central libraries"
-          ],
-          "correct": 1,
-          "explanation": "The scheme is designed to attract top-tier global Indian talent to spearhead advanced research in Indian institutions."
-        },
-        {
-          "question": "Which of the following policy frameworks provides the broader foundational vision for modernizing India's higher education and research ecosystem?",
-          "options": [
-            "National Education Policy (NEP) 2020",
-            "Kothari Commission Report",
-            "Wood's Despatch of 1854",
-            "Raja Rammohan Roy Educational Act"
-          ],
-          "correct": 0,
-          "explanation": "NEP 2020 serves as the overarching policy guiding higher education reforms and research excellence in India."
-        },
-        {
-          "question": "Consider the following regarding India's higher education sector: \n1. Female enrollment has shown notable growth over the past decade.\n2. The Prime Minister Research Chair Scheme focuses on cutting-edge fields like AI and quantum computing.\nWhich of the statements given above is/are correct?",
-          "options": [
-            "1 only",
-            "2 only",
-            "Both 1 and 2",
-            "Neither 1 nor 2"
-          ],
-          "correct": 2,
-          "explanation": "Both statements are correct based on recent educational progress reports and scheme announcements."
-        }
-      ],
-      "topicColor": "#db2777"
-    },
-    {
-      "id": "december-2026-auto-1798221616258-1",
-      "topic": "Defence & Security",
-      "subtopic": "Joint Exercises & Military Coordination",
-      "text": "The Indian Army and Indian Air Force (IAF) successfully conducted a high-level joint conclave and operational exercise 'Samanvay 2026' at the Central Air Command Headquarters in Prayagraj, focusing on cross-domain synergy, theaterization preparation, and integrated logistics.",
-      "publicationDate": "2026-12-25",
-      "originalSource": "SSBCrack",
-      "relatedOfficialDocuments": "Exercise Samanvay 2026 Directives",
-      "upscHighlights": [
-        "Conducted jointly by the Indian Army and IAF at Central Air Command HQ, Prayagraj.",
-        "Aimed at enhancing operational synergy, cross-domain coordination, and theaterization preparedness.",
-        "Emphasized integrated logistics, tactical air-land integration, and unified command structures.",
-        "Aligns with India's ongoing higher defence reforms and creation of integrated joint commands."
-      ],
-      "quickSummary": "The Indian Army and Indian Air Force convened at the Central Air Command Headquarters in Prayagraj for 'Exercise Samanvay 2026'. The high-level conclave focused on optimizing multi-domain joint warfighting, streamlining cross-domain military coordination, and accelerating integrated theater command preparations.",
-      "detailedAnalysis": "Exercise Samanvay 2026 represents a critical step in the Indian Armed Forces' ongoing transition towards integrated theater commands. By bringing together senior leadership from both the Army and the Air Force at the Central Air Command in Prayagraj, the conclave addressed critical gaps in air-land tactical integration, joint logistics, and communication interoperability. The discussions directly feed into the broader military doctrine shift emphasizing jointness over single-service stovepipes, especially vital given contemporary multi-domain threat environments along India's northern and western borders.",
-      "backgroundContext": "Following lessons from historical joint operations and modern global conflicts highlighting the imperative of multi-domain integration, the Indian military has institutionalized joint exercises like 'Ex Samanvay' and 'Ex Dweep Shakti' to operationalize jointness ahead of formal theater command rollout.",
-      "strategicImportance": "Crucial for actualizing India's military reform roadmap toward integrated theater commands, ensuring seamless coordination between ground forces and tactical air assets during conflict contingencies.",
-      "staticGkConnection": "The Central Air Command of the IAF is headquartered in Prayagraj (Uttar Pradesh). India currently operates under 17 single-service commands moving toward integrated theater commands overseen by the Chief of Defence Staff (CDS).",
-      "stakeholders": [
-        "Indian Army",
-        "Indian Air Force",
-        "Central Air Command",
-        "Ministry of Defence"
-      ],
-      "relatedTopics": [
-        "Theatre Commands",
-        "Exercise Samanvay",
-        "Joint Doctrine",
-        "IAF Central Air Command"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "High",
-        "CDS": "High",
-        "AFCAT": "High",
-        "CAPF": "Medium"
-      },
-      "examImportanceScore": 88,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What was the primary objective of Exercise Samanvay 2026?",
-          "Where is the headquarters of the Central Air Command of the IAF located?"
-        ],
-        "interviewQuestions": [
-          "How do joint exercises like Samanvay facilitate the transition toward integrated theater commands?"
-        ],
-        "ssbDiscussionTopics": [
-          "Jointmanship vs. Single-service autonomy in modern warfare."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Exercise Samanvay 2026, held recently, involved joint deliberations and operational drills between which two services?",
-          "options": [
-            "Indian Army and Indian Navy",
-            "Indian Army and Indian Air Force",
-            "Indian Navy and Indian Air Force",
-            "Indian Army and Indian Coast Guard"
-          ],
-          "correct": 1,
-          "explanation": "Exercise Samanvay 2026 was conducted as a joint conclave and operational exercise between the Indian Army and the Indian Air Force at the Central Air Command HQ in Prayagraj."
-        },
-        {
-          "question": "Where is the Headquarters of the Central Air Command of the Indian Air Force located?",
-          "options": [
-            "New Delhi",
-            "Bengaluru",
-            "Prayagraj",
-            "Shillong"
-          ],
-          "correct": 2,
-          "explanation": "The Central Air Command of the Indian Air Force is headquartered in Prayagraj (formerly Allahabad), Uttar Pradesh."
-        }
-      ],
-      "topicColor": "#dc2626"
-    },
-    {
-      "id": "december-2026-auto-1798221616258-2",
-      "topic": "Polity & Governance",
-      "subtopic": "Public Institutions & Media Bodies",
-      "text": "Renowned writer and lyricist Prasoon Joshi has been officially appointed as the Chairperson of Prasar Bharati, India's public service broadcaster, succeeding previous leadership to steer modernization and content reforms.",
-      "publicationDate": "2026-12-23",
-      "originalSource": "PIB / DD News",
-      "relatedOfficialDocuments": "Appointments Committee of the Cabinet (ACC) Notification",
-      "upscHighlights": [
-        "Prasoon Joshi appointed as Chairperson of Prasar Bharati.",
-        "Prasar Bharati is India's statutory autonomous public service broadcaster, comprising Doordarshan (DD) and All India Radio (AIR).",
-        "Established under the Prasar Bharati Act of 1990 (operationalized in 1997).",
-        "Mandated to provide objective public broadcasting, promote national integration, and reflect cultural diversity."
-      ],
-      "quickSummary": "Acclaimed lyricist and media professional Prasoon Joshi has been appointed as the new Chairperson of Prasar Bharati. The appointment places a veteran creative leader at the helm of India's apex public broadcasting agency, overseeing both Doordarshan and All India Radio during a period of digital media transformation.",
-      "detailedAnalysis": "Prasoon Joshi's appointment to lead Prasar Bharati marks a strategic effort to infuse creative dynamism and private-sector media acumen into India's public broadcasting apparatus. Prasar Bharati, established under the 1990 Act, operates as an autonomous body funded largely by the government but designed to maintain editorial independence. As traditional broadcasting converges with OTT and digital streaming platforms, leadership under Joshi is expected to accelerate Prasar Bharati's modernization, improve content quality on DD and AIR, and expand its global digital footprint via DD India.",
-      "backgroundContext": "Prasar Bharati was created to insulate India's state broadcaster from direct government control, ensuring objective news and cultural programming. Recent years have seen extensive digitalization efforts, including the launch of the Prasar Bharati OTT platform.",
-      "strategicImportance": "Public broadcasting is a vital instrument of soft power, national security communication, and rural information dissemination, making institutional leadership critical for countering misinformation and projecting national narratives.",
-      "staticGkConnection": "Prasar Bharati was established on November 23, 1997, pursuant to the Prasar Bharati (Broadcasting Corporation of India) Act, 1990. It is India's largest public broadcasting agency.",
-      "stakeholders": [
-        "Ministry of Information and Broadcasting",
-        "Prasar Bharati",
-        "Doordarshan",
-        "All India Radio"
-      ],
-      "relatedTopics": [
-        "Prasar Bharati Act 1990",
-        "Public Broadcasting in India",
-        "Doordarshan and AIR",
-        "Media Regulation"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 82,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "Who was appointed as the Chairperson of Prasar Bharati in December 2026?",
-          "Under which statutory act was Prasar Bharati established?"
-        ],
-        "interviewQuestions": [
-          "What role does public broadcasting play in a digital era dominated by private media conglomerates?"
-        ],
-        "ssbDiscussionTopics": [
-          "The relevance of state-funded public broadcasters in modern democracies."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Who was appointed as the Chairperson of Prasar Bharati in December 2026?",
-          "options": [
-            "Apurva Chandra",
-            "Prasoon Joshi",
-            "Gaurav Dwivedi",
-            "Shashi Shekhar Vempati"
-          ],
-          "correct": 1,
-          "explanation": "Renowned writer and lyricist Prasoon Joshi was appointed as the Chairperson of Prasar Bharati."
-        },
-        {
-          "question": "Prasar Bharati, India's public service broadcaster, was established under an Act of Parliament enacted in which year?",
-          "options": [
-            "1985",
-            "1990",
-            "1997",
-            "2002"
-          ],
-          "correct": 1,
-          "explanation": "Prasar Bharati was established pursuant to the Prasar Bharati (Broadcasting Corporation of India) Act enacted in 1990 (and came into effect in 1997)."
-        }
-      ],
-      "topicColor": "#4f46e5"
-    },
-    {
-      "id": "december-2026-auto-1798181329926-1",
-      "topic": "Defence & Security",
-      "subtopic": "Military Leadership & Appointments",
-      "text": "General Upendra Dwivedi retires as Chief of the Army Staff (COAS) on December 24, 2026, concluding over four decades of distinguished military service marked by major transformative reforms and operational leadership.",
-      "publicationDate": "2026-12-24",
-      "originalSource": "DD News / Ministry of Defence",
-      "relatedOfficialDocuments": "Gazette Notification on Army Staff Succession",
-      "upscHighlights": [
-        "General Upendra Dwivedi stepped down after more than 40 years of exemplary service in the Indian Army.",
-        "His tenure witnessed critical advancements in indigenous weapon induction, theatre command integration, and border posture management.",
-        "The COAS serves as the principal professional advisor to the Defence Minister on matters relating to the Indian Army.",
-        "Retirement of Service Chiefs follows statutory age and tenure limits stipulated under Army Rules, 1954."
-      ],
-      "quickSummary": "General Upendra Dwivedi officially retired as the Chief of the Army Staff (COAS) on December 24, 2026, after serving the nation for over four decades. His tenure was defined by pivotal modernization initiatives, strengthening indigenous procurement through Atmanirbhar Bharat, and steering structural preparations for integrated theatre commands.",
-      "detailedAnalysis": "The retirement of General Upendra Dwivedi marks a significant transition at the apex command level of the Indian Army. Taking charge during a period of complex geo-strategic shifts along northern and western borders, General Dwivedi championed multi-domain operational readiness, the absorption of niche technologies like AI and sovereign LLMs ('PRATHAM'), and structural jointness with the Navy and Air Force. His leadership navigated the Army through critical security challenges while accelerating the transition from legacy equipment to advanced indigenous systems. The appointment and retirement of service chiefs remain a cornerstone of India's civilian control over the military, governed by established protocols under the Ministry of Defence.",
-      "backgroundContext": "The Chief of the Army Staff is the professional head and commander of the Indian Army. General Dwivedi assumed the role after illustrious service in various command and staff appointments, including Northern Army Commander, before taking the top post.",
-      "strategicImportance": "Leadership transitions at the apex level of the Indian Armed Forces are vital for continuity in military strategy, defense procurement alignment, and strategic deterrence posture along contested borders.",
-      "staticGkConnection": "The President of India is the Supreme Commander of the Armed Forces. The Army Headquarters is located in New Delhi, headed by the COAS who operates under the Ministry of Defence.",
-      "stakeholders": [
-        "Ministry of Defence",
-        "Indian Army",
-        "Appointments Committee of the Cabinet (ACC)",
-        "General Upendra Dwivedi"
-      ],
-      "relatedTopics": [
-        "Chief of the Army Staff",
-        "Integrated Theatre Commands",
-        "Atmanirbhar Bharat in Defence",
-        "Ministry of Defence"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "High",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 90,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "Who is the Chief of the Army Staff who retired in December 2026 after four decades of service?",
-          "What is the statutory role of the COAS within the Ministry of Defence?"
-        ],
-        "interviewQuestions": [
-          "How do leadership transitions at the service chief level impact ongoing military modernization and theaterization?",
-          "What are the core pillars of civil-military coordination in India's defence framework?"
-        ],
-        "ssbDiscussionTopics": [
-          "The evolving role of indigenous technology in modernizing the Indian Army.",
-          "Significance of jointness and theaterization in future warfare."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "General Upendra Dwivedi, who retired in December 2026, served in which apex military position?",
-          "options": [
-            "Chief of Defence Staff (CDS)",
-            "Chief of the Army Staff (COAS)",
-            "Chief of the Naval Staff (CNS)",
-            "Director General Military Operations (DGMO)"
-          ],
-          "correct": 1,
-          "explanation": "General Upendra Dwivedi retired as the Chief of the Army Staff (COAS) in December 2026 after over four decades of service."
-        },
-        {
-          "question": "Under the constitutional framework of India, who is the Supreme Commander of the Armed Forces?",
-          "options": [
-            "Prime Minister of India",
-            "Defence Minister",
-            "President of India",
-            "Chief of Defence Staff"
-          ],
-          "correct": 2,
-          "explanation": "Article 53(2) of the Constitution of India states that the supreme command of the Defence Forces of the Union shall be vested in the President."
-        }
-      ],
-      "topicColor": "#dc2626"
-    },
-    {
-      "id": "december-2026-auto-1798181329926-2",
-      "topic": "Polity & Governance",
-      "subtopic": "Parliamentary Legislation & Budgets",
-      "text": "During Parliament's Winter Session in December 2026, the legislature cleared key financial allocations including ₹1.10 lakh crore in supplementary spending toward fertilizer subsidies, alongside ongoing debates on GST Amendment Bills and banking reforms.",
-      "publicationDate": "2026-12-24",
-      "originalSource": "PIB / Parliament Proceedings",
-      "relatedOfficialDocuments": "Appropriation Bills 2026, GST Amendment Acts",
-      "upscHighlights": [
-        "Parliament approved ₹1.10 lakh crore in additional spending primarily targeted at fertilizer subsidies.",
-        "Supplementary demands for grants are introduced under Article 115 of the Constitution when authorized grants are found insufficient.",
-        "Lok Sabha passed three GST Amendment Bills (CGST, IGST, UTGST) reflecting 57th GST Council decisions.",
-        "Demonstrates fiscal commitment to shielding farmers from global fertilizer price volatility."
-      ],
-      "quickSummary": "Parliament's Winter Session in December 2026 witnessed the clearance of ₹1.10 lakh crore in supplementary expenditures, heavily directed toward sustaining fertilizer subsidies for the farming community. The session also featured intense legislative business, including the passage of GST Amendment Bills and referral of banking reforms to a parliamentary standing committee.",
-      "detailedAnalysis": "The approval of ₹1.10 lakh crore in supplementary spending highlights the fiscal measures undertaken by the government to stabilize input costs for the agricultural sector amidst fluctuating global commodity and fertilizer prices. Under Article 115 of the Constitution, supplementary grants are presented to Parliament when the amount authorized by the Appropriation Act for a particular service for the current financial year is found to be insufficient. Simultaneously, the legislative agenda included crucial economic bills such as the GST Amendment Bills to enact 57th GST Council recommendations, balancing federal fiscal management with cooperative federalism.",
-      "backgroundContext": "Supplementary grants are a vital instrument of parliamentary control over public finance, ensuring executive accountability when expenditure exceeds budgeted estimates.",
-      "strategicImportance": "Timely fertilizer subsidies ensure food security, protect rural livelihoods from global supply chain shocks, and maintain agricultural output stability.",
-      "staticGkConnection": "Article 115 of the Constitution of India governs Supplementary, Additional or Excess Grants. Money bills can only be introduced in the Lok Sabha under Article 110.",
-      "stakeholders": [
-        "Ministry of Finance",
-        "Ministry of Chemicals and Fertilizers",
-        "Parliament of India",
-        "Reserve Bank of India"
-      ],
-      "relatedTopics": [
-        "Supplementary Demands for Grants",
-        "Fertilizer Subsidy in India",
-        "GST Council",
-        "Parliamentary Winter Session"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "High",
-        "AFCAT": "Low",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 82,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "Which constitutional article deals with Supplementary, Additional or Excess Grants in India?",
-          "What was the primary focus of the ₹1.10 lakh crore supplementary spending approved by Parliament in December 2026?"
-        ],
-        "interviewQuestions": [
-          "How do supplementary grants balance unanticipated fiscal expenditures with parliamentary financial control?",
-          "What role do fertilizer subsidies play in India's macroeconomic and food security framework?"
-        ],
-        "ssbDiscussionTopics": [
-          "Fiscal discipline vs. welfare spending in developing economies.",
-          "The importance of parliamentary oversight in budget management."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Which Article of the Indian Constitution provides for Supplementary, Additional or Excess Grants?",
-          "options": [
-            "Article 110",
-            "Article 112",
-            "Article 115",
-            "Article 117"
-          ],
-          "correct": 2,
-          "explanation": "Article 115 of the Indian Constitution governs Supplementary, Additional or Excess Grants."
-        },
-        {
-          "question": "Parliament approved an extra spend of ₹1.10 lakh crore during the December 2026 session primarily for which sector?",
-          "options": [
-            "Defence procurement",
-            "Fertilizer subsidy push",
-            "Highway infrastructure",
-            "Digital public infrastructure"
-          ],
-          "correct": 1,
-          "explanation": "The supplementary spending was largely allocated to support fertilizer subsidies and shield farmers from price volatility."
-        }
-      ],
-      "topicColor": "#4f46e5"
+        "correct": 1,
+        "explanation": "DRDO successfully flight-tested the Pinaka Long Range Guided Rocket (LRGR) from ITR Chandipur on December 29, 2026, validating precision guidance and Army PSQRs alongside HEAUV deep-sea trials."
+      }
     },
     {
       "id": "dec-2026-024",
@@ -32101,6 +31222,160 @@ window.CURRENT_AFFAIRS_DB = {
     },
     {
       "id": "dec-2026-auto-01",
+      "topic": "Economy & Finance",
+      "subtopic": "Banking & Cybersecurity",
+      "text": "The Ministry of Finance instructed Public Sector Banks (PSBs) to comprehensively review and upgrade their cyber defences and crisis recovery frameworks to safeguard digital financial infrastructure.",
+      "publicationDate": "2026-12-27",
+      "originalSource": "Ministry of Finance / Elets BFSI",
+      "relatedOfficialDocuments": "FinMin Cyber Resilience Guidelines 2026",
+      "upscHighlights": [
+        "Ministry of Finance directs Public Sector Banks (PSBs) to conduct rigorous cyber audit and vulnerability assessment.",
+        "Focus on strengthening digital payment networks and hardening cloud and core banking solutions against ransomware.",
+        "Emphasizes business continuity plans and rapid incident response mechanisms across financial institutions.",
+        "Crucial step given the exponential surge in digital transactions and sophisticated cross-border cyber threats."
+      ],
+      "quickSummary": "In response to escalating digital security threats, the Ministry of Finance has directed Public Sector Banks to reinforce their cyber defences, enterprise resilience, and incident recovery plans. The directive underscores the government's focus on securing India's rapidly growing digital banking architecture and protecting consumer financial data from state-sponsored and criminal cyber attacks.",
+      "detailedAnalysis": "As India transitions rapidly toward a cashless, digitized economy anchored by UPI and open banking APIs, the threat surface for cyber warfare and financial cybercrime has grown exponentially. The Finance Ministry's latest directive mandates that all PSBs audit their legacy systems, third-party vendor integrations, and endpoint securities. Banks are required to implement zero-trust architecture, robust encryption standards, and isolated backup frameworks (air-gapped recovery systems) to guarantee uninterrupted banking operations even during coordinated cyber assaults.",
+      "backgroundContext": "With cyber espionage and ransomware attacks targeting critical financial infrastructure globally, Indian regulators including the RBI, CERT-In, and the Department of Financial Services have steadily tightened compliance mandates for banking institutions.",
+      "strategicImportance": "Financial security is an integral component of national security. Protecting critical banking infrastructure from disruptive cyber operations ensures economic stability and maintains public trust in sovereign financial systems.",
+      "staticGkConnection": "CERT-In (Indian Computer Emergency Response Team) operates under the Ministry of Electronics and Information Technology (MeitY) as the nodal agency for handling cybersecurity threats.",
+      "stakeholders": [
+        "Ministry of Finance",
+        "Reserve Bank of India (RBI)",
+        "Indian Banks' Association (IBA)",
+        "Public Sector Banks"
+      ],
+      "relatedTopics": [
+        "Cybersecurity",
+        "Digital Banking",
+        "Zero-Trust Architecture",
+        "CERT-In"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What prompted the Ministry of Finance to issue new cyber defence guidelines for Public Sector Banks?",
+          "Why is cybersecurity considered a critical pillar of national economic security?"
+        ],
+        "interviewQuestions": [
+          "How can India balance the rapid expansion of digital financial inclusion with robust cyber resilience?",
+          "What are the major cyber threats facing the Indian banking sector today?"
+        ],
+        "ssbDiscussionTopics": [
+          "Digital India vs. Cyber Vulnerability: Securing the Nation's Financial Backbone."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Which ministry recently directed Public Sector Banks (PSBs) to review and upgrade their cyber defences and recovery plans?",
+          "options": [
+            "Ministry of Home Affairs",
+            "Ministry of Finance",
+            "Ministry of Electronics and Information Technology",
+            "Ministry of Corporate Affairs"
+          ],
+          "correct": 1,
+          "explanation": "The Ministry of Finance directed Public Sector Banks to comprehensively review their cyber defences and recovery plans to protect critical financial infrastructure."
+        },
+        {
+          "question": "Which nodal agency is responsible for dealing with cybersecurity incidents and emergency threats in India's digital domain?",
+          "options": [
+            "TRAI",
+            "SEBI",
+            "CERT-In",
+            "NITI Aayog"
+          ],
+          "correct": 2,
+          "explanation": "CERT-In (Indian Computer Emergency Response Team), operating under MeitY, is the national nodal agency for responding to cybersecurity incidents."
+        }
+      ],
+      "topicColor": "#0891b2"
+    },
+    {
+      "id": "dec-2026-auto-02",
+      "topic": "Environment & Ecology",
+      "subtopic": "Climate Change & Economic Impact",
+      "text": "A comprehensive government-backed economic impact assessment report highlighted that climate change could cost the Indian economy an estimated ₹72 trillion by 2030, underscoring the urgent need for robust adaptation frameworks.",
+      "publicationDate": "2026-12-29",
+      "originalSource": "Government Climate Policy Report / Sanskriti IAS",
+      "relatedOfficialDocuments": "National Climate Adaptation and Economic Risk Report 2026",
+      "upscHighlights": [
+        "Estimates potential climate change economic damages to reach ₹72 trillion by 2030 in India.",
+        "Identifies agriculture, infrastructure, coastal zones, and labor productivity as primary vulnerable sectors.",
+        "Stresses the integration of climate risk mitigation into fiscal planning and capital allocation.",
+        "Reinforces India's commitment to proactive climate adaptation alongside ambitious Net Zero 2070 targets."
+      ],
+      "quickSummary": "A major government report released in late December 2026 warned that escalating climate change impacts could inflict economic losses amounting to ₹72 trillion on India by 2030. The study highlights severe risks to agricultural yields, coastal infrastructure, public health, and labor productivity, calling for immediate capital investments in climate-resilient infrastructure and adaptive governance.",
+      "detailedAnalysis": "The financial cost of climate change is shifting from a long-term environmental concern to an immediate macroeconomic threat. Rising temperatures, erratic monsoons, glacial melt, and extreme weather events directly impair agricultural productivity, damage urban transport networks, and reduce outdoor labor efficiency. The report emphasizes that proactive investments in climate resilience—such as flood-resistant urban drainage, drought-resilient crop varieties, and robust early warning systems—will yield significantly higher economic returns than post-disaster relief expenditures.",
+      "backgroundContext": "India has experienced an increasing frequency of extreme weather anomalies in recent years, including unseasonal floods, severe heatwaves, and intensified cyclones, prompting a shift toward comprehensive climate risk modeling.",
+      "strategicImportance": "Quantifying climate economic risk is vital for national security, food security, and fiscal stability, ensuring that India's growth trajectory remains resilient against ecological shocks.",
+      "staticGkConnection": "India's updated Nationally Determined Contributions (NDCs) under the Paris Agreement target a reduction in the emissions intensity of GDP by 45% by 2030 from 2005 levels.",
+      "stakeholders": [
+        "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+        "NITI Aayog",
+        "Reserve Bank of India",
+        "State Disaster Management Authorities"
+      ],
+      "relatedTopics": [
+        "Climate Adaptation",
+        "Macroeconomic Impact",
+        "Net Zero 2070",
+        "Sustainable Development"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What estimated economic cost does the recent government report project for climate change impacts in India by 2030?",
+          "Which key economic sectors are identified as most vulnerable to climate risks in India?"
+        ],
+        "interviewQuestions": [
+          "How can India reconcile its rapid economic growth aspirations with the mounting economic costs of climate change?",
+          "What is the difference between climate mitigation and climate adaptation in public policy?"
+        ],
+        "ssbDiscussionTopics": [
+          "Climate Resilient Infrastructure: The Key to India's Sustainable Future."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "According to recent government economic reports, what is the projected economic cost of climate change to India by 2030?",
+          "options": [
+            "₹25 trillion",
+            "₹50 trillion",
+            "₹72 trillion",
+            "₹100 trillion"
+          ],
+          "correct": 2,
+          "explanation": "Recent government assessments estimate that climate change could cost the Indian economy ₹72 trillion by 2030."
+        },
+        {
+          "question": "Which of the following refers to actions taken to adjust to actual or expected climate change impacts rather than tackling root causes?",
+          "options": [
+            "Climate Mitigation",
+            "Climate Adaptation",
+            "Carbon Sequestration",
+            "Decarbonization"
+          ],
+          "correct": 1,
+          "explanation": "Climate adaptation involves adjusting to actual or expected future climate impacts to minimize harm, whereas mitigation focuses on reducing greenhouse gas emissions."
+        }
+      ],
+      "topicColor": "#059669"
+    },
+    {
+      "id": "dec-2026-auto-03",
       "topic": "Defence & Security",
       "subtopic": "Jointmanship & Strategic Operations",
       "text": "Air Marshal George Thomas held high-level bilateral talks with Lieutenant General Mohit Malhotra in Jaipur to review and consolidate Army-Air Force operational synergy, joint planning, and cross-domain military coordination in the western sector.",
@@ -32176,7 +31451,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-02",
+      "id": "dec-2026-auto-04",
       "topic": "Economy & Finance",
       "subtopic": "Monetary Policy & Foreign Exchange",
       "text": "The Reserve Bank of India (RBI) initiated consultations with commercial banks to formulate efficient strategies for rebuilding foreign exchange reserves without inducing downward pressure or volatility on the Indian Rupee.",
@@ -32252,7 +31527,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#0891b2"
     },
     {
-      "id": "dec-2026-auto-03",
+      "id": "dec-2026-auto-05",
       "topic": "Environment & Ecology",
       "subtopic": "Climate Change & Economic Assessment",
       "text": "A comprehensive climate policy report released in December 2026 estimated that India requires an astronomical climate investment of $22.7 trillion to successfully achieve its national Net Zero carbon emission target by the year 2070.",
@@ -32330,7 +31605,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#059669"
     },
     {
-      "id": "dec-2026-auto-04",
+      "id": "dec-2026-auto-06",
       "topic": "International Relations",
       "subtopic": "Bilateral Defence & Strategic Diplomacy",
       "text": "External Affairs Minister S. Jaishankar outlined India's evolving foreign policy doctrine in December 2026, emphasizing strategic autonomy, proactive multi-alignment, and the pragmatic pursuit of national interests amidst shifting global power poles.",
@@ -32418,7 +31693,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#7c3aed"
     },
     {
-      "id": "dec-2026-auto-05",
+      "id": "dec-2026-auto-07",
       "topic": "Economy & Finance",
       "subtopic": "Macroeconomic Indicators & Forex",
       "text": "RBI data revealed that India's foreign exchange reserves rose by $3.45 billion, reaching $702.04 billion, bolstered by robust external sector performance.",
@@ -32492,7 +31767,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#0891b2"
     },
     {
-      "id": "dec-2026-auto-06",
+      "id": "dec-2026-auto-08",
       "topic": "Environment & Ecology",
       "subtopic": "Marine Ecosystems & Climate Vulnerability",
       "text": "A comprehensive scientific study published in December 2026 warned that climate change and El Nino phenomena threaten up to 98% of coral reefs in Indian waters with severe degradation.",
@@ -32566,7 +31841,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#059669"
     },
     {
-      "id": "dec-2026-auto-07",
+      "id": "dec-2026-auto-09",
       "topic": "Economy & Finance",
       "subtopic": "Banking Appointments & Financial Institutions",
       "text": "The Financial Services Institutions Bureau (FSIB) has officially recommended Beena Vaheed for the position of Managing Director and Chief Executive Officer (MD & CEO) of UCO Bank.",
@@ -32642,7 +31917,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#0891b2"
     },
     {
-      "id": "dec-2026-auto-08",
+      "id": "dec-2026-auto-10",
       "topic": "Defence & Security",
       "subtopic": "Inter-Services Jointmanship & Integration",
       "text": "Lt Gen VMB Krishnan met Vice Admiral Gurcharan Singh in Kolkata in December 2026 to review and reaffirm operational Army-Navy jointmanship, emphasizing integrated theatre command preparations and multi-domain synergy.",
@@ -32716,7 +31991,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-09",
+      "id": "dec-2026-auto-11",
       "topic": "Economy & Finance",
       "subtopic": "Macroeconomic Outlook & Growth Projections",
       "text": "Brickwork Ratings revised India's FY27 real GDP growth forecast upward to 7.5%, underpinned by robust domestic consumption, sustained capital expenditure, and strong high-frequency economic indicators.",
@@ -32790,7 +32065,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#0891b2"
     },
     {
-      "id": "dec-2026-auto-10",
+      "id": "dec-2026-auto-12",
       "topic": "International Relations",
       "subtopic": "India-EU Strategic Partnership",
       "text": "During high-level diplomatic engagements in December 2026, European Union Foreign Policy Chief Kallas called for significantly deeper EU-India defence and security ties to effectively counter rising 'coercive' power politics globally.",
@@ -32867,7 +32142,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#7c3aed"
     },
     {
-      "id": "dec-2026-auto-11",
+      "id": "dec-2026-auto-13",
       "topic": "Economy & Finance",
       "subtopic": "Macroeconomic Growth & Ratings",
       "text": "Oxford Economics raised India's GDP growth forecast for 2027 to 6.9%, while projecting further monetary policy tightening by the Reserve Bank of India (RBI) to curb persistent inflationary pressures.",
@@ -32943,7 +32218,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#0891b2"
     },
     {
-      "id": "dec-2026-auto-12",
+      "id": "dec-2026-auto-14",
       "topic": "Sports",
       "subtopic": "Olympic Games & International Sports Governance",
       "text": "Sporting bodies and sports analysts expressed grave concern as hockey and T20 cricket faced uncertainty regarding their inclusion in the initial sports program for the 2032 Brisbane Olympic Games by the International Olympic Committee (IOC).",
@@ -33019,7 +32294,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#0d9488"
     },
     {
-      "id": "dec-2026-auto-13",
+      "id": "dec-2026-auto-15",
       "topic": "Environment & Ecology",
       "subtopic": "Climate Change & Atmospheric Science",
       "text": "A landmark scientific study published in *Nature* in December 2026 reveals that greenhouse gas emissions have officially overtaken aerosols as the primary driver of moist heat variability across India during the summer monsoon.",
@@ -33097,7 +32372,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#059669"
     },
     {
-      "id": "dec-2026-auto-14",
+      "id": "dec-2026-auto-16",
       "topic": "Polity & Governance",
       "subtopic": "Constitutional Bodies & Electoral Reforms",
       "text": "The Supreme Court schedules hearings for January 19, 2027, on petitions challenging the constitutional validity of the 2023 Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act.",
@@ -33175,7 +32450,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#4f46e5"
     },
     {
-      "id": "dec-2026-auto-15",
+      "id": "dec-2026-auto-17",
       "topic": "Environment & Ecology",
       "subtopic": "Climate Change & Ecology",
       "text": "A comprehensive report released in December 2026 highlights that India's workforce is increasingly vulnerable to escalating climate risks, prompting calls for robust institutional climate adaptation frameworks.",
@@ -33253,7 +32528,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#059669"
     },
     {
-      "id": "dec-2026-auto-16",
+      "id": "dec-2026-auto-18",
       "topic": "International Relations",
       "subtopic": "Bilateral Strategic Policy",
       "text": "Canada unveils its first major foreign policy framework in over two decades, officially designating India as a 'trusted partner' ahead of the Prime Minister's anticipated diplomatic visit.",
@@ -33330,7 +32605,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#7c3aed"
     },
     {
-      "id": "dec-2026-auto-17",
+      "id": "dec-2026-auto-19",
       "topic": "Defence & Security",
       "subtopic": "Defence Manufacturing & Industrial Corridors",
       "text": "Anadrone Systems breaks ground on a landmark ₹275 crore high-speed target drone manufacturing plant in Nellore, Andhra Pradesh, bolstering Atmanirbhar Bharat in unmanned aerial systems.",
@@ -33407,7 +32682,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-18",
+      "id": "dec-2026-auto-20",
       "topic": "Sports",
       "subtopic": "National Sports Federations & Olympic Preparations",
       "text": "Dr. RP Singh assumes office as the newly elected President of Hockey India, defeating his opponent in a landslide vote, succeeding Dilip Tirkey with an explicit strategic focus on expanding hockey's grassroots footprint and securing podium finishes at the LA 2028 Olympics.",
@@ -33497,7 +32772,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#0d9488"
     },
     {
-      "id": "dec-2026-auto-19",
+      "id": "dec-2026-auto-21",
       "topic": "Defence & Security",
       "subtopic": "Military History & Commemorations",
       "text": "The Indian Armed Forces observed Armed Forces Flag Day 2026, honouring the supreme sacrifices of soldiers, sailors, and airmen while generating nationwide solidarity and welfare contributions for veterans and their families.",
@@ -33574,7 +32849,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-20",
+      "id": "dec-2026-auto-22",
       "topic": "Polity & Governance",
       "subtopic": "Parliamentary Delimitation & Electoral Reforms",
       "text": "Parliament passes the historic Delimitation Bill 2026, setting the stage for expanding the strength of Parliament, redrawing electoral constituencies, and implementing long-awaited legislative reforms.",
@@ -33663,7 +32938,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#4f46e5"
     },
     {
-      "id": "dec-2026-auto-21",
+      "id": "dec-2026-auto-23",
       "topic": "Defence & Security",
       "subtopic": "Military Leadership & Infrastructure",
       "text": "Chief of Defence Staff (CDS) General NS Raja Subramani is allocated the first-ever designated official residence for the CDS in Lutyens' Delhi, marking a major institutional step in consolidating the apex military command structure.",
@@ -33739,7 +33014,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-22",
+      "id": "dec-2026-auto-24",
       "topic": "Defence & Security",
       "subtopic": "Women in Armed Forces",
       "text": "Wing Commander Khushboo Gupta makes history as the first woman officer in the Indian Air Force to command a frontline operational helicopter unit.",
@@ -33814,7 +33089,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-23",
+      "id": "dec-2026-auto-25",
       "topic": "Economy & Finance",
       "subtopic": "Monetary Policy & Inflation",
       "text": "Reserve Bank of India delivers a sharper-than-expected 50 basis points repo rate hike to 6.0%, signalling an aggressive stance against rising inflation risks.",
@@ -33890,7 +33165,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#0891b2"
     },
     {
-      "id": "dec-2026-auto-24",
+      "id": "dec-2026-auto-26",
       "topic": "Environment & Ecology",
       "subtopic": "Marine Biodiversity & Conservation",
       "text": "Zoological Survey of India (ZSI) scientists discover a new coral species in the Lakshadweep archipelago, marking a major milestone in Indian marine biodiversity research.",
@@ -33966,7 +33241,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#059669"
     },
     {
-      "id": "dec-2026-auto-25",
+      "id": "dec-2026-auto-27",
       "topic": "Defence & Security",
       "subtopic": "Military Heritage & Leadership",
       "text": "Lt Gen MS Sodhi (Retd), the oldest living legend of the Indian Army's Corps of Signals, marked his centenarian milestone, celebrating a lifetime of pioneering contributions to military telecommunications.",
@@ -34029,7 +33304,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-26",
+      "id": "dec-2026-auto-28",
       "topic": "Awards & Appointments",
       "subtopic": "Key Institutional Appointments",
       "text": "Ashok Kumar Lahiri is appointed as the Vice Chairperson of NITI Aayog, receiving best wishes from the Prime Minister for steering national developmental goals.",
@@ -34118,7 +33393,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#6d28d9"
     },
     {
-      "id": "dec-2026-auto-27",
+      "id": "dec-2026-auto-29",
       "topic": "Awards & Appointments",
       "subtopic": "Scientific Leadership Appointments",
       "text": "Jagannath Nayak takes charge as the new DRDO Chief, outlining critical priorities for indigenous defence R&D, missile technology modernization, and private sector collaboration.",
@@ -34207,7 +33482,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#6d28d9"
     },
     {
-      "id": "dec-2026-auto-28",
+      "id": "dec-2026-auto-30",
       "topic": "Science & Technology",
       "subtopic": "Space Technology & Private Sector",
       "text": "Skyroot Aerospace prepares to launch its first private orbital mission 'Vikram-1', hailed by leadership as a historic frontier for India's space privatization journey.",
@@ -34296,7 +33571,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#d97706"
     },
     {
-      "id": "dec-2026-auto-29",
+      "id": "dec-2026-auto-31",
       "topic": "Defence & Security",
       "subtopic": "Judicial Rulings & Armed Forces",
       "text": "Delhi High Court rules that women cannot be denied vacant armed forces seats specifically reserved for male candidates, strengthening gender inclusivity in military recruitment.",
@@ -34374,7 +33649,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-30",
+      "id": "dec-2026-auto-32",
       "topic": "Defence & Security",
       "subtopic": "Naval Operations & Military Heritage",
       "text": "The Indian Navy marked Navy Day 2026 with the observance of Operation Trident Legacy, holding wreath-laying ceremonies at the National War Memorial led by the CDS and service chiefs, and reaffirming its commitment to maritime security.",
@@ -34452,7 +33727,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-31",
+      "id": "dec-2026-auto-33",
       "topic": "Defence & Security",
       "subtopic": "Bilateral Military Diplomacy",
       "text": "Indian Army Chief and Royal Bhutan Army Chief of Operations (COO) hold high-level bilateral discussions in New Delhi, focusing on further deepening long-standing defence cooperation, strategic coordination, and regional security along the Himalayan borders.",
@@ -34528,7 +33803,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-32",
+      "id": "dec-2026-auto-34",
       "topic": "Defence & Security",
       "subtopic": "Defence Exhibitions & International Cooperation",
       "text": "Defence Minister invites senior military leadership from friendly foreign nations and global defence industry representatives to Aero India 2027, emphasizing co-development, co-production, and robust partnerships.",
@@ -34607,7 +33882,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-33",
+      "id": "dec-2026-auto-35",
       "topic": "Science & Technology",
       "subtopic": "Space Navigation & ISRO",
       "text": "ISRO's indigenous navigation system 'NavIC' achieves full operational status following the successful deployment and integration of the NVS-03 navigation satellite, bolstering India's independent satellite navigation capabilities.",
@@ -34697,7 +33972,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#d97706"
     },
     {
-      "id": "dec-2026-auto-34",
+      "id": "dec-2026-auto-36",
       "topic": "Defence & Security",
       "subtopic": "Bilateral Military Exercises",
       "text": "The 5th meeting of the India-Tanzania Joint Defence Cooperation Committee (JDCC) was successfully held in Jaipur, boosting bilateral defense-industrial and strategic cooperation.",
@@ -34772,7 +34047,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-35",
+      "id": "dec-2026-auto-37",
       "topic": "Defence & Security",
       "subtopic": "Military Appointments",
       "text": "Lieutenant General Suresh Bhambhu formally takes command of the Indian Army's strategically vital Konark Corps (X Corps) as its 29th General Officer Commanding (GOC).",
@@ -34846,7 +34121,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#dc2626"
     },
     {
-      "id": "dec-2026-auto-36",
+      "id": "dec-2026-auto-38",
       "topic": "Science & Technology",
       "subtopic": "Space Exploration & ISRO",
       "text": "NASA officially invites the Indian Space Research Organisation (ISRO) to join its ambitious international Moon Base program, marking a major milestone in bilateral space cooperation.",
@@ -34921,7 +34196,7 @@ window.CURRENT_AFFAIRS_DB = {
       "topicColor": "#d97706"
     },
     {
-      "id": "dec-2026-auto-37",
+      "id": "dec-2026-auto-39",
       "topic": "Defence & Security",
       "text": "Andaman and Nicobar Command (ANC) executes comprehensive multi-domain joint warfighting exercises during 'Ex Dweep Shakti 2026', showcasing integrated tri-service operational readiness.",
       "publicationDate": "2026-12-02",
@@ -35009,7 +34284,7 @@ window.CURRENT_AFFAIRS_DB = {
       ]
     },
     {
-      "id": "dec-2026-auto-38",
+      "id": "dec-2026-auto-40",
       "topic": "Defence & Security",
       "text": "Defence Acquisition Council (DAC) clears major defence acquisition proposals worth Rs 1.10 lakh crore to boost indigenous military capabilities and modernization.",
       "publicationDate": "2026-12-02",
@@ -35087,7 +34362,7 @@ window.CURRENT_AFFAIRS_DB = {
       ]
     },
     {
-      "id": "dec-2026-auto-39",
+      "id": "dec-2026-auto-41",
       "topic": "Defence & Security",
       "text": "Raksha Mantri and Chief Minister of Uttar Pradesh jointly inaugurate the ‘Nausena Shaurya Vatika’ in Lucknow, celebrating naval heritage and inspiring youth.",
       "publicationDate": "2026-12-01",
@@ -35159,7 +34434,7 @@ window.CURRENT_AFFAIRS_DB = {
       ]
     },
     {
-      "id": "dec-2026-auto-40",
+      "id": "dec-2026-auto-42",
       "topic": "Science & Technology",
       "text": "ISRO successfully completes the Integrated Air Drop Test (IADT-02) as a vital milestone for the indigenous Gaganyaan Human Spaceflight Mission.",
       "publicationDate": "2026-11-30",
@@ -35231,7 +34506,7 @@ window.CURRENT_AFFAIRS_DB = {
       ]
     },
     {
-      "id": "dec-2026-auto-41",
+      "id": "dec-2026-auto-43",
       "topic": "Economy & Banking",
       "text": "India's Q2 GDP growth surges to 7.9%, surpassing RBI forecasts, driven robustly by manufacturing, construction, and export sectors.",
       "publicationDate": "2026-11-30",

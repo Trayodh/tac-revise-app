@@ -139700,8 +139700,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "cds-ca-dec2026",
     "exam": "CDS",
     "subject": "Current Affairs",
-    "title": "CDS High-Yield Current Affairs (Dec 1–25, 2026 Sitrep & G20)",
-    "duration": 35,
+    "title": "CDS High-Yield Current Affairs (Dec 1–30, 2026 Complete Sitrep & G20)",
+    "duration": 40,
     "rules": {
       "correctMarks": 0.83,
       "incorrectMarks": -0.27
@@ -140161,6 +140161,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "All three are correctly matched: Dec 19 (Goa Liberation Day), Dec 22 (National Mathematics Day), Dec 23 (Kisan Diwas), Dec 24 (National Consumer Rights Day — 'Technology-Enabled Consumer Protection: Safe Products and Smart Governance'), and Dec 25 (Good Governance Day).",
         "topicId": "ca-dates",
         "exam": "CDS"
+      },
+      {
+        "question": "On December 29, 2026, DRDO successfully flight-tested the advanced Pinaka Long Range Guided Rocket (LRGR) from ITR Chandipur, Odisha. Which autonomous underwater platform jointly built by DRDO (NSTL/NPOL/CAIR), Indian Navy, and Cochin Shipyard Ltd. also completed deep-sea trials in the Arabian Sea?",
+        "options": [
+          "Varunastra-X",
+          "High Endurance Autonomous Underwater Vehicle (HEAUV)",
+          "Sindhu-ROV",
+          "Matsya-6000"
+        ],
+        "correct": 1,
+        "explanation": "DRDO flight-tested Pinaka LRGR on Dec 29 at ITR Chandipur, while the High Endurance Autonomous Underwater Vehicle (HEAUV) built with Cochin Shipyard Ltd. completed deep-diving, autonomous navigation & sonar-mapping trials in the Arabian Sea.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "Which late-December 2026 Indian Armed Forces leadership and doctrine developments are accurate?\n1. Raksha Mantri Rajnath Singh released 'Defence Forces Vision 2047' aligning Tri-Service 'purple' integration with Viksit Bharat 2047.\n2. Indian Army and IAF conducted joint operational conclave 'Samanvay 2026' at Central Air Command HQ, Prayagraj.\n3. Lt Gen AVS Rathee took charge as Chief of Staff, Eastern Command, while Navy Chief Adm. Krishna Swaminathan visited Konark Corps HQ.\nSelect the correct answer:",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three are accurate: Defence Forces Vision 2047, Army–IAF Samanvay 2026 at Prayagraj (Central Air Command HQ), Lt Gen AVS Rathee as COS Eastern Command, and CNS Adm. Krishna Swaminathan visiting Konark Corps HQ (Dec 29).",
+        "topicId": "bilateral-exercises",
+        "exam": "CDS"
+      },
+      {
+        "question": "At the 2026 FIDE World Rapid Chess Championship in Istanbul, Türkiye (December 26–28, 2026), which 20-year-old Indian Grandmaster finished undefeated (10/13 points) ahead of Magnus Carlsen to become only the second Indian Open winner after Viswanathan Anand (2017)?",
+        "options": [
+          "D. Gukesh",
+          "Pranav V (Pranav Venkatesh)",
+          "R. Praggnanandhaa",
+          "Arjun Erigaisi"
+        ],
+        "correct": 1,
+        "explanation": "20-year-old Indian GM Pranav V finished undefeated on 10/13 points in Istanbul ahead of Magnus Carlsen (9.5) and Alexey Sarana (9.5), while China's Lei Tingjie won Women's Rapid Gold (9/11).",
+        "topicId": "ca-sports",
+        "exam": "CDS"
+      },
+      {
+        "question": "During Parliament's 10-day Winter Session concluding on December 30, 2026, which set of legislative bills formed major passed/transacted business alongside Supplementary Demands (₹1.10L Cr fertilizer allocation)?",
+        "options": [
+          "Railways (Amendment) Bill 2026, National Anti-Doping (Amendment) Bill 2026, GI of Goods (Amendment) Bill 2026 & three GST Amendment Bills",
+          "One Nation One Election Bill & Uniform Civil Code Bill",
+          "Banking Nationalisation Repeal Bill & Forest Conservation Act",
+          "Nuclear Liability Abolition Bill & Telecom Spectrum Act"
+        ],
+        "correct": 0,
+        "explanation": "During Dec 21–30, 2026, Parliament transacted/passed the Railways (Amendment) Bill, National Anti-Doping (Amendment) Bill, GI of Goods (Amendment) Bill, three GST Amendment Bills (CGST/IGST/UTGST), and Tobacco Board (Amendment) Bill.",
+        "topicId": "ca-schemes",
+        "exam": "CDS"
+      },
+      {
+        "question": "While conferring the 7th National Water Awards on December 28, 2026 (where UP topped WRM), President Murmu urged reviving traditional water structures alongside launching the PM Research Chair (PMRC) Scheme 2026 & Veer Baal Diwas (Dec 26). Which pairing of traditional water structure and region is INCORRECT?",
+        "options": [
+          "Naulas & Gharats — Himalayas",
+          "Surangams — Kerala",
+          "Johads — Gujarat; Vavs — Rajasthan",
+          "Zing — Ladakh"
+        ],
+        "correct": 2,
+        "explanation": "Johads are traditional earthen check-dams of Rajasthan, while Vavs (stepwells) belong primarily to Gujarat. Dec 26 also commemorated Veer Baal Diwas (Chhote Sahibzadas) at Bharat Mandapam.",
+        "topicId": "ca-awards",
+        "exam": "CDS"
       }
     ]
   },
@@ -140168,8 +140233,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "nda-ca-dec2026",
     "exam": "NDA",
     "subject": "Current Affairs",
-    "title": "NDA High-Yield Current Affairs (Dec 1–25, 2026 Sitrep & G20)",
-    "duration": 35,
+    "title": "NDA High-Yield Current Affairs (Dec 1–30, 2026 Complete Sitrep & G20)",
+    "duration": 40,
     "rules": {
       "correctMarks": 4,
       "incorrectMarks": -1.33
@@ -140629,6 +140694,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "All three are correctly matched: Dec 19 (Goa Liberation Day), Dec 22 (National Mathematics Day), Dec 23 (Kisan Diwas), Dec 24 (National Consumer Rights Day — 'Technology-Enabled Consumer Protection: Safe Products and Smart Governance'), and Dec 25 (Good Governance Day).",
         "topicId": "ca-dates",
         "exam": "NDA"
+      },
+      {
+        "question": "On December 29, 2026, DRDO successfully flight-tested the advanced Pinaka Long Range Guided Rocket (LRGR) from ITR Chandipur, Odisha. Which autonomous underwater platform jointly built by DRDO (NSTL/NPOL/CAIR), Indian Navy, and Cochin Shipyard Ltd. also completed deep-sea trials in the Arabian Sea?",
+        "options": [
+          "Varunastra-X",
+          "High Endurance Autonomous Underwater Vehicle (HEAUV)",
+          "Sindhu-ROV",
+          "Matsya-6000"
+        ],
+        "correct": 1,
+        "explanation": "DRDO flight-tested Pinaka LRGR on Dec 29 at ITR Chandipur, while the High Endurance Autonomous Underwater Vehicle (HEAUV) built with Cochin Shipyard Ltd. completed deep-diving, autonomous navigation & sonar-mapping trials in the Arabian Sea.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "Which late-December 2026 Indian Armed Forces leadership and doctrine developments are accurate?\n1. Raksha Mantri Rajnath Singh released 'Defence Forces Vision 2047' aligning Tri-Service 'purple' integration with Viksit Bharat 2047.\n2. Indian Army and IAF conducted joint operational conclave 'Samanvay 2026' at Central Air Command HQ, Prayagraj.\n3. Lt Gen AVS Rathee took charge as Chief of Staff, Eastern Command, while Navy Chief Adm. Krishna Swaminathan visited Konark Corps HQ.\nSelect the correct answer:",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three are accurate: Defence Forces Vision 2047, Army–IAF Samanvay 2026 at Prayagraj (Central Air Command HQ), Lt Gen AVS Rathee as COS Eastern Command, and CNS Adm. Krishna Swaminathan visiting Konark Corps HQ (Dec 29).",
+        "topicId": "bilateral-exercises",
+        "exam": "NDA"
+      },
+      {
+        "question": "At the 2026 FIDE World Rapid Chess Championship in Istanbul, Türkiye (December 26–28, 2026), which 20-year-old Indian Grandmaster finished undefeated (10/13 points) ahead of Magnus Carlsen to become only the second Indian Open winner after Viswanathan Anand (2017)?",
+        "options": [
+          "D. Gukesh",
+          "Pranav V (Pranav Venkatesh)",
+          "R. Praggnanandhaa",
+          "Arjun Erigaisi"
+        ],
+        "correct": 1,
+        "explanation": "20-year-old Indian GM Pranav V finished undefeated on 10/13 points in Istanbul ahead of Magnus Carlsen (9.5) and Alexey Sarana (9.5), while China's Lei Tingjie won Women's Rapid Gold (9/11).",
+        "topicId": "ca-sports",
+        "exam": "NDA"
+      },
+      {
+        "question": "During Parliament's 10-day Winter Session concluding on December 30, 2026, which set of legislative bills formed major passed/transacted business alongside Supplementary Demands (₹1.10L Cr fertilizer allocation)?",
+        "options": [
+          "Railways (Amendment) Bill 2026, National Anti-Doping (Amendment) Bill 2026, GI of Goods (Amendment) Bill 2026 & three GST Amendment Bills",
+          "One Nation One Election Bill & Uniform Civil Code Bill",
+          "Banking Nationalisation Repeal Bill & Forest Conservation Act",
+          "Nuclear Liability Abolition Bill & Telecom Spectrum Act"
+        ],
+        "correct": 0,
+        "explanation": "During Dec 21–30, 2026, Parliament transacted/passed the Railways (Amendment) Bill, National Anti-Doping (Amendment) Bill, GI of Goods (Amendment) Bill, three GST Amendment Bills (CGST/IGST/UTGST), and Tobacco Board (Amendment) Bill.",
+        "topicId": "ca-schemes",
+        "exam": "NDA"
+      },
+      {
+        "question": "While conferring the 7th National Water Awards on December 28, 2026 (where UP topped WRM), President Murmu urged reviving traditional water structures alongside launching the PM Research Chair (PMRC) Scheme 2026 & Veer Baal Diwas (Dec 26). Which pairing of traditional water structure and region is INCORRECT?",
+        "options": [
+          "Naulas & Gharats — Himalayas",
+          "Surangams — Kerala",
+          "Johads — Gujarat; Vavs — Rajasthan",
+          "Zing — Ladakh"
+        ],
+        "correct": 2,
+        "explanation": "Johads are traditional earthen check-dams of Rajasthan, while Vavs (stepwells) belong primarily to Gujarat. Dec 26 also commemorated Veer Baal Diwas (Chhote Sahibzadas) at Bharat Mandapam.",
+        "topicId": "ca-awards",
+        "exam": "NDA"
       }
     ]
   },
@@ -140636,8 +140766,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "afcat-ca-dec2026",
     "exam": "AFCAT",
     "subject": "Current Affairs",
-    "title": "AFCAT High-Yield Current Affairs (Dec 1–25, 2026 Sitrep & G20)",
-    "duration": 35,
+    "title": "AFCAT High-Yield Current Affairs (Dec 1–30, 2026 Complete Sitrep & G20)",
+    "duration": 40,
     "rules": {
       "correctMarks": 3,
       "incorrectMarks": -1
@@ -141096,6 +141226,71 @@ const CBT_EXAMS_DATABASE = [
         "correct": 3,
         "explanation": "All three are correctly matched: Dec 19 (Goa Liberation Day), Dec 22 (National Mathematics Day), Dec 23 (Kisan Diwas), Dec 24 (National Consumer Rights Day — 'Technology-Enabled Consumer Protection: Safe Products and Smart Governance'), and Dec 25 (Good Governance Day).",
         "topicId": "ca-dates",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "On December 29, 2026, DRDO successfully flight-tested the advanced Pinaka Long Range Guided Rocket (LRGR) from ITR Chandipur, Odisha. Which autonomous underwater platform jointly built by DRDO (NSTL/NPOL/CAIR), Indian Navy, and Cochin Shipyard Ltd. also completed deep-sea trials in the Arabian Sea?",
+        "options": [
+          "Varunastra-X",
+          "High Endurance Autonomous Underwater Vehicle (HEAUV)",
+          "Sindhu-ROV",
+          "Matsya-6000"
+        ],
+        "correct": 1,
+        "explanation": "DRDO flight-tested Pinaka LRGR on Dec 29 at ITR Chandipur, while the High Endurance Autonomous Underwater Vehicle (HEAUV) built with Cochin Shipyard Ltd. completed deep-diving, autonomous navigation & sonar-mapping trials in the Arabian Sea.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which late-December 2026 Indian Armed Forces leadership and doctrine developments are accurate?\n1. Raksha Mantri Rajnath Singh released 'Defence Forces Vision 2047' aligning Tri-Service 'purple' integration with Viksit Bharat 2047.\n2. Indian Army and IAF conducted joint operational conclave 'Samanvay 2026' at Central Air Command HQ, Prayagraj.\n3. Lt Gen AVS Rathee took charge as Chief of Staff, Eastern Command, while Navy Chief Adm. Krishna Swaminathan visited Konark Corps HQ.\nSelect the correct answer:",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three are accurate: Defence Forces Vision 2047, Army–IAF Samanvay 2026 at Prayagraj (Central Air Command HQ), Lt Gen AVS Rathee as COS Eastern Command, and CNS Adm. Krishna Swaminathan visiting Konark Corps HQ (Dec 29).",
+        "topicId": "bilateral-exercises",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "At the 2026 FIDE World Rapid Chess Championship in Istanbul, Türkiye (December 26–28, 2026), which 20-year-old Indian Grandmaster finished undefeated (10/13 points) ahead of Magnus Carlsen to become only the second Indian Open winner after Viswanathan Anand (2017)?",
+        "options": [
+          "D. Gukesh",
+          "Pranav V (Pranav Venkatesh)",
+          "R. Praggnanandhaa",
+          "Arjun Erigaisi"
+        ],
+        "correct": 1,
+        "explanation": "20-year-old Indian GM Pranav V finished undefeated on 10/13 points in Istanbul ahead of Magnus Carlsen (9.5) and Alexey Sarana (9.5), while China's Lei Tingjie won Women's Rapid Gold (9/11).",
+        "topicId": "ca-sports",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "During Parliament's 10-day Winter Session concluding on December 30, 2026, which set of legislative bills formed major passed/transacted business alongside Supplementary Demands (₹1.10L Cr fertilizer allocation)?",
+        "options": [
+          "Railways (Amendment) Bill 2026, National Anti-Doping (Amendment) Bill 2026, GI of Goods (Amendment) Bill 2026 & three GST Amendment Bills",
+          "One Nation One Election Bill & Uniform Civil Code Bill",
+          "Banking Nationalisation Repeal Bill & Forest Conservation Act",
+          "Nuclear Liability Abolition Bill & Telecom Spectrum Act"
+        ],
+        "correct": 0,
+        "explanation": "During Dec 21–30, 2026, Parliament transacted/passed the Railways (Amendment) Bill, National Anti-Doping (Amendment) Bill, GI of Goods (Amendment) Bill, three GST Amendment Bills (CGST/IGST/UTGST), and Tobacco Board (Amendment) Bill.",
+        "topicId": "ca-schemes",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "While conferring the 7th National Water Awards on December 28, 2026 (where UP topped WRM), President Murmu urged reviving traditional water structures alongside launching the PM Research Chair (PMRC) Scheme 2026 & Veer Baal Diwas (Dec 26). Which pairing of traditional water structure and region is INCORRECT?",
+        "options": [
+          "Naulas & Gharats — Himalayas",
+          "Surangams — Kerala",
+          "Johads — Gujarat; Vavs — Rajasthan",
+          "Zing — Ladakh"
+        ],
+        "correct": 2,
+        "explanation": "Johads are traditional earthen check-dams of Rajasthan, while Vavs (stepwells) belong primarily to Gujarat. Dec 26 also commemorated Veer Baal Diwas (Chhote Sahibzadas) at Bharat Mandapam.",
+        "topicId": "ca-awards",
         "exam": "AFCAT"
       }
     ]
@@ -143288,8 +143483,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "cds-ca-cycle-master-2026",
     "exam": "CDS",
     "subject": "Current Affairs",
-    "title": "CDS Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 25, 2026)",
-    "duration": 55,
+    "title": "CDS Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 30, 2026)",
+    "duration": 60,
     "rules": {
       "correctMarks": 0.83,
       "incorrectMarks": -0.27
@@ -144009,6 +144204,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "Goa Liberation Day (Dec 19) marks Operation Vijay (1961), while Parliament confirmed Gaganyaan's uncrewed G-1 orbital test (with Vyommitra) for Q1 2027 and maiden crewed flight by 2028.",
         "topicId": "ca-schemes",
         "exam": "CDS"
+      },
+      {
+        "question": "Which guided rocket system did DRDO flight-test from an in-service launcher at ITR Chandipur on December 29, 2026, alongside deep-sea Arabian Sea trials of the HEAUV built with Cochin Shipyard Ltd.?",
+        "options": [
+          "Pinaka Long Range Guided Rocket (LRGR)",
+          "Smerch-M",
+          "BrahMos-NG",
+          "RudraM-III"
+        ],
+        "correct": 0,
+        "explanation": "DRDO flight-tested the Pinaka Long Range Guided Rocket (LRGR) on Dec 29, 2026 at ITR Chandipur, alongside HEAUV deep-sea trials.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "Where did the Indian Army and IAF conduct their joint operational conclave 'Samanvay 2026' on December 25, 2026 alongside the release of 'Defence Forces Vision 2047'?",
+        "options": [
+          "Western Air Command HQ, New Delhi",
+          "Central Air Command HQ, Prayagraj",
+          "Southern Air Command HQ, Thiruvananthapuram",
+          "Eastern Air Command HQ, Shillong"
+        ],
+        "correct": 1,
+        "explanation": "Army–IAF joint conclave 'Samanvay 2026' was hosted at Central Air Command HQ, Prayagraj on Dec 25, 2026.",
+        "topicId": "bilateral-exercises",
+        "exam": "CDS"
+      },
+      {
+        "question": "Who won the Open and Women's titles respectively at the 2026 FIDE World Rapid Chess Championship held in Istanbul, Türkiye (December 26–28, 2026)?",
+        "options": [
+          "D. Gukesh and Koneru Humpy",
+          "GM Pranav V (India, 10/13 undefeated) and GM Lei Tingjie (China, 9/11)",
+          "Magnus Carlsen and Ju Wenjun",
+          "R. Praggnanandhaa and R. Vaishali"
+        ],
+        "correct": 1,
+        "explanation": "India's 20-year-old GM Pranav V won Open Gold (10/13 undefeated, ahead of Magnus Carlsen) and China's Lei Tingjie won Women's Gold (9/11) at the 2026 World Rapid Chess Championship in Istanbul.",
+        "topicId": "ca-sports",
+        "exam": "CDS"
+      },
+      {
+        "question": "Which state received First Place in the Best State (Water Resource Management) category when President Murmu conferred the 7th National Water Awards on December 28, 2026 urging 'Water Discipline'?",
+        "options": [
+          "Gujarat",
+          "Uttar Pradesh",
+          "Maharashtra",
+          "Madhya Pradesh"
+        ],
+        "correct": 1,
+        "explanation": "Uttar Pradesh received First Place in Best State (WRM), followed by Haryana and Gujarat, while Tamil Nadu (JJM) and Andhra Pradesh (JSJB) topped their respective sub-categories.",
+        "topicId": "ca-awards",
+        "exam": "CDS"
+      },
+      {
+        "question": "What does 'Veer Baal Diwas' (observed December 26 at Bharat Mandapam, New Delhi, alongside PM Rashtriya Bal Puraskar) commemorate?",
+        "options": [
+          "Martyrdom of Bhagat Singh, Rajguru, and Sukhdev",
+          "Martyrdom of Chhote Sahibzadas Sahibzada Zorawar Singh Ji & Sahibzada Fateh Singh Ji",
+          "Founding of the National Cadet Corps (NCC)",
+          "1971 Battle of Longewala"
+        ],
+        "correct": 1,
+        "explanation": "Veer Baal Diwas (Dec 26) honours the martyrdom and unmatched courage of Guru Gobind Singh Ji's younger sons, Sahibzada Zorawar Singh Ji and Sahibzada Fateh Singh Ji.",
+        "topicId": "ca-dates",
+        "exam": "CDS"
       }
     ]
   },
@@ -144016,8 +144276,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "nda-ca-cycle-master-2026",
     "exam": "NDA",
     "subject": "Current Affairs",
-    "title": "NDA Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 25, 2026)",
-    "duration": 55,
+    "title": "NDA Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 30, 2026)",
+    "duration": 60,
     "rules": {
       "correctMarks": 4,
       "incorrectMarks": -1.33
@@ -144737,6 +144997,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "Goa Liberation Day (Dec 19) marks Operation Vijay (1961), while Parliament confirmed Gaganyaan's uncrewed G-1 orbital test (with Vyommitra) for Q1 2027 and maiden crewed flight by 2028.",
         "topicId": "ca-schemes",
         "exam": "NDA"
+      },
+      {
+        "question": "Which guided rocket system did DRDO flight-test from an in-service launcher at ITR Chandipur on December 29, 2026, alongside deep-sea Arabian Sea trials of the HEAUV built with Cochin Shipyard Ltd.?",
+        "options": [
+          "Pinaka Long Range Guided Rocket (LRGR)",
+          "Smerch-M",
+          "BrahMos-NG",
+          "RudraM-III"
+        ],
+        "correct": 0,
+        "explanation": "DRDO flight-tested the Pinaka Long Range Guided Rocket (LRGR) on Dec 29, 2026 at ITR Chandipur, alongside HEAUV deep-sea trials.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "Where did the Indian Army and IAF conduct their joint operational conclave 'Samanvay 2026' on December 25, 2026 alongside the release of 'Defence Forces Vision 2047'?",
+        "options": [
+          "Western Air Command HQ, New Delhi",
+          "Central Air Command HQ, Prayagraj",
+          "Southern Air Command HQ, Thiruvananthapuram",
+          "Eastern Air Command HQ, Shillong"
+        ],
+        "correct": 1,
+        "explanation": "Army–IAF joint conclave 'Samanvay 2026' was hosted at Central Air Command HQ, Prayagraj on Dec 25, 2026.",
+        "topicId": "bilateral-exercises",
+        "exam": "NDA"
+      },
+      {
+        "question": "Who won the Open and Women's titles respectively at the 2026 FIDE World Rapid Chess Championship held in Istanbul, Türkiye (December 26–28, 2026)?",
+        "options": [
+          "D. Gukesh and Koneru Humpy",
+          "GM Pranav V (India, 10/13 undefeated) and GM Lei Tingjie (China, 9/11)",
+          "Magnus Carlsen and Ju Wenjun",
+          "R. Praggnanandhaa and R. Vaishali"
+        ],
+        "correct": 1,
+        "explanation": "India's 20-year-old GM Pranav V won Open Gold (10/13 undefeated, ahead of Magnus Carlsen) and China's Lei Tingjie won Women's Gold (9/11) at the 2026 World Rapid Chess Championship in Istanbul.",
+        "topicId": "ca-sports",
+        "exam": "NDA"
+      },
+      {
+        "question": "Which state received First Place in the Best State (Water Resource Management) category when President Murmu conferred the 7th National Water Awards on December 28, 2026 urging 'Water Discipline'?",
+        "options": [
+          "Gujarat",
+          "Uttar Pradesh",
+          "Maharashtra",
+          "Madhya Pradesh"
+        ],
+        "correct": 1,
+        "explanation": "Uttar Pradesh received First Place in Best State (WRM), followed by Haryana and Gujarat, while Tamil Nadu (JJM) and Andhra Pradesh (JSJB) topped their respective sub-categories.",
+        "topicId": "ca-awards",
+        "exam": "NDA"
+      },
+      {
+        "question": "What does 'Veer Baal Diwas' (observed December 26 at Bharat Mandapam, New Delhi, alongside PM Rashtriya Bal Puraskar) commemorate?",
+        "options": [
+          "Martyrdom of Bhagat Singh, Rajguru, and Sukhdev",
+          "Martyrdom of Chhote Sahibzadas Sahibzada Zorawar Singh Ji & Sahibzada Fateh Singh Ji",
+          "Founding of the National Cadet Corps (NCC)",
+          "1971 Battle of Longewala"
+        ],
+        "correct": 1,
+        "explanation": "Veer Baal Diwas (Dec 26) honours the martyrdom and unmatched courage of Guru Gobind Singh Ji's younger sons, Sahibzada Zorawar Singh Ji and Sahibzada Fateh Singh Ji.",
+        "topicId": "ca-dates",
+        "exam": "NDA"
       }
     ]
   },
@@ -144744,8 +145069,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "afcat-ca-cycle-master-2026",
     "exam": "AFCAT",
     "subject": "Current Affairs",
-    "title": "AFCAT Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 25, 2026)",
-    "duration": 55,
+    "title": "AFCAT Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 30, 2026)",
+    "duration": 60,
     "rules": {
       "correctMarks": 3,
       "incorrectMarks": -1
@@ -145464,6 +145789,71 @@ const CBT_EXAMS_DATABASE = [
         "correct": 1,
         "explanation": "Goa Liberation Day (Dec 19) marks Operation Vijay (1961), while Parliament confirmed Gaganyaan's uncrewed G-1 orbital test (with Vyommitra) for Q1 2027 and maiden crewed flight by 2028.",
         "topicId": "ca-schemes",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which guided rocket system did DRDO flight-test from an in-service launcher at ITR Chandipur on December 29, 2026, alongside deep-sea Arabian Sea trials of the HEAUV built with Cochin Shipyard Ltd.?",
+        "options": [
+          "Pinaka Long Range Guided Rocket (LRGR)",
+          "Smerch-M",
+          "BrahMos-NG",
+          "RudraM-III"
+        ],
+        "correct": 0,
+        "explanation": "DRDO flight-tested the Pinaka Long Range Guided Rocket (LRGR) on Dec 29, 2026 at ITR Chandipur, alongside HEAUV deep-sea trials.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Where did the Indian Army and IAF conduct their joint operational conclave 'Samanvay 2026' on December 25, 2026 alongside the release of 'Defence Forces Vision 2047'?",
+        "options": [
+          "Western Air Command HQ, New Delhi",
+          "Central Air Command HQ, Prayagraj",
+          "Southern Air Command HQ, Thiruvananthapuram",
+          "Eastern Air Command HQ, Shillong"
+        ],
+        "correct": 1,
+        "explanation": "Army–IAF joint conclave 'Samanvay 2026' was hosted at Central Air Command HQ, Prayagraj on Dec 25, 2026.",
+        "topicId": "bilateral-exercises",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Who won the Open and Women's titles respectively at the 2026 FIDE World Rapid Chess Championship held in Istanbul, Türkiye (December 26–28, 2026)?",
+        "options": [
+          "D. Gukesh and Koneru Humpy",
+          "GM Pranav V (India, 10/13 undefeated) and GM Lei Tingjie (China, 9/11)",
+          "Magnus Carlsen and Ju Wenjun",
+          "R. Praggnanandhaa and R. Vaishali"
+        ],
+        "correct": 1,
+        "explanation": "India's 20-year-old GM Pranav V won Open Gold (10/13 undefeated, ahead of Magnus Carlsen) and China's Lei Tingjie won Women's Gold (9/11) at the 2026 World Rapid Chess Championship in Istanbul.",
+        "topicId": "ca-sports",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which state received First Place in the Best State (Water Resource Management) category when President Murmu conferred the 7th National Water Awards on December 28, 2026 urging 'Water Discipline'?",
+        "options": [
+          "Gujarat",
+          "Uttar Pradesh",
+          "Maharashtra",
+          "Madhya Pradesh"
+        ],
+        "correct": 1,
+        "explanation": "Uttar Pradesh received First Place in Best State (WRM), followed by Haryana and Gujarat, while Tamil Nadu (JJM) and Andhra Pradesh (JSJB) topped their respective sub-categories.",
+        "topicId": "ca-awards",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "What does 'Veer Baal Diwas' (observed December 26 at Bharat Mandapam, New Delhi, alongside PM Rashtriya Bal Puraskar) commemorate?",
+        "options": [
+          "Martyrdom of Bhagat Singh, Rajguru, and Sukhdev",
+          "Martyrdom of Chhote Sahibzadas Sahibzada Zorawar Singh Ji & Sahibzada Fateh Singh Ji",
+          "Founding of the National Cadet Corps (NCC)",
+          "1971 Battle of Longewala"
+        ],
+        "correct": 1,
+        "explanation": "Veer Baal Diwas (Dec 26) honours the martyrdom and unmatched courage of Guru Gobind Singh Ji's younger sons, Sahibzada Zorawar Singh Ji and Sahibzada Fateh Singh Ji.",
+        "topicId": "ca-dates",
         "exam": "AFCAT"
       }
     ]

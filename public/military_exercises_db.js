@@ -1374,6 +1374,57 @@ let MILITARY_EXERCISES_LIVE = {
     {
       "tier": 1,
       "year": 2026,
+      "date": "December 29, 2026",
+      "exercise_name": "Pinaka LRGR Flight-Test (ITR Chandipur) & DRDO–CSL HEAUV Deep-Sea Trials",
+      "edition": "Indigenous Guided Rocket & Autonomous Underwater Trials",
+      "type": "Missile & Maritime Trials",
+      "participant_nations": [
+        "India"
+      ],
+      "exercise_domain": [
+        "Army",
+        "Navy",
+        "DRDO"
+      ],
+      "location": "ITR Chandipur (Odisha) & Arabian Sea",
+      "strategic_significance": "On Dec 29, DRDO successfully flight-tested the Pinaka Long Range Guided Rocket (LRGR) from an in-service launcher at ITR Chandipur meeting Army PSQRs; separately, DRDO's NSTL, NPOL, CAIR, Indian Navy & Cochin Shipyard Ltd. completed Arabian Sea deep-diving and sonar-mapping trials of the High Endurance Autonomous Underwater Vehicle (HEAUV).",
+      "exam_importance": "Top-tier CDS/NDA/AFCAT question on Pinaka guided artillery upgrades and autonomous underwater surveillance.",
+      "units_and_hardware": {
+        "India": [
+          "Pinaka LRGR (ITR Chandipur)",
+          "High Endurance Autonomous Underwater Vehicle (HEAUV — NSTL / CSL / Indian Navy)"
+        ]
+      }
+    },
+    {
+      "tier": 1,
+      "year": 2026,
+      "date": "December 25–26, 2026",
+      "exercise_name": "Army–IAF Joint Conclave 'Samanvay 2026' & Defence Forces Vision 2047",
+      "edition": "Tri-Service Theaterization & Long-Term Doctrine",
+      "type": "Joint Exercise & Doctrine",
+      "participant_nations": [
+        "India"
+      ],
+      "exercise_domain": [
+        "Army",
+        "Air",
+        "Navy",
+        "Tri-Service"
+      ],
+      "location": "Central Air Command HQ (Prayagraj) & MoD (New Delhi)",
+      "strategic_significance": "Indian Army and IAF conducted joint operational conclave 'Samanvay 2026' at Central Air Command HQ, Prayagraj (Dec 25) to sharpen theaterization & integrated logistics; RM Rajnath Singh released 'Defence Forces Vision 2047' charting purple jointness across AI, space, cyber & cognitive warfare.",
+      "exam_importance": "Key Tri-Service Doctrine & Command HQ location question (Prayagraj Central Air Command; Eastern Command COS Lt Gen AVS Rathee).",
+      "units_and_hardware": {
+        "India": [
+          "Indian Army & IAF (Central Air Command, Prayagraj)",
+          "HQ Integrated Defence Staff (Defence Forces Vision 2047)"
+        ]
+      }
+    },
+    {
+      "tier": 1,
+      "year": 2026,
       "date": "December 15–23, 2026",
       "exercise_name": "BEL ₹440 Cr 'Shakti' EW Contract (Indian Navy) & Army Sovereign AI 'PRATHAM'",
       "edition": "Indigenous Naval EW, Military AI & DRDO Tech Transfers",
