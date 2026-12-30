@@ -10460,7 +10460,7 @@ function initCountdownTimer() {
 
 
 
-  // Load target exam selection from localStorage if saved (default/lock AFCAT 1 2027 DEFCON 2)
+  // Load target exam selection from localStorage if saved (default AFCAT 1 2027; all exams at DEFCON 1)
   if (localStorage.getItem("tac_afcat_2027_defcon2_v4") !== "true") {
     localStorage.setItem("tac_countdown_selection", "afcat");
     localStorage.setItem("tac_afcat_2027_defcon2_v4", "true");
@@ -10618,16 +10618,10 @@ function initCountdownTimer() {
       display.innerText = `${dStr}d : ${hStr}h : ${mStr}m : ${sStr}s`;
       display.style.color = "var(--danger)";
 
-      const daysRemaining = distance / (1000 * 60 * 60 * 24);
-      if (daysRemaining <= 30) {
-        defconText = "DEFCON 3";
-        defconSubtitle = `HIGH READINESS • ${targetExam.dateLabel}`;
-        defconClass = "metric-card defcon-state-3";
-      } else {
-        defconText = "DEFCON 2";
-        defconSubtitle = `APPLICATION PHASE • ${targetExam.dateLabel}`;
-        defconClass = "metric-card defcon-state-2";
-      }
+      // All active exams (AFCAT 1 2027, NDA 1 2027, CDS 1 2027) elevated to DEFCON 1
+      defconText = "DEFCON 1";
+      defconSubtitle = `MAXIMUM READINESS • ${targetExam.dateLabel}`;
+      defconClass = "metric-card defcon-state-1";
     }
 
     const defconCard = document.getElementById('defcon-card');
@@ -19039,10 +19033,8 @@ function initDefconWidget() {
     const distance = targetExam.date - now;
     if (distance <= 0) {
       setDefconState(1, targetExam.name, `EXAM DAY • ${targetExam.dateLabel}`);
-    } else if (distance / (1000 * 60 * 60 * 24) <= 30) {
-      setDefconState(3, targetExam.name, `HIGH READINESS • ${targetExam.dateLabel}`);
     } else {
-      setDefconState(2, targetExam.name, `APPLICATION PHASE • ${targetExam.dateLabel}`);
+      setDefconState(1, targetExam.name, `MAXIMUM READINESS • ${targetExam.dateLabel}`);
     }
   }
 

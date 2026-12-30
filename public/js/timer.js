@@ -301,16 +301,10 @@ function initCountdownTimer() {
       display.innerText = `${dStr}d : ${hStr}h : ${mStr}m : ${sStr}s`;
       display.style.color = "var(--danger)";
 
-      const daysRemaining = distance / (1000 * 60 * 60 * 24);
-      if (daysRemaining <= 30) {
-        defconText = "DEFCON 3";
-        defconSubtitle = `HIGH READINESS • ${targetExam.dateLabel}`;
-        defconClass = "metric-card defcon-state-3";
-      } else {
-        defconText = "DEFCON 2";
-        defconSubtitle = `APPLICATION PHASE • ${targetExam.dateLabel}`;
-        defconClass = "metric-card defcon-state-2";
-      }
+      // All active exams (AFCAT 1 2027, NDA 1 2027, CDS 1 2027) elevated to DEFCON 1
+      defconText = "DEFCON 1";
+      defconSubtitle = `MAXIMUM READINESS • ${targetExam.dateLabel}`;
+      defconClass = "metric-card defcon-state-1";
     }
 
     const defconCard = document.getElementById('defcon-card');
