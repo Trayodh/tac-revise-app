@@ -29763,6 +29763,243 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "december-2026-auto-1798689861467-1",
+      "topic": "Economy & Finance",
+      "subtopic": "RBI Financial Stability Report",
+      "text": "The Reserve Bank of India (RBI) released its Financial Stability Report (FSR) in late December 2026, highlighting that while the Indian economy and financial system remain resilient amid global headwinds, they remain exposed to geopolitical shocks, cyber threats, and emerging AI-related risks.",
+      "publicationDate": "2026-12-30",
+      "originalSource": "Reserve Bank of India (RBI) / The Hindu",
+      "relatedOfficialDocuments": "RBI Financial Stability Report December 2026",
+      "upscHighlights": [
+        "Indian economy demonstrates robust resilience against global macroeconomic volatility and external headwinds.",
+        "RBI flags emerging vulnerabilities stemming from artificial intelligence (AI) adoption and cybersecurity threats.",
+        "Geopolitical tensions identified as key risk multipliers affecting global trade and financial stability.",
+        "Banking and financial sectors maintain solid capital adequacy and asset quality indicators despite macro risks."
+      ],
+      "quickSummary": "The RBI's December 2026 Financial Stability Report commends the remarkable resilience of India's macroeconomic and financial framework while issuing cautious warnings regarding escalating cyber vulnerabilities, artificial intelligence-related operational disruptions, and persistent geopolitical shocks across global markets.",
+      "detailedAnalysis": "The RBI's Financial Stability Report serves as a comprehensive health check of the Indian financial architecture. While macroeconomic parameters such as GDP growth, foreign exchange reserves ($702B+), and robust credit offtake showcase domestic strength, the central bank has placed renewed emphasis on non-traditional risks. The integration of advanced artificial intelligence algorithms across financial institutions introduces novel operational risk vectors, including algorithmic bias, systemic cyber-attacks, and data privacy vulnerabilities. Furthermore, persistent geopolitical friction points necessitate continuous macroprudential vigilance by regulators to insulate domestic markets from sudden capital outflows and commodity price shocks.",
+      "backgroundContext": "The Reserve Bank of India periodically releases the Financial Stability Report to assess systemic risks and evaluate the resilience of the Indian financial system, involving commercial banks, non-banking financial companies (NBFCs), and financial market infrastructure.",
+      "strategicImportance": "Ensuring financial stability is paramount for national security and sustained economic growth, particularly as India positions itself among the world's top economic powers amidst intense technological transformations.",
+      "staticGkConnection": "The Financial Stability Report (FSR) is published biannually by the Reserve Bank of India. The RBI was established on April 1, 1935, under the Reserve Bank of India Act, 1934, and was nationalized in 1949.",
+      "stakeholders": [
+        "Reserve Bank of India (RBI)",
+        "Commercial Banks",
+        "Financial Services Institutions",
+        "Ministry of Finance",
+        "SEBI"
+      ],
+      "relatedTopics": [
+        "Financial Stability Report",
+        "Cybersecurity in Banking",
+        "Artificial Intelligence Risks",
+        "Macroprudential Policy"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What are the primary emerging risks highlighted by the RBI in its December 2026 Financial Stability Report?",
+          "Why is cybersecurity a growing concern for the Indian banking sector according to recent RBI assessments?"
+        ],
+        "interviewQuestions": [
+          "How do geopolitical shocks and technological advancements like AI impact the stability of India's financial sector?",
+          "What measures can public sector banks take to strengthen their cyber defences against modern threats?"
+        ],
+        "ssbDiscussionTopics": [
+          "Digital Transformation in Banking: Balancing Innovation with Cybersecurity Risks",
+          "The Role of Central Banks in Maintaining Macroeconomic Stability in a Multipolar World"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "According to the RBI's Financial Stability Report released in December 2026, which of the following emerging risks have been highlighted alongside geopolitical shocks?",
+          "options": [
+            "Agricultural overproduction and surplus grain storage",
+            "Artificial intelligence-related risks and cyber threats",
+            "Excessive foreign direct investment inflows",
+            "Rapid deceleration of renewable energy transition"
+          ],
+          "correct": 1,
+          "explanation": "The RBI's Financial Stability Report highlighted that while the economy remains resilient, it remains exposed to geopolitical shocks as well as emerging cyber and AI-related risks."
+        },
+        {
+          "question": "How often does the Reserve Bank of India publish its flagship Financial Stability Report (FSR)?",
+          "options": [
+            "Monthly",
+            "Biannually (Twice a year)",
+            "Annually",
+            "Quarterly"
+          ],
+          "correct": 1,
+          "explanation": "The Financial Stability Report (FSR) is a biannual publication of the RBI that reflects the collective assessment of the sub-committee of the Financial Stability and Development Council (FSDC) on systemic risk."
+        }
+      ],
+      "topicColor": "#0891b2"
+    },
+    {
+      "id": "december-2026-auto-1798689861467-2",
+      "topic": "Science & Technology",
+      "subtopic": "Space Missions & ISRO Roadmap",
+      "text": "The Department of Space announced an ambitious roadmap targeting 14 space launches for 2027, as India's expanding space economy aims for a valuation of $45 billion, bolstered by robust private sector integration and ISRO technology transfers.",
+      "publicationDate": "2026-12-30",
+      "originalSource": "ISRO / Press Information Bureau (PIB)",
+      "relatedOfficialDocuments": "Department of Space Annual Review 2026",
+      "upscHighlights": [
+        "ISRO lines up 14 major launch missions scheduled for the year 2027.",
+        "India's national space economy targets an ambitious valuation benchmark of $45 billion.",
+        "Private sector participation and technology transfers significantly strengthen India's space capabilities.",
+        "Parliamentary discussions highlight the balance between institutional space missions and private startup ecosystem growth."
+      ],
+      "quickSummary": "ISRO has charted an aggressive launch schedule of 14 missions for 2027, underpinning India's strategic goal to capture a larger share of the global space economy, which is targeted to reach $45 billion. This growth is propelled by progressive space reforms, commercial partnerships, and active tech transfers to private Indian aerospace startups.",
+      "detailedAnalysis": "India's space sector has undergone a profound paradigm shift from a centralized institutional framework to a vibrant commercial ecosystem governed by IN-SPACe. With 14 launches slated for 2027, ISRO will focus on critical national security payloads, scientific exploration (including follow-ups to Gaganyaan and lunar missions), and commercial satellite deployments. The projected $45 billion space economy milestone reflects robust domestic demand for downstream satellite applications, earth observation data, and launch services, establishing India as a reliable global hub for cost-effective space transportation.",
+      "backgroundContext": "The opening up of the space sector to non-governmental entities (NGEs) through the Indian Space Policy and the creation of IN-SPACe has catalyzed private enterprise participation in manufacturing launch vehicles and satellites.",
+      "strategicImportance": "Dominance in space technology is vital for strategic surveillance, secure military communications, navigation (NavIC), and economic leadership in the emerging space-based global economy.",
+      "staticGkConnection": "ISRO was founded on August 15, 1969, and is headquartered in Bengaluru, Karnataka. Its commercial arm is NewSpace India Limited (NSIL), while IN-SPACe acts as the single-window nodal agency for private space activities.",
+      "stakeholders": [
+        "ISRO",
+        "Department of Space",
+        "IN-SPACe",
+        "NewSpace India Limited (NSIL)",
+        "Private Indian Space Startups"
+      ],
+      "relatedTopics": [
+        "Indian Space Policy",
+        "Reusable Launch Vehicles",
+        "Commercial Space Economy",
+        "Gaganyaan Mission"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 90,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the targeted valuation of India's space economy according to recent Department of Space projections?",
+          "How has private sector participation impacted India's space program structure?"
+        ],
+        "interviewQuestions": [
+          "Discuss the significance of commercializing space technology and public-private partnerships in India's space missions.",
+          "How does ISRO balance deep space scientific exploration with commercial satellite launch demands?"
+        ],
+        "ssbDiscussionTopics": [
+          "India's Journey from Rocket Launches on Bicycles to a $45 Billion Space Economy",
+          "The Strategic and Commercial Implications of Privatizing Space Exploration"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "How many launch missions has ISRO planned for the year 2027 as part of its expanding space roadmap?",
+          "options": [
+            "8 launches",
+            "10 launches",
+            "14 launches",
+            "20 launches"
+          ],
+          "correct": 2,
+          "explanation": "The Department of Space and ISRO outlined an ambitious launch manifest featuring 14 launches for 2027, driven by institutional and commercial payloads."
+        },
+        {
+          "question": "What is the projected valuation target set for India's growing space economy?",
+          "options": [
+            "$10 billion",
+            "$25 billion",
+            "$45 billion",
+            "$100 billion"
+          ],
+          "correct": 2,
+          "explanation": "India's space economy is targeted to reach a valuation of $45 billion, supported by commercialization, startup participation, and ISRO technology transfers."
+        }
+      ],
+      "topicColor": "#d97706"
+    },
+    {
+      "id": "december-2026-auto-1798689861467-3",
+      "topic": "Polity & Governance",
+      "subtopic": "Parliamentary Winter Session",
+      "text": "Parliament's Winter Session concluded successfully on December 30, 2026, recording exceptional productivity—141% in the Lok Sabha and 119% in the Rajya Sabha—after enacting landmark legislative reforms and passing supplementary financial grants.",
+      "publicationDate": "2026-12-30",
+      "originalSource": "Lok Sabha / Rajya Sabha Secretariat / PIB",
+      "relatedOfficialDocuments": "Parliament Winter Session 2026 Legislative Summary",
+      "upscHighlights": [
+        "Lok Sabha recorded 141% productivity and Rajya Sabha recorded 119% productivity during the Winter Session.",
+        "Parliament successfully passed crucial economic, electoral, and administrative bills before sine die adjournment.",
+        "Approval granted for Supplementary Demands for Grants, including significant fertilizer subsidy allocations.",
+        "Demonstrates robust legislative output and constructive debate despite tight scheduling."
+      ],
+      "quickSummary": "The Winter Session of Parliament concluded on December 30, 2026, with remarkable operational efficiency, achieving 141% productivity in the Lok Sabha and 119% in the Rajya Sabha. The session witnessed the passage of several vital legislative measures, including key constitutional amendments, economic taxation bills, anti-doping regulations, and supplementary spending allocations.",
+      "detailedAnalysis": "Parliamentary productivity is a critical metric for assessing legislative health and governance efficacy in India. The Winter Session of 2026 defied historical trends of severe legislative gridlock by maintaining high productivity rates across both houses. Key measures advanced or enacted included GST amendment bills, the National Anti-Doping (Amendment) Bill, and supplementary expenditure for vital sectors like agriculture and fertilizers. High productivity allows the executive to implement time-sensitive financial and security policies while enabling rigorous parliamentary oversight through debates and committee reviews.",
+      "backgroundContext": "Parliamentary sessions in India comprise Budget, Monsoon, and Winter sessions. The presiding officers of the Lok Sabha and Rajya Sabha monitor legislative output and manage business allocation through the Business Advisory Committee.",
+      "strategicImportance": "Efficient parliamentary functioning is essential for timely policy implementation, economic reforms, and national security legislation, reinforcing democratic governance standards.",
+      "staticGkConnection": "Articles 85 of the Constitution of India deals with the sessions of Parliament, prorogation, and dissolution. The President summons each House of Parliament to meet at such time and place as expert guidance suggests, ensuring a gap of not more than six months between two sessions.",
+      "stakeholders": [
+        "Lok Sabha",
+        "Rajya Sabha",
+        "Ministry of Parliamentary Affairs",
+        "Members of Parliament (MPs)",
+        "Presiding Officers (Speaker Lok Sabha, Chairman Rajya Sabha)"
+      ],
+      "relatedTopics": [
+        "Parliamentary Productivity",
+        "Legislative Procedure in India",
+        "Supplementary Demands for Grants",
+        "Winter Session of Parliament"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 80,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What productivity percentages were recorded by the Lok Sabha and Rajya Sabha during the Winter Session of 2026?",
+          "What is the constitutional provision regarding the gap between two parliamentary sessions in India?"
+        ],
+        "interviewQuestions": [
+          "How does high parliamentary productivity impact the execution of government welfare and economic reforms?",
+          "What institutional mechanisms exist in Indian democracy to resolve deadlocks between the executive and opposition during sessions?"
+        ],
+        "ssbDiscussionTopics": [
+          "Enhancing Legislative Efficiency: Balancing Debate and Productivity in Parliament",
+          "The Role of Parliament in Ensuring Democratic Accountability"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "What productivity percentages were recorded by the Lok Sabha and Rajya Sabha respectively during the Winter Session that concluded on December 30, 2026?",
+          "options": [
+            "100% and 90%",
+            "120% and 100%",
+            "141% and 119%",
+            "155% and 130%"
+          ],
+          "correct": 2,
+          "explanation": "The Lok Sabha recorded 141% productivity and the Rajya Sabha recorded 119% productivity during the Winter Session of Parliament."
+        },
+        {
+          "question": "Under which Article of the Indian Constitution is the President empowered to summon sessions of Parliament, ensuring no more than six months intervene between two sittings?",
+          "options": [
+            "Article 79",
+            "Article 85",
+            "Article 108",
+            "Article 112"
+          ],
+          "correct": 1,
+          "explanation": "Article 85 of the Constitution empowers the President to summon each House of Parliament, stipulating that six months shall not intervene between its last sitting in one session and the appointed sitting in the next session."
+        }
+      ],
+      "topicColor": "#4f46e5"
+    },
+    {
       "id": "december-2026-auto-1798614178409-1",
       "topic": "Science & Technology",
       "subtopic": "Space Technology & Launch Vehicles",
