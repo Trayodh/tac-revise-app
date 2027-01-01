@@ -29763,318 +29763,212 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
-      "id": "december-2026-auto-1798689861467-1",
-      "topic": "Economy & Finance",
-      "subtopic": "RBI Financial Stability Report",
-      "text": "The Reserve Bank of India (RBI) released its Financial Stability Report (FSR) in late December 2026, highlighting that while the Indian economy and financial system remain resilient amid global headwinds, they remain exposed to geopolitical shocks, cyber threats, and emerging AI-related risks.",
+      "id": "dec-2026-032",
+      "topic": "Sports — 2026 FIDE World Blitz Chess Championships (Istanbul)",
       "publicationDate": "2026-12-30",
-      "originalSource": "Reserve Bank of India (RBI) / The Hindu",
-      "relatedOfficialDocuments": "RBI Financial Stability Report December 2026",
+      "originalSource": "FIDE / Chess.com / Lichess",
+      "relatedOfficialDocuments": "2026 FIDE World Blitz Chess Championships (Istanbul, Türkiye — Dec 29–30, 2026)",
+      "text": "At the **2026 FIDE World Blitz Chess Championships** in **Istanbul, Türkiye (Dec 29–30, 2026)**, Norway's **GM Magnus Carlsen** captured a record-extending **10th World Blitz title** (and 5th consecutive) by defeating Türkiye's **Ediz Gurel** in the final, while China's **GM Zhu Jiner** won her maiden **Women's World Blitz** crown against 11-year-old English prodigy **IM Bodhana Sivanandan**.",
+      "details": {
+        "winner": "GM Magnus Carlsen (Norway — 10th Open Blitz Gold) & GM Zhu Jiner (China — Women's Blitz Gold)",
+        "award": "2026 FIDE World Blitz Chess Championships (Istanbul)",
+        "nationality": "Norway / China",
+        "summary": "Carlsen bounced back from Rapid Silver (behind India's GM Pranav V) to defeat home favourite Ediz Gurel; Zhu Jiner beat 11-year-old IM Bodhana Sivanandan to complete a Chinese Women's sweep after Lei Tingjie's Rapid Gold."
+      },
       "upscHighlights": [
-        "Indian economy demonstrates robust resilience against global macroeconomic volatility and external headwinds.",
-        "RBI flags emerging vulnerabilities stemming from artificial intelligence (AI) adoption and cybersecurity threats.",
-        "Geopolitical tensions identified as key risk multipliers affecting global trade and financial stability.",
-        "Banking and financial sectors maintain solid capital adequacy and asset quality indicators despite macro risks."
+        "Open World Blitz Champion (Dec 30, Istanbul): **GM Magnus Carlsen** (Norway) defeated Türkiye's **Ediz Gurel** in the final to clinch a record **10th FIDE World Blitz title** (5th consecutive).",
+        "Women's World Blitz Champion: **GM Zhu Jiner** (China) defeated 11-year-old **IM Bodhana Sivanandan** (England) in the final for her first World Blitz title, giving China both Women's titles in Istanbul (after Lei Tingjie's Rapid Gold).",
+        "Complete 2026 FIDE World Champions Summary: **Classical** — *Javokhir Sindarov* (UZB, def. D. Gukesh 7.5–5.5 in Geneva); **Rapid** — *GM Pranav V* (India, Open) & *Lei Tingjie* (China, Women's); **Blitz** — *Magnus Carlsen* (Norway, Open) & *Zhu Jiner* (China, Women's)."
       ],
-      "quickSummary": "The RBI's December 2026 Financial Stability Report commends the remarkable resilience of India's macroeconomic and financial framework while issuing cautious warnings regarding escalating cyber vulnerabilities, artificial intelligence-related operational disruptions, and persistent geopolitical shocks across global markets.",
-      "detailedAnalysis": "The RBI's Financial Stability Report serves as a comprehensive health check of the Indian financial architecture. While macroeconomic parameters such as GDP growth, foreign exchange reserves ($702B+), and robust credit offtake showcase domestic strength, the central bank has placed renewed emphasis on non-traditional risks. The integration of advanced artificial intelligence algorithms across financial institutions introduces novel operational risk vectors, including algorithmic bias, systemic cyber-attacks, and data privacy vulnerabilities. Furthermore, persistent geopolitical friction points necessitate continuous macroprudential vigilance by regulators to insulate domestic markets from sudden capital outflows and commodity price shocks.",
-      "backgroundContext": "The Reserve Bank of India periodically releases the Financial Stability Report to assess systemic risks and evaluate the resilience of the Indian financial system, involving commercial banks, non-banking financial companies (NBFCs), and financial market infrastructure.",
-      "strategicImportance": "Ensuring financial stability is paramount for national security and sustained economic growth, particularly as India positions itself among the world's top economic powers amidst intense technological transformations.",
-      "staticGkConnection": "The Financial Stability Report (FSR) is published biannually by the Reserve Bank of India. The RBI was established on April 1, 1935, under the Reserve Bank of India Act, 1934, and was nationalized in 1949.",
+      "institutionalContext": "All three FIDE time-control World Championships concluded in December 2026 (Geneva for Classical; WOW Convention Center, Istanbul for Rapid & Blitz).",
+      "strategicImportance": "High-yield AFCAT, CDS & NDA Sports Champions matching question.",
+      "quickSummary": "<mark class=\"exam-target\">GM Magnus Carlsen</mark> won his record <mark class=\"exam-target\">10th FIDE World Blitz title</mark> in Istanbul (def. Ediz Gurel), while China's <mark class=\"exam-target\">GM Zhu Jiner</mark> won Women's Blitz Gold (def. 11-year-old IM Bodhana Sivanandan).",
+      "detailedAnalysis": "Keep the 2026 Istanbul Rapid vs Blitz medalists clear: **Rapid** = Pranav V (India) & Lei Tingjie (China); **Blitz** = Magnus Carlsen (Norway) & Zhu Jiner (China).",
+      "backgroundContext": "11-year-old IM Bodhana Sivanandan (England, Indian-origin chess prodigy) reached the Women's World Blitz Final in a historic run.",
+      "stakeholders": [
+        "FIDE",
+        "GM Magnus Carlsen & GM Zhu Jiner",
+        "IM Bodhana Sivanandan & GM Ediz Gurel"
+      ],
+      "relatedTopics": [
+        "2026 FIDE World Blitz Champions (Carlsen & Zhu Jiner)",
+        "Complete 2026 World Chess Champions (Classical/Rapid/Blitz)",
+        "IM Bodhana Sivanandan Historic Blitz Final"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium",
+        "UPSC": "Medium"
+      },
+      "mcq": {
+        "question": "Who won the Open and Women's titles respectively at the 2026 FIDE World Blitz Chess Championships held in Istanbul, Türkiye (December 29–30, 2026)?",
+        "options": [
+          "Pranav V and Lei Tingjie",
+          "Magnus Carlsen (10th title, def. Ediz Gurel) and Zhu Jiner (def. IM Bodhana Sivanandan)",
+          "Javokhir Sindarov and Koneru Humpy",
+          "Ian Nepomniachtchi and Ju Wenjun"
+        ],
+        "correct": 1,
+        "explanation": "Magnus Carlsen won his record 10th World Blitz title (defeating Ediz Gurel) and China's Zhu Jiner won the Women's World Blitz title (defeating 11-year-old IM Bodhana Sivanandan) in Istanbul on Dec 29–30, 2026."
+      }
+    },
+    {
+      "id": "dec-2026-031",
+      "topic": "ISRO 2027 Roadmap (14 Launches, $45B Space Economy) & RLV Milestones",
+      "publicationDate": "2026-12-30",
+      "originalSource": "PIB / Department of Space / ISRO",
+      "relatedOfficialDocuments": "Lok Sabha Statement by MoS Space Dr. Jitendra Singh & ISRO Year-End RLV Hardware Report (Dec 2026)",
+      "text": "Union MoS for Space **Dr. Jitendra Singh** informed the Lok Sabha that **ISRO has scheduled 14 launches in 2027** (alongside **2 by NSIL** and **5 by private NGEs**), charting India's space economy from **~$9 billion** (~2% global share) toward **$45 billion** over the coming decade; **399 of 434** foreign satellites launched by India (>90%) occurred post-2014, while ISRO completed key **Reusable Launch Vehicle (RLV)** thermal protection & hot-structure qualifications.",
+      "details": {
+        "winner": "ISRO, NSIL & Indian Private Space Sector (IN-SPACe / NGEs)",
+        "award": "2027 Launch Manifest (21 Total Missions) & RLV Qualification Milestones",
+        "nationality": "India",
+        "summary": "2027 launch slate totals 21 flights (14 ISRO + 2 NSIL + 5 NGEs) focusing on Gaganyaan, NavIC & Earth observation; RLV progressed via C-SiC wing leading-edge, C-C nose-cap, thruster & landing-gear tests."
+      },
+      "upscHighlights": [
+        "2027 National Launch Manifest: **14 launches by ISRO**, **2 commercial launches by NSIL** (NewSpace India Limited), and **5 launches by private Non-Government Entities (NGEs)** — prioritizing *Gaganyaan*, navigation, and Earth observation.",
+        "Space Economy Scale-Up: Currently valued at **~$9 billion** (~2% of the global market), targeted to expand five-fold to **$45 billion**; out of **434 foreign satellites** launched by India, **399 (>90%)** were launched since 2014.",
+        "Reusable Launch Vehicle (RLV) Progress: ISRO completed Thermal Protection System (TPS) testing, hot-structure interface qualifications for **Carbon-Silicon Carbide (C-SiC)** wing leading edges and **Carbon-Carbon (C-C)** nose caps, sea-level thruster firings, and nose landing-gear drop tests."
+      ],
+      "institutionalContext": "India's space institutional triad: **ISRO** (R&D and flagship national missions), **IN-SPACe** (single-window regulator/promoter for private NGEs, HQ Ahmedabad), and **NSIL** (commercial PSU arm, HQ Bengaluru).",
+      "strategicImportance": "High-yield Science & Tech question for CDS, NDA, AFCAT & UPSC Prelims.",
+      "quickSummary": "Dept. of Space unveiled <mark class=\"exam-target\">21 launches for 2027 (14 ISRO + 2 NSIL + 5 NGEs)</mark> targeting a <mark class=\"exam-target\">$45B space economy</mark> (from $9B; 399/434 foreign satellites post-2014) alongside <mark class=\"exam-target\">RLV C-SiC / C-C</mark> thermal protection qualifications.",
+      "detailedAnalysis": "Distinguish **NSIL** (commercial arm under DoS selling PSLV/LVM3 capacity & building operational launchers) from **IN-SPACe** (autonomous nodal regulator authorizing private NGEs like Skyroot & Agnikul).",
+      "backgroundContext": "Complements Gaganyaan's revised schedule (uncrewed G-1 with *Vyommitra* in Q1 2027; maiden crewed flight and BAS-01 module by 2028).",
+      "stakeholders": [
+        "ISRO & Department of Space",
+        "NSIL & IN-SPACe",
+        "Private Space Startups (NGEs)"
+      ],
+      "relatedTopics": [
+        "ISRO 2027 Launch Manifest (14 ISRO + 2 NSIL + 5 NGEs)",
+        "India Space Economy ($9B to $45B Target)",
+        "ISRO Reusable Launch Vehicle (RLV) C-SiC / C-C TPS"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "According to the Department of Space statement in the Lok Sabha (late December 2026), how many launches are scheduled for 2027 across ISRO, NSIL, and private NGEs as India targets growing its ~$9B space economy to $45B?",
+        "options": [
+          "10 ISRO, 1 NSIL, and 2 NGE launches",
+          "14 ISRO, 2 NSIL, and 5 NGE launches (21 total)",
+          "20 ISRO, 5 NSIL, and 10 NGE launches",
+          "8 ISRO, 4 NSIL, and 3 NGE launches"
+        ],
+        "correct": 1,
+        "explanation": "MoS Space Dr. Jitendra Singh informed the Lok Sabha that 2027 will see 14 launches by ISRO, 2 by NSIL, and 5 by private Non-Government Entities (NGEs), totaling 21 missions."
+      }
+    },
+    {
+      "id": "dec-2026-030",
+      "topic": "RBI Financial Stability Report (December 2026) — Multi-Decadal Low 1.6% GNPA",
+      "publicationDate": "2026-12-30",
+      "originalSource": "Reserve Bank of India (RBI) / PIB",
+      "relatedOfficialDocuments": "RBI Financial Stability Report (FSR) — December 2026 Edition",
+      "text": "The **Reserve Bank of India (RBI)** released its bi-annual **Financial Stability Report (December 2026)**, reporting that Scheduled Commercial Banks' **Gross NPA (GNPA)** ratio dropped to a **multi-decadal low of 1.6%** (Sept 2026; **NNPA 0.4%**, **CRAR 17.6%**, **CET1 15.7%**) amid **7.9% Q2 FY27 GDP growth**, while flagging rapid **gold-loan expansion (+51.3% YoY)**, large-borrower concentration, and cyber/AI risks.",
+      "details": {
+        "winner": "Indian Banking System (SCBs — GNPA 1.6%, CRAR 17.6%)",
+        "award": "RBI Bi-Annual Financial Stability Report (December 2026)",
+        "nationality": "India",
+        "summary": "Asset quality reached historic highs (GNPA 1.6%, NNPA 0.4%, slippage 0.5%); macro stress tests confirmed capital adequacy stays well above the 9% regulatory floor through March 2028 even under severe shocks."
+      },
+      "upscHighlights": [
+        "Banking Asset Quality (as of Sept 2026): **GNPA ratio fell to 1.6%** (down from 1.8% in March 2026 — multi-decadal low), **Net NPA (NNPA)** held at **0.4%**, and half-year **slippage ratio** declined to **0.5%**.",
+        "Capital Buffers & Growth: System **CRAR stood at 17.6%** (regulatory minimum: 9%) and **CET1 ratio at 15.7%**; backed by **7.9% Q2 FY27 real GDP growth**, **17.7% bank credit growth**, and **16.8% deposit growth**.",
+        "Flagged Vulnerabilities: Surge in **gold loans (+51.3% YoY)** especially consumption-oriented NBFC gold loans, top-3 corporate borrower concentration risk (up to +510 bps GNPA impact in tail-risk tests), high global public debt, and emerging **cyber & AI operational risks**."
+      ],
+      "institutionalContext": "The RBI publishes the Financial Stability Report (FSR) twice a year (June & December), reflecting the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC — chaired by the Finance Minister, with the Sub-Committee chaired by the RBI Governor).",
+      "strategicImportance": "Classic UPSC Prelims & CDS Economics question on who publishes FSR, FSDC Sub-Committee, GNPA/CRAR trends, and Basel III norms.",
+      "quickSummary": "RBI's <mark class=\"exam-target\">Dec 2026 Financial Stability Report</mark> reported SCB <mark class=\"exam-target\">GNPA at a multi-decadal low of 1.6%</mark> (NNPA 0.4%, <mark class=\"exam-target\">CRAR 17.6%</mark>) alongside 7.9% Q2 GDP growth, while flagging <mark class=\"exam-target\">NBFC gold-loan (+51.3%)</mark> &amp; cyber/AI risks.",
+      "detailedAnalysis": "Note the UPSC Economics trap: the **FSDC** (apex body) is chaired by the **Union Finance Minister**, whereas the **FSDC Sub-Committee** (which oversees the FSR) is chaired by the **RBI Governor** (Sanjay Malhotra).",
+      "backgroundContext": "Under Basel III norms in India, RBI mandates a minimum CRAR of 9% (plus 2.5% Capital Conservation Buffer = 11.5%), well below SCBs' actual 17.6% buffer.",
       "stakeholders": [
         "Reserve Bank of India (RBI)",
-        "Commercial Banks",
-        "Financial Services Institutions",
-        "Ministry of Finance",
-        "SEBI"
+        "FSDC Sub-Committee",
+        "Scheduled Commercial Banks & NBFCs"
       ],
       "relatedTopics": [
-        "Financial Stability Report",
-        "Cybersecurity in Banking",
-        "Artificial Intelligence Risks",
-        "Macroprudential Policy"
+        "RBI Financial Stability Report (Dec 2026 — 1.6% GNPA)",
+        "FSDC vs FSDC Sub-Committee Chairmanship",
+        "Basel III CRAR & CET1 Capital Adequacy Ratios"
       ],
       "examRelevanceMatrix": {
         "NDA": "Medium",
         "CDS": "High",
         "AFCAT": "Medium",
-        "CAPF": "High"
+        "CAPF": "High",
+        "UPSC": "High"
       },
-      "examImportanceScore": 85,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What are the primary emerging risks highlighted by the RBI in its December 2026 Financial Stability Report?",
-          "Why is cybersecurity a growing concern for the Indian banking sector according to recent RBI assessments?"
+      "mcq": {
+        "question": "According to the Reserve Bank of India's December 2026 Financial Stability Report (FSR), Scheduled Commercial Banks' Gross NPA (GNPA) ratio improved to a multi-decadal low of what level (with CRAR at 17.6%)?",
+        "options": [
+          "3.2%",
+          "2.4%",
+          "1.6%",
+          "0.9%"
         ],
-        "interviewQuestions": [
-          "How do geopolitical shocks and technological advancements like AI impact the stability of India's financial sector?",
-          "What measures can public sector banks take to strengthen their cyber defences against modern threats?"
-        ],
-        "ssbDiscussionTopics": [
-          "Digital Transformation in Banking: Balancing Innovation with Cybersecurity Risks",
-          "The Role of Central Banks in Maintaining Macroeconomic Stability in a Multipolar World"
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "According to the RBI's Financial Stability Report released in December 2026, which of the following emerging risks have been highlighted alongside geopolitical shocks?",
-          "options": [
-            "Agricultural overproduction and surplus grain storage",
-            "Artificial intelligence-related risks and cyber threats",
-            "Excessive foreign direct investment inflows",
-            "Rapid deceleration of renewable energy transition"
-          ],
-          "correct": 1,
-          "explanation": "The RBI's Financial Stability Report highlighted that while the economy remains resilient, it remains exposed to geopolitical shocks as well as emerging cyber and AI-related risks."
-        },
-        {
-          "question": "How often does the Reserve Bank of India publish its flagship Financial Stability Report (FSR)?",
-          "options": [
-            "Monthly",
-            "Biannually (Twice a year)",
-            "Annually",
-            "Quarterly"
-          ],
-          "correct": 1,
-          "explanation": "The Financial Stability Report (FSR) is a biannual publication of the RBI that reflects the collective assessment of the sub-committee of the Financial Stability and Development Council (FSDC) on systemic risk."
-        }
-      ],
-      "topicColor": "#0891b2"
+        "correct": 2,
+        "explanation": "RBI's December 2026 FSR reported SCB GNPA at a multi-decadal low of 1.6% (NNPA 0.4%, CRAR 17.6%, CET1 15.7%) as of September 2026."
+      }
     },
     {
-      "id": "december-2026-auto-1798689861467-2",
-      "topic": "Science & Technology",
-      "subtopic": "Space Missions & ISRO Roadmap",
-      "text": "The Department of Space announced an ambitious roadmap targeting 14 space launches for 2027, as India's expanding space economy aims for a valuation of $45 billion, bolstered by robust private sector integration and ISRO technology transfers.",
-      "publicationDate": "2026-12-30",
-      "originalSource": "ISRO / Press Information Bureau (PIB)",
-      "relatedOfficialDocuments": "Department of Space Annual Review 2026",
+      "id": "dec-2026-029",
+      "topic": "Delimitation Commission Constituted — Justice Satish Chandra Sharma (Retd.) Chair",
+      "publicationDate": "2026-12-31",
+      "originalSource": "PIB / Ministry of Law & Justice / ECI",
+      "relatedOfficialDocuments": "Delimitation Commission Notification (Dec 30–31, 2026) under Delimitation Act, 2026 & 107th Constitutional Amendment Act, 2026",
+      "text": "The Union Government constituted the **Delimitation Commission** under the **Delimitation Act, 2026** and **107th Constitutional Amendment Act, 2026**, appointing retired Supreme Court judge **Justice Satish Chandra Sharma** as Chairperson (assumed charge at **Nirvachan Sadan** on **December 31, 2026**) for a **2-year term** alongside ex-officio member **CEC Gyanesh Kumar**.",
+      "details": {
+        "winner": "Justice Satish Chandra Sharma (Retd. SC Judge — Chairperson)",
+        "award": "Delimitation Commission (2-Year Term, effective Dec 30, 2026)",
+        "nationality": "India",
+        "summary": "Mandated to redraw constituency boundaries and implement 1/3rd Women's Reservation plus SC/ST reservations; permits up to 50% seat expansion (Lok Sabha cap up to 850) while preserving the inter-state seat ratio freeze."
+      },
       "upscHighlights": [
-        "ISRO lines up 14 major launch missions scheduled for the year 2027.",
-        "India's national space economy targets an ambitious valuation benchmark of $45 billion.",
-        "Private sector participation and technology transfers significantly strengthen India's space capabilities.",
-        "Parliamentary discussions highlight the balance between institutional space missions and private startup ecosystem growth."
+        "Composition & Tenure: Chaired by **Justice Satish Chandra Sharma** (Retd. Supreme Court Judge) for a **2-year term** (effective Dec 30; assumed office Dec 31 at Nirvachan Sadan); ex-officio members include **Chief Election Commissioner Gyanesh Kumar** and respective **State Election Commissioners**.",
+        "Associate Members: Each State/UT is assisted by **10 non-voting associate members** (**5 Lok Sabha MPs + 5 MLAs** from the respective legislature).",
+        "Constitutional Mandate: Gives operational effect to **one-third Women's Reservation** (*Nari Shakti Vandan* framework) and **SC/ST seat reservations** while allowing up to **50% increase in legislative strength** (Lok Sabha cap raised to **850 seats**) with the **inter-state seat proportion frozen** to protect population-stabilising states."
       ],
-      "quickSummary": "ISRO has charted an aggressive launch schedule of 14 missions for 2027, underpinning India's strategic goal to capture a larger share of the global space economy, which is targeted to reach $45 billion. This growth is propelled by progressive space reforms, commercial partnerships, and active tech transfers to private Indian aerospace startups.",
-      "detailedAnalysis": "India's space sector has undergone a profound paradigm shift from a centralized institutional framework to a vibrant commercial ecosystem governed by IN-SPACe. With 14 launches slated for 2027, ISRO will focus on critical national security payloads, scientific exploration (including follow-ups to Gaganyaan and lunar missions), and commercial satellite deployments. The projected $45 billion space economy milestone reflects robust domestic demand for downstream satellite applications, earth observation data, and launch services, establishing India as a reliable global hub for cost-effective space transportation.",
-      "backgroundContext": "The opening up of the space sector to non-governmental entities (NGEs) through the Indian Space Policy and the creation of IN-SPACe has catalyzed private enterprise participation in manufacturing launch vehicles and satellites.",
-      "strategicImportance": "Dominance in space technology is vital for strategic surveillance, secure military communications, navigation (NavIC), and economic leadership in the emerging space-based global economy.",
-      "staticGkConnection": "ISRO was founded on August 15, 1969, and is headquartered in Bengaluru, Karnataka. Its commercial arm is NewSpace India Limited (NSIL), while IN-SPACe acts as the single-window nodal agency for private space activities.",
+      "institutionalContext": "Article 82 (Parliament enacts Delimitation Act after each Census) and Article 170 (State Assemblies). Under Article 329(a), orders of a Delimitation Commission have the force of law and cannot be called in question before any court.",
+      "strategicImportance": "Guaranteed UPSC Prelims, CDS, CAPF & NDA Polity headline question for 2027 exams.",
+      "quickSummary": "Retd. SC Judge <mark class=\"exam-target\">Justice Satish Chandra Sharma</mark> took charge (Dec 31) as Chair of the 2-year <mark class=\"exam-target\">Delimitation Commission</mark> alongside <mark class=\"exam-target\">CEC Gyanesh Kumar</mark> to redraw seats (up to 850 LS cap) &amp; operationalize <mark class=\"exam-target\">1/3rd Women's Reservation</mark>.",
+      "detailedAnalysis": "Previous Delimitation Commissions in India were constituted in **1952, 1963, 1973, and 2002** (under the 2002 Act, chaired by Justice Kuldip Singh). The 2026 Commission is India's **5th national Delimitation Commission**, uniquely paired with a 50% seat-cap expansion and inter-state ratio protection.",
+      "backgroundContext": "Follows Presidential assent to the 107th Constitutional Amendment Act, 2026 and the Delimitation Act, 2026 earlier in December 2026.",
       "stakeholders": [
-        "ISRO",
-        "Department of Space",
-        "IN-SPACe",
-        "NewSpace India Limited (NSIL)",
-        "Private Indian Space Startups"
+        "Ministry of Law & Justice",
+        "Election Commission of India (CEC Gyanesh Kumar)",
+        "Delimitation Commission (Nirvachan Sadan)"
       ],
       "relatedTopics": [
-        "Indian Space Policy",
-        "Reusable Launch Vehicles",
-        "Commercial Space Economy",
-        "Gaganyaan Mission"
+        "Justice Satish Chandra Sharma (Delimitation Commission Chair)",
+        "Article 82, 170 & 329(a) Delimitation Immunity",
+        "107th Constitutional Amendment & 1/3rd Women's Reservation"
       ],
       "examRelevanceMatrix": {
         "NDA": "High",
         "CDS": "High",
         "AFCAT": "High",
-        "CAPF": "High"
+        "CAPF": "High",
+        "UPSC": "High"
       },
-      "examImportanceScore": 90,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What is the targeted valuation of India's space economy according to recent Department of Space projections?",
-          "How has private sector participation impacted India's space program structure?"
+      "mcq": {
+        "question": "Who assumed charge on December 31, 2026 as the Chairperson of the newly constituted two-year Delimitation Commission under the Delimitation Act, 2026 (alongside ex-officio member CEC Gyanesh Kumar)?",
+        "options": [
+          "Justice Sanjiv Khanna (Retd.)",
+          "Justice Satish Chandra Sharma (Retd.)",
+          "Justice Ravi Ranjan (Retd.)",
+          "Justice Ranjana Prakash Desai (Retd.)"
         ],
-        "interviewQuestions": [
-          "Discuss the significance of commercializing space technology and public-private partnerships in India's space missions.",
-          "How does ISRO balance deep space scientific exploration with commercial satellite launch demands?"
-        ],
-        "ssbDiscussionTopics": [
-          "India's Journey from Rocket Launches on Bicycles to a $45 Billion Space Economy",
-          "The Strategic and Commercial Implications of Privatizing Space Exploration"
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "How many launch missions has ISRO planned for the year 2027 as part of its expanding space roadmap?",
-          "options": [
-            "8 launches",
-            "10 launches",
-            "14 launches",
-            "20 launches"
-          ],
-          "correct": 2,
-          "explanation": "The Department of Space and ISRO outlined an ambitious launch manifest featuring 14 launches for 2027, driven by institutional and commercial payloads."
-        },
-        {
-          "question": "What is the projected valuation target set for India's growing space economy?",
-          "options": [
-            "$10 billion",
-            "$25 billion",
-            "$45 billion",
-            "$100 billion"
-          ],
-          "correct": 2,
-          "explanation": "India's space economy is targeted to reach a valuation of $45 billion, supported by commercialization, startup participation, and ISRO technology transfers."
-        }
-      ],
-      "topicColor": "#d97706"
-    },
-    {
-      "id": "december-2026-auto-1798689861467-3",
-      "topic": "Polity & Governance",
-      "subtopic": "Parliamentary Winter Session",
-      "text": "Parliament's Winter Session concluded successfully on December 30, 2026, recording exceptional productivity—141% in the Lok Sabha and 119% in the Rajya Sabha—after enacting landmark legislative reforms and passing supplementary financial grants.",
-      "publicationDate": "2026-12-30",
-      "originalSource": "Lok Sabha / Rajya Sabha Secretariat / PIB",
-      "relatedOfficialDocuments": "Parliament Winter Session 2026 Legislative Summary",
-      "upscHighlights": [
-        "Lok Sabha recorded 141% productivity and Rajya Sabha recorded 119% productivity during the Winter Session.",
-        "Parliament successfully passed crucial economic, electoral, and administrative bills before sine die adjournment.",
-        "Approval granted for Supplementary Demands for Grants, including significant fertilizer subsidy allocations.",
-        "Demonstrates robust legislative output and constructive debate despite tight scheduling."
-      ],
-      "quickSummary": "The Winter Session of Parliament concluded on December 30, 2026, with remarkable operational efficiency, achieving 141% productivity in the Lok Sabha and 119% in the Rajya Sabha. The session witnessed the passage of several vital legislative measures, including key constitutional amendments, economic taxation bills, anti-doping regulations, and supplementary spending allocations.",
-      "detailedAnalysis": "Parliamentary productivity is a critical metric for assessing legislative health and governance efficacy in India. The Winter Session of 2026 defied historical trends of severe legislative gridlock by maintaining high productivity rates across both houses. Key measures advanced or enacted included GST amendment bills, the National Anti-Doping (Amendment) Bill, and supplementary expenditure for vital sectors like agriculture and fertilizers. High productivity allows the executive to implement time-sensitive financial and security policies while enabling rigorous parliamentary oversight through debates and committee reviews.",
-      "backgroundContext": "Parliamentary sessions in India comprise Budget, Monsoon, and Winter sessions. The presiding officers of the Lok Sabha and Rajya Sabha monitor legislative output and manage business allocation through the Business Advisory Committee.",
-      "strategicImportance": "Efficient parliamentary functioning is essential for timely policy implementation, economic reforms, and national security legislation, reinforcing democratic governance standards.",
-      "staticGkConnection": "Articles 85 of the Constitution of India deals with the sessions of Parliament, prorogation, and dissolution. The President summons each House of Parliament to meet at such time and place as expert guidance suggests, ensuring a gap of not more than six months between two sessions.",
-      "stakeholders": [
-        "Lok Sabha",
-        "Rajya Sabha",
-        "Ministry of Parliamentary Affairs",
-        "Members of Parliament (MPs)",
-        "Presiding Officers (Speaker Lok Sabha, Chairman Rajya Sabha)"
-      ],
-      "relatedTopics": [
-        "Parliamentary Productivity",
-        "Legislative Procedure in India",
-        "Supplementary Demands for Grants",
-        "Winter Session of Parliament"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "Medium",
-        "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
-      },
-      "examImportanceScore": 80,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What productivity percentages were recorded by the Lok Sabha and Rajya Sabha during the Winter Session of 2026?",
-          "What is the constitutional provision regarding the gap between two parliamentary sessions in India?"
-        ],
-        "interviewQuestions": [
-          "How does high parliamentary productivity impact the execution of government welfare and economic reforms?",
-          "What institutional mechanisms exist in Indian democracy to resolve deadlocks between the executive and opposition during sessions?"
-        ],
-        "ssbDiscussionTopics": [
-          "Enhancing Legislative Efficiency: Balancing Debate and Productivity in Parliament",
-          "The Role of Parliament in Ensuring Democratic Accountability"
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "What productivity percentages were recorded by the Lok Sabha and Rajya Sabha respectively during the Winter Session that concluded on December 30, 2026?",
-          "options": [
-            "100% and 90%",
-            "120% and 100%",
-            "141% and 119%",
-            "155% and 130%"
-          ],
-          "correct": 2,
-          "explanation": "The Lok Sabha recorded 141% productivity and the Rajya Sabha recorded 119% productivity during the Winter Session of Parliament."
-        },
-        {
-          "question": "Under which Article of the Indian Constitution is the President empowered to summon sessions of Parliament, ensuring no more than six months intervene between two sittings?",
-          "options": [
-            "Article 79",
-            "Article 85",
-            "Article 108",
-            "Article 112"
-          ],
-          "correct": 1,
-          "explanation": "Article 85 of the Constitution empowers the President to summon each House of Parliament, stipulating that six months shall not intervene between its last sitting in one session and the appointed sitting in the next session."
-        }
-      ],
-      "topicColor": "#4f46e5"
-    },
-    {
-      "id": "december-2026-auto-1798614178409-1",
-      "topic": "Science & Technology",
-      "subtopic": "Space Technology & Launch Vehicles",
-      "text": "ISRO finalized the test vehicle design, launch, and landing site specifications for its ambitious Reusable Launch Vehicle (RLV) program, aiming to significantly slash orbital launch costs.",
-      "publicationDate": "2026-12-30",
-      "originalSource": "ISRO / PIB",
-      "relatedOfficialDocuments": "Department of Space Annual Review 2026",
-      "upscHighlights": [
-        "ISRO finalized the blueprint and geographical landing facilities for India's Reusable Launch Vehicle (RLV) test flights.",
-        "Designed to drastically reduce payload deployment costs by recovering and reusing the primary booster stages.",
-        "Complements India's growing commercial space ambitions alongside upcoming Gaganyaan uncrewed and crewed test sequences.",
-        "Positions India among elite space-faring nations capable of routine vertical takeoff and horizontal/vertical landing (VTOL/RLV)."
-      ],
-      "quickSummary": "In late December 2026, ISRO finalized the comprehensive test vehicle design, launch profiles, and landing site infrastructure for its Reusable Launch Vehicle (RLV) initiative. This milestone marks a critical step forward in India's quest for cost-effective, sustainable orbital access, reinforcing its technological sovereignty in aerospace engineering.",
-      "detailedAnalysis": "The finalization of the RLV test vehicle configuration and dedicated landing infrastructure represents a pivotal evolution in India's space program. Traditional expendable launch systems incur massive recurring manufacturing costs. By perfecting reusable rocket stages—akin to technologies pursued globally by private entities—ISRO aims to secure a commanding edge in the multi-billion-dollar global commercial satellite launch market. This development aligns closely with the burgeoning Indian private space ecosystem comprising over 450 startups, ensuring end-to-end indigenous technological capability from sub-orbital demonstrators to full-scale orbital reusable boosters.",
-      "backgroundContext": "ISRO's RLV-TD (Technology Demonstrator) previously validated atmospheric re-entry, autonomous navigation, and landing capabilities. The current phase scales these proofs-of-concept into operational, reusable orbital transport stages.",
-      "strategicImportance": "Mastering reusable rocket technology is indispensable for maintaining India's competitive advantage in strategic payload delivery, deep-space exploration logistics, and commercial launch services.",
-      "staticGkConnection": "Satish Dhawan Space Centre (SDSC), Sriharikota, Andhra Pradesh; ISRO Chairman: Dr. S. Somanath.",
-      "stakeholders": [
-        "ISRO",
-        "Department of Space",
-        "Indian Private Space Industry"
-      ],
-      "relatedTopics": [
-        "Reusable Launch Vehicle (RLV)",
-        "Gaganyaan Mission",
-        "NavIC",
-        "Indian Space Economy"
-      ],
-      "examRelevanceMatrix": {
-        "NDA": "High",
-        "CDS": "High",
-        "AFCAT": "High",
-        "CAPF": "Medium"
-      },
-      "examImportanceScore": 88,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What is the primary objective of ISRO's Reusable Launch Vehicle (RLV) program?",
-          "Name the premier space agency responsible for developing India's reusable rocket architectures."
-        ],
-        "interviewQuestions": [
-          "How does reusable rocket technology alter the economics of commercial space missions for India?",
-          "What are the major engineering challenges associated with autonomous atmospheric re-entry and landing?"
-        ],
-        "ssbDiscussionTopics": [
-          "Commercialization of Space: Balancing ISRO's national mandates with private sector growth.",
-          "India's leadership in cost-effective space exploration."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "What is the primary strategic objective of ISRO's Reusable Launch Vehicle (RLV) program?",
-          "options": [
-            "To entirely replace ballistic missile arsenals",
-            "To significantly reduce orbital launch costs through booster recovery and reuse",
-            "To establish a permanent manned base on Mars",
-            "To conduct deep-sea mineral exploration using rocket telemetry"
-          ],
-          "correct": 1,
-          "explanation": "The primary objective of the RLV program is to drastically lower payload deployment costs by enabling the recovery and reuse of expensive rocket stages."
-        },
-        {
-          "question": "Which organization spearheads India's civilian space exploration and launch vehicle development?",
-          "options": [
-            "DRDO",
-            "HAL",
-            "ISRO",
-            "DAE"
-          ],
-          "correct": 2,
-          "explanation": "ISRO (Indian Space Research Organisation), operating under the Department of Space, is responsible for India's space program."
-        }
-      ],
-      "topicColor": "#d97706"
+        "correct": 1,
+        "explanation": "Retired Supreme Court Judge Justice Satish Chandra Sharma assumed charge at Nirvachan Sadan on December 31, 2026 as Chairperson of the 2-year Delimitation Commission."
+      }
     },
     {
       "id": "dec-2026-028",
@@ -30082,21 +29976,21 @@ window.CURRENT_AFFAIRS_DB = {
       "publicationDate": "2026-12-30",
       "originalSource": "PIB / PRS Legislative Research / Parliament",
       "relatedOfficialDocuments": "Parliament Winter Session Conclusion (Dec 21–30, 2026): Railways, Anti-Doping, GI Goods, 3 GST Bills & Tobacco Board Amendment",
-      "text": "Parliament's compact **10-day Winter Session (Dec 21–30, 2026 — 7 sittings)** concluded on **December 30, 2026**, having enacted/advanced key reforms including the **Railways (Amendment) Bill, 2026**, **National Anti-Doping (Amendment) Bill, 2026** (criminal penalties against PED traffickers & WADA 2027 alignment), **Geographical Indications of Goods (Amendment) Bill, 2026**, **three GST Amendment Bills**, and Supplementary Demands (₹1.10L Cr fertilizer allocation).",
+      "text": "Parliament's compact **10-day Winter Session (Dec 21–30, 2026 — 7 sittings)** adjourned *sine die* on **December 30, 2026** with exceptional productivity — **~141% in Lok Sabha** (~52 hrs) and **~119% in Rajya Sabha** (~42 hrs) — passing **7 Bills** including the **Railways (Amendment) Bill, 2026**, **National Anti-Doping (Amendment) Bill, 2026**, **three GST Amendment Bills**, **NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026**, and advancing the **GI of Goods (Amendment) Bill, 2026**.",
       "details": {
         "winner": "Parliament of India (Winter Session Dec 21–30, 2026)",
         "award": "Railways, Anti-Doping, GI Protection & GST Amendment Legislation",
         "nationality": "India",
-        "summary": "Session spanned 7 sittings over 10 days; Govt categorically ruled out privatization of Indian Railways during debate on Railways (Amendment) Bill, 2026; Rajya Sabha passed the GI Goods Amendment Bill."
+        "summary": "7 sittings across 10 days achieved ~141% LS & ~119% RS productivity; 7 Bills passed by both Houses alongside First Batch Supplementary Demands for Grants (₹1.10L Cr fertilizer allocation) & tribal development debate."
       },
       "upscHighlights": [
-        "Railways (Amendment) Bill, 2026: Passed by Parliament amending the Railways Act, 1989 to modernize railway governance while explicitly ruling out privatization of Indian Railways.",
-        "National Anti-Doping (Amendment) Bill, 2026: Passed introducing stringent criminal penalties against traffickers and suppliers of performance-enhancing drugs (PEDs) and aligning India with the 2027 World Anti-Doping Code.",
-        "Trade, GI & Fiscal Legislation: Rajya Sabha passed the **Geographical Indications of Goods (Registration & Protection) Amendment Bill, 2026**; Lok Sabha cleared **CGST, IGST & UTGST (Amendment) Bills, 2026**, Supplementary Demands (incl. ₹1.10L Cr fertilizer subsidy), and took up the **Tobacco Board (Amendment) Bill, 2026**."
+        "Session Metrics (Dec 21–30, 2026): Adjourned *sine die* after **7 sittings** with **~141% Lok Sabha** (~52 hrs) and **~119% Rajya Sabha** (~42 hrs) productivity; passed **7 Bills** and First Batch Supplementary Demands for Grants (2026–27) plus Appropriation Bill.",
+        "Key Enacted Legislation: **Railways (Amendment) Bill, 2026** (amending Railways Act 1989; high-speed rail & safety framework while ruling out privatization), **National Anti-Doping (Amendment) Bill, 2026** (penalties on PED traffickers & WADA 2027 alignment), **CGST/IGST/UTGST (Amendment) Bills, 2026**, and **NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026**.",
+        "Trade & Thematic Debates: Rajya Sabha passed the **GI of Goods (Registration & Protection) Amendment Bill, 2026**; both Houses held short-duration discussions on *'Ensuring Dignity, Opportunities and Inclusive Development of Tribals – Journey towards Viksit Bharat'*."
       ],
       "institutionalContext": "Geographical Indications of Goods (Registration & Protection) Act, 1999 (in force 2003) protects region-specific handicrafts, agri-products & manufactures under WTO TRIPS Article 22.",
       "strategicImportance": "High-yield Polity & Governance Legislation question for UPSC, CDS & CAPF.",
-      "quickSummary": "Parliament's <mark class=\"exam-target\">Winter Session (Dec 21–30, 2026)</mark> passed the <mark class=\"exam-target\">Railways (Amendment) Bill</mark>, <mark class=\"exam-target\">National Anti-Doping (Amendment) Bill</mark>, <mark class=\"exam-target\">GI of Goods (Amendment) Bill</mark>, and <mark class=\"exam-target\">3 GST Amendment Bills</mark>.",
+      "quickSummary": "Parliament's <mark class=\"exam-target\">Winter Session (Dec 21–30, 2026)</mark> closed at <mark class=\"exam-target\">141% LS / 119% RS productivity</mark>, passing 7 Bills incl. <mark class=\"exam-target\">Railways, Anti-Doping, NCT Delhi &amp; 3 GST Amendment Bills</mark>.",
       "detailedAnalysis": "Note **Article 85** constitutional rules tested around brief sessions like Dec 21–30: the maximum permissible gap between two sessions of Parliament is **6 months**, and **Prorogation** ends a session (done by the President on Cabinet advice) vs **Adjournment Sine Die** (done by the Presiding Officer).",
       "backgroundContext": "Session also featured debates on Rabi crop El Niño risks and Ministry of Finance directives on PSB cyber-resilience.",
       "stakeholders": [
@@ -34894,240 +34788,212 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "January 2027": [
     {
-      "id": "january-2027-auto-1798777345953-1",
-      "topic": "Defence & Security",
-      "subtopic": "Bilateral Military Exercises",
-      "text": "India-Myanmar inaugural tri-services Humanitarian Assistance and Disaster Relief (HADR) exercise 'RAHAT MITRA' successfully concluded in Chennai, marking a major milestone in bilateral military cooperation.",
-      "publicationDate": "2026-12-28",
-      "originalSource": "DD News",
-      "relatedOfficialDocuments": "Exercise RAHAT MITRA 2026 After Action Report",
+      "id": "jan-2027-001",
+      "topic": "69th DRDO Foundation Day (January 1, 2027) & Aatmanirbhar Defence Milestones",
+      "publicationDate": "2027-01-01",
+      "originalSource": "PIB / Ministry of Defence / DRDO",
+      "relatedOfficialDocuments": "69th DRDO Foundation Day Commemoration (January 1, 2027 — Est. Jan 1, 1958)",
+      "text": "On **January 1, 2027**, the **Defence Research and Development Organisation (DRDO)** celebrated its **69th Foundation Day**, marking 69 years since its establishment on **January 1, 1958**; Raksha Mantri **Rajnath Singh** lauded DRDO scientists (led by Chairman **Dr. Jagannath Nayak**) for *Aatmanirbhar* breakthroughs including the **Pinaka LRGR** flight-test (ITR Chandipur) and **NSTL's HEAUV** deep-sea trials.",
+      "details": {
+        "winner": "Defence Research and Development Organisation (DRDO — 69th Foundation Day)",
+        "award": "69th DRDO Foundation Day (January 1, 2027)",
+        "nationality": "India",
+        "summary": "Formed Jan 1, 1958 by merging Technical Development Establishment (TDE), Directorate of Technical Development & Production (DTDP) and Defence Science Organisation (DSO); operates under Dept. of Defence R&D (MoD)."
+      },
       "upscHighlights": [
-        "Inaugural India-Myanmar tri-services HADR exercise named 'RAHAT MITRA'.",
-        "Concluded in Chennai, Tamil Nadu, focusing on joint disaster response and humanitarian logistics.",
-        "Involves integrated coordination between the Indian Army, Navy, Air Force and Myanmar Armed Forces.",
-        "Highlights India's 'Neighbourhood First' policy and SAGAR (Security and Growth for All in the Region) doctrine.",
-        "Demonstrates regional capability to handle natural calamities and humanitarian crises collectively."
+        "Founding & Mandate (Jan 1, 1958): Created by combining **TDE** (Indian Army), **DTDP**, and the **Defence Science Organisation (DSO)**; motto: **'Balasya Mulam Vigyanam'** (*'Strength's Origin is in Science'*); HQ: **DRDO Bhawan, New Delhi**.",
+        "Recent Flagship Milestones Cited on Jan 1, 2027: Precision **Pinaka LRGR** flight-test from an in-service launcher at ITR Chandipur (Dec 29, 2026), **HEAUV** deep-dive autonomous sonar trials in the Arabian Sea (NSTL/NPOL/CAIR with CSL), **1,000+ km LRLACM**, **Pralay**, and **DIA-CoEs** academia-startup collaboration.",
+        "Armed Forces New Year 2027 Readiness: Indian Army (incl. Sapta Shakti / South Western Command) and IAF issued New Year operational-vigilance directives alongside commencement of **Jan 1, 2027 Agniveer training cohorts** and UPSC **CDS I / NDA I 2027** exam cycles."
       ],
-      "quickSummary": "The inaugural India-Myanmar tri-services Humanitarian Assistance and Disaster Relief (HADR) exercise, 'RAHAT MITRA', concluded in Chennai on December 28, 2026. The joint military engagement focused on enhancing interoperability, disaster management synchronization, and tactical evacuation protocols between the armed forces of India and Myanmar.",
-      "detailedAnalysis": "Exercise 'RAHAT MITRA' represents a paradigm shift in India's defence diplomacy with Myanmar, moving from single-service interactions to a comprehensive tri-services framework. Given Myanmar's geographical vulnerability to cyclones, floods, and earthquakes, the exercise tested rapid deployment mechanisms, medical triage, logistics management, and search-and-rescue operations. Strategically, this cooperation underpins India's broader security architecture in the Bay of Bengal and showcases India's role as a preferred security partner and first responder in the Indo-Pacific region.",
-      "backgroundContext": "India and Myanmar share a long land border of over 1,600 km and extensive maritime boundaries in the Bay of Bengal. Defence cooperation has historically focused on counter-insurgency operations along the border (e.g., Operation Sunshine) and capacity building, which has now expanded to non-traditional security threats like HADR.",
-      "strategicImportance": "Counterbalances strategic competition in Southeast Asia, secures India's eastern flank, and ensures stability along the porous Indo-Myanmar border while reinforcing humanitarian leadership in the Bay of Bengal littoral.",
-      "staticGkConnection": "The Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation (BIMSTEC) and Indian Navy's HADR standard operating procedures.",
+      "institutionalContext": "DRDO functions under the Department of Defence Research and Development (DDR&D), Ministry of Defence; current Chairman & Secretary DDR&D is **Dr. Jagannath Nayak** (assumed charge Dec 2, 2026).",
+      "strategicImportance": "Classic AFCAT, NDA & CDS Static + Current Defence Foundation Day question.",
+      "quickSummary": "<mark class=\"exam-target\">DRDO</mark> celebrated its <mark class=\"exam-target\">69th Foundation Day</mark> on <mark class=\"exam-target\">January 1, 2027</mark> (est. Jan 1, 1958; motto <em>Balasya Mulam Vigyanam</em>), highlighting recent <mark class=\"exam-target\">Pinaka LRGR</mark> &amp; <mark class=\"exam-target\">HEAUV</mark> milestones under Chairman Dr. Jagannath Nayak.",
+      "detailedAnalysis": "Compare key Indian Defence Raising/Foundation Days tested in CDS/NDA/AFCAT: **DRDO (Jan 1, 1958)**, **Indian Army Day (Jan 15)**, **ICG Raising Day (Feb 1, 1977)**, **IAF Day (Oct 8, 1932)**, **TA Day (Oct 9, 1949)**, **BSF (Dec 1, 1965)**, **Navy Day (Dec 4)**, and **SSB (Dec 20, 1963)**.",
+      "backgroundContext": "DRDO's Technology Development Fund (TDF) and iDEX/ADITI programs partner over 1,800 Indian industry/MSME and startup units.",
       "stakeholders": [
-        "Indian Armed Forces (Army, Navy, Air Force)",
-        "Myanmar Armed Forces",
-        "Ministry of Defence, India",
-        "Ministry of External Affairs, India"
+        "DRDO (Chairman Dr. Jagannath Nayak)",
+        "Ministry of Defence (DDR&D)",
+        "Indian Armed Forces & Defence Industry/Startups"
       ],
       "relatedTopics": [
-        "Operation Sunshine",
-        "SAGAR Vision",
-        "HADR Operations",
-        "India-Myanmar Relations"
+        "69th DRDO Foundation Day (Jan 1, 1958 — Balasya Mulam Vigyanam)",
+        "DRDO Pinaka LRGR & HEAUV Breakthroughs",
+        "Indian Armed Forces & Defence Raising Days"
       ],
       "examRelevanceMatrix": {
         "NDA": "High",
         "CDS": "High",
         "AFCAT": "High",
-        "CAPF": "High"
+        "CAPF": "High",
+        "UPSC": "Medium"
       },
-      "examImportanceScore": 88,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What was the objective of the inaugural India-Myanmar exercise 'RAHAT MITRA'?",
-          "Where did the conclusion of Exercise 'RAHAT MITRA' take place?"
+      "mcq": {
+        "question": "On January 1, 2027, the Defence Research and Development Organisation (DRDO) celebrated its 69th Foundation Day. DRDO was established on January 1, 1958 with which Sanskrit motto?",
+        "options": [
+          "Nabha Sparsham Deeptam",
+          "Balasya Mulam Vigyanam (Strength's Origin is in Science)",
+          "Sham No Varunah",
+          "Vayam Rakshamah"
         ],
-        "interviewQuestions": [
-          "How do tri-services HADR exercises enhance India's diplomatic influence in Southeast Asia?",
-          "What are the major security challenges along the India-Myanmar border?"
-        ],
-        "ssbDiscussionTopics": [
-          "India's role as a net security provider in the Indian Ocean Region and South/Southeast Asia.",
-          "Balancing strategic diplomacy with humanitarian assistance in regional foreign policy."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "The inaugural India-Myanmar tri-services exercise 'RAHAT MITRA' primarily focused on which of the following areas?",
-          "options": [
-            "Cybersecurity and Electronic Warfare",
-            "Humanitarian Assistance and Disaster Relief (HADR)",
-            "Anti-submarine warfare in the Andaman Sea",
-            "Joint mountain counter-terrorism operations"
-          ],
-          "correct": 1,
-          "explanation": "Exercise 'RAHAT MITRA' is an inaugural India-Myanmar tri-services exercise focused on Humanitarian Assistance and Disaster Relief (HADR)."
-        },
-        {
-          "question": "Where did the conclusion of the inaugural 'RAHAT MITRA' exercise take place?",
-          "options": [
-            "Visakhapatnam",
-            "Port Blair",
-            "Chennai",
-            "Kochi"
-          ],
-          "correct": 2,
-          "explanation": "The India-Myanmar inaugural tri-services HADR exercise 'RAHAT MITRA' concluded in Chennai, Tamil Nadu."
-        }
-      ],
-      "topicColor": "#dc2626"
+        "correct": 1,
+        "explanation": "DRDO was established on January 1, 1958 with the motto 'Balasya Mulam Vigyanam' ('Strength's Origin is in Science'). (IAF: Nabha Sparsham Deeptam; Navy: Sham No Varunah; ICG: Vayam Rakshamah.)"
+      }
     },
     {
-      "id": "january-2027-auto-1798777345953-2",
-      "topic": "Science & Technology",
-      "subtopic": "Space Exploration & Missions",
-      "text": "ISRO has announced an ambitious roadmap featuring 14 planned launches for 2027, aiming to propel India's growing space economy toward a $45 billion valuation.",
-      "publicationDate": "2026-12-30",
-      "originalSource": "BusinessLine",
-      "relatedOfficialDocuments": "ISRO Annual Outlook 2027",
+      "id": "jan-2027-002",
+      "topic": "India Joins Horizon Europe (€93.5B Pillar II) & €500M EU Clean Energy Package Effective Jan 1",
+      "publicationDate": "2027-01-01",
+      "originalSource": "MEA / European Commission / PIB",
+      "relatedOfficialDocuments": "India–EU Horizon Europe Association Agreement (Signed Dec 16, 2026 in Brussels; Effective Jan 1, 2027) & India–EU FTA Rollout",
+      "text": "Effective **January 1, 2027**, India officially enters association with the European Union's **€93.5 billion Horizon Europe** research programme (**Pillar II — Global Challenges & European Industrial Competitiveness**) as the **25th non-EU associated nation**, following the **December 16, 2026 Brussels** agreement signed alongside a **€500 million** EU–India clean energy package and the landmark **India–EU FTA** rollout.",
+      "details": {
+        "winner": "India–European Union Strategic, Trade & R&D Partnership",
+        "award": "Horizon Europe Pillar II Association & €500M Climate Package (Effective Jan 1, 2027)",
+        "nationality": "India / European Union",
+        "summary": "Signed in Brussels by PM Modi, EU Council President António Costa & EU Commission President Ursula von der Leyen; enables Indian universities, labs & firms to directly apply for EU R&D grants and lead consortia."
+      },
       "upscHighlights": [
-        "ISRO plans 14 major space launches scheduled for the year 2027.",
-        "India's space economy targets an expansion valuation of $45 billion.",
-        "Focus on bolstering private sector participation (IN-SPACe) to commercialize space infrastructure.",
-        "Complements strategic missions including upcoming milestones for Gaganyaan and navigation payloads.",
-        "Emphasizes earth observation, communication satellites, and international customer payloads."
+        "Horizon Europe Pillar II Association (Effective Jan 1, 2027): India becomes the **25th non-EU associated country** (similar to South Korea's model); Indian universities, labs, and businesses can directly access **€93.5B Horizon Europe** grants and coordinate European consortia.",
+        "Priority R&D Clusters: Covers **Pillar II** thematic domains — **Health, Digital/AI & Industry, Climate, Energy, Mobility, and Food & Natural Resources**.",
+        "Brussels Package & India–EU FTA Rollout: Signed **December 16, 2026** in Brussels with EU Council President **António Costa** and EU Commission President **Ursula von der Leyen** alongside a **€500 million** clean energy/decarbonisation financial package and rollout of the **India–EU Free Trade Agreement** (cutting tariffs on >99% of Indian exports to the EU)."
       ],
-      "quickSummary": "The Indian Space Research Organisation (ISRO) has charted a rigorous calendar of 14 launches for 2027, designed to consolidate India's commercial standing and technological self-reliance in the global space market. With the national space economy targeting $45 billion, the roadmap heavily incorporates private industry participation through startups and heavy manufacturing partnerships.",
-      "detailedAnalysis": "ISRO's 2027 launch manifesto underscores a strategic pivot toward commercialization and scaling up launch frequency. By transitioning routine satellite fabrication and launch services to private players under IN-SPACe, ISRO is freeing up institutional bandwidth for deep-space exploration, human spaceflight (Gaganyaan), and next-generation launch vehicles (NGLV). Reaching the $45 billion space economy target requires robust downstream applications, satellite manufacturing, and ground-segment services.",
-      "backgroundContext": "Following major space sector reforms initiated in 2020 with the creation of IN-SPACe and NewSpace India Limited (NSIL), India has sought to increase its share of the global space economy from its current 2% to nearly 10% by 2030.",
-      "strategicImportance": "Enhances India's geostrategic leverage through commercial space diplomacy, reduces import dependencies, and establishes India as a low-cost, reliable global launch hub.",
-      "staticGkConnection": "IN-SPACe headquarters (Ahmedabad), NSIL (Bengaluru), and the evolution of PSLV, GSLV, and LVM3 launch systems.",
+      "institutionalContext": "Horizon Europe (2021–2027) is the European Union's flagship €93.5 billion research and innovation framework programme structured across 3 Pillars: Excellent Science (I), Global Challenges & Industrial Competitiveness (II), and Innovative Europe (III).",
+      "strategicImportance": "High-yield UPSC Prelims, CDS & CAPF International Relations and Science & Tech question.",
+      "quickSummary": "Effective <mark class=\"exam-target\">January 1, 2027</mark>, India becomes the <mark class=\"exam-target\">25th non-EU nation</mark> associated with the EU's <mark class=\"exam-target\">€93.5B Horizon Europe (Pillar II)</mark> R&amp;D programme alongside a <mark class=\"exam-target\">€500M clean energy package</mark> &amp; India–EU FTA rollout.",
+      "detailedAnalysis": "Note the institutional leaders in Brussels: **António Costa** (former Portuguese PM) is President of the **European Council**, while **Ursula von der Leyen** is President of the **European Commission**.",
+      "backgroundContext": "Follows the conclusion of India–EU FTA negotiations announced in January 2026 and strengthens India's Trade and Technology Council (TTC) with the EU.",
       "stakeholders": [
-        "ISRO",
-        "IN-SPACe",
-        "NewSpace India Limited (NSIL)",
-        "Private Space Startups in India",
-        "Department of Space"
+        "Ministry of External Affairs & DST",
+        "European Commission & European Council",
+        "Indian Universities, CSIR/IITs & Deep-Tech Startups"
       ],
       "relatedTopics": [
-        "Gaganyaan Mission",
-        "Indian Space Policy",
-        "IN-SPACe",
-        "GSLV-F18/NVS-03"
+        "Horizon Europe Pillar II Association (Jan 1, 2027)",
+        "India–EU FTA & €500M Climate Package (Brussels)",
+        "EU Leadership (António Costa & Ursula von der Leyen)"
       ],
       "examRelevanceMatrix": {
         "NDA": "Medium",
         "CDS": "High",
         "AFCAT": "High",
-        "CAPF": "High"
+        "CAPF": "High",
+        "UPSC": "High"
       },
-      "examImportanceScore": 85,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "What is the projected target valuation for India's space economy according to recent ISRO announcements?",
-          "How many launches has ISRO planned for the year 2027?"
+      "mcq": {
+        "question": "Effective January 1, 2027, India officially joined which flagship €93.5 billion European Union research and innovation programme (under Pillar II) as the 25th non-EU associated nation, alongside a €500 million EU clean energy package?",
+        "options": [
+          "Erasmus+ Defence Pact",
+          "Horizon Europe",
+          "Copernicus Strategic Shield",
+          "Eurostars Sovereign Fund"
         ],
-        "interviewQuestions": [
-          "What role do private sector entities play in achieving India's $45 billion space economy target?",
-          "How does commercializing space help India's geopolitical posture?"
-        ],
-        "ssbDiscussionTopics": [
-          "The privatization of India's space sector: Opportunities, security implications, and global competitiveness."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "What is the targeted valuation for India's space economy as per recent announcements by the ISRO chief?",
-          "options": [
-            "$15 billion",
-            "$25 billion",
-            "$45 billion",
-            "$100 billion"
-          ],
-          "correct": 2,
-          "explanation": "India's space economy is targeting a valuation of $45 billion, supported by 14 planned launches in 2027 and increased private sector engagement."
-        },
-        {
-          "question": "Which autonomous nodal agency under the Department of Space acts as a single-window agency to promote and authorize space activities by nongovernmental private entities (NGEs)?",
-          "options": [
-            "ISRO",
-            "IN-SPACe",
-            "NSIL",
-            "DRDO"
-          ],
-          "correct": 1,
-          "explanation": "IN-SPACe (Indian National Space Promotion and Authorization Centre) acts as the regulator and promoter for private sector space activities in India."
-        }
-      ],
-      "topicColor": "#d97706"
+        "correct": 1,
+        "explanation": "Following the December 16, 2026 Brussels leaders' meeting, India's association with Horizon Europe (Pillar II) took effect on January 1, 2027 alongside a €500M clean energy package."
+      }
     },
     {
-      "id": "january-2027-auto-1798777345953-3",
-      "topic": "Polity & Governance",
-      "subtopic": "Appointments & Constitutional Bodies",
-      "text": "Retired Justice Satish Chandra has been appointed as the Chairman of the Delimitation Commission, marking a crucial step ahead of upcoming administrative and electoral restructuring exercises.",
-      "publicationDate": "2026-12-31",
-      "originalSource": "Bhaskar English",
-      "relatedOfficialDocuments": "Cabinet Appointments Committee Notification 2026",
+      "id": "jan-2027-003",
+      "topic": "Global Leadership Transitions Effective Jan 1, 2027 — UNSC, BRICS, EU & G20",
+      "publicationDate": "2027-01-01",
+      "originalSource": "United Nations / EU Council / BRICS / G20",
+      "relatedOfficialDocuments": "January 1, 2027 Multilateral Rotations: UNSC (2027–28 Cohort), BRICS 2027 (China), EU Council H1 2027 (Lithuania) & G20 2027 (UK)",
+      "text": "On **January 1, 2027**, major global multilateral rotations took effect: **Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe** began 2-year terms as **UN Security Council (UNSC)** non-permanent members (2027–28); **China** assumed the **2027 BRICS Chairship** from India; **Lithuania** took over the **H1 2027 EU Council Presidency**; and the **United Kingdom** holds the **2027 G20 Presidency**.",
+      "details": {
+        "winner": "UNSC New 5 (AT, KG, PT, TT, ZW) | BRICS: China | EU H1: Lithuania | G20: UK",
+        "award": "2027 Multilateral Leadership Rotations (Effective Jan 1, 2027)",
+        "nationality": "Multilateral",
+        "summary": "New UNSC non-permanent cohort replaces Denmark, Greece, Pakistan, Panama & Somalia; continuing 2026–27 UNSC members are Bahrain, Colombia, DRC, Latvia & Liberia; Greece follows Lithuania in EU H2 2027."
+      },
       "upscHighlights": [
-        "Retired Justice Satish Chandra appointed as the Chairman of the Delimitation Commission.",
-        "Delimitation involves redrawing boundaries of Lok Sabha and State Legislative Assembly constituencies.",
-        "Aimed at reflecting changes in population distribution as per constitutional provisions.",
-        "Critical institutional mechanism for ensuring equal representation across constituencies.",
-        "Operates under the Delimitation Commission Act enacted by Parliament."
+        "UNSC 10 Non-Permanent Members in 2027: **New 2027–28 cohort** (effective Jan 1, 2027) — **Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe** (replacing Denmark, Greece, Pakistan, Panama & Somalia); **Continuing 2026–27 cohort** — **Bahrain, Colombia, DRC, Latvia, and Liberia**.",
+        "BRICS 2027 Chairship: **China** officially succeeded **India** (host of the 18th BRICS Summit in New Delhi, Sept 2026) on **January 1, 2027** to host the **19th BRICS Summit**.",
+        "EU Council & G20 2027 Presidencies: **Lithuania** holds the rotating **EU Council Presidency** for **Jan 1 – June 30, 2027** (succeeded by **Greece** for July–Dec 2027 under the Ireland–Lithuania–Greece 18-month trio), while the **United Kingdom** holds the **2027 G20 Presidency** (following USA's Dec 2026 Miami Summit)."
       ],
-      "quickSummary": "In a significant administrative appointment, retired Justice Satish Chandra has been named Chairman of the Delimitation Commission. The Commission is tasked with redrawing electoral constituencies to ensure equitable representation based on population shifts, serving as a cornerstone of India's democratic electoral architecture.",
-      "detailedAnalysis": "The appointment of a judicial head for the Delimitation Commission highlights the sensitivity and legal rigour required for constituency redrawing. Delimitation is mandated after every census, though subsequent constitutional amendments froze boundaries until after the first census post-2026. The Commission's recommendations carry the force of law and cannot be questioned in any court, making its leadership vital for maintaining political neutrality, federal balance, and democratic integrity across states.",
-      "backgroundContext": "Under Article 82 of the Constitution, Parliament enacts a Delimitation Act after every census. Once the Act is into force, the Central Government constitutes a Delimitation Commission headed by a sitting or retired Supreme Court or High Court judge.",
-      "strategicImportance": "Ensures political representation fairness, addresses demographic imbalances across states, and upholds the foundational principles of Indian representative democracy.",
-      "staticGkConnection": "Articles 82 and 170 of the Constitution of India; 42nd and 84th Constitutional Amendment Acts relating to the delimitation freeze.",
+      "institutionalContext": "Under the UN Charter (Article 23), the UNSC has 15 members: 5 permanent (P5: US, UK, France, Russia, China) and 10 non-permanent members elected by the UNGA for staggered 2-year terms (5 replaced every January 1) with no immediate re-election.",
+      "strategicImportance": "Guaranteed CDS, NDA, AFCAT & UPSC Prelims International Organisations & Presidencies question.",
+      "quickSummary": "Effective <mark class=\"exam-target\">Jan 1, 2027</mark>: <mark class=\"exam-target\">Austria, Kyrgyzstan, Portugal, Trinidad &amp; Tobago &amp; Zimbabwe</mark> joined the <mark class=\"exam-target\">UNSC</mark> (replacing Pakistan, Denmark, Greece, Panama, Somalia); <mark class=\"exam-target\">China</mark> took BRICS Chair, <mark class=\"exam-target\">Lithuania</mark> took EU H1 Presidency &amp; <mark class=\"exam-target\">UK</mark> holds G20 2027.",
+      "detailedAnalysis": "Key UPSC/CDS match-the-following for 2027 Presidencies: **G20 2027** → UK; **BRICS 2027** → China (19th Summit); **EU Council H1/H2 2027** → Lithuania / Greece; **Kimberley Process 2027** → Ghana (handed over by India in Dec 2026).",
+      "backgroundContext": "Notice Pakistan completed its 2-year UNSC non-permanent term on December 31, 2026 and was succeeded in the Asia-Pacific seat by Kyrgyzstan.",
       "stakeholders": [
-        "Delimitation Commission of India",
-        "Ministry of Law and Justice",
-        "Election Commission of India",
-        "Parliament of India"
+        "United Nations Security Council (UNSC)",
+        "BRICS (China 2027 Chair)",
+        "Council of the European Union (Lithuania) & G20 (UK)"
       ],
       "relatedTopics": [
-        "Delimitation Exercise",
-        "Article 82",
-        "Electoral Reforms",
-        "Indian Federalism"
+        "UNSC 2027–28 Non-Permanent Members",
+        "BRICS 2027 Chair (China) & G20 2027 (UK)",
+        "EU Council Rotating Presidency 2027 (Lithuania & Greece)"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "Which group of multilateral leadership transitions took effect on January 1, 2027?\n1. Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe began 2-year UNSC non-permanent terms (replacing Denmark, Greece, Pakistan, Panama, and Somalia).\n2. China succeeded India as the rotating BRICS Chair for 2027 (19th BRICS Summit).\n3. Lithuania assumed the H1 2027 EU Council Presidency (Jan–June 2027), while the United Kingdom holds the 2027 G20 Presidency.\nSelect the correct answer:",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three multilateral transitions took effect on January 1, 2027: the new 5-nation UNSC cohort, China's 2027 BRICS Chairship, Lithuania's H1 2027 EU Council Presidency, and the UK's 2027 G20 Presidency."
+      }
+    },
+    {
+      "id": "jan-2027-004",
+      "topic": "Jan 1, 2027 India Reforms — RBI Digital Fraud Relief, DoT SIM-Binding & Key Appointments",
+      "publicationDate": "2027-01-01",
+      "originalSource": "RBI / DoT / TRAI / MEA / MoD",
+      "relatedOfficialDocuments": "RBI Consumer Protection & Recovery Directives (Jan 1, 2027), DoT SIM-Binding & TRAI QoS Rules, Key 2027 Diplomatic & Naval Appointments",
+      "text": "Landmark consumer-protection and cyber-security rules took effect on **January 1, 2027**: **RBI** rolled out a **digital banking fraud compensation framework** (up to **85% of net loss or ₹25,000** for losses ≤₹50,000 if reported within 5 days via **1930**) and **mandatory SMS alerts above ₹500**; **DoT** enforced **SIM-binding** for messaging apps and **TRAI** activated **24-hour outage compensation**; alongside key diplomatic, judicial, PSU & Navy leadership appointments.",
+      "details": {
+        "winner": "Indian Consumers, RBI, DoT, TRAI & Senior Officials Entering 2027",
+        "award": "January 1, 2027 Regulatory Reforms & Key Institutional Appointments",
+        "nationality": "India",
+        "summary": "RBI fraud relief (85% or ₹25k max, once-in-lifetime), 8 AM–7 PM loan recovery limits, DoT SIM-binding for WhatsApp/Telegram/Signal, TRAI >24h outage rebates, plus appointments of Amit Kumar (UN Geneva), Arindam Bagchi (Sri Lanka), Justice Shalinder Kaur (Mediation Council) & Tarun Chhabra (BSNL)."
+      },
+      "upscHighlights": [
+        "RBI Banking Reforms (Effective Jan 1, 2027): Once-in-a-lifetime compensation for digital banking frauds up to ₹50,000 gross loss (**85% of net loss or ₹25,000, whichever is lower**, reported within 5 calendar days to bank & **1930** national cyber helpline); mandatory instant bank SMS alerts for electronic transactions **above ₹500**; stricter loan recovery agent norms (**8 AM–7 PM** window, mandatory ID); full electronic access to FDI records back to June 2000.",
+        "DoT & TRAI Telecom Security: **DoT SIM-binding** mandates new accounts on messaging apps (WhatsApp, Telegram, Signal) stay bound to an active physical SIM to curb cyber fraud; **TRAI Quality of Service (QoS)** mandates extra validity (prepaid) or rental rebates (postpaid) for network outages exceeding **24 hours**; CCPA/e-commerce dark-pattern & 30-day reference-price transparency rules tightened.",
+        "Key Diplomatic, Statutory & Armed Forces Leadership Entering 2027: **Amit Kumar** (Ambassador/PR to UN Geneva), **Arindam Bagchi** (High Commissioner to Sri Lanka), **Justice Shalinder Kaur** (full-time Chair, **Mediation Council of India**), **Tarun Chhabra** (CMD BSNL), **Vice Adm. Rahul Vilas Gokhale** (Controller Personnel Services) & **Vice Adm. Anil Jaggi** (COS Western Naval Command); IAF/IDS top leadership includes **ACM Ashutosh Dixit** (CAS), **AM Inderpal Singh Walia** (VCAS) & **AM Tejinder Singh** (CISC)."
+      ],
+      "institutionalContext": "The Mediation Council of India is a statutory body established under the **Mediation Act, 2023**; **1930** is the MHA/I4C National Cyber Crime Helpline operated alongside cybercrime.gov.in.",
+      "strategicImportance": "High-yield Economy, Digital Governance, Internal Security (Cyber Fraud) & Appointments question for CDS, CAPF, AFCAT & UPSC.",
+      "quickSummary": "Effective <mark class=\"exam-target\">Jan 1, 2027</mark>: <mark class=\"exam-target\">RBI</mark> launched digital fraud compensation (85% / ₹25k max; helpline <mark class=\"exam-target\">1930</mark>) &amp; >₹500 SMS rule; <mark class=\"exam-target\">DoT</mark> enforced messaging <mark class=\"exam-target\">SIM-binding</mark> &amp; <mark class=\"exam-target\">TRAI</mark> >24h outage rebates; <mark class=\"exam-target\">Justice Shalinder Kaur</mark> (Mediation Council), <mark class=\"exam-target\">Amit Kumar</mark> (UN Geneva) &amp; <mark class=\"exam-target\">Arindam Bagchi</mark> (Sri Lanka) head key posts.",
+      "detailedAnalysis": "Also track multi-year scheme extensions heading into 2027: **Atal Pension Yojana (APY)**, **Sagarmala 2.0**, and **DoNER** frameworks extended up to **2030–31** alongside **India Semiconductor Mission (ISM 2.0 / Semicon 2.0)** and the **4% ± 2%** CPI inflation-targeting anchor.",
+      "backgroundContext": "TRAI is a statutory regulator established under the TRAI Act, 1997; I4C (Indian Cyber Crime Coordination Centre) operates under the Ministry of Home Affairs.",
+      "stakeholders": [
+        "Reserve Bank of India (RBI)",
+        "DoT, TRAI & I4C (MHA)",
+        "Mediation Council of India, MEA & Indian Navy"
+      ],
+      "relatedTopics": [
+        "RBI Jan 1, 2027 Digital Fraud Compensation & ₹500 SMS Rule",
+        "DoT Messaging SIM-Binding & TRAI 24-Hr Outage Compensation",
+        "Mediation Council of India (Justice Shalinder Kaur) & 2027 Diplomatic/Naval Appointments"
       ],
       "examRelevanceMatrix": {
         "NDA": "Medium",
         "CDS": "High",
-        "AFCAT": "Medium",
-        "CAPF": "High"
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "High"
       },
-      "examImportanceScore": 82,
-      "potentialQuestions": {
-        "shortAnswers": [
-          "Who has been appointed as the Chairman of the Delimitation Commission?",
-          "What is the primary constitutional function of the Delimitation Commission under Article 82?"
+      "mcq": {
+        "question": "Under the Reserve Bank of India's consumer protection framework effective January 1, 2027, eligible victims of digital banking frauds involving gross losses up to ₹50,000 can claim once-in-a-lifetime compensation up to what ceiling (when reported within 5 days to the bank and cyber helpline 1930)?",
+        "options": [
+          "50% of net loss or ₹10,000, whichever is lower",
+          "85% of net loss or ₹25,000, whichever is lower",
+          "100% of net loss up to ₹50,000",
+          "75% of net loss or ₹15,000, whichever is lower"
         ],
-        "interviewQuestions": [
-          "What are the challenges of conducting delimitation in India given the regional demographic imbalances?",
-          "Why are the orders of the Delimitation Commission immune from judicial review?"
-        ],
-        "ssbDiscussionTopics": [
-          "Implications of future delimitation on North-South political representation in the Indian Parliament."
-        ]
-      },
-      "mcqs": [
-        {
-          "question": "Who has been appointed as the Chairman of the Delimitation Commission?",
-          "options": [
-            "Justice S.A. Bobde",
-            "Justice Satish Chandra",
-            "Justice U.U. Lalit",
-            "Justice A.M. Khanwilkar"
-          ],
-          "correct": 1,
-          "explanation": "Retired Justice Satish Chandra was appointed as the chairman of the Delimitation Commission."
-        },
-        {
-          "question": "Consider the following statements regarding the Delimitation Commission in India:\n1. Its orders have the force of law and cannot be called in question in any court.\n2. The Constitution mandates that the orders of the Commission must be approved by Parliament before implementation.\nWhich of the statements given above is/are correct?",
-          "options": [
-            "1 only",
-            "2 only",
-            "Both 1 and 2",
-            "Neither 1 nor 2"
-          ],
-          "correct": 0,
-          "explanation": "Statement 1 is correct: Under the Delimitation Act, the orders of the Commission are final and cannot be questioned in any court. Statement 2 is incorrect: The orders are laid before the Lok Sabha and respective State Legislative Assemblies, but they cannot modify them."
-        }
-      ],
-      "topicColor": "#4f46e5"
+        "correct": 1,
+        "explanation": "Effective January 1, 2027, RBI's digital fraud relief framework compensates eligible customers up to 85% of net loss or ₹25,000 (whichever is lower) for gross losses up to ₹50,000, provided the fraud is reported within 5 calendar days to the bank and via helpline 1930."
+      }
     }
   ]
 };

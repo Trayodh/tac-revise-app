@@ -139697,11 +139697,440 @@ const CBT_EXAMS_DATABASE = [
     ]
   },
   {
+    "id": "cds-ca-jan2027",
+    "exam": "CDS",
+    "subject": "Current Affairs",
+    "title": "CDS High-Yield Current Affairs (Jan 2027 Sitrep — DRDO 69th, Horizon Europe, UNSC & RBI)",
+    "duration": 15,
+    "rules": {
+      "correctMarks": 0.83,
+      "incorrectMarks": -0.27
+    },
+    "questions": [
+      {
+        "question": "On January 1, 2027, DRDO celebrated its 69th Foundation Day (established Jan 1, 1958 by merging TDE, DTDP & DSO). What is DRDO's official Sanskrit motto, and who serves as Chairman?",
+        "options": [
+          "Nabha Sparsham Deeptam; Dr. Samir V. Kamat",
+          "Balasya Mulam Vigyanam (Strength's Origin is in Science); Dr. Jagannath Nayak",
+          "Sham No Varunah; Dr. G. Satheesh Reddy",
+          "Vayam Rakshamah; Dr. Tessy Thomas"
+        ],
+        "correct": 1,
+        "explanation": "DRDO (est. Jan 1, 1958) carries the motto 'Balasya Mulam Vigyanam' and is chaired by Dr. Jagannath Nayak; Jan 1, 2027 marked its 69th Foundation Day.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "CDS"
+      },
+      {
+        "question": "Effective January 1, 2027, India became the 25th non-EU country associated with which flagship €93.5 billion European Union research programme (Pillar II), paired with a €500 million EU clean energy package?",
+        "options": [
+          "Copernicus Defence Programme",
+          "Horizon Europe",
+          "Erasmus Global Science",
+          "Euratom Fusion Pact"
+        ],
+        "correct": 1,
+        "explanation": "Signed on Dec 16, 2026 in Brussels by PM Modi with EU leaders António Costa and Ursula von der Leyen, India's Pillar II association with Horizon Europe took effect on Jan 1, 2027 alongside a €500M clean energy package.",
+        "topicId": "ca-relations",
+        "exam": "CDS"
+      },
+      {
+        "question": "Which five countries commenced their two-year non-permanent terms on the UN Security Council (UNSC) on January 1, 2027 (replacing Denmark, Greece, Pakistan, Panama, and Somalia)?",
+        "options": [
+          "Bahrain, Colombia, DRC, Latvia, and Liberia",
+          "Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe",
+          "Brazil, India, Japan, Germany, and South Africa",
+          "Canada, Egypt, Norway, Peru, and Thailand"
+        ],
+        "correct": 1,
+        "explanation": "Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe joined the UNSC for 2027–28 on Jan 1, 2027, joining continuing 2026–27 members Bahrain, Colombia, DRC, Latvia, and Liberia.",
+        "topicId": "ca-summits",
+        "exam": "CDS"
+      },
+      {
+        "question": "Match the rotating 2027 international presidencies/chairships effective January 1, 2027:\n1. BRICS 2027 Chair (19th Summit) — China (succeeding India)\n2. Council of the European Union (H1 2027: Jan–June) — Lithuania (followed by Greece in H2)\n3. G20 2027 Presidency — United Kingdom (following USA's Miami Summit)\nWhich of the above pairs are correctly matched?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three 2027 leadership rotations are correctly matched: China (BRICS 2027), Lithuania/Greece (EU Council 2027), and UK (G20 2027), alongside Ghana chairing the 2027 Kimberley Process.",
+        "topicId": "ca-summits",
+        "exam": "CDS"
+      },
+      {
+        "question": "Under RBI's consumer protection rule effective January 1, 2027 for digital banking frauds involving gross losses up to ₹50,000, what is the maximum once-in-a-lifetime compensation if reported within 5 calendar days to the bank and cyber helpline 1930?",
+        "options": [
+          "50% of net loss or ₹10,000",
+          "85% of net loss or ₹25,000 (whichever is lower)",
+          "100% of net loss up to ₹50,000",
+          "75% of net loss or ₹15,000"
+        ],
+        "correct": 1,
+        "explanation": "RBI's Jan 1, 2027 framework compensates eligible customers up to 85% of net loss or ₹25,000 (whichever is lower), alongside mandatory instant SMS alerts for electronic transactions above ₹500 and 8 AM–7 PM recovery agent limits.",
+        "topicId": "ca-schemes",
+        "exam": "CDS"
+      },
+      {
+        "question": "Which twin telecom consumer-security reforms by DoT and TRAI took effect in India on January 1, 2027?",
+        "options": [
+          "Abolition of 5G roaming and ban on prepaid SIMs",
+          "Mandatory SIM-binding for new messaging app accounts (WhatsApp/Telegram/Signal) and TRAI compensation for network outages exceeding 24 hours",
+          "Nationalization of private telecom towers and satellite-only calling",
+          "Mandatory Aadhaar OTP for every phone call"
+        ],
+        "correct": 1,
+        "explanation": "Effective Jan 1, 2027, DoT enforced SIM-binding for messaging apps to curb cyber fraud, while TRAI's updated QoS rules mandate prepaid validity extensions or postpaid rebates for network outages lasting over 24 hours.",
+        "topicId": "ca-schemes",
+        "exam": "CDS"
+      },
+      {
+        "question": "Which senior judicial/diplomatic appointments entering 2027 are correctly matched?\n1. Justice Shalinder Kaur — Full-time Chairperson, Mediation Council of India (Mediation Act, 2023)\n2. Amit Kumar — India's Permanent Representative to the UN in Geneva\n3. Arindam Bagchi — India's High Commissioner to Sri Lanka (and Tarun Chhabra as CMD BSNL)\nSelect the correct answer:",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three are correctly matched entering 2027, alongside Vice Adm. Rahul Vilas Gokhale (Controller Personnel Services) and Vice Adm. Anil Jaggi (COS, Western Naval Command).",
+        "topicId": "ca-awards",
+        "exam": "CDS"
+      },
+      {
+        "question": "Who assumed charge at Nirvachan Sadan on December 31, 2026 as Chairperson of India's newly constituted 2-year Delimitation Commission under the Delimitation Act, 2026 (with CEC Gyanesh Kumar as ex-officio member)?",
+        "options": [
+          "Justice Sanjiv Khanna (Retd.)",
+          "Justice Satish Chandra Sharma (Retd.)",
+          "Justice Ravi Ranjan (Retd.)",
+          "Justice U.U. Lalit (Retd.)"
+        ],
+        "correct": 1,
+        "explanation": "Retired Supreme Court Judge Justice Satish Chandra Sharma took charge on Dec 31, 2026 as Chairperson of the 2-year Delimitation Commission to redraw boundaries (up to 850 LS cap) and implement 1/3rd Women's Reservation.",
+        "topicId": "ca-schemes",
+        "exam": "CDS"
+      },
+      {
+        "question": "In the RBI's December 2026 Financial Stability Report (FSR), Scheduled Commercial Banks' Gross NPA (GNPA) ratio fell to a multi-decadal low of 1.6% (CRAR 17.6%). Which body's Sub-Committee (chaired by the RBI Governor) collectively assesses systemic risks in the FSR?",
+        "options": [
+          "Monetary Policy Committee (MPC)",
+          "Financial Stability and Development Council (FSDC)",
+          "National Statistical Commission (NSC)",
+          "16th Finance Commission"
+        ],
+        "correct": 1,
+        "explanation": "The bi-annual FSR reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC — apex body chaired by the Finance Minister, Sub-Committee chaired by the RBI Governor).",
+        "topicId": "ca-schemes",
+        "exam": "CDS"
+      },
+      {
+        "question": "According to the Department of Space roadmap announced for 2027 (scaling India's ~$9B space economy toward $45B), how many orbital launches are scheduled across ISRO, NSIL, and private NGEs in 2027?",
+        "options": [
+          "10 ISRO + 2 NSIL + 2 NGEs (14 total)",
+          "14 ISRO + 2 NSIL + 5 NGEs (21 total)",
+          "18 ISRO + 4 NSIL + 8 NGEs (30 total)",
+          "12 ISRO + 1 NSIL + 3 NGEs (16 total)"
+        ],
+        "correct": 1,
+        "explanation": "MoS Space Dr. Jitendra Singh informed Lok Sabha that 2027 has 21 scheduled launches: 14 by ISRO, 2 by NSIL, and 5 by private Non-Government Entities (NGEs).",
+        "topicId": "ca-science-tech-space",
+        "exam": "CDS"
+      }
+    ]
+  },
+  {
+    "id": "nda-ca-jan2027",
+    "exam": "NDA",
+    "subject": "Current Affairs",
+    "title": "NDA High-Yield Current Affairs (Jan 2027 Sitrep — DRDO 69th, Horizon Europe, UNSC & RBI)",
+    "duration": 15,
+    "rules": {
+      "correctMarks": 4,
+      "incorrectMarks": -1.33
+    },
+    "questions": [
+      {
+        "question": "On January 1, 2027, DRDO celebrated its 69th Foundation Day (established Jan 1, 1958 by merging TDE, DTDP & DSO). What is DRDO's official Sanskrit motto, and who serves as Chairman?",
+        "options": [
+          "Nabha Sparsham Deeptam; Dr. Samir V. Kamat",
+          "Balasya Mulam Vigyanam (Strength's Origin is in Science); Dr. Jagannath Nayak",
+          "Sham No Varunah; Dr. G. Satheesh Reddy",
+          "Vayam Rakshamah; Dr. Tessy Thomas"
+        ],
+        "correct": 1,
+        "explanation": "DRDO (est. Jan 1, 1958) carries the motto 'Balasya Mulam Vigyanam' and is chaired by Dr. Jagannath Nayak; Jan 1, 2027 marked its 69th Foundation Day.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "NDA"
+      },
+      {
+        "question": "Effective January 1, 2027, India became the 25th non-EU country associated with which flagship €93.5 billion European Union research programme (Pillar II), paired with a €500 million EU clean energy package?",
+        "options": [
+          "Copernicus Defence Programme",
+          "Horizon Europe",
+          "Erasmus Global Science",
+          "Euratom Fusion Pact"
+        ],
+        "correct": 1,
+        "explanation": "Signed on Dec 16, 2026 in Brussels by PM Modi with EU leaders António Costa and Ursula von der Leyen, India's Pillar II association with Horizon Europe took effect on Jan 1, 2027 alongside a €500M clean energy package.",
+        "topicId": "ca-relations",
+        "exam": "NDA"
+      },
+      {
+        "question": "Which five countries commenced their two-year non-permanent terms on the UN Security Council (UNSC) on January 1, 2027 (replacing Denmark, Greece, Pakistan, Panama, and Somalia)?",
+        "options": [
+          "Bahrain, Colombia, DRC, Latvia, and Liberia",
+          "Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe",
+          "Brazil, India, Japan, Germany, and South Africa",
+          "Canada, Egypt, Norway, Peru, and Thailand"
+        ],
+        "correct": 1,
+        "explanation": "Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe joined the UNSC for 2027–28 on Jan 1, 2027, joining continuing 2026–27 members Bahrain, Colombia, DRC, Latvia, and Liberia.",
+        "topicId": "ca-summits",
+        "exam": "NDA"
+      },
+      {
+        "question": "Match the rotating 2027 international presidencies/chairships effective January 1, 2027:\n1. BRICS 2027 Chair (19th Summit) — China (succeeding India)\n2. Council of the European Union (H1 2027: Jan–June) — Lithuania (followed by Greece in H2)\n3. G20 2027 Presidency — United Kingdom (following USA's Miami Summit)\nWhich of the above pairs are correctly matched?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three 2027 leadership rotations are correctly matched: China (BRICS 2027), Lithuania/Greece (EU Council 2027), and UK (G20 2027), alongside Ghana chairing the 2027 Kimberley Process.",
+        "topicId": "ca-summits",
+        "exam": "NDA"
+      },
+      {
+        "question": "Under RBI's consumer protection rule effective January 1, 2027 for digital banking frauds involving gross losses up to ₹50,000, what is the maximum once-in-a-lifetime compensation if reported within 5 calendar days to the bank and cyber helpline 1930?",
+        "options": [
+          "50% of net loss or ₹10,000",
+          "85% of net loss or ₹25,000 (whichever is lower)",
+          "100% of net loss up to ₹50,000",
+          "75% of net loss or ₹15,000"
+        ],
+        "correct": 1,
+        "explanation": "RBI's Jan 1, 2027 framework compensates eligible customers up to 85% of net loss or ₹25,000 (whichever is lower), alongside mandatory instant SMS alerts for electronic transactions above ₹500 and 8 AM–7 PM recovery agent limits.",
+        "topicId": "ca-schemes",
+        "exam": "NDA"
+      },
+      {
+        "question": "Which twin telecom consumer-security reforms by DoT and TRAI took effect in India on January 1, 2027?",
+        "options": [
+          "Abolition of 5G roaming and ban on prepaid SIMs",
+          "Mandatory SIM-binding for new messaging app accounts (WhatsApp/Telegram/Signal) and TRAI compensation for network outages exceeding 24 hours",
+          "Nationalization of private telecom towers and satellite-only calling",
+          "Mandatory Aadhaar OTP for every phone call"
+        ],
+        "correct": 1,
+        "explanation": "Effective Jan 1, 2027, DoT enforced SIM-binding for messaging apps to curb cyber fraud, while TRAI's updated QoS rules mandate prepaid validity extensions or postpaid rebates for network outages lasting over 24 hours.",
+        "topicId": "ca-schemes",
+        "exam": "NDA"
+      },
+      {
+        "question": "Which senior judicial/diplomatic appointments entering 2027 are correctly matched?\n1. Justice Shalinder Kaur — Full-time Chairperson, Mediation Council of India (Mediation Act, 2023)\n2. Amit Kumar — India's Permanent Representative to the UN in Geneva\n3. Arindam Bagchi — India's High Commissioner to Sri Lanka (and Tarun Chhabra as CMD BSNL)\nSelect the correct answer:",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three are correctly matched entering 2027, alongside Vice Adm. Rahul Vilas Gokhale (Controller Personnel Services) and Vice Adm. Anil Jaggi (COS, Western Naval Command).",
+        "topicId": "ca-awards",
+        "exam": "NDA"
+      },
+      {
+        "question": "Who assumed charge at Nirvachan Sadan on December 31, 2026 as Chairperson of India's newly constituted 2-year Delimitation Commission under the Delimitation Act, 2026 (with CEC Gyanesh Kumar as ex-officio member)?",
+        "options": [
+          "Justice Sanjiv Khanna (Retd.)",
+          "Justice Satish Chandra Sharma (Retd.)",
+          "Justice Ravi Ranjan (Retd.)",
+          "Justice U.U. Lalit (Retd.)"
+        ],
+        "correct": 1,
+        "explanation": "Retired Supreme Court Judge Justice Satish Chandra Sharma took charge on Dec 31, 2026 as Chairperson of the 2-year Delimitation Commission to redraw boundaries (up to 850 LS cap) and implement 1/3rd Women's Reservation.",
+        "topicId": "ca-schemes",
+        "exam": "NDA"
+      },
+      {
+        "question": "In the RBI's December 2026 Financial Stability Report (FSR), Scheduled Commercial Banks' Gross NPA (GNPA) ratio fell to a multi-decadal low of 1.6% (CRAR 17.6%). Which body's Sub-Committee (chaired by the RBI Governor) collectively assesses systemic risks in the FSR?",
+        "options": [
+          "Monetary Policy Committee (MPC)",
+          "Financial Stability and Development Council (FSDC)",
+          "National Statistical Commission (NSC)",
+          "16th Finance Commission"
+        ],
+        "correct": 1,
+        "explanation": "The bi-annual FSR reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC — apex body chaired by the Finance Minister, Sub-Committee chaired by the RBI Governor).",
+        "topicId": "ca-schemes",
+        "exam": "NDA"
+      },
+      {
+        "question": "According to the Department of Space roadmap announced for 2027 (scaling India's ~$9B space economy toward $45B), how many orbital launches are scheduled across ISRO, NSIL, and private NGEs in 2027?",
+        "options": [
+          "10 ISRO + 2 NSIL + 2 NGEs (14 total)",
+          "14 ISRO + 2 NSIL + 5 NGEs (21 total)",
+          "18 ISRO + 4 NSIL + 8 NGEs (30 total)",
+          "12 ISRO + 1 NSIL + 3 NGEs (16 total)"
+        ],
+        "correct": 1,
+        "explanation": "MoS Space Dr. Jitendra Singh informed Lok Sabha that 2027 has 21 scheduled launches: 14 by ISRO, 2 by NSIL, and 5 by private Non-Government Entities (NGEs).",
+        "topicId": "ca-science-tech-space",
+        "exam": "NDA"
+      }
+    ]
+  },
+  {
+    "id": "afcat-ca-jan2027",
+    "exam": "AFCAT",
+    "subject": "Current Affairs",
+    "title": "AFCAT High-Yield Current Affairs (Jan 2027 Sitrep — DRDO 69th, Horizon Europe, UNSC & RBI)",
+    "duration": 15,
+    "rules": {
+      "correctMarks": 3,
+      "incorrectMarks": -1
+    },
+    "questions": [
+      {
+        "question": "On January 1, 2027, DRDO celebrated its 69th Foundation Day (established Jan 1, 1958 by merging TDE, DTDP & DSO). What is DRDO's official Sanskrit motto, and who serves as Chairman?",
+        "options": [
+          "Nabha Sparsham Deeptam; Dr. Samir V. Kamat",
+          "Balasya Mulam Vigyanam (Strength's Origin is in Science); Dr. Jagannath Nayak",
+          "Sham No Varunah; Dr. G. Satheesh Reddy",
+          "Vayam Rakshamah; Dr. Tessy Thomas"
+        ],
+        "correct": 1,
+        "explanation": "DRDO (est. Jan 1, 1958) carries the motto 'Balasya Mulam Vigyanam' and is chaired by Dr. Jagannath Nayak; Jan 1, 2027 marked its 69th Foundation Day.",
+        "topicId": "ca-defense-acquisitions",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Effective January 1, 2027, India became the 25th non-EU country associated with which flagship €93.5 billion European Union research programme (Pillar II), paired with a €500 million EU clean energy package?",
+        "options": [
+          "Copernicus Defence Programme",
+          "Horizon Europe",
+          "Erasmus Global Science",
+          "Euratom Fusion Pact"
+        ],
+        "correct": 1,
+        "explanation": "Signed on Dec 16, 2026 in Brussels by PM Modi with EU leaders António Costa and Ursula von der Leyen, India's Pillar II association with Horizon Europe took effect on Jan 1, 2027 alongside a €500M clean energy package.",
+        "topicId": "ca-relations",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which five countries commenced their two-year non-permanent terms on the UN Security Council (UNSC) on January 1, 2027 (replacing Denmark, Greece, Pakistan, Panama, and Somalia)?",
+        "options": [
+          "Bahrain, Colombia, DRC, Latvia, and Liberia",
+          "Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe",
+          "Brazil, India, Japan, Germany, and South Africa",
+          "Canada, Egypt, Norway, Peru, and Thailand"
+        ],
+        "correct": 1,
+        "explanation": "Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe joined the UNSC for 2027–28 on Jan 1, 2027, joining continuing 2026–27 members Bahrain, Colombia, DRC, Latvia, and Liberia.",
+        "topicId": "ca-summits",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Match the rotating 2027 international presidencies/chairships effective January 1, 2027:\n1. BRICS 2027 Chair (19th Summit) — China (succeeding India)\n2. Council of the European Union (H1 2027: Jan–June) — Lithuania (followed by Greece in H2)\n3. G20 2027 Presidency — United Kingdom (following USA's Miami Summit)\nWhich of the above pairs are correctly matched?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three 2027 leadership rotations are correctly matched: China (BRICS 2027), Lithuania/Greece (EU Council 2027), and UK (G20 2027), alongside Ghana chairing the 2027 Kimberley Process.",
+        "topicId": "ca-summits",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Under RBI's consumer protection rule effective January 1, 2027 for digital banking frauds involving gross losses up to ₹50,000, what is the maximum once-in-a-lifetime compensation if reported within 5 calendar days to the bank and cyber helpline 1930?",
+        "options": [
+          "50% of net loss or ₹10,000",
+          "85% of net loss or ₹25,000 (whichever is lower)",
+          "100% of net loss up to ₹50,000",
+          "75% of net loss or ₹15,000"
+        ],
+        "correct": 1,
+        "explanation": "RBI's Jan 1, 2027 framework compensates eligible customers up to 85% of net loss or ₹25,000 (whichever is lower), alongside mandatory instant SMS alerts for electronic transactions above ₹500 and 8 AM–7 PM recovery agent limits.",
+        "topicId": "ca-schemes",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which twin telecom consumer-security reforms by DoT and TRAI took effect in India on January 1, 2027?",
+        "options": [
+          "Abolition of 5G roaming and ban on prepaid SIMs",
+          "Mandatory SIM-binding for new messaging app accounts (WhatsApp/Telegram/Signal) and TRAI compensation for network outages exceeding 24 hours",
+          "Nationalization of private telecom towers and satellite-only calling",
+          "Mandatory Aadhaar OTP for every phone call"
+        ],
+        "correct": 1,
+        "explanation": "Effective Jan 1, 2027, DoT enforced SIM-binding for messaging apps to curb cyber fraud, while TRAI's updated QoS rules mandate prepaid validity extensions or postpaid rebates for network outages lasting over 24 hours.",
+        "topicId": "ca-schemes",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Which senior judicial/diplomatic appointments entering 2027 are correctly matched?\n1. Justice Shalinder Kaur — Full-time Chairperson, Mediation Council of India (Mediation Act, 2023)\n2. Amit Kumar — India's Permanent Representative to the UN in Geneva\n3. Arindam Bagchi — India's High Commissioner to Sri Lanka (and Tarun Chhabra as CMD BSNL)\nSelect the correct answer:",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three are correctly matched entering 2027, alongside Vice Adm. Rahul Vilas Gokhale (Controller Personnel Services) and Vice Adm. Anil Jaggi (COS, Western Naval Command).",
+        "topicId": "ca-awards",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Who assumed charge at Nirvachan Sadan on December 31, 2026 as Chairperson of India's newly constituted 2-year Delimitation Commission under the Delimitation Act, 2026 (with CEC Gyanesh Kumar as ex-officio member)?",
+        "options": [
+          "Justice Sanjiv Khanna (Retd.)",
+          "Justice Satish Chandra Sharma (Retd.)",
+          "Justice Ravi Ranjan (Retd.)",
+          "Justice U.U. Lalit (Retd.)"
+        ],
+        "correct": 1,
+        "explanation": "Retired Supreme Court Judge Justice Satish Chandra Sharma took charge on Dec 31, 2026 as Chairperson of the 2-year Delimitation Commission to redraw boundaries (up to 850 LS cap) and implement 1/3rd Women's Reservation.",
+        "topicId": "ca-schemes",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "In the RBI's December 2026 Financial Stability Report (FSR), Scheduled Commercial Banks' Gross NPA (GNPA) ratio fell to a multi-decadal low of 1.6% (CRAR 17.6%). Which body's Sub-Committee (chaired by the RBI Governor) collectively assesses systemic risks in the FSR?",
+        "options": [
+          "Monetary Policy Committee (MPC)",
+          "Financial Stability and Development Council (FSDC)",
+          "National Statistical Commission (NSC)",
+          "16th Finance Commission"
+        ],
+        "correct": 1,
+        "explanation": "The bi-annual FSR reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC — apex body chaired by the Finance Minister, Sub-Committee chaired by the RBI Governor).",
+        "topicId": "ca-schemes",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "According to the Department of Space roadmap announced for 2027 (scaling India's ~$9B space economy toward $45B), how many orbital launches are scheduled across ISRO, NSIL, and private NGEs in 2027?",
+        "options": [
+          "10 ISRO + 2 NSIL + 2 NGEs (14 total)",
+          "14 ISRO + 2 NSIL + 5 NGEs (21 total)",
+          "18 ISRO + 4 NSIL + 8 NGEs (30 total)",
+          "12 ISRO + 1 NSIL + 3 NGEs (16 total)"
+        ],
+        "correct": 1,
+        "explanation": "MoS Space Dr. Jitendra Singh informed Lok Sabha that 2027 has 21 scheduled launches: 14 by ISRO, 2 by NSIL, and 5 by private Non-Government Entities (NGEs).",
+        "topicId": "ca-science-tech-space",
+        "exam": "AFCAT"
+      }
+    ]
+  },
+  {
     "id": "cds-ca-dec2026",
     "exam": "CDS",
     "subject": "Current Affairs",
-    "title": "CDS High-Yield Current Affairs (Dec 1–30, 2026 Complete Sitrep & G20)",
-    "duration": 40,
+    "title": "CDS High-Yield Current Affairs (Dec 1–31, 2026 Complete Sitrep & G20)",
+    "duration": 45,
     "rules": {
       "correctMarks": 0.83,
       "incorrectMarks": -0.27
@@ -140226,6 +140655,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "Johads are traditional earthen check-dams of Rajasthan, while Vavs (stepwells) belong primarily to Gujarat. Dec 26 also commemorated Veer Baal Diwas (Chhote Sahibzadas) at Bharat Mandapam.",
         "topicId": "ca-awards",
         "exam": "CDS"
+      },
+      {
+        "question": "On December 31, 2026, retired Supreme Court judge Justice Satish Chandra Sharma assumed charge at Nirvachan Sadan as Chairperson of the 2-year Delimitation Commission. Which Constitutional Article bars courts from questioning the validity of Delimitation Commission orders?",
+        "options": [
+          "Article 82",
+          "Article 170",
+          "Article 329(a)",
+          "Article 356"
+        ],
+        "correct": 2,
+        "explanation": "While Articles 82 and 170 provide for delimitation after each Census, Article 329(a) immunizes delimitation laws and orders from judicial challenge.",
+        "topicId": "ca-schemes",
+        "exam": "CDS"
+      },
+      {
+        "question": "According to the RBI's December 2026 Financial Stability Report (FSR), Scheduled Commercial Banks' GNPA ratio dropped to a multi-decadal low of 1.6% (NNPA 0.4%, CRAR 17.6%). Which credit segment's rapid +51.3% YoY surge (especially via NBFCs) was flagged as an emerging risk?",
+        "options": [
+          "Agricultural crop loans",
+          "Gold loans",
+          "Education loans",
+          "Infrastructure bonds"
+        ],
+        "correct": 1,
+        "explanation": "RBI's Dec 2026 FSR highlighted strong headline asset quality (1.6% GNPA, 17.6% CRAR) while flagging rapid +51.3% YoY growth in gold loans (notably consumption-oriented NBFC gold loans) and top-3 corporate concentration risks.",
+        "topicId": "ca-schemes",
+        "exam": "CDS"
+      },
+      {
+        "question": "In late December 2026, Union MoS Space Dr. Jitendra Singh informed Lok Sabha of 21 planned launches for 2027 (14 ISRO + 2 NSIL + 5 NGEs). Out of 434 total foreign satellites launched by India, how many were launched post-2014 as India scales its ~$9B space economy toward $45B?",
+        "options": [
+          "210 foreign satellites",
+          "399 foreign satellites (>90%)",
+          "150 foreign satellites",
+          "300 foreign satellites"
+        ],
+        "correct": 1,
+        "explanation": "399 out of 434 foreign satellites (>90%) were launched post-2014; ISRO also completed RLV C-SiC wing leading-edge & C-C nose-cap thermal protection qualifications.",
+        "topicId": "ca-science-tech-space",
+        "exam": "CDS"
+      },
+      {
+        "question": "Parliament's 10-day Winter Session (Dec 21–30, 2026 — 7 sittings) adjourned sine die after passing 7 Bills (including Railways, Anti-Doping, NCT Delhi Laws & 3 GST Bills). Approximately what productivity did Lok Sabha and Rajya Sabha achieve respectively?",
+        "options": [
+          "85% Lok Sabha and 72% Rajya Sabha",
+          "141% Lok Sabha and 119% Rajya Sabha",
+          "100% Lok Sabha and 95% Rajya Sabha",
+          "110% Lok Sabha and 88% Rajya Sabha"
+        ],
+        "correct": 1,
+        "explanation": "Driven by extended late-night sittings, Lok Sabha recorded ~141% productivity (~52 hrs) and Rajya Sabha ~119% (~42 hrs) across 7 sittings.",
+        "topicId": "ca-schemes",
+        "exam": "CDS"
+      },
+      {
+        "question": "At the 2026 FIDE World Blitz Chess Championships in Istanbul (Dec 29–30, 2026 — immediately after India's GM Pranav V won Rapid Gold), who won the Open and Women's Blitz titles respectively?",
+        "options": [
+          "D. Gukesh and Lei Tingjie",
+          "GM Magnus Carlsen (record 10th title, def. Ediz Gurel) and GM Zhu Jiner (def. 11-year-old IM Bodhana Sivanandan)",
+          "Javokhir Sindarov and Koneru Humpy",
+          "Pranav V and Kateryna Lagno"
+        ],
+        "correct": 1,
+        "explanation": "Norway's Magnus Carlsen won his record 10th World Blitz title (5th straight) defeating Türkiye's Ediz Gurel, while China's Zhu Jiner won Women's Blitz Gold defeating 11-year-old IM Bodhana Sivanandan.",
+        "topicId": "ca-sports",
+        "exam": "CDS"
       }
     ]
   },
@@ -140233,8 +140727,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "nda-ca-dec2026",
     "exam": "NDA",
     "subject": "Current Affairs",
-    "title": "NDA High-Yield Current Affairs (Dec 1–30, 2026 Complete Sitrep & G20)",
-    "duration": 40,
+    "title": "NDA High-Yield Current Affairs (Dec 1–31, 2026 Complete Sitrep & G20)",
+    "duration": 45,
     "rules": {
       "correctMarks": 4,
       "incorrectMarks": -1.33
@@ -140759,6 +141253,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "Johads are traditional earthen check-dams of Rajasthan, while Vavs (stepwells) belong primarily to Gujarat. Dec 26 also commemorated Veer Baal Diwas (Chhote Sahibzadas) at Bharat Mandapam.",
         "topicId": "ca-awards",
         "exam": "NDA"
+      },
+      {
+        "question": "On December 31, 2026, retired Supreme Court judge Justice Satish Chandra Sharma assumed charge at Nirvachan Sadan as Chairperson of the 2-year Delimitation Commission. Which Constitutional Article bars courts from questioning the validity of Delimitation Commission orders?",
+        "options": [
+          "Article 82",
+          "Article 170",
+          "Article 329(a)",
+          "Article 356"
+        ],
+        "correct": 2,
+        "explanation": "While Articles 82 and 170 provide for delimitation after each Census, Article 329(a) immunizes delimitation laws and orders from judicial challenge.",
+        "topicId": "ca-schemes",
+        "exam": "NDA"
+      },
+      {
+        "question": "According to the RBI's December 2026 Financial Stability Report (FSR), Scheduled Commercial Banks' GNPA ratio dropped to a multi-decadal low of 1.6% (NNPA 0.4%, CRAR 17.6%). Which credit segment's rapid +51.3% YoY surge (especially via NBFCs) was flagged as an emerging risk?",
+        "options": [
+          "Agricultural crop loans",
+          "Gold loans",
+          "Education loans",
+          "Infrastructure bonds"
+        ],
+        "correct": 1,
+        "explanation": "RBI's Dec 2026 FSR highlighted strong headline asset quality (1.6% GNPA, 17.6% CRAR) while flagging rapid +51.3% YoY growth in gold loans (notably consumption-oriented NBFC gold loans) and top-3 corporate concentration risks.",
+        "topicId": "ca-schemes",
+        "exam": "NDA"
+      },
+      {
+        "question": "In late December 2026, Union MoS Space Dr. Jitendra Singh informed Lok Sabha of 21 planned launches for 2027 (14 ISRO + 2 NSIL + 5 NGEs). Out of 434 total foreign satellites launched by India, how many were launched post-2014 as India scales its ~$9B space economy toward $45B?",
+        "options": [
+          "210 foreign satellites",
+          "399 foreign satellites (>90%)",
+          "150 foreign satellites",
+          "300 foreign satellites"
+        ],
+        "correct": 1,
+        "explanation": "399 out of 434 foreign satellites (>90%) were launched post-2014; ISRO also completed RLV C-SiC wing leading-edge & C-C nose-cap thermal protection qualifications.",
+        "topicId": "ca-science-tech-space",
+        "exam": "NDA"
+      },
+      {
+        "question": "Parliament's 10-day Winter Session (Dec 21–30, 2026 — 7 sittings) adjourned sine die after passing 7 Bills (including Railways, Anti-Doping, NCT Delhi Laws & 3 GST Bills). Approximately what productivity did Lok Sabha and Rajya Sabha achieve respectively?",
+        "options": [
+          "85% Lok Sabha and 72% Rajya Sabha",
+          "141% Lok Sabha and 119% Rajya Sabha",
+          "100% Lok Sabha and 95% Rajya Sabha",
+          "110% Lok Sabha and 88% Rajya Sabha"
+        ],
+        "correct": 1,
+        "explanation": "Driven by extended late-night sittings, Lok Sabha recorded ~141% productivity (~52 hrs) and Rajya Sabha ~119% (~42 hrs) across 7 sittings.",
+        "topicId": "ca-schemes",
+        "exam": "NDA"
+      },
+      {
+        "question": "At the 2026 FIDE World Blitz Chess Championships in Istanbul (Dec 29–30, 2026 — immediately after India's GM Pranav V won Rapid Gold), who won the Open and Women's Blitz titles respectively?",
+        "options": [
+          "D. Gukesh and Lei Tingjie",
+          "GM Magnus Carlsen (record 10th title, def. Ediz Gurel) and GM Zhu Jiner (def. 11-year-old IM Bodhana Sivanandan)",
+          "Javokhir Sindarov and Koneru Humpy",
+          "Pranav V and Kateryna Lagno"
+        ],
+        "correct": 1,
+        "explanation": "Norway's Magnus Carlsen won his record 10th World Blitz title (5th straight) defeating Türkiye's Ediz Gurel, while China's Zhu Jiner won Women's Blitz Gold defeating 11-year-old IM Bodhana Sivanandan.",
+        "topicId": "ca-sports",
+        "exam": "NDA"
       }
     ]
   },
@@ -140766,8 +141325,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "afcat-ca-dec2026",
     "exam": "AFCAT",
     "subject": "Current Affairs",
-    "title": "AFCAT High-Yield Current Affairs (Dec 1–30, 2026 Complete Sitrep & G20)",
-    "duration": 40,
+    "title": "AFCAT High-Yield Current Affairs (Dec 1–31, 2026 Complete Sitrep & G20)",
+    "duration": 45,
     "rules": {
       "correctMarks": 3,
       "incorrectMarks": -1
@@ -141291,6 +141850,71 @@ const CBT_EXAMS_DATABASE = [
         "correct": 2,
         "explanation": "Johads are traditional earthen check-dams of Rajasthan, while Vavs (stepwells) belong primarily to Gujarat. Dec 26 also commemorated Veer Baal Diwas (Chhote Sahibzadas) at Bharat Mandapam.",
         "topicId": "ca-awards",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "On December 31, 2026, retired Supreme Court judge Justice Satish Chandra Sharma assumed charge at Nirvachan Sadan as Chairperson of the 2-year Delimitation Commission. Which Constitutional Article bars courts from questioning the validity of Delimitation Commission orders?",
+        "options": [
+          "Article 82",
+          "Article 170",
+          "Article 329(a)",
+          "Article 356"
+        ],
+        "correct": 2,
+        "explanation": "While Articles 82 and 170 provide for delimitation after each Census, Article 329(a) immunizes delimitation laws and orders from judicial challenge.",
+        "topicId": "ca-schemes",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "According to the RBI's December 2026 Financial Stability Report (FSR), Scheduled Commercial Banks' GNPA ratio dropped to a multi-decadal low of 1.6% (NNPA 0.4%, CRAR 17.6%). Which credit segment's rapid +51.3% YoY surge (especially via NBFCs) was flagged as an emerging risk?",
+        "options": [
+          "Agricultural crop loans",
+          "Gold loans",
+          "Education loans",
+          "Infrastructure bonds"
+        ],
+        "correct": 1,
+        "explanation": "RBI's Dec 2026 FSR highlighted strong headline asset quality (1.6% GNPA, 17.6% CRAR) while flagging rapid +51.3% YoY growth in gold loans (notably consumption-oriented NBFC gold loans) and top-3 corporate concentration risks.",
+        "topicId": "ca-schemes",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "In late December 2026, Union MoS Space Dr. Jitendra Singh informed Lok Sabha of 21 planned launches for 2027 (14 ISRO + 2 NSIL + 5 NGEs). Out of 434 total foreign satellites launched by India, how many were launched post-2014 as India scales its ~$9B space economy toward $45B?",
+        "options": [
+          "210 foreign satellites",
+          "399 foreign satellites (>90%)",
+          "150 foreign satellites",
+          "300 foreign satellites"
+        ],
+        "correct": 1,
+        "explanation": "399 out of 434 foreign satellites (>90%) were launched post-2014; ISRO also completed RLV C-SiC wing leading-edge & C-C nose-cap thermal protection qualifications.",
+        "topicId": "ca-science-tech-space",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Parliament's 10-day Winter Session (Dec 21–30, 2026 — 7 sittings) adjourned sine die after passing 7 Bills (including Railways, Anti-Doping, NCT Delhi Laws & 3 GST Bills). Approximately what productivity did Lok Sabha and Rajya Sabha achieve respectively?",
+        "options": [
+          "85% Lok Sabha and 72% Rajya Sabha",
+          "141% Lok Sabha and 119% Rajya Sabha",
+          "100% Lok Sabha and 95% Rajya Sabha",
+          "110% Lok Sabha and 88% Rajya Sabha"
+        ],
+        "correct": 1,
+        "explanation": "Driven by extended late-night sittings, Lok Sabha recorded ~141% productivity (~52 hrs) and Rajya Sabha ~119% (~42 hrs) across 7 sittings.",
+        "topicId": "ca-schemes",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "At the 2026 FIDE World Blitz Chess Championships in Istanbul (Dec 29–30, 2026 — immediately after India's GM Pranav V won Rapid Gold), who won the Open and Women's Blitz titles respectively?",
+        "options": [
+          "D. Gukesh and Lei Tingjie",
+          "GM Magnus Carlsen (record 10th title, def. Ediz Gurel) and GM Zhu Jiner (def. 11-year-old IM Bodhana Sivanandan)",
+          "Javokhir Sindarov and Koneru Humpy",
+          "Pranav V and Kateryna Lagno"
+        ],
+        "correct": 1,
+        "explanation": "Norway's Magnus Carlsen won his record 10th World Blitz title (5th straight) defeating Türkiye's Ediz Gurel, while China's Zhu Jiner won Women's Blitz Gold defeating 11-year-old IM Bodhana Sivanandan.",
+        "topicId": "ca-sports",
         "exam": "AFCAT"
       }
     ]
@@ -143483,8 +144107,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "cds-ca-cycle-master-2026",
     "exam": "CDS",
     "subject": "Current Affairs",
-    "title": "CDS Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 30, 2026)",
-    "duration": 60,
+    "title": "CDS Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug 2026–Jan 1, 2027)",
+    "duration": 65,
     "rules": {
       "correctMarks": 0.83,
       "incorrectMarks": -0.27
@@ -144269,6 +144893,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "Veer Baal Diwas (Dec 26) honours the martyrdom and unmatched courage of Guru Gobind Singh Ji's younger sons, Sahibzada Zorawar Singh Ji and Sahibzada Fateh Singh Ji.",
         "topicId": "ca-dates",
         "exam": "CDS"
+      },
+      {
+        "question": "Who assumed charge on December 31, 2026 as Chairperson of India's 2-year Delimitation Commission under the Delimitation Act, 2026 (with CEC Gyanesh Kumar ex-officio) to redraw constituencies and operationalize 1/3rd Women's Reservation?",
+        "options": [
+          "Justice Sanjiv Khanna (Retd.)",
+          "Justice Satish Chandra Sharma (Retd.)",
+          "Justice Ravi Ranjan (Retd.)",
+          "Justice Shalinder Kaur (Retd.)"
+        ],
+        "correct": 1,
+        "explanation": "Retired Supreme Court Judge Justice Satish Chandra Sharma took charge as Delimitation Commission Chairperson on Dec 31, 2026 at Nirvachan Sadan (while Justice Shalinder Kaur chairs the Mediation Council of India).",
+        "topicId": "ca-schemes",
+        "exam": "CDS"
+      },
+      {
+        "question": "Effective January 1, 2027, India became the 25th non-EU associated nation in which €93.5 billion European Union R&D framework (Pillar II), signed in Brussels alongside a €500M EU clean energy package?",
+        "options": [
+          "Copernicus",
+          "Horizon Europe",
+          "EuroHPC",
+          "Galileo Core"
+        ],
+        "correct": 1,
+        "explanation": "India's association with Horizon Europe (Pillar II — Global Challenges & European Industrial Competitiveness) took effect on Jan 1, 2027 following the Dec 16, 2026 Brussels signing.",
+        "topicId": "ca-relations",
+        "exam": "CDS"
+      },
+      {
+        "question": "On January 1, 2027, DRDO marked its 69th Foundation Day (est. Jan 1, 1958), while which five nations began 2-year UNSC non-permanent terms replacing Denmark, Greece, Pakistan, Panama, and Somalia?",
+        "options": [
+          "Bahrain, Colombia, DRC, Latvia, and Liberia",
+          "Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe",
+          "India, Brazil, Japan, Kenya, and Poland",
+          "Australia, Chile, Egypt, Norway, and Vietnam"
+        ],
+        "correct": 1,
+        "explanation": "Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe began 2-year UNSC terms on Jan 1, 2027, the same day China assumed 2027 BRICS Chair and Lithuania assumed the H1 2027 EU Council Presidency.",
+        "topicId": "ca-summits",
+        "exam": "CDS"
+      },
+      {
+        "question": "In the RBI's December 2026 Financial Stability Report, Scheduled Commercial Banks' GNPA ratio dropped to a multi-decadal low of 1.6% (CRAR 17.6%). Under RBI's new Jan 1, 2027 digital fraud rule (for gross losses ≤₹50,000), victims can claim up to:",
+        "options": [
+          "50% of net loss or ₹10,000",
+          "85% of net loss or ₹25,000 (whichever is lower, if reported within 5 days via helpline 1930)",
+          "100% up to ₹1 lakh",
+          "60% of net loss or ₹20,000"
+        ],
+        "correct": 1,
+        "explanation": "Effective Jan 1, 2027, RBI compensates eligible victims up to 85% of net loss or ₹25,000 (once-in-a-lifetime) when reported within 5 calendar days to the bank and national cyber helpline 1930.",
+        "topicId": "ca-schemes",
+        "exam": "CDS"
+      },
+      {
+        "question": "At the 2026 FIDE World Blitz Chess Championships in Istanbul (Dec 29–30, 2026), who won the Open Blitz (record 10th title) and Women's Blitz crowns respectively?",
+        "options": [
+          "Pranav V and Lei Tingjie",
+          "GM Magnus Carlsen (Norway) and GM Zhu Jiner (China)",
+          "Javokhir Sindarov and Koneru Humpy",
+          "D. Gukesh and Mariya Muzychuk"
+        ],
+        "correct": 1,
+        "explanation": "Magnus Carlsen defeated Ediz Gurel for his 10th World Blitz title, and China's Zhu Jiner defeated 11-year-old IM Bodhana Sivanandan for Women's Blitz Gold.",
+        "topicId": "ca-sports",
+        "exam": "CDS"
       }
     ]
   },
@@ -144276,8 +144965,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "nda-ca-cycle-master-2026",
     "exam": "NDA",
     "subject": "Current Affairs",
-    "title": "NDA Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 30, 2026)",
-    "duration": 60,
+    "title": "NDA Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug 2026–Jan 1, 2027)",
+    "duration": 65,
     "rules": {
       "correctMarks": 4,
       "incorrectMarks": -1.33
@@ -145062,6 +145751,71 @@ const CBT_EXAMS_DATABASE = [
         "explanation": "Veer Baal Diwas (Dec 26) honours the martyrdom and unmatched courage of Guru Gobind Singh Ji's younger sons, Sahibzada Zorawar Singh Ji and Sahibzada Fateh Singh Ji.",
         "topicId": "ca-dates",
         "exam": "NDA"
+      },
+      {
+        "question": "Who assumed charge on December 31, 2026 as Chairperson of India's 2-year Delimitation Commission under the Delimitation Act, 2026 (with CEC Gyanesh Kumar ex-officio) to redraw constituencies and operationalize 1/3rd Women's Reservation?",
+        "options": [
+          "Justice Sanjiv Khanna (Retd.)",
+          "Justice Satish Chandra Sharma (Retd.)",
+          "Justice Ravi Ranjan (Retd.)",
+          "Justice Shalinder Kaur (Retd.)"
+        ],
+        "correct": 1,
+        "explanation": "Retired Supreme Court Judge Justice Satish Chandra Sharma took charge as Delimitation Commission Chairperson on Dec 31, 2026 at Nirvachan Sadan (while Justice Shalinder Kaur chairs the Mediation Council of India).",
+        "topicId": "ca-schemes",
+        "exam": "NDA"
+      },
+      {
+        "question": "Effective January 1, 2027, India became the 25th non-EU associated nation in which €93.5 billion European Union R&D framework (Pillar II), signed in Brussels alongside a €500M EU clean energy package?",
+        "options": [
+          "Copernicus",
+          "Horizon Europe",
+          "EuroHPC",
+          "Galileo Core"
+        ],
+        "correct": 1,
+        "explanation": "India's association with Horizon Europe (Pillar II — Global Challenges & European Industrial Competitiveness) took effect on Jan 1, 2027 following the Dec 16, 2026 Brussels signing.",
+        "topicId": "ca-relations",
+        "exam": "NDA"
+      },
+      {
+        "question": "On January 1, 2027, DRDO marked its 69th Foundation Day (est. Jan 1, 1958), while which five nations began 2-year UNSC non-permanent terms replacing Denmark, Greece, Pakistan, Panama, and Somalia?",
+        "options": [
+          "Bahrain, Colombia, DRC, Latvia, and Liberia",
+          "Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe",
+          "India, Brazil, Japan, Kenya, and Poland",
+          "Australia, Chile, Egypt, Norway, and Vietnam"
+        ],
+        "correct": 1,
+        "explanation": "Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe began 2-year UNSC terms on Jan 1, 2027, the same day China assumed 2027 BRICS Chair and Lithuania assumed the H1 2027 EU Council Presidency.",
+        "topicId": "ca-summits",
+        "exam": "NDA"
+      },
+      {
+        "question": "In the RBI's December 2026 Financial Stability Report, Scheduled Commercial Banks' GNPA ratio dropped to a multi-decadal low of 1.6% (CRAR 17.6%). Under RBI's new Jan 1, 2027 digital fraud rule (for gross losses ≤₹50,000), victims can claim up to:",
+        "options": [
+          "50% of net loss or ₹10,000",
+          "85% of net loss or ₹25,000 (whichever is lower, if reported within 5 days via helpline 1930)",
+          "100% up to ₹1 lakh",
+          "60% of net loss or ₹20,000"
+        ],
+        "correct": 1,
+        "explanation": "Effective Jan 1, 2027, RBI compensates eligible victims up to 85% of net loss or ₹25,000 (once-in-a-lifetime) when reported within 5 calendar days to the bank and national cyber helpline 1930.",
+        "topicId": "ca-schemes",
+        "exam": "NDA"
+      },
+      {
+        "question": "At the 2026 FIDE World Blitz Chess Championships in Istanbul (Dec 29–30, 2026), who won the Open Blitz (record 10th title) and Women's Blitz crowns respectively?",
+        "options": [
+          "Pranav V and Lei Tingjie",
+          "GM Magnus Carlsen (Norway) and GM Zhu Jiner (China)",
+          "Javokhir Sindarov and Koneru Humpy",
+          "D. Gukesh and Mariya Muzychuk"
+        ],
+        "correct": 1,
+        "explanation": "Magnus Carlsen defeated Ediz Gurel for his 10th World Blitz title, and China's Zhu Jiner defeated 11-year-old IM Bodhana Sivanandan for Women's Blitz Gold.",
+        "topicId": "ca-sports",
+        "exam": "NDA"
       }
     ]
   },
@@ -145069,8 +145823,8 @@ const CBT_EXAMS_DATABASE = [
     "id": "afcat-ca-cycle-master-2026",
     "exam": "AFCAT",
     "subject": "Current Affairs",
-    "title": "AFCAT Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug–Dec 30, 2026)",
-    "duration": 60,
+    "title": "AFCAT Current Cycle Master Test: Exercises, Tests, Awards, Visits, FTAs, G20 & Sports (Aug 2026–Jan 1, 2027)",
+    "duration": 65,
     "rules": {
       "correctMarks": 3,
       "incorrectMarks": -1
@@ -145854,6 +146608,71 @@ const CBT_EXAMS_DATABASE = [
         "correct": 1,
         "explanation": "Veer Baal Diwas (Dec 26) honours the martyrdom and unmatched courage of Guru Gobind Singh Ji's younger sons, Sahibzada Zorawar Singh Ji and Sahibzada Fateh Singh Ji.",
         "topicId": "ca-dates",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Who assumed charge on December 31, 2026 as Chairperson of India's 2-year Delimitation Commission under the Delimitation Act, 2026 (with CEC Gyanesh Kumar ex-officio) to redraw constituencies and operationalize 1/3rd Women's Reservation?",
+        "options": [
+          "Justice Sanjiv Khanna (Retd.)",
+          "Justice Satish Chandra Sharma (Retd.)",
+          "Justice Ravi Ranjan (Retd.)",
+          "Justice Shalinder Kaur (Retd.)"
+        ],
+        "correct": 1,
+        "explanation": "Retired Supreme Court Judge Justice Satish Chandra Sharma took charge as Delimitation Commission Chairperson on Dec 31, 2026 at Nirvachan Sadan (while Justice Shalinder Kaur chairs the Mediation Council of India).",
+        "topicId": "ca-schemes",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "Effective January 1, 2027, India became the 25th non-EU associated nation in which €93.5 billion European Union R&D framework (Pillar II), signed in Brussels alongside a €500M EU clean energy package?",
+        "options": [
+          "Copernicus",
+          "Horizon Europe",
+          "EuroHPC",
+          "Galileo Core"
+        ],
+        "correct": 1,
+        "explanation": "India's association with Horizon Europe (Pillar II — Global Challenges & European Industrial Competitiveness) took effect on Jan 1, 2027 following the Dec 16, 2026 Brussels signing.",
+        "topicId": "ca-relations",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "On January 1, 2027, DRDO marked its 69th Foundation Day (est. Jan 1, 1958), while which five nations began 2-year UNSC non-permanent terms replacing Denmark, Greece, Pakistan, Panama, and Somalia?",
+        "options": [
+          "Bahrain, Colombia, DRC, Latvia, and Liberia",
+          "Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe",
+          "India, Brazil, Japan, Kenya, and Poland",
+          "Australia, Chile, Egypt, Norway, and Vietnam"
+        ],
+        "correct": 1,
+        "explanation": "Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe began 2-year UNSC terms on Jan 1, 2027, the same day China assumed 2027 BRICS Chair and Lithuania assumed the H1 2027 EU Council Presidency.",
+        "topicId": "ca-summits",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "In the RBI's December 2026 Financial Stability Report, Scheduled Commercial Banks' GNPA ratio dropped to a multi-decadal low of 1.6% (CRAR 17.6%). Under RBI's new Jan 1, 2027 digital fraud rule (for gross losses ≤₹50,000), victims can claim up to:",
+        "options": [
+          "50% of net loss or ₹10,000",
+          "85% of net loss or ₹25,000 (whichever is lower, if reported within 5 days via helpline 1930)",
+          "100% up to ₹1 lakh",
+          "60% of net loss or ₹20,000"
+        ],
+        "correct": 1,
+        "explanation": "Effective Jan 1, 2027, RBI compensates eligible victims up to 85% of net loss or ₹25,000 (once-in-a-lifetime) when reported within 5 calendar days to the bank and national cyber helpline 1930.",
+        "topicId": "ca-schemes",
+        "exam": "AFCAT"
+      },
+      {
+        "question": "At the 2026 FIDE World Blitz Chess Championships in Istanbul (Dec 29–30, 2026), who won the Open Blitz (record 10th title) and Women's Blitz crowns respectively?",
+        "options": [
+          "Pranav V and Lei Tingjie",
+          "GM Magnus Carlsen (Norway) and GM Zhu Jiner (China)",
+          "Javokhir Sindarov and Koneru Humpy",
+          "D. Gukesh and Mariya Muzychuk"
+        ],
+        "correct": 1,
+        "explanation": "Magnus Carlsen defeated Ediz Gurel for his 10th World Blitz title, and China's Zhu Jiner defeated 11-year-old IM Bodhana Sivanandan for Women's Blitz Gold.",
+        "topicId": "ca-sports",
         "exam": "AFCAT"
       }
     ]

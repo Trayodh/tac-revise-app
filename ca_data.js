@@ -3,13 +3,25 @@
 // =============================================================================
 window.CA_META = {
   "examCycle": "CDS 1/NDA 1 2027 & AFCAT 1 2027",
-  "lastRefreshed": "December 30, 2026",
+  "lastRefreshed": "January 1, 2027",
   "coverageFrom": "August 2026",
   "coverageTo": "April 2027",
   "cycleNote": "CDS/NDA Cycle: Sep 2026 — Apr 2027 | AFCAT Cycle: Aug 2026 — Jan 2027"
 };
 
 window.CA_VISITS_DATA = [
+  {
+    "visit": "2027 Multilateral Leadership Transitions (UNSC, BRICS China, EU Lithuania & G20 UK)",
+    "period": "Effective January 1, 2027",
+    "purpose": "Global institutional rotations took effect on Jan 1, 2027 across the UN Security Council, BRICS, Council of the European Union, and G20.",
+    "deals": "Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe began 2-year UNSC non-permanent terms (replacing Denmark, Greece, Pakistan, Panama, Somalia); China assumed 2027 BRICS Chair from India; Lithuania took H1 2027 EU Council Presidency (Greece H2); UK holds 2027 G20 Presidency."
+  },
+  {
+    "visit": "PM Narendra Modi's Brussels Leaders' Meeting — India–EU FTA Rollout & Horizon Europe Association",
+    "period": "Signed December 16, 2026 (Effective January 1, 2027)",
+    "purpose": "PM Narendra Modi met European Council President António Costa and European Commission President Ursula von der Leyen in Brussels to formalize India's association with Horizon Europe and advance the India–EU FTA rollout.",
+    "deals": "India became the 25th non-EU country associated with the €93.5B Horizon Europe (Pillar II) R&D framework (effective Jan 1, 2027), paired with a €500M clean energy/decarbonisation package and landmark India–EU FTA tariff cuts across >99% of Indian exports."
+  },
   {
     "visit": "PM Narendra Modi at 21st G20 Leaders' Summit (Miami, USA) & 1st ACITI Summit",
     "period": "December 14–16, 2026",
@@ -306,8 +318,8 @@ window.CA_FTA_DATA = [
   },
   {
     "deal": "India–European Union Free Trade Agreement (FTA)",
-    "status": "Negotiations Concluded (Jan 27, 2026) — Legal Scrubbing",
-    "scope": "Political agreement & formal conclusion of negotiations announced Jan 27, 2026; undergoing final legal scrubbing and translation as of Nov 2026 ahead of formal signing, addressing CBAM, Rules of Origin, and GI.",
+    "status": "Signed / Entering Rollout Phase (Brussels Dec 16, 2026; Horizon Europe Effective Jan 1, 2027)",
+    "scope": "Landmark 'mother of all deals' cutting tariffs across >99% of Indian exports to the EU, paired in Brussels (Dec 16, 2026) with a €500M EU clean energy package and India's Pillar II association with the €93.5B Horizon Europe R&D programme (effective Jan 1, 2027).",
     "significance": "Integrates India with the EU single market across aerospace, clean energy, semiconductors, and manufacturing."
   },
   {
@@ -343,6 +355,12 @@ window.CA_FTA_DATA = [
 ];
 
 window.CA_DATES_DATA = [
+  {
+    "date": "Jan 1",
+    "name": "69th DRDO Foundation Day",
+    "theme": "Balasya Mulam Vigyanam (Strength's Origin is in Science)",
+    "significance": "Marks the establishment of the Defence Research and Development Organisation (DRDO) on 1 January 1958 by merging TDE, DTDP, and DSO; 2027 celebrations highlighted Pinaka LRGR and HEAUV breakthroughs."
+  },
   {
     "date": "Jan 9",
     "name": "Pravasi Bharatiya Divas",
@@ -827,11 +845,18 @@ window.CA_DATES_DATA = [
 
 window.CA_SPORTS_DATA = [
   {
+    "event": "2026 FIDE World Blitz Chess Championships",
+    "winner": "Open Gold: GM Magnus Carlsen (Norway — record 10th World Blitz title / 5th straight, def. Ediz Gurel); Women's Gold: GM Zhu Jiner (China — maiden title, def. 11-year-old IM Bodhana Sivanandan)",
+    "country": "Norway (Open) / China (Women's)",
+    "placeHeld": "Istanbul, Türkiye (WOW Convention Center)",
+    "period": "December 29–30, 2026"
+  },
+  {
     "event": "2026 FIDE World Rapid Chess Championship",
     "winner": "Open Gold: GM Pranav V (India, undefeated 10/13, 2nd Indian after V. Anand 2017; Magnus Carlsen Silver, Alexey Sarana Bronze); Women's Gold: GM Lei Tingjie (China, 9/11)",
     "country": "India (Open) / China (Women's)",
     "placeHeld": "Istanbul, Türkiye (WOW Convention Center)",
-    "period": "December 26–28, 2026 (Blitz: Dec 29–30)"
+    "period": "December 26–28, 2026"
   },
   {
     "event": "8th Khelo India Youth Games (KIYG) 2026 (Final Medal Tally)",

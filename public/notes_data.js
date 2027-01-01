@@ -29763,26 +29763,234 @@ let CURRENT_AFFAIRS_DB = {
   ],
   "December 2026": [
     {
+      "id": "dec-2026-032",
+      "topic": "Sports — 2026 FIDE World Blitz Chess Championships (Istanbul)",
+      "publicationDate": "2026-12-30",
+      "originalSource": "FIDE / Chess.com / Lichess",
+      "relatedOfficialDocuments": "2026 FIDE World Blitz Chess Championships (Istanbul, Türkiye — Dec 29–30, 2026)",
+      "text": "At the **2026 FIDE World Blitz Chess Championships** in **Istanbul, Türkiye (Dec 29–30, 2026)**, Norway's **GM Magnus Carlsen** captured a record-extending **10th World Blitz title** (and 5th consecutive) by defeating Türkiye's **Ediz Gurel** in the final, while China's **GM Zhu Jiner** won her maiden **Women's World Blitz** crown against 11-year-old English prodigy **IM Bodhana Sivanandan**.",
+      "details": {
+        "winner": "GM Magnus Carlsen (Norway — 10th Open Blitz Gold) & GM Zhu Jiner (China — Women's Blitz Gold)",
+        "award": "2026 FIDE World Blitz Chess Championships (Istanbul)",
+        "nationality": "Norway / China",
+        "summary": "Carlsen bounced back from Rapid Silver (behind India's GM Pranav V) to defeat home favourite Ediz Gurel; Zhu Jiner beat 11-year-old IM Bodhana Sivanandan to complete a Chinese Women's sweep after Lei Tingjie's Rapid Gold."
+      },
+      "upscHighlights": [
+        "Open World Blitz Champion (Dec 30, Istanbul): **GM Magnus Carlsen** (Norway) defeated Türkiye's **Ediz Gurel** in the final to clinch a record **10th FIDE World Blitz title** (5th consecutive).",
+        "Women's World Blitz Champion: **GM Zhu Jiner** (China) defeated 11-year-old **IM Bodhana Sivanandan** (England) in the final for her first World Blitz title, giving China both Women's titles in Istanbul (after Lei Tingjie's Rapid Gold).",
+        "Complete 2026 FIDE World Champions Summary: **Classical** — *Javokhir Sindarov* (UZB, def. D. Gukesh 7.5–5.5 in Geneva); **Rapid** — *GM Pranav V* (India, Open) & *Lei Tingjie* (China, Women's); **Blitz** — *Magnus Carlsen* (Norway, Open) & *Zhu Jiner* (China, Women's)."
+      ],
+      "institutionalContext": "All three FIDE time-control World Championships concluded in December 2026 (Geneva for Classical; WOW Convention Center, Istanbul for Rapid & Blitz).",
+      "strategicImportance": "High-yield AFCAT, CDS & NDA Sports Champions matching question.",
+      "quickSummary": "<mark class=\"exam-target\">GM Magnus Carlsen</mark> won his record <mark class=\"exam-target\">10th FIDE World Blitz title</mark> in Istanbul (def. Ediz Gurel), while China's <mark class=\"exam-target\">GM Zhu Jiner</mark> won Women's Blitz Gold (def. 11-year-old IM Bodhana Sivanandan).",
+      "detailedAnalysis": "Keep the 2026 Istanbul Rapid vs Blitz medalists clear: **Rapid** = Pranav V (India) & Lei Tingjie (China); **Blitz** = Magnus Carlsen (Norway) & Zhu Jiner (China).",
+      "backgroundContext": "11-year-old IM Bodhana Sivanandan (England, Indian-origin chess prodigy) reached the Women's World Blitz Final in a historic run.",
+      "stakeholders": [
+        "FIDE",
+        "GM Magnus Carlsen & GM Zhu Jiner",
+        "IM Bodhana Sivanandan & GM Ediz Gurel"
+      ],
+      "relatedTopics": [
+        "2026 FIDE World Blitz Champions (Carlsen & Zhu Jiner)",
+        "Complete 2026 World Chess Champions (Classical/Rapid/Blitz)",
+        "IM Bodhana Sivanandan Historic Blitz Final"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium",
+        "UPSC": "Medium"
+      },
+      "mcq": {
+        "question": "Who won the Open and Women's titles respectively at the 2026 FIDE World Blitz Chess Championships held in Istanbul, Türkiye (December 29–30, 2026)?",
+        "options": [
+          "Pranav V and Lei Tingjie",
+          "Magnus Carlsen (10th title, def. Ediz Gurel) and Zhu Jiner (def. IM Bodhana Sivanandan)",
+          "Javokhir Sindarov and Koneru Humpy",
+          "Ian Nepomniachtchi and Ju Wenjun"
+        ],
+        "correct": 1,
+        "explanation": "Magnus Carlsen won his record 10th World Blitz title (defeating Ediz Gurel) and China's Zhu Jiner won the Women's World Blitz title (defeating 11-year-old IM Bodhana Sivanandan) in Istanbul on Dec 29–30, 2026."
+      }
+    },
+    {
+      "id": "dec-2026-031",
+      "topic": "ISRO 2027 Roadmap (14 Launches, $45B Space Economy) & RLV Milestones",
+      "publicationDate": "2026-12-30",
+      "originalSource": "PIB / Department of Space / ISRO",
+      "relatedOfficialDocuments": "Lok Sabha Statement by MoS Space Dr. Jitendra Singh & ISRO Year-End RLV Hardware Report (Dec 2026)",
+      "text": "Union MoS for Space **Dr. Jitendra Singh** informed the Lok Sabha that **ISRO has scheduled 14 launches in 2027** (alongside **2 by NSIL** and **5 by private NGEs**), charting India's space economy from **~$9 billion** (~2% global share) toward **$45 billion** over the coming decade; **399 of 434** foreign satellites launched by India (>90%) occurred post-2014, while ISRO completed key **Reusable Launch Vehicle (RLV)** thermal protection & hot-structure qualifications.",
+      "details": {
+        "winner": "ISRO, NSIL & Indian Private Space Sector (IN-SPACe / NGEs)",
+        "award": "2027 Launch Manifest (21 Total Missions) & RLV Qualification Milestones",
+        "nationality": "India",
+        "summary": "2027 launch slate totals 21 flights (14 ISRO + 2 NSIL + 5 NGEs) focusing on Gaganyaan, NavIC & Earth observation; RLV progressed via C-SiC wing leading-edge, C-C nose-cap, thruster & landing-gear tests."
+      },
+      "upscHighlights": [
+        "2027 National Launch Manifest: **14 launches by ISRO**, **2 commercial launches by NSIL** (NewSpace India Limited), and **5 launches by private Non-Government Entities (NGEs)** — prioritizing *Gaganyaan*, navigation, and Earth observation.",
+        "Space Economy Scale-Up: Currently valued at **~$9 billion** (~2% of the global market), targeted to expand five-fold to **$45 billion**; out of **434 foreign satellites** launched by India, **399 (>90%)** were launched since 2014.",
+        "Reusable Launch Vehicle (RLV) Progress: ISRO completed Thermal Protection System (TPS) testing, hot-structure interface qualifications for **Carbon-Silicon Carbide (C-SiC)** wing leading edges and **Carbon-Carbon (C-C)** nose caps, sea-level thruster firings, and nose landing-gear drop tests."
+      ],
+      "institutionalContext": "India's space institutional triad: **ISRO** (R&D and flagship national missions), **IN-SPACe** (single-window regulator/promoter for private NGEs, HQ Ahmedabad), and **NSIL** (commercial PSU arm, HQ Bengaluru).",
+      "strategicImportance": "High-yield Science & Tech question for CDS, NDA, AFCAT & UPSC Prelims.",
+      "quickSummary": "Dept. of Space unveiled <mark class=\"exam-target\">21 launches for 2027 (14 ISRO + 2 NSIL + 5 NGEs)</mark> targeting a <mark class=\"exam-target\">$45B space economy</mark> (from $9B; 399/434 foreign satellites post-2014) alongside <mark class=\"exam-target\">RLV C-SiC / C-C</mark> thermal protection qualifications.",
+      "detailedAnalysis": "Distinguish **NSIL** (commercial arm under DoS selling PSLV/LVM3 capacity & building operational launchers) from **IN-SPACe** (autonomous nodal regulator authorizing private NGEs like Skyroot & Agnikul).",
+      "backgroundContext": "Complements Gaganyaan's revised schedule (uncrewed G-1 with *Vyommitra* in Q1 2027; maiden crewed flight and BAS-01 module by 2028).",
+      "stakeholders": [
+        "ISRO & Department of Space",
+        "NSIL & IN-SPACe",
+        "Private Space Startups (NGEs)"
+      ],
+      "relatedTopics": [
+        "ISRO 2027 Launch Manifest (14 ISRO + 2 NSIL + 5 NGEs)",
+        "India Space Economy ($9B to $45B Target)",
+        "ISRO Reusable Launch Vehicle (RLV) C-SiC / C-C TPS"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "According to the Department of Space statement in the Lok Sabha (late December 2026), how many launches are scheduled for 2027 across ISRO, NSIL, and private NGEs as India targets growing its ~$9B space economy to $45B?",
+        "options": [
+          "10 ISRO, 1 NSIL, and 2 NGE launches",
+          "14 ISRO, 2 NSIL, and 5 NGE launches (21 total)",
+          "20 ISRO, 5 NSIL, and 10 NGE launches",
+          "8 ISRO, 4 NSIL, and 3 NGE launches"
+        ],
+        "correct": 1,
+        "explanation": "MoS Space Dr. Jitendra Singh informed the Lok Sabha that 2027 will see 14 launches by ISRO, 2 by NSIL, and 5 by private Non-Government Entities (NGEs), totaling 21 missions."
+      }
+    },
+    {
+      "id": "dec-2026-030",
+      "topic": "RBI Financial Stability Report (December 2026) — Multi-Decadal Low 1.6% GNPA",
+      "publicationDate": "2026-12-30",
+      "originalSource": "Reserve Bank of India (RBI) / PIB",
+      "relatedOfficialDocuments": "RBI Financial Stability Report (FSR) — December 2026 Edition",
+      "text": "The **Reserve Bank of India (RBI)** released its bi-annual **Financial Stability Report (December 2026)**, reporting that Scheduled Commercial Banks' **Gross NPA (GNPA)** ratio dropped to a **multi-decadal low of 1.6%** (Sept 2026; **NNPA 0.4%**, **CRAR 17.6%**, **CET1 15.7%**) amid **7.9% Q2 FY27 GDP growth**, while flagging rapid **gold-loan expansion (+51.3% YoY)**, large-borrower concentration, and cyber/AI risks.",
+      "details": {
+        "winner": "Indian Banking System (SCBs — GNPA 1.6%, CRAR 17.6%)",
+        "award": "RBI Bi-Annual Financial Stability Report (December 2026)",
+        "nationality": "India",
+        "summary": "Asset quality reached historic highs (GNPA 1.6%, NNPA 0.4%, slippage 0.5%); macro stress tests confirmed capital adequacy stays well above the 9% regulatory floor through March 2028 even under severe shocks."
+      },
+      "upscHighlights": [
+        "Banking Asset Quality (as of Sept 2026): **GNPA ratio fell to 1.6%** (down from 1.8% in March 2026 — multi-decadal low), **Net NPA (NNPA)** held at **0.4%**, and half-year **slippage ratio** declined to **0.5%**.",
+        "Capital Buffers & Growth: System **CRAR stood at 17.6%** (regulatory minimum: 9%) and **CET1 ratio at 15.7%**; backed by **7.9% Q2 FY27 real GDP growth**, **17.7% bank credit growth**, and **16.8% deposit growth**.",
+        "Flagged Vulnerabilities: Surge in **gold loans (+51.3% YoY)** especially consumption-oriented NBFC gold loans, top-3 corporate borrower concentration risk (up to +510 bps GNPA impact in tail-risk tests), high global public debt, and emerging **cyber & AI operational risks**."
+      ],
+      "institutionalContext": "The RBI publishes the Financial Stability Report (FSR) twice a year (June & December), reflecting the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC — chaired by the Finance Minister, with the Sub-Committee chaired by the RBI Governor).",
+      "strategicImportance": "Classic UPSC Prelims & CDS Economics question on who publishes FSR, FSDC Sub-Committee, GNPA/CRAR trends, and Basel III norms.",
+      "quickSummary": "RBI's <mark class=\"exam-target\">Dec 2026 Financial Stability Report</mark> reported SCB <mark class=\"exam-target\">GNPA at a multi-decadal low of 1.6%</mark> (NNPA 0.4%, <mark class=\"exam-target\">CRAR 17.6%</mark>) alongside 7.9% Q2 GDP growth, while flagging <mark class=\"exam-target\">NBFC gold-loan (+51.3%)</mark> &amp; cyber/AI risks.",
+      "detailedAnalysis": "Note the UPSC Economics trap: the **FSDC** (apex body) is chaired by the **Union Finance Minister**, whereas the **FSDC Sub-Committee** (which oversees the FSR) is chaired by the **RBI Governor** (Sanjay Malhotra).",
+      "backgroundContext": "Under Basel III norms in India, RBI mandates a minimum CRAR of 9% (plus 2.5% Capital Conservation Buffer = 11.5%), well below SCBs' actual 17.6% buffer.",
+      "stakeholders": [
+        "Reserve Bank of India (RBI)",
+        "FSDC Sub-Committee",
+        "Scheduled Commercial Banks & NBFCs"
+      ],
+      "relatedTopics": [
+        "RBI Financial Stability Report (Dec 2026 — 1.6% GNPA)",
+        "FSDC vs FSDC Sub-Committee Chairmanship",
+        "Basel III CRAR & CET1 Capital Adequacy Ratios"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "According to the Reserve Bank of India's December 2026 Financial Stability Report (FSR), Scheduled Commercial Banks' Gross NPA (GNPA) ratio improved to a multi-decadal low of what level (with CRAR at 17.6%)?",
+        "options": [
+          "3.2%",
+          "2.4%",
+          "1.6%",
+          "0.9%"
+        ],
+        "correct": 2,
+        "explanation": "RBI's December 2026 FSR reported SCB GNPA at a multi-decadal low of 1.6% (NNPA 0.4%, CRAR 17.6%, CET1 15.7%) as of September 2026."
+      }
+    },
+    {
+      "id": "dec-2026-029",
+      "topic": "Delimitation Commission Constituted — Justice Satish Chandra Sharma (Retd.) Chair",
+      "publicationDate": "2026-12-31",
+      "originalSource": "PIB / Ministry of Law & Justice / ECI",
+      "relatedOfficialDocuments": "Delimitation Commission Notification (Dec 30–31, 2026) under Delimitation Act, 2026 & 107th Constitutional Amendment Act, 2026",
+      "text": "The Union Government constituted the **Delimitation Commission** under the **Delimitation Act, 2026** and **107th Constitutional Amendment Act, 2026**, appointing retired Supreme Court judge **Justice Satish Chandra Sharma** as Chairperson (assumed charge at **Nirvachan Sadan** on **December 31, 2026**) for a **2-year term** alongside ex-officio member **CEC Gyanesh Kumar**.",
+      "details": {
+        "winner": "Justice Satish Chandra Sharma (Retd. SC Judge — Chairperson)",
+        "award": "Delimitation Commission (2-Year Term, effective Dec 30, 2026)",
+        "nationality": "India",
+        "summary": "Mandated to redraw constituency boundaries and implement 1/3rd Women's Reservation plus SC/ST reservations; permits up to 50% seat expansion (Lok Sabha cap up to 850) while preserving the inter-state seat ratio freeze."
+      },
+      "upscHighlights": [
+        "Composition & Tenure: Chaired by **Justice Satish Chandra Sharma** (Retd. Supreme Court Judge) for a **2-year term** (effective Dec 30; assumed office Dec 31 at Nirvachan Sadan); ex-officio members include **Chief Election Commissioner Gyanesh Kumar** and respective **State Election Commissioners**.",
+        "Associate Members: Each State/UT is assisted by **10 non-voting associate members** (**5 Lok Sabha MPs + 5 MLAs** from the respective legislature).",
+        "Constitutional Mandate: Gives operational effect to **one-third Women's Reservation** (*Nari Shakti Vandan* framework) and **SC/ST seat reservations** while allowing up to **50% increase in legislative strength** (Lok Sabha cap raised to **850 seats**) with the **inter-state seat proportion frozen** to protect population-stabilising states."
+      ],
+      "institutionalContext": "Article 82 (Parliament enacts Delimitation Act after each Census) and Article 170 (State Assemblies). Under Article 329(a), orders of a Delimitation Commission have the force of law and cannot be called in question before any court.",
+      "strategicImportance": "Guaranteed UPSC Prelims, CDS, CAPF & NDA Polity headline question for 2027 exams.",
+      "quickSummary": "Retd. SC Judge <mark class=\"exam-target\">Justice Satish Chandra Sharma</mark> took charge (Dec 31) as Chair of the 2-year <mark class=\"exam-target\">Delimitation Commission</mark> alongside <mark class=\"exam-target\">CEC Gyanesh Kumar</mark> to redraw seats (up to 850 LS cap) &amp; operationalize <mark class=\"exam-target\">1/3rd Women's Reservation</mark>.",
+      "detailedAnalysis": "Previous Delimitation Commissions in India were constituted in **1952, 1963, 1973, and 2002** (under the 2002 Act, chaired by Justice Kuldip Singh). The 2026 Commission is India's **5th national Delimitation Commission**, uniquely paired with a 50% seat-cap expansion and inter-state ratio protection.",
+      "backgroundContext": "Follows Presidential assent to the 107th Constitutional Amendment Act, 2026 and the Delimitation Act, 2026 earlier in December 2026.",
+      "stakeholders": [
+        "Ministry of Law & Justice",
+        "Election Commission of India (CEC Gyanesh Kumar)",
+        "Delimitation Commission (Nirvachan Sadan)"
+      ],
+      "relatedTopics": [
+        "Justice Satish Chandra Sharma (Delimitation Commission Chair)",
+        "Article 82, 170 & 329(a) Delimitation Immunity",
+        "107th Constitutional Amendment & 1/3rd Women's Reservation"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "Who assumed charge on December 31, 2026 as the Chairperson of the newly constituted two-year Delimitation Commission under the Delimitation Act, 2026 (alongside ex-officio member CEC Gyanesh Kumar)?",
+        "options": [
+          "Justice Sanjiv Khanna (Retd.)",
+          "Justice Satish Chandra Sharma (Retd.)",
+          "Justice Ravi Ranjan (Retd.)",
+          "Justice Ranjana Prakash Desai (Retd.)"
+        ],
+        "correct": 1,
+        "explanation": "Retired Supreme Court Judge Justice Satish Chandra Sharma assumed charge at Nirvachan Sadan on December 31, 2026 as Chairperson of the 2-year Delimitation Commission."
+      }
+    },
+    {
       "id": "dec-2026-028",
       "topic": "Parliament Winter Session Conclusion & Legislative Outcomes",
       "publicationDate": "2026-12-30",
       "originalSource": "PIB / PRS Legislative Research / Parliament",
       "relatedOfficialDocuments": "Parliament Winter Session Conclusion (Dec 21–30, 2026): Railways, Anti-Doping, GI Goods, 3 GST Bills & Tobacco Board Amendment",
-      "text": "Parliament's compact **10-day Winter Session (Dec 21–30, 2026 — 7 sittings)** concluded on **December 30, 2026**, having enacted/advanced key reforms including the **Railways (Amendment) Bill, 2026**, **National Anti-Doping (Amendment) Bill, 2026** (criminal penalties against PED traffickers & WADA 2027 alignment), **Geographical Indications of Goods (Amendment) Bill, 2026**, **three GST Amendment Bills**, and Supplementary Demands (₹1.10L Cr fertilizer allocation).",
+      "text": "Parliament's compact **10-day Winter Session (Dec 21–30, 2026 — 7 sittings)** adjourned *sine die* on **December 30, 2026** with exceptional productivity — **~141% in Lok Sabha** (~52 hrs) and **~119% in Rajya Sabha** (~42 hrs) — passing **7 Bills** including the **Railways (Amendment) Bill, 2026**, **National Anti-Doping (Amendment) Bill, 2026**, **three GST Amendment Bills**, **NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026**, and advancing the **GI of Goods (Amendment) Bill, 2026**.",
       "details": {
         "winner": "Parliament of India (Winter Session Dec 21–30, 2026)",
         "award": "Railways, Anti-Doping, GI Protection & GST Amendment Legislation",
         "nationality": "India",
-        "summary": "Session spanned 7 sittings over 10 days; Govt categorically ruled out privatization of Indian Railways during debate on Railways (Amendment) Bill, 2026; Rajya Sabha passed the GI Goods Amendment Bill."
+        "summary": "7 sittings across 10 days achieved ~141% LS & ~119% RS productivity; 7 Bills passed by both Houses alongside First Batch Supplementary Demands for Grants (₹1.10L Cr fertilizer allocation) & tribal development debate."
       },
       "upscHighlights": [
-        "Railways (Amendment) Bill, 2026: Passed by Parliament amending the Railways Act, 1989 to modernize railway governance while explicitly ruling out privatization of Indian Railways.",
-        "National Anti-Doping (Amendment) Bill, 2026: Passed introducing stringent criminal penalties against traffickers and suppliers of performance-enhancing drugs (PEDs) and aligning India with the 2027 World Anti-Doping Code.",
-        "Trade, GI & Fiscal Legislation: Rajya Sabha passed the **Geographical Indications of Goods (Registration & Protection) Amendment Bill, 2026**; Lok Sabha cleared **CGST, IGST & UTGST (Amendment) Bills, 2026**, Supplementary Demands (incl. ₹1.10L Cr fertilizer subsidy), and took up the **Tobacco Board (Amendment) Bill, 2026**."
+        "Session Metrics (Dec 21–30, 2026): Adjourned *sine die* after **7 sittings** with **~141% Lok Sabha** (~52 hrs) and **~119% Rajya Sabha** (~42 hrs) productivity; passed **7 Bills** and First Batch Supplementary Demands for Grants (2026–27) plus Appropriation Bill.",
+        "Key Enacted Legislation: **Railways (Amendment) Bill, 2026** (amending Railways Act 1989; high-speed rail & safety framework while ruling out privatization), **National Anti-Doping (Amendment) Bill, 2026** (penalties on PED traffickers & WADA 2027 alignment), **CGST/IGST/UTGST (Amendment) Bills, 2026**, and **NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill, 2026**.",
+        "Trade & Thematic Debates: Rajya Sabha passed the **GI of Goods (Registration & Protection) Amendment Bill, 2026**; both Houses held short-duration discussions on *'Ensuring Dignity, Opportunities and Inclusive Development of Tribals – Journey towards Viksit Bharat'*."
       ],
       "institutionalContext": "Geographical Indications of Goods (Registration & Protection) Act, 1999 (in force 2003) protects region-specific handicrafts, agri-products & manufactures under WTO TRIPS Article 22.",
       "strategicImportance": "High-yield Polity & Governance Legislation question for UPSC, CDS & CAPF.",
-      "quickSummary": "Parliament's <mark class=\"exam-target\">Winter Session (Dec 21–30, 2026)</mark> passed the <mark class=\"exam-target\">Railways (Amendment) Bill</mark>, <mark class=\"exam-target\">National Anti-Doping (Amendment) Bill</mark>, <mark class=\"exam-target\">GI of Goods (Amendment) Bill</mark>, and <mark class=\"exam-target\">3 GST Amendment Bills</mark>.",
+      "quickSummary": "Parliament's <mark class=\"exam-target\">Winter Session (Dec 21–30, 2026)</mark> closed at <mark class=\"exam-target\">141% LS / 119% RS productivity</mark>, passing 7 Bills incl. <mark class=\"exam-target\">Railways, Anti-Doping, NCT Delhi &amp; 3 GST Amendment Bills</mark>.",
       "detailedAnalysis": "Note **Article 85** constitutional rules tested around brief sessions like Dec 21–30: the maximum permissible gap between two sessions of Parliament is **6 months**, and **Prorogation** ends a session (done by the President on Cabinet advice) vs **Adjournment Sine Die** (done by the Presiding Officer).",
       "backgroundContext": "Session also featured debates on Rabi crop El Niño risks and Ministry of Finance directives on PSB cyber-resilience.",
       "stakeholders": [
@@ -34576,6 +34784,216 @@ let CURRENT_AFFAIRS_DB = {
           "explanation": "Manufacturing, construction, and exports were the primary growth engines driving the Q2 GDP surge."
         }
       ]
+    }
+  ],
+  "January 2027": [
+    {
+      "id": "jan-2027-001",
+      "topic": "69th DRDO Foundation Day (January 1, 2027) & Aatmanirbhar Defence Milestones",
+      "publicationDate": "2027-01-01",
+      "originalSource": "PIB / Ministry of Defence / DRDO",
+      "relatedOfficialDocuments": "69th DRDO Foundation Day Commemoration (January 1, 2027 — Est. Jan 1, 1958)",
+      "text": "On **January 1, 2027**, the **Defence Research and Development Organisation (DRDO)** celebrated its **69th Foundation Day**, marking 69 years since its establishment on **January 1, 1958**; Raksha Mantri **Rajnath Singh** lauded DRDO scientists (led by Chairman **Dr. Jagannath Nayak**) for *Aatmanirbhar* breakthroughs including the **Pinaka LRGR** flight-test (ITR Chandipur) and **NSTL's HEAUV** deep-sea trials.",
+      "details": {
+        "winner": "Defence Research and Development Organisation (DRDO — 69th Foundation Day)",
+        "award": "69th DRDO Foundation Day (January 1, 2027)",
+        "nationality": "India",
+        "summary": "Formed Jan 1, 1958 by merging Technical Development Establishment (TDE), Directorate of Technical Development & Production (DTDP) and Defence Science Organisation (DSO); operates under Dept. of Defence R&D (MoD)."
+      },
+      "upscHighlights": [
+        "Founding & Mandate (Jan 1, 1958): Created by combining **TDE** (Indian Army), **DTDP**, and the **Defence Science Organisation (DSO)**; motto: **'Balasya Mulam Vigyanam'** (*'Strength's Origin is in Science'*); HQ: **DRDO Bhawan, New Delhi**.",
+        "Recent Flagship Milestones Cited on Jan 1, 2027: Precision **Pinaka LRGR** flight-test from an in-service launcher at ITR Chandipur (Dec 29, 2026), **HEAUV** deep-dive autonomous sonar trials in the Arabian Sea (NSTL/NPOL/CAIR with CSL), **1,000+ km LRLACM**, **Pralay**, and **DIA-CoEs** academia-startup collaboration.",
+        "Armed Forces New Year 2027 Readiness: Indian Army (incl. Sapta Shakti / South Western Command) and IAF issued New Year operational-vigilance directives alongside commencement of **Jan 1, 2027 Agniveer training cohorts** and UPSC **CDS I / NDA I 2027** exam cycles."
+      ],
+      "institutionalContext": "DRDO functions under the Department of Defence Research and Development (DDR&D), Ministry of Defence; current Chairman & Secretary DDR&D is **Dr. Jagannath Nayak** (assumed charge Dec 2, 2026).",
+      "strategicImportance": "Classic AFCAT, NDA & CDS Static + Current Defence Foundation Day question.",
+      "quickSummary": "<mark class=\"exam-target\">DRDO</mark> celebrated its <mark class=\"exam-target\">69th Foundation Day</mark> on <mark class=\"exam-target\">January 1, 2027</mark> (est. Jan 1, 1958; motto <em>Balasya Mulam Vigyanam</em>), highlighting recent <mark class=\"exam-target\">Pinaka LRGR</mark> &amp; <mark class=\"exam-target\">HEAUV</mark> milestones under Chairman Dr. Jagannath Nayak.",
+      "detailedAnalysis": "Compare key Indian Defence Raising/Foundation Days tested in CDS/NDA/AFCAT: **DRDO (Jan 1, 1958)**, **Indian Army Day (Jan 15)**, **ICG Raising Day (Feb 1, 1977)**, **IAF Day (Oct 8, 1932)**, **TA Day (Oct 9, 1949)**, **BSF (Dec 1, 1965)**, **Navy Day (Dec 4)**, and **SSB (Dec 20, 1963)**.",
+      "backgroundContext": "DRDO's Technology Development Fund (TDF) and iDEX/ADITI programs partner over 1,800 Indian industry/MSME and startup units.",
+      "stakeholders": [
+        "DRDO (Chairman Dr. Jagannath Nayak)",
+        "Ministry of Defence (DDR&D)",
+        "Indian Armed Forces & Defence Industry/Startups"
+      ],
+      "relatedTopics": [
+        "69th DRDO Foundation Day (Jan 1, 1958 — Balasya Mulam Vigyanam)",
+        "DRDO Pinaka LRGR & HEAUV Breakthroughs",
+        "Indian Armed Forces & Defence Raising Days"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "Medium"
+      },
+      "mcq": {
+        "question": "On January 1, 2027, the Defence Research and Development Organisation (DRDO) celebrated its 69th Foundation Day. DRDO was established on January 1, 1958 with which Sanskrit motto?",
+        "options": [
+          "Nabha Sparsham Deeptam",
+          "Balasya Mulam Vigyanam (Strength's Origin is in Science)",
+          "Sham No Varunah",
+          "Vayam Rakshamah"
+        ],
+        "correct": 1,
+        "explanation": "DRDO was established on January 1, 1958 with the motto 'Balasya Mulam Vigyanam' ('Strength's Origin is in Science'). (IAF: Nabha Sparsham Deeptam; Navy: Sham No Varunah; ICG: Vayam Rakshamah.)"
+      }
+    },
+    {
+      "id": "jan-2027-002",
+      "topic": "India Joins Horizon Europe (€93.5B Pillar II) & €500M EU Clean Energy Package Effective Jan 1",
+      "publicationDate": "2027-01-01",
+      "originalSource": "MEA / European Commission / PIB",
+      "relatedOfficialDocuments": "India–EU Horizon Europe Association Agreement (Signed Dec 16, 2026 in Brussels; Effective Jan 1, 2027) & India–EU FTA Rollout",
+      "text": "Effective **January 1, 2027**, India officially enters association with the European Union's **€93.5 billion Horizon Europe** research programme (**Pillar II — Global Challenges & European Industrial Competitiveness**) as the **25th non-EU associated nation**, following the **December 16, 2026 Brussels** agreement signed alongside a **€500 million** EU–India clean energy package and the landmark **India–EU FTA** rollout.",
+      "details": {
+        "winner": "India–European Union Strategic, Trade & R&D Partnership",
+        "award": "Horizon Europe Pillar II Association & €500M Climate Package (Effective Jan 1, 2027)",
+        "nationality": "India / European Union",
+        "summary": "Signed in Brussels by PM Modi, EU Council President António Costa & EU Commission President Ursula von der Leyen; enables Indian universities, labs & firms to directly apply for EU R&D grants and lead consortia."
+      },
+      "upscHighlights": [
+        "Horizon Europe Pillar II Association (Effective Jan 1, 2027): India becomes the **25th non-EU associated country** (similar to South Korea's model); Indian universities, labs, and businesses can directly access **€93.5B Horizon Europe** grants and coordinate European consortia.",
+        "Priority R&D Clusters: Covers **Pillar II** thematic domains — **Health, Digital/AI & Industry, Climate, Energy, Mobility, and Food & Natural Resources**.",
+        "Brussels Package & India–EU FTA Rollout: Signed **December 16, 2026** in Brussels with EU Council President **António Costa** and EU Commission President **Ursula von der Leyen** alongside a **€500 million** clean energy/decarbonisation financial package and rollout of the **India–EU Free Trade Agreement** (cutting tariffs on >99% of Indian exports to the EU)."
+      ],
+      "institutionalContext": "Horizon Europe (2021–2027) is the European Union's flagship €93.5 billion research and innovation framework programme structured across 3 Pillars: Excellent Science (I), Global Challenges & Industrial Competitiveness (II), and Innovative Europe (III).",
+      "strategicImportance": "High-yield UPSC Prelims, CDS & CAPF International Relations and Science & Tech question.",
+      "quickSummary": "Effective <mark class=\"exam-target\">January 1, 2027</mark>, India becomes the <mark class=\"exam-target\">25th non-EU nation</mark> associated with the EU's <mark class=\"exam-target\">€93.5B Horizon Europe (Pillar II)</mark> R&amp;D programme alongside a <mark class=\"exam-target\">€500M clean energy package</mark> &amp; India–EU FTA rollout.",
+      "detailedAnalysis": "Note the institutional leaders in Brussels: **António Costa** (former Portuguese PM) is President of the **European Council**, while **Ursula von der Leyen** is President of the **European Commission**.",
+      "backgroundContext": "Follows the conclusion of India–EU FTA negotiations announced in January 2026 and strengthens India's Trade and Technology Council (TTC) with the EU.",
+      "stakeholders": [
+        "Ministry of External Affairs & DST",
+        "European Commission & European Council",
+        "Indian Universities, CSIR/IITs & Deep-Tech Startups"
+      ],
+      "relatedTopics": [
+        "Horizon Europe Pillar II Association (Jan 1, 2027)",
+        "India–EU FTA & €500M Climate Package (Brussels)",
+        "EU Leadership (António Costa & Ursula von der Leyen)"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "Effective January 1, 2027, India officially joined which flagship €93.5 billion European Union research and innovation programme (under Pillar II) as the 25th non-EU associated nation, alongside a €500 million EU clean energy package?",
+        "options": [
+          "Erasmus+ Defence Pact",
+          "Horizon Europe",
+          "Copernicus Strategic Shield",
+          "Eurostars Sovereign Fund"
+        ],
+        "correct": 1,
+        "explanation": "Following the December 16, 2026 Brussels leaders' meeting, India's association with Horizon Europe (Pillar II) took effect on January 1, 2027 alongside a €500M clean energy package."
+      }
+    },
+    {
+      "id": "jan-2027-003",
+      "topic": "Global Leadership Transitions Effective Jan 1, 2027 — UNSC, BRICS, EU & G20",
+      "publicationDate": "2027-01-01",
+      "originalSource": "United Nations / EU Council / BRICS / G20",
+      "relatedOfficialDocuments": "January 1, 2027 Multilateral Rotations: UNSC (2027–28 Cohort), BRICS 2027 (China), EU Council H1 2027 (Lithuania) & G20 2027 (UK)",
+      "text": "On **January 1, 2027**, major global multilateral rotations took effect: **Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe** began 2-year terms as **UN Security Council (UNSC)** non-permanent members (2027–28); **China** assumed the **2027 BRICS Chairship** from India; **Lithuania** took over the **H1 2027 EU Council Presidency**; and the **United Kingdom** holds the **2027 G20 Presidency**.",
+      "details": {
+        "winner": "UNSC New 5 (AT, KG, PT, TT, ZW) | BRICS: China | EU H1: Lithuania | G20: UK",
+        "award": "2027 Multilateral Leadership Rotations (Effective Jan 1, 2027)",
+        "nationality": "Multilateral",
+        "summary": "New UNSC non-permanent cohort replaces Denmark, Greece, Pakistan, Panama & Somalia; continuing 2026–27 UNSC members are Bahrain, Colombia, DRC, Latvia & Liberia; Greece follows Lithuania in EU H2 2027."
+      },
+      "upscHighlights": [
+        "UNSC 10 Non-Permanent Members in 2027: **New 2027–28 cohort** (effective Jan 1, 2027) — **Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe** (replacing Denmark, Greece, Pakistan, Panama & Somalia); **Continuing 2026–27 cohort** — **Bahrain, Colombia, DRC, Latvia, and Liberia**.",
+        "BRICS 2027 Chairship: **China** officially succeeded **India** (host of the 18th BRICS Summit in New Delhi, Sept 2026) on **January 1, 2027** to host the **19th BRICS Summit**.",
+        "EU Council & G20 2027 Presidencies: **Lithuania** holds the rotating **EU Council Presidency** for **Jan 1 – June 30, 2027** (succeeded by **Greece** for July–Dec 2027 under the Ireland–Lithuania–Greece 18-month trio), while the **United Kingdom** holds the **2027 G20 Presidency** (following USA's Dec 2026 Miami Summit)."
+      ],
+      "institutionalContext": "Under the UN Charter (Article 23), the UNSC has 15 members: 5 permanent (P5: US, UK, France, Russia, China) and 10 non-permanent members elected by the UNGA for staggered 2-year terms (5 replaced every January 1) with no immediate re-election.",
+      "strategicImportance": "Guaranteed CDS, NDA, AFCAT & UPSC Prelims International Organisations & Presidencies question.",
+      "quickSummary": "Effective <mark class=\"exam-target\">Jan 1, 2027</mark>: <mark class=\"exam-target\">Austria, Kyrgyzstan, Portugal, Trinidad &amp; Tobago &amp; Zimbabwe</mark> joined the <mark class=\"exam-target\">UNSC</mark> (replacing Pakistan, Denmark, Greece, Panama, Somalia); <mark class=\"exam-target\">China</mark> took BRICS Chair, <mark class=\"exam-target\">Lithuania</mark> took EU H1 Presidency &amp; <mark class=\"exam-target\">UK</mark> holds G20 2027.",
+      "detailedAnalysis": "Key UPSC/CDS match-the-following for 2027 Presidencies: **G20 2027** → UK; **BRICS 2027** → China (19th Summit); **EU Council H1/H2 2027** → Lithuania / Greece; **Kimberley Process 2027** → Ghana (handed over by India in Dec 2026).",
+      "backgroundContext": "Notice Pakistan completed its 2-year UNSC non-permanent term on December 31, 2026 and was succeeded in the Asia-Pacific seat by Kyrgyzstan.",
+      "stakeholders": [
+        "United Nations Security Council (UNSC)",
+        "BRICS (China 2027 Chair)",
+        "Council of the European Union (Lithuania) & G20 (UK)"
+      ],
+      "relatedTopics": [
+        "UNSC 2027–28 Non-Permanent Members",
+        "BRICS 2027 Chair (China) & G20 2027 (UK)",
+        "EU Council Rotating Presidency 2027 (Lithuania & Greece)"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "Which group of multilateral leadership transitions took effect on January 1, 2027?\n1. Austria, Kyrgyzstan, Portugal, Trinidad & Tobago, and Zimbabwe began 2-year UNSC non-permanent terms (replacing Denmark, Greece, Pakistan, Panama, and Somalia).\n2. China succeeded India as the rotating BRICS Chair for 2027 (19th BRICS Summit).\n3. Lithuania assumed the H1 2027 EU Council Presidency (Jan–June 2027), while the United Kingdom holds the 2027 G20 Presidency.\nSelect the correct answer:",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "correct": 3,
+        "explanation": "All three multilateral transitions took effect on January 1, 2027: the new 5-nation UNSC cohort, China's 2027 BRICS Chairship, Lithuania's H1 2027 EU Council Presidency, and the UK's 2027 G20 Presidency."
+      }
+    },
+    {
+      "id": "jan-2027-004",
+      "topic": "Jan 1, 2027 India Reforms — RBI Digital Fraud Relief, DoT SIM-Binding & Key Appointments",
+      "publicationDate": "2027-01-01",
+      "originalSource": "RBI / DoT / TRAI / MEA / MoD",
+      "relatedOfficialDocuments": "RBI Consumer Protection & Recovery Directives (Jan 1, 2027), DoT SIM-Binding & TRAI QoS Rules, Key 2027 Diplomatic & Naval Appointments",
+      "text": "Landmark consumer-protection and cyber-security rules took effect on **January 1, 2027**: **RBI** rolled out a **digital banking fraud compensation framework** (up to **85% of net loss or ₹25,000** for losses ≤₹50,000 if reported within 5 days via **1930**) and **mandatory SMS alerts above ₹500**; **DoT** enforced **SIM-binding** for messaging apps and **TRAI** activated **24-hour outage compensation**; alongside key diplomatic, judicial, PSU & Navy leadership appointments.",
+      "details": {
+        "winner": "Indian Consumers, RBI, DoT, TRAI & Senior Officials Entering 2027",
+        "award": "January 1, 2027 Regulatory Reforms & Key Institutional Appointments",
+        "nationality": "India",
+        "summary": "RBI fraud relief (85% or ₹25k max, once-in-lifetime), 8 AM–7 PM loan recovery limits, DoT SIM-binding for WhatsApp/Telegram/Signal, TRAI >24h outage rebates, plus appointments of Amit Kumar (UN Geneva), Arindam Bagchi (Sri Lanka), Justice Shalinder Kaur (Mediation Council) & Tarun Chhabra (BSNL)."
+      },
+      "upscHighlights": [
+        "RBI Banking Reforms (Effective Jan 1, 2027): Once-in-a-lifetime compensation for digital banking frauds up to ₹50,000 gross loss (**85% of net loss or ₹25,000, whichever is lower**, reported within 5 calendar days to bank & **1930** national cyber helpline); mandatory instant bank SMS alerts for electronic transactions **above ₹500**; stricter loan recovery agent norms (**8 AM–7 PM** window, mandatory ID); full electronic access to FDI records back to June 2000.",
+        "DoT & TRAI Telecom Security: **DoT SIM-binding** mandates new accounts on messaging apps (WhatsApp, Telegram, Signal) stay bound to an active physical SIM to curb cyber fraud; **TRAI Quality of Service (QoS)** mandates extra validity (prepaid) or rental rebates (postpaid) for network outages exceeding **24 hours**; CCPA/e-commerce dark-pattern & 30-day reference-price transparency rules tightened.",
+        "Key Diplomatic, Statutory & Armed Forces Leadership Entering 2027: **Amit Kumar** (Ambassador/PR to UN Geneva), **Arindam Bagchi** (High Commissioner to Sri Lanka), **Justice Shalinder Kaur** (full-time Chair, **Mediation Council of India**), **Tarun Chhabra** (CMD BSNL), **Vice Adm. Rahul Vilas Gokhale** (Controller Personnel Services) & **Vice Adm. Anil Jaggi** (COS Western Naval Command); IAF/IDS top leadership includes **ACM Ashutosh Dixit** (CAS), **AM Inderpal Singh Walia** (VCAS) & **AM Tejinder Singh** (CISC)."
+      ],
+      "institutionalContext": "The Mediation Council of India is a statutory body established under the **Mediation Act, 2023**; **1930** is the MHA/I4C National Cyber Crime Helpline operated alongside cybercrime.gov.in.",
+      "strategicImportance": "High-yield Economy, Digital Governance, Internal Security (Cyber Fraud) & Appointments question for CDS, CAPF, AFCAT & UPSC.",
+      "quickSummary": "Effective <mark class=\"exam-target\">Jan 1, 2027</mark>: <mark class=\"exam-target\">RBI</mark> launched digital fraud compensation (85% / ₹25k max; helpline <mark class=\"exam-target\">1930</mark>) &amp; >₹500 SMS rule; <mark class=\"exam-target\">DoT</mark> enforced messaging <mark class=\"exam-target\">SIM-binding</mark> &amp; <mark class=\"exam-target\">TRAI</mark> >24h outage rebates; <mark class=\"exam-target\">Justice Shalinder Kaur</mark> (Mediation Council), <mark class=\"exam-target\">Amit Kumar</mark> (UN Geneva) &amp; <mark class=\"exam-target\">Arindam Bagchi</mark> (Sri Lanka) head key posts.",
+      "detailedAnalysis": "Also track multi-year scheme extensions heading into 2027: **Atal Pension Yojana (APY)**, **Sagarmala 2.0**, and **DoNER** frameworks extended up to **2030–31** alongside **India Semiconductor Mission (ISM 2.0 / Semicon 2.0)** and the **4% ± 2%** CPI inflation-targeting anchor.",
+      "backgroundContext": "TRAI is a statutory regulator established under the TRAI Act, 1997; I4C (Indian Cyber Crime Coordination Centre) operates under the Ministry of Home Affairs.",
+      "stakeholders": [
+        "Reserve Bank of India (RBI)",
+        "DoT, TRAI & I4C (MHA)",
+        "Mediation Council of India, MEA & Indian Navy"
+      ],
+      "relatedTopics": [
+        "RBI Jan 1, 2027 Digital Fraud Compensation & ₹500 SMS Rule",
+        "DoT Messaging SIM-Binding & TRAI 24-Hr Outage Compensation",
+        "Mediation Council of India (Justice Shalinder Kaur) & 2027 Diplomatic/Naval Appointments"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Medium",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "High",
+        "UPSC": "High"
+      },
+      "mcq": {
+        "question": "Under the Reserve Bank of India's consumer protection framework effective January 1, 2027, eligible victims of digital banking frauds involving gross losses up to ₹50,000 can claim once-in-a-lifetime compensation up to what ceiling (when reported within 5 days to the bank and cyber helpline 1930)?",
+        "options": [
+          "50% of net loss or ₹10,000, whichever is lower",
+          "85% of net loss or ₹25,000, whichever is lower",
+          "100% of net loss up to ₹50,000",
+          "75% of net loss or ₹15,000, whichever is lower"
+        ],
+        "correct": 1,
+        "explanation": "Effective January 1, 2027, RBI's digital fraud relief framework compensates eligible customers up to 85% of net loss or ₹25,000 (whichever is lower) for gross losses up to ₹50,000, provided the fraud is reported within 5 calendar days to the bank and via helpline 1930."
+      }
     }
   ]
 };
@@ -42106,6 +42524,18 @@ const NOTES_DATABASE = {
     "title": "Current Affairs & GK",
     "chapters": [
       {
+        "id": "ca-january-2027-capsule",
+        "title": "January 2027 Master Current Affairs Capsule",
+        "icon": "fa-solid fa-rocket",
+        "topics": [
+          {
+            "id": "ca-january-2027-capsule",
+            "title": "January 2027 Master Current Affairs Capsule",
+            "notes": "<div class=\"revision-card\" style=\"background: rgba(20,20,30,0.4); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px; margin-bottom: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.25);\">\n  <div style=\"display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:12px; margin-bottom:16px;\">\n    <h3 style=\"color: #4ade80; margin:0; font-weight: 700; font-size:1.3rem;\">Tactical Sitrep: January 2027 Master Current Affairs Capsule</h3>\n    <span style=\"background:rgba(34,197,94,0.15); color:#4ade80; border:1px solid #4ade80; border-radius:4px; padding:3px 8px; font-size:0.75rem; font-weight:600;\">LATEST SITREP — JAN 1, 2027</span>\n  </div>\n\n  <p style=\"color:#e2e8f0; line-height:1.6;\">\n    January 2027 opens (updated <strong>January 1, 2027</strong>) with major defence, international, and regulatory milestones taking effect on Day 1: <strong>69th DRDO Foundation Day (Jan 1, 1958)</strong> under Chairman Dr. Jagannath Nayak, <strong>India joining the EU's €93.5B Horizon Europe (Pillar II)</strong> R&amp;D programme alongside a <strong>€500M EU clean energy package</strong> &amp; India–EU FTA rollout, sweeping <strong>2027 multilateral leadership transitions</strong> (new 5-nation <strong>UNSC</strong> cohort, <strong>China</strong> BRICS Chair, <strong>Lithuania</strong> EU Council H1 Presidency, <strong>UK</strong> G20 Presidency), and landmark <strong>RBI, DoT &amp; TRAI consumer/cyber reforms</strong> (digital fraud compensation up to 85%/₹25k via 1930, &gt;₹500 SMS alert rule, messaging SIM-binding &amp; &gt;24h outage rebates) plus key diplomatic, judicial, and naval appointments.\n  </p>\n\n  <h4 style=\"color:#4ade80; margin-top:20px; margin-bottom:12px; font-size:1.1rem;\">1. 69th DRDO Foundation Day &amp; Armed Forces 2027 Command Posture</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>69th DRDO Foundation Day (Jan 1, 2027):</strong> Established on <strong>January 1, 1958</strong> (merging TDE, DTDP &amp; DSO); motto <em>Balasya Mulam Vigyanam</em> ('Strength's Origin is in Science'). Led by Chairman <strong>Dr. Jagannath Nayak</strong>, highlighting Dec 29 <strong>Pinaka LRGR</strong> (ITR Chandipur) and NSTL/CSL <strong>HEAUV</strong> deep-sea trials.</li>\n    <li><strong>Armed Forces New Year 2027 Readiness &amp; Key Postings:</strong> Army (incl. Sapta Shakti Command) and IAF issued New Year vigilance directives alongside Jan 1 Agniveer training intakes; key leadership entering 2027 includes <strong>ACM Ashutosh Dixit</strong> (CAS), <strong>AM Inderpal Singh Walia</strong> (VCAS), <strong>AM Tejinder Singh</strong> (CISC), <strong>Vice Adm. Rahul Vilas Gokhale</strong> (Controller Personnel Services) &amp; <strong>Vice Adm. Anil Jaggi</strong> (COS, Western Naval Command).</li>\n  </ul>\n\n  <h4 style=\"color:#4ade80; margin-top:20px; margin-bottom:12px; font-size:1.1rem;\">2. India–EU Horizon Europe Association &amp; 2027 Global Presidencies</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>Horizon Europe Pillar II (Effective Jan 1, 2027):</strong> Following the Dec 16, 2026 Brussels meeting (PM Modi, EU Council Pres. <strong>António Costa</strong>, EU Commission Pres. <strong>Ursula von der Leyen</strong>), India becomes the <strong>25th non-EU country</strong> associated with the <strong>€93.5B</strong> programme (direct EU grant &amp; consortium access across Health, Digital/AI, Climate, Energy, Mobility), paired with a <strong>€500M clean energy package</strong> and <strong>India–EU FTA</strong> rollout (&gt;99% Indian exports tariff-cut).</li>\n    <li><strong>UNSC Non-Permanent Members (Jan 1, 2027):</strong> <strong>Austria, Kyrgyzstan, Portugal, Trinidad &amp; Tobago, and Zimbabwe</strong> began 2-year terms (2027–28), replacing Denmark, Greece, Pakistan, Panama &amp; Somalia (joining continuing 2026–27 members Bahrain, Colombia, DRC, Latvia &amp; Liberia).</li>\n    <li><strong>2027 Multilateral Chairs:</strong> <strong>China</strong> assumed <strong>2027 BRICS Chair</strong> (succeeding India; 19th Summit); <strong>Lithuania</strong> assumed <strong>H1 2027 EU Council Presidency</strong> (Jan–Jun; Greece H2); <strong>UK</strong> holds <strong>2027 G20 Presidency</strong>; <strong>Ghana</strong> holds <strong>2027 Kimberley Process Chair</strong>.</li>\n  </ul>\n\n  <h4 style=\"color:#4ade80; margin-top:20px; margin-bottom:12px; font-size:1.1rem;\">3. Jan 1, 2027 RBI, DoT, TRAI Reforms &amp; Key Appointments</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>RBI Consumer Protection (Effective Jan 1, 2027):</strong> Digital banking fraud relief for gross losses ≤₹50,000 — <strong>85% of net loss or ₹25,000 (whichever is lower)</strong> once-in-a-lifetime (reported within 5 days to bank &amp; helpline <strong>1930</strong>); mandatory SMS alerts for electronic transactions <strong>above ₹500</strong>; stricter loan recovery rules (8 AM–7 PM window, mandatory ID); FDI records from June 2000 digitized.</li>\n    <li><strong>DoT &amp; TRAI Telecom Rules:</strong> Mandatory <strong>SIM-binding</strong> for new messaging app accounts (WhatsApp, Telegram, Signal); <strong>TRAI</strong> mandates extra validity/rental rebates for network outages exceeding <strong>24 hours</strong>; tighter e-commerce dark-pattern &amp; 30-day reference-price norms.</li>\n    <li><strong>Senior Appointments Entering 2027:</strong> <strong>Amit Kumar</strong> (PR to UN Geneva), <strong>Arindam Bagchi</strong> (High Commissioner to Sri Lanka), <strong>Justice Shalinder Kaur</strong> (full-time Chair, <strong>Mediation Council of India</strong> under Mediation Act 2023), and <strong>Tarun Chhabra</strong> (CMD, BSNL).</li>\n  </ul>\n</div>"
+          }
+        ]
+      },
+      {
         "id": "ca-december-2026-capsule",
         "title": "December 2026 Master Current Affairs Capsule",
         "icon": "fa-solid fa-star",
@@ -42113,7 +42543,7 @@ const NOTES_DATABASE = {
           {
             "id": "ca-december-2026-capsule",
             "title": "December 2026 Master Current Affairs Capsule",
-            "notes": "<div class=\"revision-card\" style=\"background: rgba(20,20,30,0.4); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px; margin-bottom: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.25);\">\n  <div style=\"display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:12px; margin-bottom:16px;\">\n    <h3 style=\"color: #4ade80; margin:0; font-weight: 700; font-size:1.3rem;\">Tactical Sitrep: December 2026 Master Current Affairs Capsule</h3>\n    <span style=\"background:rgba(34,197,94,0.15); color:#4ade80; border:1px solid #4ade80; border-radius:4px; padding:3px 8px; font-size:0.75rem; font-weight:600;\">LATEST SITREP — DEC 30, 2026</span>\n  </div>\n\n  <p style=\"color:#e2e8f0; line-height:1.6;\">\n    December 2026 (complete through <strong>December 30, 2026</strong>) covers late-December highlights — <strong>DRDO's Pinaka LRGR flight-test (ITR Chandipur, Dec 29)</strong>, <strong>HEAUV deep-sea trials (with CSL)</strong>, <strong>'Defence Forces Vision 2047'</strong> &amp; <strong>'Samanvay 2026' (Prayagraj)</strong>, 20-year-old <strong>GM Pranav V</strong> winning the <strong>2026 FIDE World Rapid Chess Championship</strong> in Istanbul (ahead of Magnus Carlsen) &amp; <strong>Lei Tingjie</strong> winning Women's Gold, <strong>Parliament's Winter Session closing (Dec 21–30 — Railways, National Anti-Doping, GI Goods &amp; 3 GST Bills)</strong>, <strong>7th National Water Awards Presidential ceremony (Dec 28 — 'Water Discipline' &amp; Naulas/Surangams/Johads/Vavs)</strong>, <strong>Veer Baal Diwas (Dec 26, Bharat Mandapam)</strong>, <strong>PM Research Chair (PMRC) 2026</strong>, <strong>BEL ₹440 Cr Navy 'Shakti' EW</strong> &amp; Army LLM <strong>'PRATHAM'</strong>, <strong>8th KIYG Maharashtra (143 medals / 58G)</strong> &amp; <strong>India 2–1 ODI win vs SL</strong> — alongside the <strong>21st G20 Miami Summit (Doral Declaration, UK 2027 Presidency, G20 DEEP/FAIR/FAST, ACITI &amp; Interim India–US Trade Pact)</strong>, <strong>DFPM-2026</strong>, <strong>55th Vijay Diwas</strong>, <strong>AK-203 'Sher'</strong>, <strong>IIT Kanpur Drone Hub</strong>, <strong>55th Navy Day (Kochi)</strong>, <strong>107th Constitutional Amendment</strong>, <strong>64th RBI MPC (6.00%)</strong> &amp; <strong>NECA 2026 (Odisha)</strong>.\n  </p>\n\n  <h4 style=\"color:#4ade80; margin-top:20px; margin-bottom:12px; font-size:1.1rem;\">1. Closing-Week Headlines: Missiles, World Rapid Chess, Parliament &amp; Awards (Dec 26–30)</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>Pinaka LRGR Flight-Test (Dec 29, Chandipur), HEAUV &amp; Defence Vision 2047:</strong> DRDO successfully flight-tested the <strong>Pinaka Long Range Guided Rocket (LRGR)</strong> from an in-service launcher at ITR Chandipur meeting Army PSQRs; NSTL/NPOL/CAIR/Navy &amp; <strong>Cochin Shipyard Ltd. (CSL)</strong> completed deep-sea Arabian Sea trials of <strong>HEAUV</strong>; MoD released <strong>'Defence Forces Vision 2047'</strong>; Army–IAF held <strong>'Samanvay 2026'</strong> at Central Air Command HQ (Prayagraj); CNS Adm. Krishna Swaminathan visited Konark Corps HQ (Dec 29); <strong>Lt Gen AVS Rathee</strong> took over as COS, Eastern Command.</li>\n    <li><strong>2026 FIDE World Rapid Chess Championship (Istanbul, Dec 26–28):</strong> 20-year-old Indian <strong>GM Pranav V</strong> won Open Gold undefeated (<strong>10/13</strong>, defeating R. Praggnanandhaa in Rd 13) ahead of <strong>Magnus Carlsen</strong> (Silver, 9.5) &amp; <strong>Alexey Sarana</strong> (Bronze, 9.5) — becoming only the <strong>2nd Indian after Viswanathan Anand (2017)</strong>; China's <strong>Lei Tingjie</strong> won Women's Rapid Gold (9/11) ahead of Kateryna Lagno &amp; Mariya Muzychuk (World Blitz Dec 29–30).</li>\n    <li><strong>Parliament Winter Session Concluding Outcomes (Dec 21–30 — 7 Sittings):</strong> Enacted/advanced the <strong>Railways (Amendment) Bill, 2026</strong> (Govt ruled out privatization), <strong>National Anti-Doping (Amendment) Bill, 2026</strong> (penalties on PED traffickers, WADA 2027 alignment), <strong>Geographical Indications of Goods (Amendment) Bill, 2026</strong>, <strong>CGST/IGST/UTGST (Amendment) Bills, 2026</strong>, Supplementary Demands (₹1.10L Cr fertilizer subsidy), &amp; Tobacco Board (Amendment) Bill.</li>\n    <li><strong>7th National Water Awards (Dec 28), Veer Baal Diwas (Dec 26) &amp; PMRC 2026:</strong> President Murmu presented the 7th NWA (1st UP WRM, Tamil Nadu JJM, Andhra Pradesh JSJB) urging <strong>'Water Discipline'</strong> &amp; reviving <em>Naulas/Gharats</em> (Himalayas), <em>Surangams</em> (Kerala), <em>Johads</em> (Rajasthan) &amp; <em>Vavs</em> (Gujarat); Dec 26 marked <strong>Veer Baal Diwas</strong> (Chhote Sahibzadas) &amp; <strong>PM Rashtriya Bal Puraskar</strong> at Bharat Mandapam; MoE launched the <strong>PM Research Chair (PMRC) 2026</strong> scheme under NEP 2020.</li>\n  </ul>\n\n  <h4 style=\"color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;\">2. Mid- &amp; Late-December Defence, G20 Miami Summit &amp; Sports (Dec 12–25)</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>21st G20 Miami Summit (Dec 14–16 — Doral Declaration, UK 2027 Presidency):</strong> Adopted without Brazil's endorsement (omitted climate mandates/Ukraine); <strong>UK</strong> received <strong>2027 Presidency</strong> (Troika: SA–USA–UK). PM Modi redefined GDP as <em>'Growth that Delivers for People'</em>, unveiling <strong>G20 DEEP, G20 FAIR &amp; G20 FAST</strong>, Clean Cooking Partnership, Critical Mineral Recycling Centres, AI Compute Access Partnership, Start-up Innovation Fund &amp; <strong>1st ACITI Summit</strong>; sealed <strong>Interim India–US Trade Agreement</strong> ($500B target by 2030, 17% reciprocal tariff, 1,850+ categories / ~$16B exempt, dairy/cereals/millets protected) &amp; <strong>$50B India–Canada CEPA</strong> (Ottawa, Dec 11–12).</li>\n    <li><strong>BEL 'Shakti' EW, Army 'PRATHAM' AI, DFPM-2026 &amp; Gaganyaan Schedule:</strong> BEL won ₹440 Cr Navy contract for 2 <em>Shakti</em> EW suites (Dec 23); President Murmu launched Army air-gapped 10B LLM <em>PRATHAM</em>; RM released <strong>DFPM-2026</strong> (₹1,000 Cr DMA Secretary power, DGQA/DGNCC, ECHS), 100% indigenous AK-203 <em>'Sher'</em> (Korwa, Dec 12) &amp; ₹500 Cr IIT Kanpur Drone Hub (Dec 13); Gaganyaan G-1 (<em>Vyommitra</em>) set for <strong>Q1 2027</strong> &amp; crewed flight/BAS-01 by <strong>2028</strong>.</li>\n    <li><strong>Appointments, Forex &amp; Sports (Dec 15–25):</strong> <strong>Justice Ravi Ranjan</strong> named 1st Chairperson of National Sports Tribunal; FSIB picked <strong>Beena Vaheed</strong> (UCO Bank); <strong>Prasoon Joshi</strong> (Prasar Bharati); Forex hit <strong>$702.04B</strong>; <strong>Maharashtra</strong> won <strong>8th KIYG Telangana</strong> (143 medals / 58G); India won ODI series vs SL <strong>2–1</strong> (Gill 172*, Kohli 107*, Rohit 179); <strong>Dhruv Negi &amp; Anmol Kharb</strong> won 88th Senior National Badminton.</li>\n  </ul>\n\n  <h4 style=\"color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;\">3. Early-December Core &amp; Complete December Important Days Calendar (Dec 1–30)</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>Early Dec Highlights:</strong> <strong>55th Navy Day (Dec 4, Kochi)</strong> &amp; <em>Op Urja Suraksha</em>; DAC ₹1.10L Cr AoN &amp; HAL ₹650 Cr ICG Dorniers; <strong>Dr. Jagannath Nayak</strong> (DRDO Chairman) &amp; <strong>Wg Cdr Khushboo Gupta</strong> (1st woman IAF flying-unit commander); <strong>20th Ex Surya Kiran</strong> (Saljhandi, Nepal) &amp; <strong>Ex Dweep Shakti 2026</strong> (ANC); <strong>107th Constitutional Amendment / Delimitation Act</strong>; <strong>64th RBI MPC (6.00%)</strong>; NITI Aayog Quantum Risk Framework; UN BBNJ High Seas Treaty ratification; <strong>Odisha</strong> (NECA 2026); <strong>Dario Amodei</strong> (TIME 2026) &amp; Dec 10 Nobels; <strong>Javokhir Sindarov</strong> def. D. Gukesh (7.5–5.5); <strong>Gagan Narang</strong> (IOA) &amp; <strong>Dr. R.P. Singh</strong> (Hockey India).</li>\n    <li><strong>Complete Dec 1–30 Important Days:</strong> <strong>Dec 1</strong> World AIDS Day (<em>'Ending AIDS starts with access'</em>) &amp; BSF Raising Day (1965); <strong>Dec 2</strong> National Pollution Control Day; <strong>Dec 4</strong> 55th Navy Day (<em>'Surakshit Sagar, Samriddh Bharat'</em>); <strong>Dec 5</strong> World Soil Day; <strong>Dec 7</strong> Armed Forces Flag Day; <strong>Dec 10</strong> Human Rights Day (<em>'Making Humanity Together'</em>); <strong>Dec 14</strong> National Energy Conservation Day (NECA); <strong>Dec 15</strong> Sanchar Lekha Diwas (52nd IP&amp;TAFS, <em>'Introspect, Integrate, Inspire'</em>); <strong>Dec 16</strong> 55th Vijay Diwas; <strong>Dec 19</strong> Goa Liberation Day (1961 <em>Op Vijay</em>); <strong>Dec 20</strong> SSB Raising Day; <strong>Dec 22</strong> National Mathematics Day (139th Ramanujan); <strong>Dec 23</strong> Kisan Diwas; <strong>Dec 24</strong> National Consumer Rights Day (40 yrs CPA 1986, <em>SAJAG/e-Jagriti</em>); <strong>Dec 25</strong> Good Governance Day (<em>Prashasan Gaon Ki Ore</em>); <strong>Dec 26</strong> Veer Baal Diwas; <strong>Dec 27</strong> Int. Day of Epidemic Preparedness.</li>\n  </ul>\n</div>"
+            "notes": "<div class=\"revision-card\" style=\"background: rgba(20,20,30,0.4); border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 20px; margin-bottom: 24px; box-shadow: 0 4px 12px rgba(0,0,0,0.25);\">\n  <div style=\"display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(255,255,255,0.1); padding-bottom:12px; margin-bottom:16px;\">\n    <h3 style=\"color: #4ade80; margin:0; font-weight: 700; font-size:1.3rem;\">Tactical Sitrep: December 2026 Master Current Affairs Capsule</h3>\n    <span style=\"background:rgba(148,163,184,0.15); color:#cbd5e1; border:1px solid rgba(148,163,184,0.4); border-radius:4px; padding:3px 8px; font-size:0.75rem; font-weight:600;\">COMPLETE MONTH — DEC 1–31, 2026</span>\n  </div>\n\n  <p style=\"color:#e2e8f0; line-height:1.6;\">\n    December 2026 (complete <strong>Dec 1–31, 2026</strong>) closes with landmark year-end developments — constitution of the 2-year <strong>Delimitation Commission</strong> under <strong>Justice Satish Chandra Sharma (Retd.)</strong> (Dec 31, Nirvachan Sadan, alongside CEC Gyanesh Kumar), <strong>RBI's Dec 2026 Financial Stability Report (GNPA at multi-decadal low 1.6%, CRAR 17.6%)</strong>, <strong>ISRO's 2027 14-launch roadmap (+2 NSIL, +5 NGEs; $9B→$45B space economy) &amp; RLV TPS milestones</strong>, <strong>2026 FIDE World Blitz Chess (Magnus Carlsen 10th title &amp; Zhu Jiner)</strong> following India's <strong>GM Pranav V</strong> winning <strong>World Rapid Gold</strong>, <strong>Parliament Winter Session closing at 141% LS / 119% RS productivity (7 Bills passed)</strong>, <strong>DRDO Pinaka LRGR (ITR Chandipur, Dec 29) &amp; HEAUV deep-sea trials</strong>, <strong>'Defence Forces Vision 2047' &amp; 'Samanvay 2026'</strong>, <strong>7th National Water Awards Presidential ceremony (Dec 28)</strong>, <strong>Veer Baal Diwas (Dec 26)</strong>, <strong>PMRC 2026</strong>, <strong>Brussels India–EU Horizon Europe pact (Dec 16)</strong>, <strong>21st G20 Miami Summit (Doral Declaration, UK 2027 Presidency, ACITI &amp; Interim India–US Trade Pact)</strong>, <strong>DFPM-2026</strong>, <strong>55th Navy Day (Kochi)</strong>, <strong>107th Constitutional Amendment</strong>, &amp; <strong>64th RBI MPC (6.00%)</strong>.\n  </p>\n\n  <h4 style=\"color:#4ade80; margin-top:20px; margin-bottom:12px; font-size:1.1rem;\">1. Year-End Closing Headlines: Delimitation, RBI FSR, ISRO 2027, World Chess &amp; Missiles (Dec 26–31)</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>Delimitation Commission Constituted (Dec 30–31):</strong> Retd. SC Judge <strong>Justice Satish Chandra Sharma</strong> assumed charge at Nirvachan Sadan (Dec 31) as Chair of the 2-year Commission under the <strong>Delimitation Act, 2026</strong> &amp; <strong>107th Amendment</strong> (ex-officio: <strong>CEC Gyanesh Kumar</strong> &amp; State ECs; 10 non-voting associate members/state) to operationalize <strong>1/3rd Women's Reservation</strong> &amp; SC/ST seats (up to 50% seat expansion / 850 LS cap while freezing inter-state ratio).</li>\n    <li><strong>RBI Financial Stability Report (Dec 2026):</strong> SCB <strong>GNPA fell to multi-decadal low 1.6%</strong> (Sept 2026; <strong>NNPA 0.4%</strong>, slippage 0.5%, <strong>CRAR 17.6%</strong>, CET1 15.7%) amid 7.9% Q2 GDP growth; flagged <strong>gold-loan surge (+51.3% YoY, esp. NBFCs)</strong>, top-3 borrower concentration &amp; cyber/AI risks.</li>\n    <li><strong>ISRO 2027 Launch Roadmap &amp; RLV Progress (Dec 30):</strong> MoS Space Dr. Jitendra Singh announced <strong>21 launches for 2027</strong> (<strong>14 ISRO + 2 NSIL + 5 private NGEs</strong>) scaling India's <strong>$9B</strong> space economy toward <strong>$45B</strong> (399 of 434 foreign satellites launched post-2014); ISRO qualified RLV <strong>C-SiC</strong> wing leading-edge &amp; <strong>C-C</strong> nose-cap thermal protection.</li>\n    <li><strong>Pinaka LRGR Flight-Test (Dec 29, Chandipur), HEAUV &amp; Defence Vision 2047:</strong> DRDO flight-tested <strong>Pinaka LRGR</strong> from an in-service launcher meeting Army PSQRs; NSTL/NPOL/CAIR/Navy &amp; <strong>CSL</strong> completed Arabian Sea <strong>HEAUV</strong> deep-sea trials; MoD released <strong>'Defence Forces Vision 2047'</strong>; Army–IAF held <strong>'Samanvay 2026'</strong> (Prayagraj); <strong>Lt Gen AVS Rathee</strong> became COS, Eastern Command.</li>\n    <li><strong>2026 FIDE World Rapid &amp; Blitz Chess (Istanbul, Dec 26–30):</strong> India's 20-year-old <strong>GM Pranav V</strong> won <strong>World Rapid Open Gold</strong> undefeated (<strong>10/13</strong> ahead of Magnus Carlsen — 2nd Indian after V. Anand 2017) &amp; <strong>Lei Tingjie</strong> won Women's Rapid; in <strong>World Blitz (Dec 29–30)</strong>, <strong>GM Magnus Carlsen</strong> won a record <strong>10th title</strong> (def. Ediz Gurel) &amp; China's <strong>GM Zhu Jiner</strong> won Women's Blitz Gold (def. 11-year-old IM Bodhana Sivanandan).</li>\n    <li><strong>Parliament Winter Session Closing (Dec 21–30 — 7 Sittings):</strong> Adjourned <em>sine die</em> at <strong>~141% Lok Sabha</strong> &amp; <strong>~119% Rajya Sabha</strong> productivity, passing <strong>7 Bills</strong> — <strong>Railways (Amendment) Bill 2026</strong> (privatization ruled out), <strong>National Anti-Doping (Amendment) Bill 2026</strong>, <strong>CGST/IGST/UTGST Bills</strong>, <strong>NCT of Delhi Laws Second Amendment Bill</strong>, Supplementary Demands (₹1.10L Cr fertilizer subsidy) &amp; RS passage of GI of Goods Amendment Bill.</li>\n    <li><strong>7th National Water Awards (Dec 28), Veer Baal Diwas (Dec 26) &amp; PMRC 2026:</strong> President Murmu presented 7th NWA (1st UP WRM, Tamil Nadu JJM, Andhra Pradesh JSJB) urging <strong>'Water Discipline'</strong> &amp; traditional <em>Naulas/Surangams/Johads/Vavs</em>; Dec 26 marked <strong>Veer Baal Diwas</strong> &amp; <strong>PM Rashtriya Bal Puraskar</strong>; MoE launched <strong>PMRC 2026</strong>.</li>\n  </ul>\n\n  <h4 style=\"color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;\">2. Mid- &amp; Late-December Defence, G20 Miami Summit, Brussels EU Pact &amp; Sports (Dec 12–25)</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>21st G20 Miami Summit (Dec 14–16 — Doral Declaration) &amp; Brussels EU Leaders' Meeting (Dec 16):</strong> Adopted Doral Declaration sans Brazil; <strong>UK</strong> received <strong>2027 Presidency</strong>. PM Modi unveiled <strong>G20 DEEP, FAIR &amp; FAST</strong>, <strong>1st ACITI Summit</strong>, <strong>Interim India–US Trade Agreement</strong> ($500B target, 17% reciprocal tariff, 1,850+ categories exempt, dairy/cereals/millets shielded) &amp; <strong>$50B India–Canada CEPA</strong> (Ottawa); in Brussels (Dec 16), signed <strong>Horizon Europe Pillar II</strong> association (effective Jan 1, 2027) &amp; <strong>€500M EU climate package</strong> alongside India–EU FTA rollout.</li>\n    <li><strong>BEL 'Shakti' EW, Army 'PRATHAM' AI, DFPM-2026 &amp; Gaganyaan Schedule:</strong> BEL ₹440 Cr Navy <em>Shakti</em> EW suites; Army air-gapped 10B LLM <em>PRATHAM</em>; <strong>DFPM-2026</strong> (₹1,000 Cr DMA power, DGQA/DGNCC, ECHS); 100% indigenous AK-203 <em>'Sher'</em> (Korwa) &amp; ₹500 Cr IIT Kanpur Drone Hub; Gaganyaan G-1 (<em>Vyommitra</em>) in <strong>Q1 2027</strong> &amp; crewed/BAS-01 by <strong>2028</strong>.</li>\n    <li><strong>Appointments, Forex &amp; Sports (Dec 15–25):</strong> <strong>Justice Ravi Ranjan</strong> (1st NST Chair); <strong>Beena Vaheed</strong> (UCO Bank); <strong>Prasoon Joshi</strong> (Prasar Bharati); Forex <strong>$702.04B</strong>; <strong>Maharashtra</strong> won <strong>8th KIYG Telangana</strong> (143 medals / 58G); India beat SL <strong>2–1</strong> in ODIs (Gill 172*, Kohli 107*, Rohit 179); <strong>Dhruv Negi &amp; Anmol Kharb</strong> won 88th Senior National Badminton.</li>\n  </ul>\n\n  <h4 style=\"color:#4ade80; margin-top:24px; margin-bottom:12px; font-size:1.1rem;\">3. Early-December Core &amp; Complete December Important Days Calendar (Dec 1–31)</h4>\n  <ul style=\"color:#e2e8f0; line-height:1.7;\">\n    <li><strong>Early Dec Highlights:</strong> <strong>55th Navy Day (Dec 4, Kochi)</strong> &amp; <em>Op Urja Suraksha</em>; DAC ₹1.10L Cr AoN &amp; HAL ₹650 Cr ICG Dorniers; <strong>Dr. Jagannath Nayak</strong> (DRDO Chairman) &amp; <strong>Wg Cdr Khushboo Gupta</strong> (1st woman IAF flying-unit commander); <strong>20th Ex Surya Kiran</strong> (Saljhandi, Nepal) &amp; <strong>Ex Dweep Shakti 2026</strong> (ANC); <strong>107th Constitutional Amendment</strong>; <strong>64th RBI MPC (6.00%)</strong>; UN BBNJ ratification; <strong>Odisha</strong> (NECA 2026); <strong>Dario Amodei</strong> (TIME 2026) &amp; Dec 10 Nobels; <strong>Javokhir Sindarov</strong> def. D. Gukesh (7.5–5.5); <strong>Gagan Narang</strong> (IOA) &amp; <strong>Dr. R.P. Singh</strong> (Hockey India).</li>\n    <li><strong>Complete Dec 1–31 Important Days:</strong> <strong>Dec 1</strong> World AIDS Day &amp; BSF Raising Day (1965); <strong>Dec 2</strong> National Pollution Control Day; <strong>Dec 4</strong> 55th Navy Day (<em>'Surakshit Sagar, Samriddh Bharat'</em>); <strong>Dec 5</strong> World Soil Day; <strong>Dec 7</strong> Armed Forces Flag Day; <strong>Dec 10</strong> Human Rights Day; <strong>Dec 14</strong> National Energy Conservation Day; <strong>Dec 15</strong> Sanchar Lekha Diwas; <strong>Dec 16</strong> 55th Vijay Diwas; <strong>Dec 19</strong> Goa Liberation Day (1961 <em>Op Vijay</em>); <strong>Dec 20</strong> SSB Raising Day; <strong>Dec 22</strong> National Mathematics Day; <strong>Dec 23</strong> Kisan Diwas; <strong>Dec 24</strong> National Consumer Rights Day (40 yrs CPA 1986); <strong>Dec 25</strong> Good Governance Day; <strong>Dec 26</strong> Veer Baal Diwas; <strong>Dec 27</strong> Int. Day of Epidemic Preparedness.</li>\n  </ul>\n</div>"
           }
         ]
       },

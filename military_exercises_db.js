@@ -1710,6 +1710,35 @@ let MILITARY_EXERCISES_LIVE = {
         ]
       }
     }
+  ],
+  "January 2027": [
+    {
+      "tier": 1,
+      "year": 2027,
+      "date": "January 1, 2027",
+      "exercise_name": "69th DRDO Foundation Day & Armed Forces New Year 2027 Operational Directives",
+      "edition": "69th Foundation Day (Est. Jan 1, 1958) & 2027 Command Posture",
+      "type": "Defence R&D & Operational Readiness",
+      "participant_nations": [
+        "India"
+      ],
+      "exercise_domain": [
+        "Army",
+        "Navy",
+        "Air",
+        "DRDO",
+        "Tri-Service"
+      ],
+      "location": "DRDO Bhawan (New Delhi) & Operational Commands Pan-India",
+      "strategic_significance": "DRDO marked its 69th Foundation Day (motto: Balasya Mulam Vigyanam) under Chairman Dr. Jagannath Nayak, highlighting recent Pinaka LRGR (ITR Chandipur) and NSTL/CSL HEAUV Arabian Sea breakthroughs; Army (incl. Sapta Shakti Command) & IAF issued New Year 2027 operational readiness directives alongside Jan 1 Agniveer training cohorts and key naval appointments (Vice Adm. Rahul Vilas Gokhale, CPS; Vice Adm. Anil Jaggi, COS WNC).",
+      "exam_importance": "High-yield CDS/NDA/AFCAT question on DRDO Foundation Day (Jan 1, 1958), motto, leadership & 2027 Tri-Service command posture.",
+      "units_and_hardware": {
+        "India": [
+          "DRDO Labs & DIA-CoEs (Pinaka LRGR, HEAUV, LRLACM)",
+          "Indian Army, Navy (WNC) & IAF (ACM Ashutosh Dixit CAS / AM Inderpal Singh Walia VCAS / AM Tejinder Singh CISC)"
+        ]
+      }
+    }
   ]
 };
 
