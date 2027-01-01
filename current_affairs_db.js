@@ -34788,6 +34788,97 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "January 2027": [
     {
+      "id": "january-2027-auto-1798830624390-1",
+      "topic": "Science & Technology",
+      "subtopic": "Space Missions & Programs",
+      "text": "The Indian Space Research Organisation (ISRO) has announced an ambitious roadmap targeting 14 spacecraft and launch vehicle missions for the calendar year 2027, focusing heavily on critical national security payloads, Earth observation constellations, and foundational technology tests leading up to the uncrewed precursor flights of the Gaganyaan human spaceflight program.",
+      "publicationDate": "2027-01-01",
+      "originalSource": "ISRO / PIB",
+      "relatedOfficialDocuments": "Department of Space Annual Review 2026-2027",
+      "upscHighlights": [
+        "ISRO has outlined a robust calendar of 14 key space missions for 2027, emphasizing indigenous technological self-reliance.",
+        "The program serves as a critical stepping stone toward India's maiden human spaceflight mission, Gaganyaan, slated for late 2028.",
+        "Increased participation of private sector entities and NewSpace India Limited (NSIL) will drive operational payload deployments.",
+        "The broader Indian space economy aims to scale toward a $45 billion valuation by leveraging commercial space reforms and international partnerships (such as recent agreements with the European Space Agency)."
+      ],
+      "quickSummary": "ISRO has officially rolled out its launch manifest for 2027, featuring 14 high-priority missions aimed at strengthening national space infrastructure, Earth observation, and preparations for human spaceflight. Supported by ongoing space sector reforms, private industry collaboration, and enhanced global cooperation agreements (including with the ESA), India's space economy is rapidly expanding toward a projected $45 billion milestone.",
+      "detailedAnalysis": "The announcement of 14 missions for 2027 highlights India's transition from an exploratory space program to a mature, commercially viable, and operationally intensive space powerhouse. Following the structural reforms initiated through IN-SPACe and NSIL, private sector contribution is no longer peripheral but central to scaling up manufacturing and launch frequencies. Key technological milestones in 2027 will test life-support systems, environmental control, and atmospheric re-entry profiles, which are indispensable prerequisites for the Gaganyaan human spaceflight mission scheduled for late 2028. Furthermore, international collaborations, such as the strategic framework agreed upon with the European Space Agency (ESA) in late December 2026, ensure deep interoperability, tracking support, and joint scientific payloads.",
+      "backgroundContext": "Since the unbundling of India's space sector via policy reforms in 2020, ISRO has transitioned into an anchor for advanced R&D while empowering private industry to handle routine integration and commercial launches. The year 2026 witnessed major milestones in reusable launch vehicle (RLV) testing and navigation satellite deployments, setting the stage for the intensive 2027 manifest.",
+      "strategicImportance": "Space assets are vital dual-use components underpinning modern military reconnaissance, secure satellite communications, border surveillance, and navigational superiority. Ensuring high launch cadence guarantees strategic autonomy and resilience against adversary space denial capabilities.",
+      "staticGkConnection": "Founder of Indian Space Programme: Dr. Vikram Sarabhai. First Indian Satellite: Aryabhata (1975). Headquarters of ISRO: Bengaluru, Karnataka. Current Chairman of ISRO: S. Somanath.",
+      "stakeholders": [
+        "ISRO",
+        "Department of Space (DoS)",
+        "IN-SPACe",
+        "NewSpace India Limited (NSIL)",
+        "European Space Agency (ESA)"
+      ],
+      "relatedTopics": [
+        "Gaganyaan Mission",
+        "Indian Space Economy",
+        "Small Satellite Launch Vehicle (SSLV)",
+        "IN-SPACe Reforms"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "High",
+        "CAPF": "Medium"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "How many missions has ISRO planned for the year 2027?",
+          "What is the targeted valuation of India's space economy as per recent industrial projections?",
+          "Which upcoming landmark human spaceflight mission serves as the focal point for ISRO's current technological roadmap?"
+        ],
+        "interviewQuestions": [
+          "How have private sector reforms transformed India's standing in the global commercial space market?",
+          "What are the major technological challenges involved in transitioning from unmanned satellite deployments to human spaceflight (Gaganyaan)?"
+        ],
+        "ssbDiscussionTopics": [
+          "Commercialization of Space: Balancing strategic national security priorities with commercial market incentives.",
+          "India's emergence as a low-cost, high-reliability leader in global space exploration."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "How many total space missions has ISRO scheduled for the calendar year 2027, focusing on national missions and precursor tests?",
+          "options": [
+            "8 launches",
+            "10 launches",
+            "14 launches",
+            "20 launches"
+          ],
+          "correct": 2,
+          "explanation": "ISRO has planned 14 launches in 2027 with a core focus on national missions, Earth observation, and foundational tests leading up to human spaceflight."
+        },
+        {
+          "question": "Consider the following statements regarding India's space sector developments:\n1. The targeted valuation for India's growing space economy is $45 billion.\n2. The Indian human spaceflight mission 'Gaganyaan' has its uncrewed/crewed timeline targeting late 2028.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are accurate reflections of official Department of Space disclosures and recent policy roadmaps outlining a $45 billion space economy target and Gaganyaan slated for late 2028."
+        },
+        {
+          "question": "Which organization acts as the single-window autonomous nodal agency under the Department of Space to promote, authorize, and supervise private space activities in India?",
+          "options": [
+            "DRDO",
+            "IN-SPACe",
+            "HAL",
+            "NSIL"
+          ],
+          "correct": 1,
+          "explanation": "IN-SPACe (Indian National Space Promotion and Authorization Centre) was created as an autonomous agency under the Department of Space to facilitate private sector participation in Indian space activities."
+        }
+      ],
+      "topicColor": "#d97706"
+    },
+    {
       "id": "jan-2027-001",
       "topic": "69th DRDO Foundation Day (January 1, 2027) & Aatmanirbhar Defence Milestones",
       "publicationDate": "2027-01-01",
