@@ -34788,6 +34788,241 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "January 2027": [
     {
+      "id": "january-2027-auto-1798873059433-1",
+      "topic": "Defence & Security",
+      "subtopic": "Joint Military Exercises & Amphibious Operations",
+      "text": "The Andaman and Nicobar Command (ANC) successfully spearheaded a complex multi-domain joint warfighting exercise, designated 'Ex Dweep Shakti 2026', validating integrated amphibious, airborne, and littoral combat maneuvers across the strategic island territories.",
+      "publicationDate": "2027-01-01",
+      "originalSource": "Andaman Sheekha / Integrated Defence Staff",
+      "relatedOfficialDocuments": "ANC Operational Directive 2026",
+      "upscHighlights": [
+        "Conducted by India's only Tri-Service Integrated Theatre Command, the Andaman and Nicobar Command (ANC).",
+        "Focused on multi-domain joint warfighting, seamless communication, and rapid deployment across littoral and island boundaries.",
+        "Tested interoperability between the Indian Army, Indian Navy, Indian Air Force, and amphibious special forces.",
+        "Emphasized strategic island defense, maritime domain awareness, and choke-point security in the Eastern Indian Ocean Region (IOR)."
+      ],
+      "quickSummary": "The Andaman and Nicobar Command concluded 'Ex Dweep Shakti 2026', an intensive multi-domain joint warfighting exercise. The exercise tested the operational synergy and combat readiness of the Indian Army, Navy, Air Force, and amphibious elements in safeguarding India's maritime frontiers and projecting power in the strategic Indo-Pacific waters.",
+      "detailedAnalysis": "Ex Dweep Shakti 2026 underscores the Indian military's ongoing transition toward integrated theatre commands and jointness. As India's sole operational tri-service command, the ANC serves as a vital laboratory for testing unified command structures. The exercise simulated multidimensional threat scenarios requiring real-time intelligence sharing, coordinated strike packages from carrier-borne or land-based air assets, and rapid counter-landing operations. Given the geopolitical sensitivity of the Bay of Straits and Malacca Strait, maintaining high combat readiness in the Andaman and Nicobar archipelago is paramount for India's net security provider role.",
+      "backgroundContext": "The Andaman and Nicobar Command was established in October 2001 as India's first integrated tri-service command to secure critical sea lanes of communication (SLOCs) and protect island territories. Exercises like Dweep Shakti build upon the lessons of previous theater-level war games, pushing the armed forces toward institutionalized jointness.",
+      "strategicImportance": "Securing the Eastern flank and monitoring maritime traffic flowing through Southeast Asian chokepoints. It directly supports India's SAGAR (Security and Growth for All in the Region) doctrine and Indo-Pacific strategy.",
+      "staticGkConnection": "The Andaman and Nicobar Command is headquartered at Port Blair. Its current Commander-in-Chief reports directly to the Chairman, Chiefs of Staff Committee (COSC).",
+      "stakeholders": [
+        "Andaman and Nicobar Command (ANC)",
+        "Ministry of Defence",
+        "Indian Navy",
+        "Indian Army",
+        "Indian Air Force"
+      ],
+      "relatedTopics": [
+        "Theater Commands India",
+        "Ex Dweep Shakti",
+        "Indian Ocean Region",
+        "Amphibious Warfare"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 88,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What is the strategic significance of the Andaman and Nicobar Command (ANC)?",
+          "Which military branches participated in Ex Dweep Shakti 2026?"
+        ],
+        "interviewQuestions": [
+          "How do tri-service integrated commands like ANC enhance India's operational capability compared to single-service commands?",
+          "What are the primary security challenges in the Andaman and Nicobar maritime zone?"
+        ],
+        "ssbDiscussionTopics": [
+          "Jointness and Integration in the Indian Armed Forces: Progress and Roadblocks",
+          "Geopolitical Significance of Island Territories in Modern Warfare"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Ex Dweep Shakti 2026, a major multi-domain joint warfighting exercise, was led by which of the following military formations?",
+          "options": [
+            "Strategic Forces Command",
+            "Andaman and Nicobar Command",
+            "Northern Command",
+            "Integrated Defence Staff"
+          ],
+          "correct": 1,
+          "explanation": "Ex Dweep Shakti 2026 was led by the Andaman and Nicobar Command (ANC), India's only tri-service integrated command, focusing on multi-domain joint warfighting and island defense."
+        },
+        {
+          "question": "When was the Andaman and Nicobar Command (ANC), India's first tri-service operational command, established?",
+          "options": [
+            "1971",
+            "1999",
+            "2001",
+            "2015"
+          ],
+          "correct": 2,
+          "explanation": "The Andaman and Nicobar Command was established in October 2001 to safeguard India's strategic interests in the Bay of Bengal and Andaman Sea."
+        }
+      ],
+      "topicColor": "#dc2626"
+    },
+    {
+      "id": "january-2027-auto-1798873059433-2",
+      "topic": "Economy & Finance",
+      "subtopic": "Macroeconomic Stability & Financial Regulation",
+      "text": "The Reserve Bank of India (RBI) released its Financial Stability Report (FSR), highlighting that while the Indian economy and financial system remain resilient amid global macroeconomic headwinds, systemic risks persist from emerging artificial intelligence (AI)-related vulnerabilities, cyber threats, and geopolitical shocks.",
+      "publicationDate": "2027-01-01",
+      "originalSource": "Reserve Bank of India (RBI) / PIB",
+      "relatedOfficialDocuments": "RBI Financial Stability Report (December 2026)",
+      "upscHighlights": [
+        "Indicates robust resilience of Indian banking and financial sectors against international economic turmoil.",
+        "Identifies artificial intelligence (AI) integration and complex cyber threats as emerging front-line risks to financial infrastructure.",
+        "Notes that geopolitical fractures continue to pose spillover risks to domestic growth and capital flows.",
+        "Reiterates the central bank's vigilance in maintaining monetary stability and robust liquidity buffers."
+      ],
+      "quickSummary": "The RBI's Financial Stability Report for late 2026/early 2027 portrays a resilient domestic economic backdrop capable of withstanding global headwinds. However, the report issues a cautionary note on non-traditional risks, specifically spotlighting cybersecurity challenges, autonomous AI vulnerabilities in financial algorithms, and heightened global geopolitical tensions that could impact market stability.",
+      "detailedAnalysis": "The RBI's assessment highlights the shifting nature of systemic financial risks. While traditional metrics such as Non-Performing Assets (NPAs), capital-to-risk-weighted assets ratio (CRAR), and credit growth reflect a healthy banking sector, the digitalization of financial services introduces profound technological vulnerabilities. The rapid deployment of AI in algorithmic trading, customer onboarding, and fraud detection creates new vectors for sophisticated cyber attacks. Furthermore, ongoing geopolitical fragmentation requires constant stress-testing of Indian financial institutions against sudden supply shocks or capital flight.",
+      "backgroundContext": "The Financial Stability Report is a biannual publication by the RBI that assesses the resilience of the Indian financial system and evaluates risks to financial stability, involving contributions from all financial sector regulators.",
+      "strategicImportance": "Safeguarding critical national financial infrastructure against cyber-warfare and technological disruptions, ensuring uninterrupted economic growth in a volatile geopolitical landscape.",
+      "staticGkConnection": "The Reserve Bank of India was established on April 1, 1935, under the Reserve Bank of India Act, 1934, and was nationalized in 1949.",
+      "stakeholders": [
+        "Reserve Bank of India (RBI)",
+        "Scheduled Commercial Banks",
+        "Ministry of Finance",
+        "CERT-In"
+      ],
+      "relatedTopics": [
+        "RBI Financial Stability Report",
+        "Cybersecurity in Banking",
+        "Artificial Intelligence Risks",
+        "Macroprudential Policy"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Low",
+        "CDS": "Medium",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 82,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "What are the primary emerging risks to India's financial stability highlighted by the RBI?",
+          "What is the objective of the RBI's Financial Stability Report?"
+        ],
+        "interviewQuestions": [
+          "How does increased reliance on Artificial Intelligence create new vulnerabilities in the banking sector?",
+          "In what ways do global geopolitical shocks transmit into the Indian domestic economy?"
+        ],
+        "ssbDiscussionTopics": [
+          "Cybersecurity Preparedness of Critical Financial Infrastructure in India",
+          "Balancing Fintech Innovation with Systemic Financial Regulation"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "The Financial Stability Report (FSR), which evaluates systemic risks to the Indian financial system, is published by which organization?",
+          "options": [
+            "Securities and Exchange Board of India (SEBI)",
+            "NITI Aayog",
+            "Reserve Bank of India (RBI)",
+            "Ministry of Finance"
+          ],
+          "correct": 2,
+          "explanation": "The Financial Stability Report is a biannual report published by the Reserve Bank of India (RBI) assessing financial system resilience."
+        },
+        {
+          "question": "According to recent RBI assessments, which of the following non-traditional threats has been increasingly emphasized alongside geopolitical shocks?",
+          "options": [
+            "Agricultural overproduction",
+            "AI-related vulnerabilities and cyber threats",
+            "Excessive foreign direct investment in agriculture",
+            "Decline in microfinance institutions"
+          ],
+          "correct": 1,
+          "explanation": "The RBI has explicitly flagged emerging AI-related risks and sophisticated cyber threats as key vulnerabilities facing the modern financial system."
+        }
+      ],
+      "topicColor": "#0891b2"
+    },
+    {
+      "id": "january-2027-auto-1798873059433-3",
+      "topic": "Polity & Governance",
+      "subtopic": "Judicial Appointments & Constitutional Bodies",
+      "text": "In a major judicial reshuffle, the President of India appointed new Chief Justices to five High Courts, with Justice P Sam Koshy named to head the Delhi High Court, alongside the appointment of retired Justice Satish Chandra as chairman of the Delimitation Commission.",
+      "publicationDate": "2027-01-01",
+      "originalSource": "Ministry of Law and Justice / PIB",
+      "relatedOfficialDocuments": "Gazette Notifications for Judicial and Delimitation Appointments",
+      "upscHighlights": [
+        "Appointments made by the President of India under Article 217 of the Constitution for High Court Chief Justices.",
+        "Justice P Sam Koshy appointed as the Chief Justice of the Delhi High Court.",
+        "Appointment of retired Justice Satish Chandra as the Chairman of the Delimitation Commission.",
+        "Highlights the continuous executive-judicial consultative process under the collegium framework."
+      ],
+      "quickSummary": "The President of India executed key administrative and judicial appointments, designating five new Chief Justices for various High Courts across the country, including Justice P Sam Koshy taking charge of the Delhi High Court. Concurrently, retired Justice Satish Chandra was appointed as the Chairman of the Delimitation Commission, setting the stage for crucial territorial constituency restructuring exercises.",
+      "detailedAnalysis": "Judicial appointments at the High Court level are critical for maintaining judicial efficiency and upholding rule of law. The Delhi High Court holds immense constitutional and administrative significance due to its jurisdiction over central government tribunals and national capital issues. Additionally, the operationalization of the Delimitation Commission under Justice Satish Chandra marks a critical institutional step toward redrawing electoral constituencies based on latest census indicators and administrative requirements, directly impacting the federal representative structure.",
+      "backgroundContext": "Under Article 217 of the Indian Constitution, High Court judges and Chief Justices are appointed by the President after consultation with the Chief Justice of India and the Governor of the state. Delimitation Commissions are established under statutory acts passed by Parliament to readjust parliamentary and assembly constituencies.",
+      "strategicImportance": "Ensuring judicial independence, administrative efficacy in key tribunals, and constitutional preparation for electoral constituency redrawing.",
+      "staticGkConnection": "Article 217 governs the appointment of High Court judges. Delimitation Commissions have been constituted four times previously in India: 1952, 1962, 1973, and 2002.",
+      "stakeholders": [
+        "Ministry of Law and Justice",
+        "Supreme Court Collegium",
+        "Delhi High Court",
+        "Delimitation Commission"
+      ],
+      "relatedTopics": [
+        "Appointment of Judges in India",
+        "Delimitation Commission",
+        "Article 217",
+        "Indian Judicial System"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "Low",
+        "CDS": "Medium",
+        "AFCAT": "Low",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 75,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Which constitutional article governs the appointment of High Court judges in India?",
+          "What is the primary mandate of the Delimitation Commission?"
+        ],
+        "interviewQuestions": [
+          "What is the constitutional procedure for appointing High Court Chief Justices in India?",
+          "Why is the Delimitation Commission considered an essential pillar of Indian electoral democracy?"
+        ],
+        "ssbDiscussionTopics": [
+          "The Collegium System vs. National Judicial Appointments Commission (NJAC) debate",
+          "Role of Delimitation in Ensuring Equitable Representation in Parliament"
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "Under which Article of the Indian Constitution are High Court judges appointed by the President of India?",
+          "options": [
+            "Article 124",
+            "Article 217",
+            "Article 226",
+            "Article 356"
+          ],
+          "correct": 1,
+          "explanation": "Article 217 of the Indian Constitution deals with the appointment and conditions of the office of a Judge of a High Court."
+        },
+        {
+          "question": "Who was appointed as the Chairman of the Delimitation Commission in early 2027?",
+          "options": [
+            "Justice P Sam Koshy",
+            "Justice Satish Chandra",
+            "Justice Sanjay Malhotra",
+            "Justice Jagannath Nayak"
+          ],
+          "correct": 1,
+          "explanation": "Retired Justice Satish Chandra was appointed as the chairman of the Delimitation Commission."
+        }
+      ],
+      "topicColor": "#4f46e5"
+    },
+    {
       "id": "january-2027-auto-1798862045512-1",
       "topic": "Environment & Ecology",
       "subtopic": "Wildlife Conservation & Project Cheetah",
