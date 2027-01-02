@@ -34788,6 +34788,97 @@ window.CURRENT_AFFAIRS_DB = {
   ],
   "January 2027": [
     {
+      "id": "january-2027-auto-1798862045512-1",
+      "topic": "Environment & Ecology",
+      "subtopic": "Wildlife Conservation & Project Cheetah",
+      "text": "On January 1, 2027, Kuno National Park in Madhya Pradesh welcomed the birth of five new cheetah cubs, pushing India's total cheetah population to 68 under the ambitious transcontinental Project Cheetah conservation initiative.",
+      "publicationDate": "2027-01-01",
+      "originalSource": "PIB / Ministry of Environment, Forest and Climate Change",
+      "relatedOfficialDocuments": "Project Cheetah Status Report 2027",
+      "upscHighlights": [
+        "Five new cheetah cubs born at Kuno National Park, Madhya Pradesh on January 1, 2027",
+        "Total cheetah population in India increases to 68, indicating successful adaptation and breeding in the wild",
+        "Project Cheetah involves translocation of African cheetahs from Namibia and South Africa",
+        "Kuno National Park features optimal grassland-forest mosaic terrain suited for Asiatic and African cheetahs",
+        "Signifies a major milestone in India's flagship species reintroduction and biodiversity conservation efforts"
+      ],
+      "quickSummary": "On January 1, 2027, Kuno National Park in Madhya Pradesh reported the birth of five new cheetah cubs, elevating India's total cheetah count to 68. This milestone highlights the ongoing success of Project Cheetah, India's landmark transcontinental wildlife reintroduction program aimed at restoring apex predators and degraded grassland ecosystems.",
+      "detailedAnalysis": "The birth of five cheetah cubs at Kuno National Park on the first day of 2027 marks a significant triumph for Indian wildlife conservationists and forest officials. Project Cheetah, initiated to reintroduce the cheetah (Acininonyx jubatus) after its official extinction in India in 1952, has faced various ecological and climatic adaptation hurdles. However, successive litters born in the wild within Kuno and other designated habitats validate the adaptability of the translocated African cheetahs to Indian climatic and prey conditions. Ecologists note that sustainable breeding populations are vital for long-term genetic viability, turning Kuno into a premier living laboratory for mammalian carnivore reintroduction.",
+      "backgroundContext": "The cheetah was declared extinct in India in 1952 primarily due to habitat loss, human-wildlife conflict, and extensive hunting. Project Cheetah was formally launched in September 2022 with the release of initial batches of African cheetahs brought from Namibia into Kuno National Park, followed by additional batches from South Africa. The project aims to establish a self-sustaining free-ranging cheetah population, helping restore open forest and grassland ecosystems.",
+      "strategicImportance": "Reintroducing apex predators like the cheetah restores the top-down regulation of herbivore populations, thereby protecting fragile grassland ecosystems and water catchments. Successful wildlife diplomacy and ecological engineering also elevate India's standing in global conservation commitments under CBD and UNFCCC.",
+      "staticGkConnection": "Kuno National Park is located in the Sheopur and Morena districts of Madhya Pradesh, lying within the Vindhyan hills. The predominant vegetation type is dry deciduous forest interspersing open grasslands, drained by the Kuno River, a major tributary of the Chambal River.",
+      "stakeholders": [
+        "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+        "National Tiger Conservation Authority (NTCA)",
+        "Madhya Pradesh Forest Department",
+        "Wildlife Institute of India (WII)"
+      ],
+      "relatedTopics": [
+        "Project Cheetah",
+        "Kuno National Park",
+        "Wildlife Protection Act 1972",
+        "Endangered Species Reintroduction"
+      ],
+      "examRelevanceMatrix": {
+        "NDA": "High",
+        "CDS": "High",
+        "AFCAT": "Medium",
+        "CAPF": "High"
+      },
+      "examImportanceScore": 85,
+      "potentialQuestions": {
+        "shortAnswers": [
+          "Name the national park in Madhya Pradesh where five new cheetah cubs were born on January 1, 2027.",
+          "When was the cheetah officially declared extinct in India?",
+          "What is the primary ecological objective of Project Cheetah in India?"
+        ],
+        "interviewQuestions": [
+          "How do you evaluate the success and challenges of Project Cheetah in India so far?",
+          "What are the ecological requirements for a successful carnivore reintroduction program like Project Cheetah?"
+        ],
+        "ssbDiscussionTopics": [
+          "Wildlife conservation versus developmental pressures in modern India.",
+          "The role of scientific monitoring and local community participation in successful species recovery programs."
+        ]
+      },
+      "mcqs": [
+        {
+          "question": "In which state is Kuno National Park, the primary site for Project Cheetah, located?",
+          "options": [
+            "Rajasthan",
+            "Madhya Pradesh",
+            "Gujarat",
+            "Maharashtra"
+          ],
+          "correct": 1,
+          "explanation": "Kuno National Park is located in the Sheopur and Morena districts of northern Madhya Pradesh."
+        },
+        {
+          "question": "Consider the following statements regarding Project Cheetah in India:\n1. The cheetah was declared extinct in India in the year 1952.\n2. The transcontinental reintroduction project initially sourced cheetahs from Namibia and South Africa.\nWhich of the statements given above is/are correct?",
+          "options": [
+            "1 only",
+            "2 only",
+            "Both 1 and 2",
+            "Neither 1 nor 2"
+          ],
+          "correct": 2,
+          "explanation": "Both statements are correct. The cheetah was declared extinct in India in 1952, and Project Cheetah brought African cheetahs from Namibia (2022) and South Africa (2023) into Kuno National Park."
+        },
+        {
+          "question": "The Kuno River, which flows through Kuno National Park, is a tributary of which major river?",
+          "options": [
+            "Yamuna",
+            "Narmada",
+            "Chambal",
+            "Betwa"
+          ],
+          "correct": 2,
+          "explanation": "The Kuno River is a major tributary of the Chambal River, which itself is a tributary of the Yamuna River."
+        }
+      ],
+      "topicColor": "#059669"
+    },
+    {
       "id": "january-2027-auto-1798830624390-1",
       "topic": "Science & Technology",
       "subtopic": "Space Missions & Programs",
